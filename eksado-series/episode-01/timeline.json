@@ -101,48 +101,61 @@
     }
    ],
    "final_start": 4.24,
-   "final_end": 7.66,
+   "final_end": 7.64,
    "final_words": [
     {
      "text": "Sonunda",
      "start": 4.24,
-     "end": 4.64
+     "end": 4.68
     },
     {
      "text": "bitti.",
-     "start": 4.68,
-     "end": 5.04
+     "start": 4.7,
+     "end": 5.02
     },
     {
      "text": "Yarın",
      "start": 5.64,
-     "end": 5.9
+     "end": 5.94
     },
     {
      "text": "herkes",
-     "start": 5.96,
-     "end": 6.36
+     "start": 5.98,
+     "end": 6.42
     },
     {
      "text": "yeni",
-     "start": 6.4,
-     "end": 6.58
+     "start": 6.48,
+     "end": 6.64
     },
     {
      "text": "tasarımımızı",
-     "start": 6.62,
-     "end": 7.12
+     "start": 6.66,
+     "end": 7.14
     },
     {
      "text": "görecek.",
-     "start": 7.16,
-     "end": 7.66
+     "start": 7.2,
+     "end": 7.64
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 20,
-    "max_word_offset_ms": 40
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     60,
+     20,
+     60,
+     100,
+     60,
+     60
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 100,
+    "mean_ms": 54.3,
+    "max_abs_frames": 3.0,
+    "tts_take": 2,
+    "voice": "Atakan"
    },
    "dialogue_file": "dialogue/lines/L01_abu_dabi.wav"
   },
@@ -215,69 +228,86 @@
      "end": 12.2
     }
    ],
-   "final_start": 8.52,
-   "final_end": 12.24,
+   "final_start": 8.56,
+   "final_end": 12.2,
    "final_words": [
     {
      "text": "Aylardır",
-     "start": 8.52,
-     "end": 9.0
+     "start": 8.56,
+     "end": 9.08
     },
     {
      "text": "bunun",
-     "start": 9.04,
-     "end": 9.24
+     "start": 9.14,
+     "end": 9.3
     },
     {
      "text": "üzerine",
-     "start": 9.28,
-     "end": 9.62
+     "start": 9.34,
+     "end": 9.66
     },
     {
      "text": "çalışıyoruz.",
-     "start": 9.66,
-     "end": 10.26
+     "start": 9.7,
+     "end": 10.14
     },
     {
      "text": "Umarım",
-     "start": 10.6,
-     "end": 10.88
+     "start": 10.7,
+     "end": 10.94
     },
     {
      "text": "bu",
-     "start": 10.92,
-     "end": 10.98
+     "start": 10.98,
+     "end": 11.02
     },
     {
      "text": "kez",
-     "start": 11.04,
-     "end": 11.22
+     "start": 11.08,
+     "end": 11.28
     },
     {
      "text": "her",
-     "start": 11.26,
-     "end": 11.36
+     "start": 11.32,
+     "end": 11.46
     },
     {
      "text": "şey",
-     "start": 11.44,
-     "end": 11.54
+     "start": 11.52,
+     "end": 11.66
     },
     {
      "text": "yolunda",
-     "start": 11.6,
-     "end": 11.9
+     "start": 11.68,
+     "end": 11.96
     },
     {
      "text": "gider.",
-     "start": 11.94,
-     "end": 12.24
+     "start": 12.0,
+     "end": 12.2
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 40,
-    "max_word_offset_ms": 20
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     60,
+     120,
+     80,
+     60,
+     120,
+     80,
+     60,
+     80,
+     100,
+     100,
+     80
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 120,
+    "mean_ms": 85.5,
+    "max_abs_frames": 3.6,
+    "tts_take": 2,
+    "voice": "Mert"
    },
    "dialogue_file": "dialogue/lines/L02_oslo.wav"
   },
@@ -315,34 +345,44 @@
      "end": 13.54
     }
    ],
-   "final_start": 12.56,
-   "final_end": 13.58,
+   "final_start": 12.66,
+   "final_end": 13.52,
    "final_words": [
     {
      "text": "Ne",
-     "start": 12.56,
-     "end": 12.64
+     "start": 12.66,
+     "end": 12.74
     },
     {
      "text": "ters",
-     "start": 12.72,
-     "end": 12.92
+     "start": 12.8,
+     "end": 13.0
     },
     {
      "text": "gidebilir",
-     "start": 12.98,
-     "end": 13.38
+     "start": 13.04,
+     "end": 13.4
     },
     {
      "text": "ki?",
-     "start": 13.46,
-     "end": 13.58
+     "start": 13.44,
+     "end": 13.52
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 40,
-    "max_word_offset_ms": 40
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     120,
+     100,
+     100,
+     20
+    ],
+    "end_offset_ms": -20,
+    "max_abs_ms": 120,
+    "mean_ms": 85.0,
+    "max_abs_frames": 3.6,
+    "tts_take": 1,
+    "voice": "Atakan"
    },
    "dialogue_file": "dialogue/lines/L03_abu_dabi.wav"
   },
@@ -380,34 +420,44 @@
      "end": 17.58
     }
    ],
-   "final_start": 16.059,
-   "final_end": 17.6,
+   "final_start": 16.04,
+   "final_end": 17.58,
    "final_words": [
     {
-     "text": "İstedin",
-     "start": 16.059,
-     "end": 16.44
+     "text": "İstediğin",
+     "start": 16.04,
+     "end": 16.5
     },
     {
      "text": "bütün",
-     "start": 16.48,
-     "end": 16.72
+     "start": 16.54,
+     "end": 16.78
     },
     {
      "text": "çizimleri",
-     "start": 16.76,
-     "end": 17.24
+     "start": 16.82,
+     "end": 17.28
     },
     {
      "text": "aldım.",
-     "start": 17.32,
-     "end": 17.6
+     "start": 17.36,
+     "end": 17.58
     }
    ],
    "sync": {
-    "start_offset_ms": 19,
-    "end_offset_ms": 20,
-    "max_word_offset_ms": 20
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     80,
+     80,
+     60
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 80,
+    "mean_ms": 55.0,
+    "max_abs_frames": 2.4,
+    "tts_take": 1,
+    "voice": "Agit"
    },
    "dialogue_file": "dialogue/lines/L04_gizemli.wav"
   },
@@ -446,34 +496,44 @@
      "end": 19.76
     }
    ],
-   "final_start": 18.1,
-   "final_end": 19.8,
+   "final_start": 18.04,
+   "final_end": 19.76,
    "final_words": [
     {
      "text": "Emin",
-     "start": 18.1,
-     "end": 18.32
+     "start": 18.04,
+     "end": 18.36
     },
     {
      "text": "misin?",
-     "start": 18.36,
-     "end": 18.66
+     "start": 18.4,
+     "end": 18.64
     },
     {
      "text": "Eksiksiz",
-     "start": 19.12,
-     "end": 19.62
+     "start": 19.26,
+     "end": 19.66
     },
     {
      "text": "mi?",
-     "start": 19.68,
-     "end": 19.8
+     "start": 19.7,
+     "end": 19.76
     }
    ],
    "sync": {
-    "start_offset_ms": 40,
-    "end_offset_ms": 40,
-    "max_word_offset_ms": 40
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     -20,
+     60,
+     180,
+     60
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 180,
+    "mean_ms": 70.0,
+    "max_abs_frames": 5.4,
+    "tts_take": 1,
+    "voice": "Sefik"
    },
    "dialogue_file": "dialogue/lines/L05_shadow.wav"
   },
@@ -521,44 +581,56 @@
      "end": 24.36
     }
    ],
-   "final_start": 21.48,
-   "final_end": 24.4,
+   "final_start": 21.44,
+   "final_end": 24.18,
    "final_words": [
     {
      "text": "Evet.",
-     "start": 21.48,
-     "end": 21.8
+     "start": 21.44,
+     "end": 21.74
     },
     {
-     "text": "Yarın",
-     "start": 22.44,
-     "end": 22.68
+     "text": "yarın",
+     "start": 22.56,
+     "end": 22.74
     },
     {
      "text": "onlardan",
-     "start": 22.72,
-     "end": 23.12
+     "start": 22.78,
+     "end": 23.2
     },
     {
      "text": "önce",
-     "start": 23.18,
-     "end": 23.36
+     "start": 23.24,
+     "end": 23.42
     },
     {
-     "text": "tanım",
-     "start": 23.4,
-     "end": 23.66
+     "text": "tanıtımı",
+     "start": 23.44,
+     "end": 23.68
     },
     {
      "text": "yapabilirsiniz.",
-     "start": 23.72,
-     "end": 24.4
+     "start": 23.7,
+     "end": 24.18
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 40,
-    "max_word_offset_ms": 40
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     -20,
+     140,
+     80,
+     100,
+     60,
+     0
+    ],
+    "end_offset_ms": -180,
+    "max_abs_ms": 180,
+    "mean_ms": 60.0,
+    "max_abs_frames": 5.4,
+    "tts_take": 1,
+    "voice": "Agit"
    },
    "dialogue_file": "dialogue/lines/L06_gizemli.wav"
   },
@@ -617,54 +689,68 @@
      "end": 28.54
     }
    ],
-   "final_start": 24.78,
+   "final_start": 24.82,
    "final_end": 28.56,
    "final_words": [
     {
      "text": "Güzel.",
-     "start": 24.78,
-     "end": 25.24
+     "start": 24.82,
+     "end": 25.2
     },
     {
      "text": "Sabah",
-     "start": 26.02,
-     "end": 26.3
+     "start": 26.06,
+     "end": 26.38
     },
     {
      "text": "olduğunda",
-     "start": 26.36,
-     "end": 26.82
+     "start": 26.44,
+     "end": 27.02
     },
     {
      "text": "hiçbir",
-     "start": 26.88,
-     "end": 27.2
+     "start": 27.08,
+     "end": 27.26
     },
     {
      "text": "şey",
-     "start": 27.26,
-     "end": 27.42
+     "start": 27.3,
+     "end": 27.44
     },
     {
      "text": "eskisi",
-     "start": 27.46,
-     "end": 27.78
+     "start": 27.54,
+     "end": 27.82
     },
     {
      "text": "gibi",
-     "start": 27.82,
-     "end": 28.02
+     "start": 27.86,
+     "end": 28.08
     },
     {
      "text": "olmayacak.",
-     "start": 28.06,
+     "start": 28.14,
      "end": 28.56
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     60,
+     60,
+     100,
+     220,
+     60,
+     100,
+     60,
+     80
+    ],
     "end_offset_ms": 20,
-    "max_word_offset_ms": 20
+    "max_abs_ms": 220,
+    "mean_ms": 92.5,
+    "max_abs_frames": 6.6,
+    "tts_take": "3 (yeniden üretim, daha hızlı tempo)",
+    "voice": "Sefik"
    },
    "dialogue_file": "dialogue/lines/L07_shadow.wav"
   },
@@ -707,39 +793,50 @@
      "end": 33.82
     }
    ],
-   "final_start": 31.42,
-   "final_end": 33.84,
+   "final_start": 31.44,
+   "final_end": 33.8,
    "final_words": [
     {
      "text": "Buraya",
-     "start": 31.42,
-     "end": 31.7
+     "start": 31.44,
+     "end": 31.74
     },
     {
      "text": "bakın.",
-     "start": 31.74,
-     "end": 32.06
+     "start": 31.76,
+     "end": 32.0
     },
     {
      "text": "Bunu",
-     "start": 32.58,
-     "end": 32.759
+     "start": 32.619,
+     "end": 32.82
     },
     {
      "text": "açıklayabilir",
-     "start": 32.82,
-     "end": 33.34
+     "start": 32.84,
+     "end": 33.4
     },
     {
      "text": "misiniz?",
-     "start": 33.4,
-     "end": 33.84
+     "start": 33.44,
+     "end": 33.8
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 20,
-    "max_word_offset_ms": 20
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     40,
+     40,
+     59,
+     40,
+     60
+    ],
+    "end_offset_ms": -20,
+    "max_abs_ms": 60,
+    "mean_ms": 47.8,
+    "max_abs_frames": 1.8,
+    "tts_take": 2,
+    "voice": "İrem"
    },
    "dialogue_file": "dialogue/lines/L08_venedik.wav"
   },
@@ -772,29 +869,38 @@
      "end": 36.96
     }
    ],
-   "final_start": 35.86,
-   "final_end": 36.98,
+   "final_start": 35.92,
+   "final_end": 36.96,
    "final_words": [
     {
      "text": "Bu",
-     "start": 35.86,
-     "end": 35.98
+     "start": 35.92,
+     "end": 36.04
     },
     {
      "text": "bizim",
-     "start": 36.04,
-     "end": 36.34
+     "start": 36.14,
+     "end": 36.38
     },
     {
-     "text": "modelimiz.",
-     "start": 36.38,
-     "end": 36.98
+     "text": "modelimiz!",
+     "start": 36.42,
+     "end": 36.96
     }
    ],
    "sync": {
-    "start_offset_ms": 0,
-    "end_offset_ms": 20,
-    "max_word_offset_ms": 20
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     60,
+     120,
+     60
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 120,
+    "mean_ms": 80.0,
+    "max_abs_frames": 3.6,
+    "tts_take": 1,
+    "voice": "Atakan"
    },
    "dialogue_file": "dialogue/lines/L09_abu_dabi.wav"
   },
@@ -842,44 +948,56 @@
      "end": 40.9
     }
    ],
-   "final_start": 37.96,
-   "final_end": 40.86,
+   "final_start": 37.98,
+   "final_end": 40.9,
    "final_words": [
     {
      "text": "Ama",
-     "start": 37.96,
-     "end": 38.16
+     "start": 37.98,
+     "end": 38.18
     },
     {
-     "text": "çözümleri",
-     "start": 38.48,
+     "text": "çizimlere",
+     "start": 38.56,
      "end": 39.0
     },
     {
      "text": "sadece",
-     "start": 39.2,
-     "end": 39.6
+     "start": 39.22,
+     "end": 39.68
     },
     {
      "text": "bizim",
-     "start": 39.64,
-     "end": 39.88
+     "start": 39.72,
+     "end": 39.92
     },
     {
      "text": "ekip",
-     "start": 39.92,
-     "end": 40.14
+     "start": 39.96,
+     "end": 40.18
     },
     {
      "text": "erişebiliyor.",
-     "start": 40.18,
-     "end": 40.86
+     "start": 40.22,
+     "end": 40.9
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": -40,
-    "max_word_offset_ms": 20
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     40,
+     100,
+     40,
+     100,
+     60,
+     60
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 100,
+    "mean_ms": 66.7,
+    "max_abs_frames": 3.0,
+    "tts_take": 2,
+    "voice": "Mert"
    },
    "dialogue_file": "dialogue/lines/L10_oslo.wav"
   },
@@ -928,43 +1046,55 @@
     }
    ],
    "final_start": 42.7,
-   "final_end": 44.66,
+   "final_end": 44.62,
    "final_words": [
     {
      "text": "Demek",
      "start": 42.7,
-     "end": 43.0
+     "end": 43.08
     },
     {
      "text": "ki",
-     "start": 43.04,
-     "end": 43.12
+     "start": 43.16,
+     "end": 43.24
     },
     {
      "text": "aramızda",
-     "start": 43.22,
-     "end": 43.68
+     "start": 43.3,
+     "end": 43.76
     },
     {
      "text": "bir",
-     "start": 43.72,
-     "end": 43.84
+     "start": 43.8,
+     "end": 43.94
     },
     {
      "text": "hain",
-     "start": 43.94,
+     "start": 44.02,
      "end": 44.34
     },
     {
      "text": "var.",
-     "start": 44.4,
-     "end": 44.66
+     "start": 44.38,
+     "end": 44.62
     }
    ],
    "sync": {
-    "start_offset_ms": 20,
-    "end_offset_ms": 20,
-    "max_word_offset_ms": 40
+    "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     140,
+     100,
+     100,
+     100,
+     20
+    ],
+    "end_offset_ms": -20,
+    "max_abs_ms": 140,
+    "mean_ms": 80.0,
+    "max_abs_frames": 4.2,
+    "tts_take": 1,
+    "voice": "İrem"
    },
    "dialogue_file": "dialogue/lines/L11_venedik.wav"
   }

@@ -17,6 +17,9 @@ GAP = 0.15                        # öbek ayırma eşiği (s)
 PRE, TAIL = 0.04, 0.10            # öbek ön/arka payı (s)
 tl = json.load(open(f'{EP}/timeline.json', encoding='utf-8')); prof = json.load(open(VP, encoding='utf-8'))
 picks = json.load(open(f'{EP}/dialogue/tts/picks.json', encoding='utf-8'))['lines']
+# Kapalı döngü düzeltmesi: son ses üzerinde Scribe ile ölçülen kelime kaymaları (ms) varsa çapalar ters yönde kaydırılır.
+CP = f'{EP}/dialogue/tts/sync_correction.json'
+CORR = json.load(open(CP)) if os.path.exists(CP) else {}
 N = int(round(tl['duration'] * SR)); os.makedirs(f'{EP}/dialogue/lines', exist_ok=True)
 TMP = tempfile.mkdtemp()
 
@@ -80,7 +83,10 @@ def process(x, p):
 dlg = np.zeros(N); report = {}
 for l in tl['lines']:
     k, ch = l['id'], l['character']; pk = picks[k]; post = prof[ch]['post']
-    x = load(f'{EP}/dialogue/tts/{k}.mp3'); w = refine(x, pk['words']); o = l['orig_words']
+    x = load(f'{EP}/dialogue/tts/{k}.mp3'); w = refine(x, pk['words'])
+    c = CORR.get(k, {}); cs = c.get('starts', [0] * len(l['orig_words'])); ce = c.get('end', 0)
+    o = [dict(ow, start=ow['start'] - cs[j] / 1000) for j, ow in enumerate(l['orig_words'])]
+    o[-1]['end'] -= ce / 1000
     assert len(w) == len(o), k
     # öbeklere böl
     groups, cur = [], [0]
@@ -101,8 +107,8 @@ for l in tl['lines']:
         y = stretch(seg, src - s_beg, tgt)
         f = int(.008 * SR); y[:f] *= np.linspace(0, 1, f); y[-f * 3:] *= np.linspace(1, 0, f * 3)
         j0 = int(round((tgt[0] - line_t0) * SR)); out[j0:j0 + len(y)] += y[:len(out) - j0]
-        for j, t_ in zip(g, tgt[1:1 + len(g)]): mapped.append((o[j]['start'], float(t_)))
-        mapped.append((o[b]['end'], float(tgt[1 + len(g)])))
+        for j, t_ in zip(g, tgt[1:1 + len(g)]): mapped.append((l['orig_words'][j]['start'] - cs[j] / 1000, float(t_)))
+        mapped.append((o[b]['end'], float(tgt[1 + len(g)])))  # düzeltilmiş hedefe göre plan
     out = out[:int((max(t for _, t in mapped) - line_t0 + TAIL + .05) * SR)]
     # seviye: konuşma RMS'ini karakter hedefine getir, sonra işleme zinciri
     act = np.abs(out) > np.abs(out).max() * .05
