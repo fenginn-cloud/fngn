@@ -1,0 +1,424 @@
+{
+ "base": "https://elevenlabsusercontent.com/database/workspace/014993b3e60f42c69d3e97bd8e928dc7/content_generation/",
+ "lines": {
+  "L01": {
+   "voice": "Atakan",
+   "gen": "1jWNnU9Gq4tq0MVMw3tG/PvuOhDxWb3nDc9avci87",
+   "sig": "Z7jTYJNbLaiAN8EFaKdo3mGzw9Q=",
+   "take": 2,
+   "prompt": "[proudly] Sonunda bitti. [relaxed] Yarın herkes yeni tasarımımızı görecek.",
+   "words": [
+    [
+     "Sonunda",
+     0.204,
+     0.48
+    ],
+    [
+     "bitti.",
+     0.52,
+     0.96
+    ],
+    [
+     "Yarın",
+     1.706,
+     1.926
+    ],
+    [
+     "herkes",
+     1.995,
+     2.406
+    ],
+    [
+     "yeni",
+     2.454,
+     2.646
+    ],
+    [
+     "tasarımımızı",
+     2.706,
+     3.366
+    ],
+    [
+     "görecek.",
+     3.43,
+     4.566
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Mert",
+   "gen": "IEUMIcoGOuzkEGlj8Dhw/oHMLHZnOP4lLlvCCJLwH",
+   "sig": "3DOPWJYpQ_OSKqjPODoMjzbRvR4=",
+   "take": 2,
+   "prompt": "[worried, thoughtful] Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "words": [
+    [
+     "Aylardır",
+     0.074,
+     0.4
+    ],
+    [
+     "bunun",
+     0.44,
+     0.64
+    ],
+    [
+     "üzerine",
+     0.68,
+     0.96
+    ],
+    [
+     "çalışıyoruz.",
+     1.013,
+     1.84
+    ],
+    [
+     "Umarım",
+     1.96,
+     2.24
+    ],
+    [
+     "bu",
+     2.293,
+     2.4
+    ],
+    [
+     "kez",
+     2.46,
+     2.64
+    ],
+    [
+     "her",
+     2.68,
+     2.8
+    ],
+    [
+     "şey",
+     2.86,
+     3.04
+    ],
+    [
+     "yolunda",
+     3.08,
+     3.44
+    ],
+    [
+     "gider.",
+     3.493,
+     3.76
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Atakan",
+   "gen": "MGtQR1RrfA3ybLmi8reT/b6HirlQVyiOjYHl3TAsN",
+   "sig": "T7TcWy9DbEuZPr4-NQloTB22DjY=",
+   "take": 1,
+   "prompt": "[confident, smiling] Ne ters gidebilir ki?",
+   "words": [
+    [
+     "Ne",
+     0.072,
+     0.12
+    ],
+    [
+     "ters",
+     0.144,
+     0.4
+    ],
+    [
+     "gidebilir",
+     0.44,
+     0.96
+    ],
+    [
+     "ki?",
+     1.013,
+     1.28
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Agit",
+   "gen": "yvei84dNJsxuDzhF5vCl/kDjsPDRwjdoVb9fbqGGK",
+   "sig": "TQAuPhhivVRZqj-jHtXhRnBHzMQ=",
+   "take": 1,
+   "prompt": "[whispers, nervous] İstediğin bütün çizimleri aldım.",
+   "words": [
+    [
+     "İstediğin",
+     0.214,
+     0.48
+    ],
+    [
+     "bütün",
+     0.533,
+     0.8
+    ],
+    [
+     "çizimleri",
+     0.84,
+     1.28
+    ],
+    [
+     "aldım.",
+     1.34,
+     1.68
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Sefik",
+   "gen": "C1INxs0ybvDHHSglWvVP/9UjF65T1xwJfDtVBM3Ow",
+   "sig": "g6uYjK62XJ3AXnAkphqegwQNTG8=",
+   "take": 1,
+   "prompt": "[cold, slow] Emin misin? Eksiksiz mi?",
+   "words": [
+    [
+     "Emin",
+     0.277,
+     0.34
+    ],
+    [
+     "misin?",
+     0.38,
+     0.8
+    ],
+    [
+     "Eksiksiz",
+     1.12,
+     2.0
+    ],
+    [
+     "mi?",
+     2.08,
+     2.24
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Agit",
+   "gen": "dwBAGb4hbXLfYcbqthSl/1OwLBH77Lymo2XxCmi26",
+   "sig": "qGCC3hMVn2mLHN5rsOjN5evq148=",
+   "take": 1,
+   "prompt": "[whispers, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz.",
+   "words": [
+    [
+     "Evet.",
+     0.288,
+     0.4
+    ],
+    [
+     "Yarın",
+     0.48,
+     0.8
+    ],
+    [
+     "onlardan",
+     0.853,
+     1.2
+    ],
+    [
+     "önce",
+     1.248,
+     1.44
+    ],
+    [
+     "tanıtımı",
+     1.48,
+     1.84
+    ],
+    [
+     "yapabilirsiniz.",
+     1.88,
+     3.12
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Sefik",
+   "gen": "7OQx4vlHx1xfqgZblw1Q/tonlDR8ckeNwry6fOgvH",
+   "sig": "mpL7UdgxR-ustGm0VBfd0NZnHUg=",
+   "take": "3 (yeniden üretim, daha hızlı tempo)",
+   "prompt": "[menacing, quietly] Güzel. [fast] Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "words": [
+    [
+     "Güzel.",
+     0.133,
+     0.56
+    ],
+    [
+     "Sabah",
+     1.703,
+     1.843
+    ],
+    [
+     "olduğunda",
+     1.896,
+     2.403
+    ],
+    [
+     "hiçbir",
+     2.494,
+     3.043
+    ],
+    [
+     "şey",
+     3.103,
+     3.283
+    ],
+    [
+     "eskisi",
+     3.363,
+     3.843
+    ],
+    [
+     "gibi",
+     3.891,
+     4.083
+    ],
+    [
+     "olmayacak.",
+     4.19,
+     4.883
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "İrem",
+   "gen": "UTx3pwaOUDVACJMsLOLB/p1mk6yJnGnFwUOnuriyM",
+   "sig": "Wacippjp3K1-r3tRNi5wJ-ppgzU=",
+   "take": 2,
+   "prompt": "[serious, stern] Buraya bakın. Bunu açıklayabilir misiniz?",
+   "words": [
+    [
+     "Buraya",
+     0.18,
+     0.4
+    ],
+    [
+     "bakın.",
+     0.46,
+     1.0
+    ],
+    [
+     "Bunu",
+     1.04,
+     1.2
+    ],
+    [
+     "açıklayabilir",
+     1.264,
+     1.92
+    ],
+    [
+     "misiniz?",
+     1.96,
+     2.56
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Atakan",
+   "gen": "4ze6o58NN8oTfF8cI1Gt/RIWPSGQmHNgPbUD9lLSp",
+   "sig": "iZCpD--qGazTdTNDpZjx9tDMMYk=",
+   "take": 1,
+   "prompt": "[shocked, angry] Bu bizim modelimiz!",
+   "words": [
+    [
+     "Bu",
+     0.151,
+     0.2
+    ],
+    [
+     "bizim",
+     0.24,
+     0.64
+    ],
+    [
+     "modelimiz!",
+     0.707,
+     1.92
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Mert",
+   "gen": "XiK1XdXmBl0liz73iJo9/VdwFfYs7SmQewAbkbC0E",
+   "sig": "2RiYJhCbzRwW7Ed6K2s6HifELoQ=",
+   "take": 2,
+   "prompt": "[worried, confused] Ama çizimlere sadece bizim ekip erişebiliyor.",
+   "words": [
+    [
+     "Ama",
+     0.26,
+     0.32
+    ],
+    [
+     "çizimlere",
+     0.38,
+     0.96
+    ],
+    [
+     "sadece",
+     1.017,
+     1.36
+    ],
+    [
+     "bizim",
+     1.413,
+     1.68
+    ],
+    [
+     "ekip",
+     1.744,
+     2.0
+    ],
+    [
+     "erişebiliyor.",
+     2.048,
+     2.72
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "İrem",
+   "gen": "W62v24IIe9vqVAFSPXku/kXKViH42fFVKVRzTvKLq",
+   "sig": "cLfegPiMOYrBaAleedH18ke6ffU=",
+   "take": 1,
+   "prompt": "[controlled anger] Demek ki aramızda bir hain var.",
+   "words": [
+    [
+     "Demek",
+     0.2,
+     0.4
+    ],
+    [
+     "ki",
+     0.427,
+     0.48
+    ],
+    [
+     "aramızda",
+     0.533,
+     0.96
+    ],
+    [
+     "bir",
+     1.0,
+     1.12
+    ],
+    [
+     "hain",
+     1.16,
+     1.6
+    ],
+    [
+     "var.",
+     1.68,
+     2.0
+    ]
+   ]
+  }
+ }
+}
