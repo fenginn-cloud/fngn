@@ -1,422 +1,454 @@
 {
- "base": "https://elevenlabsusercontent.com/database/workspace/014993b3e60f42c69d3e97bd8e928dc7/content_generation/",
  "lines": {
   "L01": {
-   "voice": "Atakan",
-   "gen": "1jWNnU9Gq4tq0MVMw3tG/PvuOhDxWb3nDc9avci87",
-   "sig": "Z7jTYJNbLaiAN8EFaKdo3mGzw9Q=",
+   "voice": "Hasan Yasin",
+   "voice_id": "tILIOdKERNNbBHVEXk7I",
    "take": 2,
-   "prompt": "[proudly] Sonunda bitti. [relaxed] Yarın herkes yeni tasarımımızı görecek.",
+   "prompt": "[satisfied, proud] Sonunda bitti! [relieved, smiling] Yarın herkes yeni tasarımımızı görecek.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
+   "word_source": "scribe",
    "words": [
     [
      "Sonunda",
-     0.204,
-     0.48
+     0.12,
+     0.56
     ],
     [
      "bitti.",
-     0.52,
+     0.6,
      0.96
     ],
     [
      "Yarın",
-     1.706,
-     1.926
+     1.8,
+     2.12
     ],
     [
      "herkes",
-     1.995,
-     2.406
+     2.22,
+     2.72
     ],
     [
      "yeni",
-     2.454,
-     2.646
+     2.88,
+     3.06
     ],
     [
      "tasarımımızı",
-     2.706,
-     3.366
+     3.1,
+     3.76
     ],
     [
      "görecek.",
-     3.43,
-     4.566
+     3.82,
+     4.28
     ]
    ]
   },
   "L02": {
-   "voice": "Mert",
-   "gen": "IEUMIcoGOuzkEGlj8Dhw/oHMLHZnOP4lLlvCCJLwH",
-   "sig": "3DOPWJYpQ_OSKqjPODoMjzbRvR4=",
-   "take": 2,
-   "prompt": "[worried, thoughtful] Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "voice": "Yunus",
+   "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+   "take": 3,
+   "prompt": "[thoughtful, slightly worried] Aylardır bunun üzerine çalışıyoruz... Umarım bu kez her şey yolunda gider.",
+   "stability": 0.0,
+   "pronunciation_errors": 0,
+   "heard": "Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "word_source": "scribe",
    "words": [
     [
      "Aylardır",
-     0.074,
-     0.4
+     0.12,
+     0.6
     ],
     [
      "bunun",
-     0.44,
-     0.64
+     0.64,
+     0.8
     ],
     [
      "üzerine",
-     0.68,
-     0.96
+     0.82,
+     1.1
     ],
     [
      "çalışıyoruz.",
-     1.013,
-     1.84
+     1.16,
+     1.68
     ],
     [
      "Umarım",
-     1.96,
-     2.24
+     2.24,
+     2.48
     ],
     [
      "bu",
-     2.293,
-     2.4
+     2.52,
+     2.58
     ],
     [
      "kez",
-     2.46,
-     2.64
+     2.64,
+     2.78
     ],
     [
      "her",
-     2.68,
-     2.8
+     2.82,
+     2.92
     ],
     [
      "şey",
-     2.86,
-     3.04
+     2.96,
+     3.06
     ],
     [
      "yolunda",
-     3.08,
-     3.44
+     3.12,
+     3.36
     ],
     [
      "gider.",
-     3.493,
-     3.76
+     3.4,
+     3.64
     ]
    ]
   },
   "L03": {
-   "voice": "Atakan",
-   "gen": "MGtQR1RrfA3ybLmi8reT/b6HirlQVyiOjYHl3TAsN",
-   "sig": "T7TcWy9DbEuZPr4-NQloTB22DjY=",
+   "voice": "Hasan Yasin",
+   "voice_id": "tILIOdKERNNbBHVEXk7I",
    "take": 1,
-   "prompt": "[confident, smiling] Ne ters gidebilir ki?",
+   "prompt": "[confident, light chuckle] Ne ters gidebilir ki?",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Ne ters gidebilir ki?",
+   "word_source": "scribe",
    "words": [
     [
      "Ne",
-     0.072,
-     0.12
+     0.14,
+     0.22
     ],
     [
      "ters",
-     0.144,
-     0.4
+     0.28,
+     0.54
     ],
     [
      "gidebilir",
-     0.44,
-     0.96
+     0.58,
+     1.02
     ],
     [
      "ki?",
-     1.013,
-     1.28
+     1.1,
+     1.24
     ]
    ]
   },
   "L04": {
-   "voice": "Agit",
-   "gen": "yvei84dNJsxuDzhF5vCl/kDjsPDRwjdoVb9fbqGGK",
-   "sig": "TQAuPhhivVRZqj-jHtXhRnBHzMQ=",
-   "take": 1,
-   "prompt": "[whispers, nervous] İstediğin bütün çizimleri aldım.",
+   "voice": "Can Seçkin",
+   "voice_id": "rSuyucEH95GpZEfLV0AM",
+   "take": 2,
+   "prompt": "[whispering, nervous] İstediğin bütün çizimleri aldım.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "İstediğin bütün çizimleri aldım.",
+   "word_source": "scribe",
    "words": [
     [
      "İstediğin",
-     0.214,
-     0.48
+     0.14,
+     0.64
     ],
     [
      "bütün",
-     0.533,
-     0.8
+     0.7,
+     0.94
     ],
     [
      "çizimleri",
-     0.84,
-     1.28
+     1.0,
+     1.42
     ],
     [
      "aldım.",
-     1.34,
-     1.68
+     1.52,
+     1.78
     ]
    ]
   },
   "L05": {
-   "voice": "Sefik",
-   "gen": "C1INxs0ybvDHHSglWvVP/9UjF65T1xwJfDtVBM3Ow",
-   "sig": "g6uYjK62XJ3AXnAkphqegwQNTG8=",
-   "take": 1,
-   "prompt": "[cold, slow] Emin misin? Eksiksiz mi?",
+   "voice": "Emin",
+   "voice_id": "2olWvHmrPO1obgZX9ivZ",
+   "take": 2,
+   "prompt": "[cold, suspicious] Emin misin? [slowly] Eksiksiz mi?",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Emin misin? Eksiksiz mi?",
+   "word_source": "scribe",
    "words": [
     [
      "Emin",
-     0.277,
-     0.34
+     0.16,
+     0.44
     ],
     [
      "misin?",
-     0.38,
-     0.8
+     0.48,
+     0.9
     ],
     [
      "Eksiksiz",
-     1.12,
-     2.0
+     1.9,
+     2.48
     ],
     [
      "mi?",
-     2.08,
-     2.24
+     2.54,
+     2.64
     ]
    ]
   },
   "L06": {
-   "voice": "Agit",
-   "gen": "dwBAGb4hbXLfYcbqthSl/1OwLBH77Lymo2XxCmi26",
-   "sig": "qGCC3hMVn2mLHN5rsOjN5evq148=",
+   "voice": "Can Seçkin",
+   "voice_id": "rSuyucEH95GpZEfLV0AM",
    "take": 1,
-   "prompt": "[whispers, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz.",
+   "prompt": "[whispering, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Evet, yarın onlardan önce tanıtımı yapabilirsiniz.",
+   "word_source": "scribe",
    "words": [
     [
-     "Evet.",
-     0.288,
+     "Evet,",
+     0.14,
      0.4
     ],
     [
-     "Yarın",
-     0.48,
-     0.8
+     "yarın",
+     0.9,
+     1.12
     ],
     [
      "onlardan",
-     0.853,
-     1.2
+     1.16,
+     1.52
     ],
     [
      "önce",
-     1.248,
-     1.44
+     1.58,
+     1.76
     ],
     [
      "tanıtımı",
-     1.48,
-     1.84
+     1.82,
+     2.16
     ],
     [
      "yapabilirsiniz.",
-     1.88,
-     3.12
+     2.22,
+     2.98
     ]
    ]
   },
   "L07": {
-   "voice": "Sefik",
-   "gen": "7OQx4vlHx1xfqgZblw1Q/tonlDR8ckeNwry6fOgvH",
-   "sig": "mpL7UdgxR-ustGm0VBfd0NZnHUg=",
-   "take": "3 (yeniden üretim, daha hızlı tempo)",
-   "prompt": "[menacing, quietly] Güzel. [fast] Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "voice": "Emin",
+   "voice_id": "2olWvHmrPO1obgZX9ivZ",
+   "take": 1,
+   "prompt": "[satisfied, menacing] Güzel. [quietly, sinister] Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "word_source": "scribe",
    "words": [
     [
      "Güzel.",
-     0.133,
-     0.56
+     0.16,
+     0.82
     ],
     [
      "Sabah",
-     1.703,
-     1.843
+     2.3,
+     2.58
     ],
     [
      "olduğunda",
-     1.896,
-     2.403
+     2.66,
+     3.32
     ],
     [
      "hiçbir",
-     2.494,
-     3.043
+     3.92,
+     4.22
     ],
     [
      "şey",
-     3.103,
-     3.283
+     4.26,
+     4.52
     ],
     [
      "eskisi",
-     3.363,
-     3.843
+     4.6,
+     4.96
     ],
     [
      "gibi",
-     3.891,
-     4.083
+     5.0,
+     5.22
     ],
     [
      "olmayacak.",
-     4.19,
-     4.883
+     5.28,
+     5.8
     ]
    ]
   },
   "L08": {
-   "voice": "İrem",
-   "gen": "UTx3pwaOUDVACJMsLOLB/p1mk6yJnGnFwUOnuriyM",
-   "sig": "Wacippjp3K1-r3tRNi5wJ-ppgzU=",
+   "voice": "Hurrem",
+   "voice_id": "TASY7VCrU29rEMoYFTGG",
    "take": 2,
-   "prompt": "[serious, stern] Buraya bakın. Bunu açıklayabilir misiniz?",
+   "prompt": "[stern, angry] Buraya bakın! Bunu açıklayabilir misiniz?",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Buraya bakın. Bunu açıklayabilir misiniz?",
+   "word_source": "scribe",
    "words": [
     [
      "Buraya",
-     0.18,
-     0.4
+     0.08,
+     0.3
     ],
     [
      "bakın.",
-     0.46,
-     1.0
+     0.34,
+     0.68
     ],
     [
      "Bunu",
-     1.04,
-     1.2
+     1.2,
+     1.38
     ],
     [
      "açıklayabilir",
-     1.264,
-     1.92
+     1.42,
+     2.0
     ],
     [
      "misiniz?",
-     1.96,
-     2.56
+     2.06,
+     2.48
     ]
    ]
   },
   "L09": {
-   "voice": "Atakan",
-   "gen": "4ze6o58NN8oTfF8cI1Gt/RIWPSGQmHNgPbUD9lLSp",
-   "sig": "iZCpD--qGazTdTNDpZjx9tDMMYk=",
-   "take": 1,
-   "prompt": "[shocked, angry] Bu bizim modelimiz!",
+   "voice": "Hasan Yasin",
+   "voice_id": "tILIOdKERNNbBHVEXk7I",
+   "take": 3,
+   "prompt": "[shocked, disbelief] Bu bizim modelimiz!",
+   "stability": 0.0,
+   "pronunciation_errors": 0,
+   "heard": "Bu bizim modelimiz.",
+   "word_source": "scribe",
    "words": [
     [
      "Bu",
-     0.151,
-     0.2
+     0.16,
+     0.26
     ],
     [
      "bizim",
-     0.24,
+     0.34,
      0.64
     ],
     [
-     "modelimiz!",
-     0.707,
-     1.92
+     "modelimiz.",
+     0.7,
+     1.32
     ]
    ]
   },
   "L10": {
-   "voice": "Mert",
-   "gen": "XiK1XdXmBl0liz73iJo9/VdwFfYs7SmQewAbkbC0E",
-   "sig": "2RiYJhCbzRwW7Ed6K2s6HifELoQ=",
-   "take": 2,
-   "prompt": "[worried, confused] Ama çizimlere sadece bizim ekip erişebiliyor.",
+   "voice": "Yunus",
+   "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+   "take": 3,
+   "prompt": "[confused, worried] Ama çizimlere sadece bizim ekip erişebiliyor.",
+   "stability": 0.0,
+   "pronunciation_errors": 0,
+   "heard": "Ama çizimlere sadece bizim ekip erişebiliyor.",
+   "word_source": "scribe",
    "words": [
     [
      "Ama",
-     0.26,
-     0.32
+     0.14,
+     0.36
     ],
     [
      "çizimlere",
-     0.38,
-     0.96
+     0.68,
+     1.12
     ],
     [
      "sadece",
-     1.017,
-     1.36
+     1.16,
+     1.48
     ],
     [
      "bizim",
-     1.413,
-     1.68
+     1.52,
+     1.7
     ],
     [
      "ekip",
-     1.744,
-     2.0
+     1.76,
+     1.96
     ],
     [
      "erişebiliyor.",
-     2.048,
-     2.72
+     2.0,
+     2.56
     ]
    ]
   },
   "L11": {
-   "voice": "İrem",
-   "gen": "W62v24IIe9vqVAFSPXku/kXKViH42fFVKVRzTvKLq",
-   "sig": "cLfegPiMOYrBaAleedH18ke6ffU=",
-   "take": 1,
-   "prompt": "[controlled anger] Demek ki aramızda bir hain var.",
+   "voice": "Hurrem",
+   "voice_id": "TASY7VCrU29rEMoYFTGG",
+   "take": 3,
+   "prompt": "[slowly, controlled anger] Demek ki... aramızda bir hain var.",
+   "stability": 0.0,
+   "pronunciation_errors": 0,
+   "heard": "Demek ki aramızda bir hain var.",
+   "word_source": "scribe",
    "words": [
     [
      "Demek",
-     0.2,
-     0.4
+     0.22,
+     0.58
     ],
     [
      "ki",
-     0.427,
-     0.48
+     0.64,
+     0.82
     ],
     [
      "aramızda",
-     0.533,
-     0.96
+     1.6,
+     2.02
     ],
     [
      "bir",
-     1.0,
-     1.12
+     2.06,
+     2.18
     ],
     [
      "hain",
-     1.16,
-     1.6
+     2.24,
+     2.56
     ],
     [
      "var.",
-     1.68,
-     2.0
+     2.62,
+     2.84
     ]
    ]
   }

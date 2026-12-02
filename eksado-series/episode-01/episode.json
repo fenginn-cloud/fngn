@@ -30,7 +30,8 @@
    "character": "abu_dabi",
    "script": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
    "emotion": "gururlu, heyecanlı",
-   "subtitle": "Sonunda bitti. | Yarın herkes yeni / *tasarımımızı* görecek."
+   "subtitle": "Sonunda bitti. | Yarın herkes yeni / *tasarımımızı* görecek.",
+   "tts_prompt": "[satisfied, proud] Sonunda bitti! [relieved, smiling] Yarın herkes yeni tasarımımızı görecek."
   },
   {
    "id": "L02",
@@ -38,7 +39,8 @@
    "character": "oslo",
    "script": "Aylardır bunun üzerinde çalışıyoruz. Umarım bu kez her şey yolunda gider.",
    "emotion": "temkinli, endişeli",
-   "subtitle": "Aylardır bunun üzerine / çalışıyoruz. | Umarım bu kez / her şey yolunda gider."
+   "subtitle": "Aylardır bunun üzerine / çalışıyoruz. | Umarım bu kez / her şey yolunda gider.",
+   "tts_prompt": "[thoughtful, slightly worried] Aylardır bunun üzerine çalışıyoruz... Umarım bu kez her şey yolunda gider."
   },
   {
    "id": "L03",
@@ -46,7 +48,8 @@
    "character": "abu_dabi",
    "script": "Ne ters gidebilir ki?",
    "emotion": "gülümseyen, kendinden emin",
-   "subtitle": "Ne *ters* gidebilir ki?"
+   "subtitle": "Ne *ters* gidebilir ki?",
+   "tts_prompt": "[confident, light chuckle] Ne ters gidebilir ki?"
   },
   {
    "id": "L04",
@@ -54,7 +57,8 @@
    "character": "gizemli",
    "script": "İstediğin bütün çizimleri aldım.",
    "emotion": "fısıltıya yakın, gergin",
-   "subtitle": "İstediğin bütün / *çizimleri* aldım."
+   "subtitle": "İstediğin bütün / *çizimleri* aldım.",
+   "tts_prompt": "[whispering, nervous] İstediğin bütün çizimleri aldım."
   },
   {
    "id": "L05",
@@ -63,7 +67,8 @@
    "script": "Emin misin? Eksiksiz mi?",
    "emotion": "soğuk, sorgulayan",
    "phone": true,
-   "subtitle": "Emin misin? | *Eksiksiz* mi?"
+   "subtitle": "Emin misin? | *Eksiksiz* mi?",
+   "tts_prompt": "[cold, suspicious] Emin misin? [slowly] Eksiksiz mi?"
   },
   {
    "id": "L06",
@@ -71,7 +76,8 @@
    "character": "gizemli",
    "script": "Evet. Yarın onlardan önce tanıtım yapabilirsiniz.",
    "emotion": "fısıltıya yakın, gergin",
-   "subtitle": "Evet. | Yarın *onlardan* *önce* / tanıtımı yapabilirsiniz."
+   "subtitle": "Evet. | Yarın *onlardan* *önce* / tanıtımı yapabilirsiniz.",
+   "tts_prompt": "[whispering, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz."
   },
   {
    "id": "L07",
@@ -80,7 +86,8 @@
    "script": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
    "emotion": "yavaş, manipülatif, tehditkâr",
    "phone": true,
-   "subtitle": "Güzel. | Sabah olduğunda | *hiçbir* *şey* / eskisi gibi olmayacak."
+   "subtitle": "Güzel. | Sabah olduğunda | *hiçbir* *şey* / eskisi gibi olmayacak.",
+   "tts_prompt": "[satisfied, menacing] Güzel. [quietly, sinister] Sabah olduğunda hiçbir şey eskisi gibi olmayacak."
   },
   {
    "id": "L08",
@@ -91,7 +98,8 @@
    "subtitle": "Buraya bakın. | Bunu açıklayabilir / misiniz?",
    "subtitle_layout": {
     "margin_v": 575
-   }
+   },
+   "tts_prompt": "[stern, angry] Buraya bakın! Bunu açıklayabilir misiniz?"
   },
   {
    "id": "L09",
@@ -99,7 +107,8 @@
    "character": "abu_dabi",
    "script": "Bu bizim modelimiz!",
    "emotion": "şok, öfke",
-   "subtitle": "Bu bizim *modelimiz!*"
+   "subtitle": "Bu bizim *modelimiz!*",
+   "tts_prompt": "[shocked, disbelief] Bu bizim modelimiz!"
   },
   {
    "id": "L10",
@@ -107,7 +116,8 @@
    "character": "oslo",
    "script": "Ama çizimlere sadece bizim ekip erişebiliyordu.",
    "emotion": "endişeli, şaşkın",
-   "subtitle": "Ama çizimlere *sadece* / *bizim* *ekip* erişebiliyor."
+   "subtitle": "Ama çizimlere *sadece* / *bizim* *ekip* erişebiliyor.",
+   "tts_prompt": "[confused, worried] Ama çizimlere sadece bizim ekip erişebiliyor."
   },
   {
    "id": "L11",
@@ -115,7 +125,8 @@
    "character": "venedik",
    "script": "Demek ki aramızda bir hain var.",
    "emotion": "ağır, dramatik, kontrollü öfke",
-   "subtitle": "Demek ki | aramızda bir *hain* var."
+   "subtitle": "Demek ki | aramızda bir *hain* var.",
+   "tts_prompt": "[slowly, controlled anger] Demek ki... aramızda bir hain var."
   }
  ],
  "text_decisions": {

@@ -1,9 +1,9 @@
 {
- "_note": "EKSADO dizisi karakter ses kimlikleri. Tüm bölümlerde aynen kullanılır. Birincil yöntem: ElevenLabs TTS eleven_v3 — her replik yeni seslendirme olarak ayrı dosya üretilir (duygu etiketiyle, 2 take), sonra scripts/align_tts.py ile orijinal dudak hareketine kelime düzeyinde perde korumalı esnetmeyle hizalanır. post: yerel ffmpeg işleme zinciri.",
+ "_note": "EKSADO dizisi karakter ses kimlikleri (v2). Tüm bölümlerde aynen kullanılır. Sesler ElevenLabs Türkçe ses kütüphanesinden, anlatıcı değil oyunculuk/sohbet tonlu seçildi. Yöntem: scripts/gen_tts.py — eleven_v3, replik başına 3 take (stability 0.5/0.5/0.0), her take Scribe ile dinlenip telaffuz hatası sayılır; en az hatalı ve dudak zamanlamasına en uygun take seçilir. Sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama. post: hafif ffmpeg zinciri.",
  "venedik": {
   "role": "EKSADO'nun sahibi ve patronu",
-  "voice_name": "İrem - Authoritarian Female Voice",
-  "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+  "voice_name": "Hurrem - Clear, Warm and Narrator (orta yaş aktris, güçlü ve kararlı)",
+  "voice_id": "TASY7VCrU29rEMoYFTGG",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 90,
@@ -15,11 +15,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "stability": 0.5,
-   "similarity_boost": 0.75,
-   "style": 0.0,
+   "language": "tr",
+   "similarity_boost": 0.8,
+   "style": 0,
    "use_speaker_boost": true,
-   "language": "tr"
+   "take_stabilities": [
+    0.5,
+    0.5,
+    0.0
+   ]
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -28,12 +32,17 @@
    "style": 0.0,
    "use_speaker_boost": true,
    "remove_background_noise": false
+  },
+  "previous_voice": {
+   "name": "İrem - Authoritarian Female Voice",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "note": "v1, kullanıcı beğenmedi"
   }
  },
  "abu_dabi": {
   "role": "Şirket yöneticisi",
-  "voice_name": "Atakan - Deep, Warm & Confident",
-  "voice_id": "e9a1KJ0kRpwPORrz92UT",
+  "voice_name": "Hasan Yasin - Warm Turkish Narrator (doğal, sohbet tonu)",
+  "voice_id": "tILIOdKERNNbBHVEXk7I",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 70,
@@ -48,11 +57,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "stability": 0.5,
-   "similarity_boost": 0.75,
-   "style": 0.0,
+   "language": "tr",
+   "similarity_boost": 0.8,
+   "style": 0,
    "use_speaker_boost": true,
-   "language": "tr"
+   "take_stabilities": [
+    0.5,
+    0.5,
+    0.0
+   ]
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -61,12 +74,17 @@
    "style": 0.0,
    "use_speaker_boost": true,
    "remove_background_noise": false
+  },
+  "previous_voice": {
+   "name": "Atakan - Deep, Warm & Confident",
+   "voice_id": "e9a1KJ0kRpwPORrz92UT",
+   "note": "v1, kullanıcı beğenmedi"
   }
  },
  "oslo": {
   "role": "Teknik ekip üyesi",
-  "voice_name": "Mert - Calm and Articulate",
-  "voice_id": "c5tto6xUVjDFIgUHBmVF",
+  "voice_name": "Yunus - Charismatic Turkish Male (genç, doğal İstanbul aksanı)",
+  "voice_id": "Q5n6GDIjpN0pLOlycRFT",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 90,
@@ -81,11 +99,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "stability": 0.5,
-   "similarity_boost": 0.75,
-   "style": 0.0,
+   "language": "tr",
+   "similarity_boost": 0.8,
+   "style": 0,
    "use_speaker_boost": true,
-   "language": "tr"
+   "take_stabilities": [
+    0.5,
+    0.5,
+    0.0
+   ]
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -94,14 +116,19 @@
    "style": 0.0,
    "use_speaker_boost": true,
    "remove_background_noise": false
+  },
+  "previous_voice": {
+   "name": "Mert - Calm and Articulate",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "note": "v1, kullanıcı beğenmedi"
   }
  },
  "gizemli": {
   "role": "Şirket içindeki hain (kimliği gizli)",
-  "voice_name": "Agit Taşdemir",
-  "voice_id": "qLctY6uJSzrtjp23kPzO",
+  "voice_name": "Can Seçkin - Breathy and Deep (genç, nefesli)",
+  "voice_id": "rSuyucEH95GpZEfLV0AM",
   "post": {
-   "pitch_semitones": -0.5,
+   "pitch_semitones": 0,
    "highpass_hz": 150,
    "lowpass_hz": 9000,
    "lowshelf": null,
@@ -113,12 +140,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "stability": 0.4,
-   "similarity_boost": 0.75,
-   "style": 0.0,
-   "use_speaker_boost": true,
    "language": "tr",
-   "prompt_tag": "[whispering]"
+   "similarity_boost": 0.8,
+   "style": 0,
+   "use_speaker_boost": true,
+   "take_stabilities": [
+    0.5,
+    0.5,
+    0.0
+   ]
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -127,12 +157,17 @@
    "style": 0.0,
    "use_speaker_boost": true,
    "remove_background_noise": false
+  },
+  "previous_voice": {
+   "name": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "note": "v1, kullanıcı beğenmedi"
   }
  },
  "shadow": {
   "role": "Rakip firmanın gizemli patronu",
-  "voice_name": "Sefik - Turkish Narrator (deep baritone)",
-  "voice_id": "anu8LIf3pYhCJFkcpxzg",
+  "voice_name": "Emin - Storyteller (ürpertici, gerilim)",
+  "voice_id": "2olWvHmrPO1obgZX9ivZ",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 55,
@@ -147,11 +182,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "stability": 0.6,
-   "similarity_boost": 0.75,
-   "style": 0.0,
+   "language": "tr",
+   "similarity_boost": 0.8,
+   "style": 0,
    "use_speaker_boost": true,
-   "language": "tr"
+   "take_stabilities": [
+    0.5,
+    0.5,
+    0.0
+   ]
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -160,6 +199,11 @@
    "style": 0.0,
    "use_speaker_boost": true,
    "remove_background_noise": false
+  },
+  "previous_voice": {
+   "name": "Sefik - Turkish Narrator (deep baritone)",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "note": "v1, kullanıcı beğenmedi"
   }
  }
 }

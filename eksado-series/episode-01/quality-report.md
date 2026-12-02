@@ -17,50 +17,50 @@
 - Şimşek: 28.633 sn (luma sıçraması, tepe 28.7). Orijinal videonun gök gürültüsü buna kilitli kullanıldı.
 - Orijinal konuşma Scribe ile döküldü. Senaryodan farklar → **gerçek konuşma esas alındı**: "bunun **üzerine**" (senaryo: üzerinde), "**erişebiliyor**" (senaryo: erişebiliyordu), "**tanıtımı**" (senaryo: tanıtım). Detay: `timeline.json`.
 
-## Seslendirme ve dudak senkronu (yöntem: yeni ElevenLabs TTS + kelime düzeyinde hizalama)
-Tüm replikler **yeniden seslendirildi**. Orijinal yapay zekâ sesleri dönüştürülmedi; her replik ElevenLabs **eleven_v3 TTS** ile karakterin kendi sesinde, duygu etiketiyle **ayrı bir dosya** olarak üretildi. Her replik için 2 take üretildi; orijinal ağız hareketi süresine en yakın olan seçildi. L07 iki take'te de çok yavaştı (orijinalden 1,9 kat uzun), bu yüzden daha hızlı tempoyla yeniden üretildi.
+## Seslendirme ve dudak senkronu (v2: yeni sesler + otomatik telaffuz kontrolü)
+v1 seslendirme beğenilmedi: telaffuz, ses kalitesi ve karakter yansıtma yetersizdi. Bu yüzden her şey baştan üretildi:
+- **Yeni sesler:** ElevenLabs Türkçe ses kütüphanesinden, anlatıcı değil oyunculuk ve sohbet tonlu sesler seçildi (aşağıdaki tablo).
+- **Yeni yönlendirme:** Her replik `eleven_v3` ile duygu etiketli olarak yeniden yazıldı (ör. `[stern, angry]`, `[whispering, nervous]`, `[quietly, sinister]`).
+- **3 take:** stability 0.5 / 0.5 / 0.0 (en ifadeli).
+- **Otomatik telaffuz kontrolü:** Her take Scribe ile dinlenip senaryoyla kelime kelime karşılaştırıldı. Hatalı okunan take'ler elendi. Örnekler: L04'te "çizimleri" yerine "cisimleri", L10'da "çizimlere" yerine "çizimleri", L07'de uzatılmış "Güzeeel".
+- **Take seçimi:** Hatasız take'ler arasından orijinal dudak zamanlamasına en az esnetme gerektiren seçildi. **Seçilen 11 take'in hepsi 0 telaffuz hatalı.**
+- **Daha doğru çapalar:** Hizalamada kaynak çapalar artık TTS'in tahmini değil, Scribe'ın akustik kelime zamanları. Orijinal de aynı yöntemle ölçüldü, sistematik kayma ortadan kalktı.
+- **Doğallık sınırı:** Esnetme oranı 0,6–1,7 ile sınırlandı.
+- **Daha hafif işleme:** Perde kaydırma kaldırıldı.
+- **Ölçüm ve düzeltme:** Final diyalog Scribe API ile ölçüldü, kaymalar çapalara geri beslenip tekrar ölçüldü (2 geçiş).
 
-Hizalama (`scripts/align_tts.py`):
-1. Orijinal konuşmanın kelime zamanları (Scribe) hedef alındı.
-2. TTS'in kelime zamanları kaynak alındı.
-3. Replik, orijinaldeki duraklamalardan öbeklere bölündü. Her kelime başlangıcı orijinal kelime başlangıcına çapalandı.
-4. Rubber Band ile **perde korunarak** esnetildi. Doğallık için kelime başına oran 0,55–1,9 ile sınırlandı.
-5. Final ses Scribe ile ölçüldü. Ölçülen kaymalar çapalara geri beslendi (kapalı döngü, 2. geçiş) ve tekrar ölçüldü.
+| Replik | Karakter | Ses | Seçilen take (3 take'in hata sayısı) | İlk kelime | Bitiş | En büyük fark |
+|---|---|---|---|---|---|---|
+| L01 | Abu Dabi | Hasan Yasin | 2 (0/0/0) | +20 | +0 | 20 ms |
+| L02 | Oslo | Yunus | 3 (0/0/0) | +0 | +0 | 20 ms |
+| L03 | Abu Dabi | Hasan Yasin | 1 (0/0/0) | +20 | +0 | 20 ms |
+| L04 | Gizemli | Can Seçkin | 2 (2/0/0) | +0 | +0 | 20 ms |
+| L05 | Shadow | Emin | 2 (0/0/0) | +0 | +0 | 0 ms |
+| L06 | Gizemli | Can Seçkin | 1 (0/0/0) | +40 | +0 | 40 ms |
+| L07 | Shadow | Emin | 1 (0/1/0) | +20 | +0 | 20 ms |
+| L08 | Venedik | Hurrem | 2 (0/0/0) | +0 | +0 | 20 ms |
+| L09 | Abu Dabi | Hasan Yasin | 3 (0/0/0) | +0 | +0 | 0 ms |
+| L10 | Oslo | Yunus | 3 (0/1/0) | +0 | +0 | 180 ms |
+| L11 | Venedik | Hurrem | 3 (0/0/0) | +0 | +0 | 20 ms |
 
-Görüntüye dokunan lip-sync modeli **kullanılmadı**.
+**Sonuç (75 çapa = 64 kelime başı + 11 replik sonu):**
+- Ortalama -2.1 ms, ortalama mutlak fark 5.3 ms.
+- **73/75 çapa ≤1 kare**, 74/75 çapa ≤2 kare.
+- Tek aykırı değer L10 "sadece" (Scribe −180 ms). Sinyal incelendi: kelimeden önce 39,02–39,12 sn arası tam sessizlik var ve Scribe kelime başını sessizliğin başına koymuş. Gerçek akustik başlangıç 39,12, yani fark ≈ −60 ms (2 kare içinde).
+- Final diyalogun Scribe dökümü senaryoyla **birebir aynı**. 64 kelimenin hepsi doğru duyuluyor, "tanıtımı" dahil.
 
-| Replik | Karakter | Ses | Take | İlk kelime | Bitiş | En büyük kelime farkı | (1. geçiş) |
-|---|---|---|---|---|---|---|---|
-| L01 | Abu Dabi | Atakan | 2 | +0 | +0 | 20 ms (0.6 kare) | 100 ms |
-| L02 | Oslo | Mert | 2 | +0 | -20 | 20 ms (0.6 kare) | 120 ms |
-| L03 | Abu Dabi | Atakan | 1 | +0 | +0 | 40 ms (1.2 kare) | 120 ms |
-| L04 | Gizemli | Agit | 1 | +0 | +0 | 0 ms (0.0 kare) | 80 ms |
-| L05 | Shadow | Sefik | 1 | +0 | +0 | 60 ms (1.8 kare) | 180 ms |
-| L06 | Gizemli | Agit | 1 | +0 | -40 | 40 ms (1.2 kare) | 180 ms |
-| L07 | Shadow | Sefik | 3 | +0 | +0 | 100 ms (3.0 kare) | 220 ms |
-| L08 | Venedik | İrem | 2 | +0 | +0 | 0 ms (0.0 kare) | 60 ms |
-| L09 | Abu Dabi | Atakan | 1 | -20 | +0 | 20 ms (0.6 kare) | 120 ms |
-| L10 | Oslo | Mert | 2 | +0 | +0 | 20 ms (0.6 kare) | 100 ms |
-| L11 | Venedik | İrem | 1 | -20 | +0 | 20 ms (0.6 kare) | 140 ms |
+Görüntüye dokunan lip-sync modeli kullanılmadı. Take'ler `dialogue/tts/takes/` klasöründe, seçimler `dialogue/tts/picks.json` dosyasında, hizalanmış replikler `dialogue/lines/` klasöründe.
 
-**Sonuç (2. geçiş, 75 çapa = 64 kelime başı + 11 replik sonu):**
-- Ortalama +6.1 ms, ortalama mutlak fark 11.5 ms.
-- 67/75 çapa ≤1 kare, 74/75 çapa ≤2 kare.
-- En büyük fark 100 ms. Bu fark yalnızca L07'deki "hiçbir" kelimesinde (3 kare). Bu kelimede TTS hecesi orijinalden 2,5 kat uzundu ve doğallık sınırı nedeniyle tam sıkıştırılmadı.
-- Ölçüm çözünürlüğü (Scribe) 20 ms.
+## Sesler (v2)
+| Karakter | Ses (voice_id) | Neden |
+|---|---|---|
+| Venedik (patron) | Hurrem – orta yaş aktris (TASY7VCrU29rEMoYFTGG) | Güçlü, kararlı kadın sesi; otorite ve öfke |
+| Abu Dabi (yönetici) | Hasan Yasin (tILIOdKERNNbBHVEXk7I) | Doğal, sıcak sohbet tonu; gurur → şok geçişi |
+| Oslo (teknik ekip) | Yunus – Charismatic (Q5n6GDIjpN0pLOlycRFT) | Genç, doğal İstanbul aksanı; endişe |
+| Gizemli (hain) | Can Seçkin – Breathy (rSuyucEH95GpZEfLV0AM) | Genç, nefesli; fısıltı ve gerginlik |
+| Shadow (rakip patron) | Emin – ürpertici gerilim sesi (2olWvHmrPO1obgZX9ivZ) | Soğuk, tehditkâr |
 
-Ham TTS dosyaları ve kelime zamanları `dialogue/tts/` klasöründe. Hizalanmış replikler `dialogue/lines/Lxx_<karakter>.wav` dosyalarında.
-
-## Sesler (yeni TTS, eleven_v3)
-| Karakter | Ses (voice_id) | Duygu etiketleri | İşleme |
-|---|---|---|---|
-| Venedik | İrem – Authoritarian (uvU9jrgGLWNPeNA4NgNT) | [serious, stern] / [controlled anger] | EQ, presence +1,5, de-esser, komp. |
-| Abu Dabi | Atakan – Deep, Warm & Confident (e9a1KJ0kRpwPORrz92UT) | [proudly] [relaxed] / [confident, smiling] / [shocked, angry] | alçak raf +2 dB |
-| Oslo | Mert – Calm and Articulate (c5tto6xUVjDFIgUHBmVF) | [worried, thoughtful] / [worried, confused] | yumuşak EQ |
-| Gizemli | Agit Taşdemir (qLctY6uJSzrtjp23kPzO) | [whispers, nervous] / [whispers, hurried] | −0,5 yarım ton + bant daraltma (kimlik gizleme, robotik değil) |
-| Shadow | Sefik – Turkish Narrator (anu8LIf3pYhCJFkcpxzg) | [cold, slow] / [menacing, quietly] [fast] | alçak raf +2,5 dB |
-
-Beş ses beş ayrı konuşmacı. Ses kimlikleri, ayarlar ve işleme zinciri `voice-profiles.json` dosyasında. Sonraki 9 bölümde aynen kullanılacak.
+v1 sesleri (İrem, Atakan, Mert, Agit, Sefik) `voice-profiles.json` dosyasında `previous_voice` alanına kaydedildi. Ayarlar sonraki 9 bölümde aynen kullanılacak.
 
 ## Orijinal seslerin temizliği
 Final miksajda orijinal konuşma kanalı **hiç kullanılmadı**. Orijinal arka plandan yalnızca konuşmasız anlardan 3 efekt dilimi alındı:
@@ -80,7 +80,7 @@ Bu anlarda ayrıştırılmış konuşma seviyesi −50 dB ve altında.
 - **Müzik:** Özgün, ElevenLabs Music v2.5 enstrümantal, telifsiz. Gerilim 41 sn'ye kadar yükseliyor, son replik neredeyse sessizlikte, ardından vuruş geliyor.
 - **Ducking:** müzik −6 dB, ortam −5 dB.
 - **İşleme:** EQ, de-esser, kompresör, hafif gürültü azaltma, limiter, fade.
-- **Master:** −13,9 LUFS, −1,5 dBTP, 48 kHz stereo ✓
+- **Master:** −14,0 LUFS, −1,4 dBTP, 48 kHz stereo ✓
 
 ## Altyazı
 - Font ve stil:
@@ -98,24 +98,19 @@ Bu anlarda ayrıştırılmış konuşma seviyesi −50 dB ve altında.
 - Türkçe karakterlerin tamamı doğrulandı.
 
 ## Çözülemeyen / dikkat edilecek noktalar
-1. **L07 "hiçbir": +100 ms (3 kare).** TTS bu kelimeyi orijinalden çok daha uzun söylüyor. Tam sıkıştırma sesi yapay yapacağı için sınırda bırakıldı. Diğer 74 çapanın tamamı 2 kare içinde.
-2. **Scribe'ın farklı duyduğu kelimeler (final diyalog):**
-   - "tanıtımı" → "tanıtım" (L06).
-   - "modelimiz!" → "modelimiz." (yalnızca noktalama).
+1. L10 "sadece" için Scribe ölçümü sapmalı; sinyal incelemesine göre gerçek fark ≈ 2 kare (yukarıda).
+2. Kullanıcı yakın şimşek, uzak gök gürültüsü ve final vuruşu SFX üretimlerini reddetti. Bunların yerine videonun kendi efektleri kullanıldı.
+3. Yüklenen kaynak 720×1280 (brief'te 512×910 yazıyor); ölçekleme buna göre yapıldı.
+4. Sesler kulakla kontrol edilmeli. Beğenilmeyen bir karakter için yalnızca o karakterin replikleri yeniden üretilebilir: `gen_tts.py ... Lxx`.
 
-   Altyazıda senaryodaki doğru metin kullanıldı. L06 kulakla kontrol edilmeli; gerekirse yalnızca bu replik yeniden üretilir (~70 kredi).
-3. Kullanıcı yakın şimşek, uzak gök gürültüsü ve final vuruşu SFX üretimlerini reddetti. Bunların yerine videonun kendi efektleri kullanıldı.
-4. Yüklenen kaynak 720×1280 (brief'te 512×910 yazıyor); ölçekleme buna göre yapıldı.
-
-## ElevenLabs kredi tüketimi (bölüm toplamı ≈ 3.957)
+## ElevenLabs kredi tüketimi (bölüm toplamı ≈ 5.013)
 | Kalem | Kredi |
 |---|---|
+| **v2: 11 replik × 3 take TTS + take başına Scribe + 2 final ölçümü (doğrudan API)** | **1.056** |
+| v1 TTS (beğenilmedi) + 2 ölçüm | 1.964 |
+| İlk deneme (STS dönüştürme, iptal) + ölçümü | 806 |
 | Scribe – orijinal ses | 248 |
-| **TTS eleven_v3 – 11 replik × 2 take** | **≈ 1.302** |
-| **TTS – L07 yeniden üretim (2 take)** | **166** |
-| **Scribe – final diyalog senkron ölçümü (2 geçiş)** | **496** |
 | SFX: 3 ortam + telefon + geçiş | 249 |
 | Müzik (46 sn) | 690 |
-| İlk deneme (STS dönüştürme, kullanıcı isteğiyle iptal) + ölçümü | 558 + 248 |
 
-Hesap kullanımı: 112.003 → 115.960 / 121.279 (kalan ≈ 5.319).
+Hesap kullanımı: 117.016 / 121.279 (kalan ≈ 4.263).
