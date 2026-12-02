@@ -1,0 +1,43 @@
+{
+  "_note": "EKSADO dizisi karakter ses kimlikleri. Tüm bölümlerde aynen kullanılır. Birincil yöntem: ElevenLabs Speech-to-Speech (eleven_multilingual_sts_v2) — kaynak videodaki orijinal performansın ritmi, duygusu ve zamanlaması korunur, yalnızca ses kimliği değişir. Kaynak performans yoksa/yetersizse yedek: TTS eleven_v3 (aynı voice_id ve tts_fallback ayarları). post: yerel ffmpeg işleme zinciri (scripts/build_dialogue.py).",
+  "venedik": {
+    "role": "EKSADO'nun sahibi ve patronu",
+    "voice_name": "İrem - Authoritarian Female Voice",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "sts": {"model_id": "eleven_multilingual_sts_v2", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "remove_background_noise": false},
+    "tts_fallback": {"model_id": "eleven_v3", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "language": "tr"},
+    "post": {"pitch_semitones": 0, "highpass_hz": 90, "lowshelf": null, "presence_db": 1.5, "deess": 0.35, "comp_ratio": 3.0}
+  },
+  "abu_dabi": {
+    "role": "Şirket yöneticisi",
+    "voice_name": "Atakan - Deep, Warm & Confident",
+    "voice_id": "e9a1KJ0kRpwPORrz92UT",
+    "sts": {"model_id": "eleven_multilingual_sts_v2", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "remove_background_noise": false},
+    "tts_fallback": {"model_id": "eleven_v3", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "language": "tr"},
+    "post": {"pitch_semitones": -2.0, "highpass_hz": 70, "lowshelf": [140, 2.0], "presence_db": 1.0, "deess": 0.3, "comp_ratio": 3.0}
+  },
+  "oslo": {
+    "role": "Teknik ekip üyesi",
+    "voice_name": "Mert - Calm and Articulate",
+    "voice_id": "c5tto6xUVjDFIgUHBmVF",
+    "sts": {"model_id": "eleven_multilingual_sts_v2", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "remove_background_noise": false},
+    "tts_fallback": {"model_id": "eleven_v3", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "language": "tr"},
+    "post": {"pitch_semitones": 1.0, "highpass_hz": 90, "lowshelf": [160, -1.5], "presence_db": 0.5, "deess": 0.3, "comp_ratio": 2.5}
+  },
+  "gizemli": {
+    "role": "Şirket içindeki hain (kimliği gizli)",
+    "voice_name": "Agit Taşdemir",
+    "voice_id": "qLctY6uJSzrtjp23kPzO",
+    "sts": {"model_id": "eleven_multilingual_sts_v2", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "remove_background_noise": false},
+    "tts_fallback": {"model_id": "eleven_v3", "stability": 0.4, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "language": "tr", "prompt_tag": "[whispering]"},
+    "post": {"pitch_semitones": -0.5, "highpass_hz": 150, "lowpass_hz": 9000, "lowshelf": null, "presence_db": -1.0, "deess": 0.4, "comp_ratio": 3.5, "note": "Kimlik gizleme: hafif perde düşürme + bant daraltma; robotik efekt yok"}
+  },
+  "shadow": {
+    "role": "Rakip firmanın gizemli patronu",
+    "voice_name": "Sefik - Turkish Narrator (deep baritone)",
+    "voice_id": "anu8LIf3pYhCJFkcpxzg",
+    "sts": {"model_id": "eleven_multilingual_sts_v2", "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "remove_background_noise": false},
+    "tts_fallback": {"model_id": "eleven_v3", "stability": 0.6, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true, "language": "tr"},
+    "post": {"pitch_semitones": 0, "highpass_hz": 55, "lowshelf": [110, 2.5], "presence_db": 0.5, "deess": 0.3, "comp_ratio": 3.0}
+  }
+}

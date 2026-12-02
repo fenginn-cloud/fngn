@@ -1,34 +1,150 @@
 {
-  "episode": 1,
-  "title": "Gizli Anlaşma",
-  "duration": 45.133,
-  "fps": 30,
-  "scenes": [
-    {"id": 1, "name": "Fabrika", "start": 0.0, "end": 15.067},
-    {"id": 2, "name": "Gizli telefon görüşmesi", "start": 15.067, "end": 30.083},
-    {"id": 3, "name": "Büyük şok", "start": 30.083, "end": 45.133}
-  ],
-  "lines": [
-    {"id": "L01", "scene": 1, "character": "abu_dabi", "script": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.", "emotion": "gururlu, heyecanlı"},
-    {"id": "L02", "scene": 1, "character": "oslo", "script": "Aylardır bunun üzerinde çalışıyoruz. Umarım bu kez her şey yolunda gider.", "emotion": "temkinli, endişeli"},
-    {"id": "L03", "scene": 1, "character": "abu_dabi", "script": "Ne ters gidebilir ki?", "emotion": "gülümseyen, kendinden emin"},
-    {"id": "L04", "scene": 2, "character": "gizemli", "script": "İstediğin bütün çizimleri aldım.", "emotion": "fısıltıya yakın, gergin"},
-    {"id": "L05", "scene": 2, "character": "shadow", "script": "Emin misin? Eksiksiz mi?", "emotion": "soğuk, sorgulayan", "phone": true},
-    {"id": "L06", "scene": 2, "character": "gizemli", "script": "Evet. Yarın onlardan önce tanıtım yapabilirsiniz.", "emotion": "fısıltıya yakın, gergin"},
-    {"id": "L07", "scene": 2, "character": "shadow", "script": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.", "emotion": "yavaş, manipülatif, tehditkâr", "phone": true},
-    {"id": "L08", "scene": 3, "character": "venedik", "script": "Buraya bakın. Bunu açıklayabilir misiniz?", "emotion": "kontrollü öfke, otoriter"},
-    {"id": "L09", "scene": 3, "character": "abu_dabi", "script": "Bu bizim modelimiz!", "emotion": "şok, öfke"},
-    {"id": "L10", "scene": 3, "character": "oslo", "script": "Ama çizimlere sadece bizim ekip erişebiliyordu.", "emotion": "endişeli, şaşkın"},
-    {"id": "L11", "scene": 3, "character": "venedik", "script": "Demek ki aramızda bir hain var.", "emotion": "ağır, dramatik, kontrollü öfke"}
-  ],
-  "text_decisions": {
-    "üzerine": "Orijinal konuşmada 'üzerine' deniyor (senaryo: 'üzerinde'); gerçek konuşma esas alındı.",
-    "erişebiliyor.": "Orijinal konuşmada 'erişebiliyor' deniyor (senaryo: 'erişebiliyordu'); gerçek konuşma esas alındı.",
-    "tırs": "Scribe hatası; konuşmada 'ters' (senaryoyla aynı).",
-    "tanımımı": "Scribe hatası; konuşmada 'tanıtımı' (senaryo: 'tanıtım'), altyazıda 'tanıtımı'.",
-    "halin": "Scribe hatası; konuşmada 'hain' (senaryoyla aynı)."
+ "episode": 1,
+ "title": "Gizli Anlaşma",
+ "duration": 45.133,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Fabrika",
+   "start": 0.0,
+   "end": 15.067
   },
-  "word_fixes": {"tırs": "ters", "tanımımı": "tanıtımı", "halin": "hain", "modelimiz.": "modelimiz!", "Evet,": "Evet."},
-  "lightning": [28.633],
-  "end_accent": 44.75
+  {
+   "id": 2,
+   "name": "Gizli telefon görüşmesi",
+   "start": 15.067,
+   "end": 30.083
+  },
+  {
+   "id": 3,
+   "name": "Büyük şok",
+   "start": 30.083,
+   "end": 45.133
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
+   "emotion": "gururlu, heyecanlı",
+   "subtitle": "Sonunda bitti. | Yarın herkes yeni / *tasarımımızı* görecek."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Aylardır bunun üzerinde çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "emotion": "temkinli, endişeli",
+   "subtitle": "Aylardır bunun üzerine / çalışıyoruz. | Umarım bu kez / her şey yolunda gider."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Ne ters gidebilir ki?",
+   "emotion": "gülümseyen, kendinden emin",
+   "subtitle": "Ne *ters* gidebilir ki?"
+  },
+  {
+   "id": "L04",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "İstediğin bütün çizimleri aldım.",
+   "emotion": "fısıltıya yakın, gergin",
+   "subtitle": "İstediğin bütün / *çizimleri* aldım."
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Emin misin? Eksiksiz mi?",
+   "emotion": "soğuk, sorgulayan",
+   "phone": true,
+   "subtitle": "Emin misin? | *Eksiksiz* mi?"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Evet. Yarın onlardan önce tanıtım yapabilirsiniz.",
+   "emotion": "fısıltıya yakın, gergin",
+   "subtitle": "Evet. | Yarın *onlardan* *önce* / tanıtımı yapabilirsiniz."
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "emotion": "yavaş, manipülatif, tehditkâr",
+   "phone": true,
+   "subtitle": "Güzel. | Sabah olduğunda | *hiçbir* *şey* / eskisi gibi olmayacak."
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Buraya bakın. Bunu açıklayabilir misiniz?",
+   "emotion": "kontrollü öfke, otoriter",
+   "subtitle": "Buraya bakın. | Bunu açıklayabilir / misiniz?",
+   "subtitle_layout": {
+    "margin_v": 575
+   }
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "abu_dabi",
+   "script": "Bu bizim modelimiz!",
+   "emotion": "şok, öfke",
+   "subtitle": "Bu bizim *modelimiz!*"
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Ama çizimlere sadece bizim ekip erişebiliyordu.",
+   "emotion": "endişeli, şaşkın",
+   "subtitle": "Ama çizimlere *sadece* / *bizim* *ekip* erişebiliyor."
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Demek ki aramızda bir hain var.",
+   "emotion": "ağır, dramatik, kontrollü öfke",
+   "subtitle": "Demek ki | aramızda bir *hain* var."
+  }
+ ],
+ "text_decisions": {
+  "üzerine": "Orijinal konuşmada 'üzerine' deniyor (senaryo: 'üzerinde'); gerçek konuşma esas alındı.",
+  "erişebiliyor.": "Orijinal konuşmada 'erişebiliyor' deniyor (senaryo: 'erişebiliyordu'); gerçek konuşma esas alındı.",
+  "tırs": "Scribe hatası; konuşmada 'ters' (senaryoyla aynı).",
+  "tanımımı": "Scribe hatası; konuşmada 'tanıtımı' (senaryo: 'tanıtım'), altyazıda 'tanıtımı'.",
+  "halin": "Scribe hatası; konuşmada 'hain' (senaryoyla aynı)."
+ },
+ "word_fixes": {
+  "tırs": "ters",
+  "tanımımı": "tanıtımı",
+  "halin": "hain",
+  "modelimiz.": "modelimiz!",
+  "Evet,": "Evet."
+ },
+ "lightning": [
+  28.633
+ ],
+ "end_accent": 44.75,
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L11"
+  ]
+ }
 }

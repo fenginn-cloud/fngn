@@ -99,7 +99,52 @@
      "start": 7.14,
      "end": 7.64
     }
-   ]
+   ],
+   "final_start": 4.24,
+   "final_end": 7.66,
+   "final_words": [
+    {
+     "text": "Sonunda",
+     "start": 4.24,
+     "end": 4.64
+    },
+    {
+     "text": "bitti.",
+     "start": 4.68,
+     "end": 5.04
+    },
+    {
+     "text": "Yarın",
+     "start": 5.64,
+     "end": 5.9
+    },
+    {
+     "text": "herkes",
+     "start": 5.96,
+     "end": 6.36
+    },
+    {
+     "text": "yeni",
+     "start": 6.4,
+     "end": 6.58
+    },
+    {
+     "text": "tasarımımızı",
+     "start": 6.62,
+     "end": 7.12
+    },
+    {
+     "text": "görecek.",
+     "start": 7.16,
+     "end": 7.66
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L01_abu_dabi.wav"
   },
   {
    "id": "L02",
@@ -169,7 +214,72 @@
      "start": 11.92,
      "end": 12.2
     }
-   ]
+   ],
+   "final_start": 8.52,
+   "final_end": 12.24,
+   "final_words": [
+    {
+     "text": "Aylardır",
+     "start": 8.52,
+     "end": 9.0
+    },
+    {
+     "text": "bunun",
+     "start": 9.04,
+     "end": 9.24
+    },
+    {
+     "text": "üzerine",
+     "start": 9.28,
+     "end": 9.62
+    },
+    {
+     "text": "çalışıyoruz.",
+     "start": 9.66,
+     "end": 10.26
+    },
+    {
+     "text": "Umarım",
+     "start": 10.6,
+     "end": 10.88
+    },
+    {
+     "text": "bu",
+     "start": 10.92,
+     "end": 10.98
+    },
+    {
+     "text": "kez",
+     "start": 11.04,
+     "end": 11.22
+    },
+    {
+     "text": "her",
+     "start": 11.26,
+     "end": 11.36
+    },
+    {
+     "text": "şey",
+     "start": 11.44,
+     "end": 11.54
+    },
+    {
+     "text": "yolunda",
+     "start": 11.6,
+     "end": 11.9
+    },
+    {
+     "text": "gider.",
+     "start": 11.94,
+     "end": 12.24
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L02_oslo.wav"
   },
   {
    "id": "L03",
@@ -204,7 +314,37 @@
      "start": 13.42,
      "end": 13.54
     }
-   ]
+   ],
+   "final_start": 12.56,
+   "final_end": 13.58,
+   "final_words": [
+    {
+     "text": "Ne",
+     "start": 12.56,
+     "end": 12.64
+    },
+    {
+     "text": "ters",
+     "start": 12.72,
+     "end": 12.92
+    },
+    {
+     "text": "gidebilir",
+     "start": 12.98,
+     "end": 13.38
+    },
+    {
+     "text": "ki?",
+     "start": 13.46,
+     "end": 13.58
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L03_abu_dabi.wav"
   },
   {
    "id": "L04",
@@ -239,7 +379,37 @@
      "start": 17.3,
      "end": 17.58
     }
-   ]
+   ],
+   "final_start": 16.059,
+   "final_end": 17.6,
+   "final_words": [
+    {
+     "text": "İstedin",
+     "start": 16.059,
+     "end": 16.44
+    },
+    {
+     "text": "bütün",
+     "start": 16.48,
+     "end": 16.72
+    },
+    {
+     "text": "çizimleri",
+     "start": 16.76,
+     "end": 17.24
+    },
+    {
+     "text": "aldım.",
+     "start": 17.32,
+     "end": 17.6
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 19,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L04_gizemli.wav"
   },
   {
    "id": "L05",
@@ -275,7 +445,37 @@
      "start": 19.64,
      "end": 19.76
     }
-   ]
+   ],
+   "final_start": 18.1,
+   "final_end": 19.8,
+   "final_words": [
+    {
+     "text": "Emin",
+     "start": 18.1,
+     "end": 18.32
+    },
+    {
+     "text": "misin?",
+     "start": 18.36,
+     "end": 18.66
+    },
+    {
+     "text": "Eksiksiz",
+     "start": 19.12,
+     "end": 19.62
+    },
+    {
+     "text": "mi?",
+     "start": 19.68,
+     "end": 19.8
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 40,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L05_shadow.wav"
   },
   {
    "id": "L06",
@@ -320,7 +520,47 @@
      "start": 23.7,
      "end": 24.36
     }
-   ]
+   ],
+   "final_start": 21.48,
+   "final_end": 24.4,
+   "final_words": [
+    {
+     "text": "Evet.",
+     "start": 21.48,
+     "end": 21.8
+    },
+    {
+     "text": "Yarın",
+     "start": 22.44,
+     "end": 22.68
+    },
+    {
+     "text": "onlardan",
+     "start": 22.72,
+     "end": 23.12
+    },
+    {
+     "text": "önce",
+     "start": 23.18,
+     "end": 23.36
+    },
+    {
+     "text": "tanım",
+     "start": 23.4,
+     "end": 23.66
+    },
+    {
+     "text": "yapabilirsiniz.",
+     "start": 23.72,
+     "end": 24.4
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L06_gizemli.wav"
   },
   {
    "id": "L07",
@@ -376,7 +616,57 @@
      "start": 28.06,
      "end": 28.54
     }
-   ]
+   ],
+   "final_start": 24.78,
+   "final_end": 28.56,
+   "final_words": [
+    {
+     "text": "Güzel.",
+     "start": 24.78,
+     "end": 25.24
+    },
+    {
+     "text": "Sabah",
+     "start": 26.02,
+     "end": 26.3
+    },
+    {
+     "text": "olduğunda",
+     "start": 26.36,
+     "end": 26.82
+    },
+    {
+     "text": "hiçbir",
+     "start": 26.88,
+     "end": 27.2
+    },
+    {
+     "text": "şey",
+     "start": 27.26,
+     "end": 27.42
+    },
+    {
+     "text": "eskisi",
+     "start": 27.46,
+     "end": 27.78
+    },
+    {
+     "text": "gibi",
+     "start": 27.82,
+     "end": 28.02
+    },
+    {
+     "text": "olmayacak.",
+     "start": 28.06,
+     "end": 28.56
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L07_shadow.wav"
   },
   {
    "id": "L08",
@@ -416,7 +706,42 @@
      "start": 33.38,
      "end": 33.82
     }
-   ]
+   ],
+   "final_start": 31.42,
+   "final_end": 33.84,
+   "final_words": [
+    {
+     "text": "Buraya",
+     "start": 31.42,
+     "end": 31.7
+    },
+    {
+     "text": "bakın.",
+     "start": 31.74,
+     "end": 32.06
+    },
+    {
+     "text": "Bunu",
+     "start": 32.58,
+     "end": 32.759
+    },
+    {
+     "text": "açıklayabilir",
+     "start": 32.82,
+     "end": 33.34
+    },
+    {
+     "text": "misiniz?",
+     "start": 33.4,
+     "end": 33.84
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L08_venedik.wav"
   },
   {
    "id": "L09",
@@ -446,7 +771,32 @@
      "start": 36.36,
      "end": 36.96
     }
-   ]
+   ],
+   "final_start": 35.86,
+   "final_end": 36.98,
+   "final_words": [
+    {
+     "text": "Bu",
+     "start": 35.86,
+     "end": 35.98
+    },
+    {
+     "text": "bizim",
+     "start": 36.04,
+     "end": 36.34
+    },
+    {
+     "text": "modelimiz.",
+     "start": 36.38,
+     "end": 36.98
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 0,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L09_abu_dabi.wav"
   },
   {
    "id": "L10",
@@ -491,7 +841,47 @@
      "start": 40.16,
      "end": 40.9
     }
-   ]
+   ],
+   "final_start": 37.96,
+   "final_end": 40.86,
+   "final_words": [
+    {
+     "text": "Ama",
+     "start": 37.96,
+     "end": 38.16
+    },
+    {
+     "text": "çözümleri",
+     "start": 38.48,
+     "end": 39.0
+    },
+    {
+     "text": "sadece",
+     "start": 39.2,
+     "end": 39.6
+    },
+    {
+     "text": "bizim",
+     "start": 39.64,
+     "end": 39.88
+    },
+    {
+     "text": "ekip",
+     "start": 39.92,
+     "end": 40.14
+    },
+    {
+     "text": "erişebiliyor.",
+     "start": 40.18,
+     "end": 40.86
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": -40,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L10_oslo.wav"
   },
   {
    "id": "L11",
@@ -536,7 +926,47 @@
      "start": 44.36,
      "end": 44.64
     }
-   ]
+   ],
+   "final_start": 42.7,
+   "final_end": 44.66,
+   "final_words": [
+    {
+     "text": "Demek",
+     "start": 42.7,
+     "end": 43.0
+    },
+    {
+     "text": "ki",
+     "start": 43.04,
+     "end": 43.12
+    },
+    {
+     "text": "aramızda",
+     "start": 43.22,
+     "end": 43.68
+    },
+    {
+     "text": "bir",
+     "start": 43.72,
+     "end": 43.84
+    },
+    {
+     "text": "hain",
+     "start": 43.94,
+     "end": 44.34
+    },
+    {
+     "text": "var.",
+     "start": 44.4,
+     "end": 44.66
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L11_venedik.wav"
   }
  ],
  "pauses": [

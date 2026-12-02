@@ -1,0 +1,1044 @@
+{
+ "episode": 1,
+ "title": "Gizli Anlaşma",
+ "fps": 30,
+ "frames": 1354,
+ "duration": 45.133,
+ "source": "input/source.mov",
+ "cuts": [
+  3.2333,
+  7.0333,
+  12.2,
+  15.0667,
+  17.7667,
+  19.9333,
+  24.3333,
+  30.0667,
+  33.8,
+  37.2667,
+  40.9,
+  44.8
+ ],
+ "lightning": [
+  28.633
+ ],
+ "end_accent": 44.75,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Fabrika",
+   "start": 0.0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Gizli telefon görüşmesi",
+   "start": 15.067,
+   "end": 30.083
+  },
+  {
+   "id": 3,
+   "name": "Büyük şok",
+   "start": 30.083,
+   "end": 45.133
+  }
+ ],
+ "text_decisions": {
+  "üzerine": "Orijinal konuşmada 'üzerine' deniyor (senaryo: 'üzerinde'); gerçek konuşma esas alındı.",
+  "erişebiliyor.": "Orijinal konuşmada 'erişebiliyor' deniyor (senaryo: 'erişebiliyordu'); gerçek konuşma esas alındı.",
+  "tırs": "Scribe hatası; konuşmada 'ters' (senaryoyla aynı).",
+  "tanımımı": "Scribe hatası; konuşmada 'tanıtımı' (senaryo: 'tanıtım'), altyazıda 'tanıtımı'.",
+  "halin": "Scribe hatası; konuşmada 'hain' (senaryoyla aynı)."
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
+   "emotion": "gururlu, heyecanlı",
+   "spoken_text": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
+   "orig_start": 4.22,
+   "orig_end": 7.64,
+   "start_frame": 127,
+   "end_frame": 229,
+   "shot_start": 3.2333,
+   "orig_words": [
+    {
+     "text": "Sonunda",
+     "start": 4.22,
+     "end": 4.62
+    },
+    {
+     "text": "bitti.",
+     "start": 4.64,
+     "end": 5.0
+    },
+    {
+     "text": "Yarın",
+     "start": 5.62,
+     "end": 5.88
+    },
+    {
+     "text": "herkes",
+     "start": 5.92,
+     "end": 6.32
+    },
+    {
+     "text": "yeni",
+     "start": 6.38,
+     "end": 6.56
+    },
+    {
+     "text": "tasarımımızı",
+     "start": 6.6,
+     "end": 7.1
+    },
+    {
+     "text": "görecek.",
+     "start": 7.14,
+     "end": 7.64
+    }
+   ],
+   "final_start": 4.24,
+   "final_end": 7.66,
+   "final_words": [
+    {
+     "text": "Sonunda",
+     "start": 4.24,
+     "end": 4.64
+    },
+    {
+     "text": "bitti.",
+     "start": 4.68,
+     "end": 5.04
+    },
+    {
+     "text": "Yarın",
+     "start": 5.64,
+     "end": 5.9
+    },
+    {
+     "text": "herkes",
+     "start": 5.96,
+     "end": 6.36
+    },
+    {
+     "text": "yeni",
+     "start": 6.4,
+     "end": 6.58
+    },
+    {
+     "text": "tasarımımızı",
+     "start": 6.62,
+     "end": 7.12
+    },
+    {
+     "text": "görecek.",
+     "start": 7.16,
+     "end": 7.66
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L01_abu_dabi.wav"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Aylardır bunun üzerinde çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "emotion": "temkinli, endişeli",
+   "spoken_text": "Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "orig_start": 8.5,
+   "orig_end": 12.2,
+   "start_frame": 255,
+   "end_frame": 366,
+   "shot_start": 7.0333,
+   "orig_words": [
+    {
+     "text": "Aylardır",
+     "start": 8.5,
+     "end": 8.96
+    },
+    {
+     "text": "bunun",
+     "start": 9.02,
+     "end": 9.22
+    },
+    {
+     "text": "üzerine",
+     "start": 9.26,
+     "end": 9.6
+    },
+    {
+     "text": "çalışıyoruz.",
+     "start": 9.64,
+     "end": 10.24
+    },
+    {
+     "text": "Umarım",
+     "start": 10.58,
+     "end": 10.86
+    },
+    {
+     "text": "bu",
+     "start": 10.9,
+     "end": 10.96
+    },
+    {
+     "text": "kez",
+     "start": 11.02,
+     "end": 11.2
+    },
+    {
+     "text": "her",
+     "start": 11.24,
+     "end": 11.36
+    },
+    {
+     "text": "şey",
+     "start": 11.42,
+     "end": 11.54
+    },
+    {
+     "text": "yolunda",
+     "start": 11.58,
+     "end": 11.88
+    },
+    {
+     "text": "gider.",
+     "start": 11.92,
+     "end": 12.2
+    }
+   ],
+   "final_start": 8.52,
+   "final_end": 12.24,
+   "final_words": [
+    {
+     "text": "Aylardır",
+     "start": 8.52,
+     "end": 9.0
+    },
+    {
+     "text": "bunun",
+     "start": 9.04,
+     "end": 9.24
+    },
+    {
+     "text": "üzerine",
+     "start": 9.28,
+     "end": 9.62
+    },
+    {
+     "text": "çalışıyoruz.",
+     "start": 9.66,
+     "end": 10.26
+    },
+    {
+     "text": "Umarım",
+     "start": 10.6,
+     "end": 10.88
+    },
+    {
+     "text": "bu",
+     "start": 10.92,
+     "end": 10.98
+    },
+    {
+     "text": "kez",
+     "start": 11.04,
+     "end": 11.22
+    },
+    {
+     "text": "her",
+     "start": 11.26,
+     "end": 11.36
+    },
+    {
+     "text": "şey",
+     "start": 11.44,
+     "end": 11.54
+    },
+    {
+     "text": "yolunda",
+     "start": 11.6,
+     "end": 11.9
+    },
+    {
+     "text": "gider.",
+     "start": 11.94,
+     "end": 12.24
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L02_oslo.wav"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Ne ters gidebilir ki?",
+   "emotion": "gülümseyen, kendinden emin",
+   "spoken_text": "Ne ters gidebilir ki?",
+   "orig_start": 12.54,
+   "orig_end": 13.54,
+   "start_frame": 376,
+   "end_frame": 406,
+   "shot_start": 12.2,
+   "orig_words": [
+    {
+     "text": "Ne",
+     "start": 12.54,
+     "end": 12.62
+    },
+    {
+     "text": "ters",
+     "start": 12.7,
+     "end": 12.9
+    },
+    {
+     "text": "gidebilir",
+     "start": 12.94,
+     "end": 13.36
+    },
+    {
+     "text": "ki?",
+     "start": 13.42,
+     "end": 13.54
+    }
+   ],
+   "final_start": 12.56,
+   "final_end": 13.58,
+   "final_words": [
+    {
+     "text": "Ne",
+     "start": 12.56,
+     "end": 12.64
+    },
+    {
+     "text": "ters",
+     "start": 12.72,
+     "end": 12.92
+    },
+    {
+     "text": "gidebilir",
+     "start": 12.98,
+     "end": 13.38
+    },
+    {
+     "text": "ki?",
+     "start": 13.46,
+     "end": 13.58
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L03_abu_dabi.wav"
+  },
+  {
+   "id": "L04",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "İstediğin bütün çizimleri aldım.",
+   "emotion": "fısıltıya yakın, gergin",
+   "spoken_text": "İstediğin bütün çizimleri aldım.",
+   "orig_start": 16.04,
+   "orig_end": 17.58,
+   "start_frame": 481,
+   "end_frame": 527,
+   "shot_start": 15.0667,
+   "orig_words": [
+    {
+     "text": "İstediğin",
+     "start": 16.04,
+     "end": 16.4
+    },
+    {
+     "text": "bütün",
+     "start": 16.46,
+     "end": 16.7
+    },
+    {
+     "text": "çizimleri",
+     "start": 16.74,
+     "end": 17.2
+    },
+    {
+     "text": "aldım.",
+     "start": 17.3,
+     "end": 17.58
+    }
+   ],
+   "final_start": 16.059,
+   "final_end": 17.6,
+   "final_words": [
+    {
+     "text": "İstedin",
+     "start": 16.059,
+     "end": 16.44
+    },
+    {
+     "text": "bütün",
+     "start": 16.48,
+     "end": 16.72
+    },
+    {
+     "text": "çizimleri",
+     "start": 16.76,
+     "end": 17.24
+    },
+    {
+     "text": "aldım.",
+     "start": 17.32,
+     "end": 17.6
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 19,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L04_gizemli.wav"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Emin misin? Eksiksiz mi?",
+   "emotion": "soğuk, sorgulayan",
+   "phone": true,
+   "spoken_text": "Emin misin? Eksiksiz mi?",
+   "orig_start": 18.06,
+   "orig_end": 19.76,
+   "start_frame": 542,
+   "end_frame": 593,
+   "shot_start": 17.7667,
+   "orig_words": [
+    {
+     "text": "Emin",
+     "start": 18.06,
+     "end": 18.3
+    },
+    {
+     "text": "misin?",
+     "start": 18.34,
+     "end": 18.64
+    },
+    {
+     "text": "Eksiksiz",
+     "start": 19.08,
+     "end": 19.6
+    },
+    {
+     "text": "mi?",
+     "start": 19.64,
+     "end": 19.76
+    }
+   ],
+   "final_start": 18.1,
+   "final_end": 19.8,
+   "final_words": [
+    {
+     "text": "Emin",
+     "start": 18.1,
+     "end": 18.32
+    },
+    {
+     "text": "misin?",
+     "start": 18.36,
+     "end": 18.66
+    },
+    {
+     "text": "Eksiksiz",
+     "start": 19.12,
+     "end": 19.62
+    },
+    {
+     "text": "mi?",
+     "start": 19.68,
+     "end": 19.8
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 40,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L05_shadow.wav"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Evet. Yarın onlardan önce tanıtım yapabilirsiniz.",
+   "emotion": "fısıltıya yakın, gergin",
+   "spoken_text": "Evet. yarın onlardan önce tanıtımı yapabilirsiniz.",
+   "orig_start": 21.46,
+   "orig_end": 24.36,
+   "start_frame": 644,
+   "end_frame": 731,
+   "shot_start": 19.9333,
+   "orig_words": [
+    {
+     "text": "Evet.",
+     "start": 21.46,
+     "end": 21.74
+    },
+    {
+     "text": "yarın",
+     "start": 22.42,
+     "end": 22.64
+    },
+    {
+     "text": "onlardan",
+     "start": 22.7,
+     "end": 23.1
+    },
+    {
+     "text": "önce",
+     "start": 23.14,
+     "end": 23.34
+    },
+    {
+     "text": "tanıtımı",
+     "start": 23.38,
+     "end": 23.66
+    },
+    {
+     "text": "yapabilirsiniz.",
+     "start": 23.7,
+     "end": 24.36
+    }
+   ],
+   "final_start": 21.48,
+   "final_end": 24.4,
+   "final_words": [
+    {
+     "text": "Evet.",
+     "start": 21.48,
+     "end": 21.8
+    },
+    {
+     "text": "Yarın",
+     "start": 22.44,
+     "end": 22.68
+    },
+    {
+     "text": "onlardan",
+     "start": 22.72,
+     "end": 23.12
+    },
+    {
+     "text": "önce",
+     "start": 23.18,
+     "end": 23.36
+    },
+    {
+     "text": "tanım",
+     "start": 23.4,
+     "end": 23.66
+    },
+    {
+     "text": "yapabilirsiniz.",
+     "start": 23.72,
+     "end": 24.4
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 40,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L06_gizemli.wav"
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "emotion": "yavaş, manipülatif, tehditkâr",
+   "phone": true,
+   "spoken_text": "Güzel. Sabah olduğunda hiçbir şey eskisi gibi olmayacak.",
+   "orig_start": 24.76,
+   "orig_end": 28.54,
+   "start_frame": 743,
+   "end_frame": 856,
+   "shot_start": 24.3333,
+   "orig_words": [
+    {
+     "text": "Güzel.",
+     "start": 24.76,
+     "end": 25.18
+    },
+    {
+     "text": "Sabah",
+     "start": 26.0,
+     "end": 26.28
+    },
+    {
+     "text": "olduğunda",
+     "start": 26.34,
+     "end": 26.8
+    },
+    {
+     "text": "hiçbir",
+     "start": 26.86,
+     "end": 27.16
+    },
+    {
+     "text": "şey",
+     "start": 27.24,
+     "end": 27.38
+    },
+    {
+     "text": "eskisi",
+     "start": 27.44,
+     "end": 27.76
+    },
+    {
+     "text": "gibi",
+     "start": 27.8,
+     "end": 28.0
+    },
+    {
+     "text": "olmayacak.",
+     "start": 28.06,
+     "end": 28.54
+    }
+   ],
+   "final_start": 24.78,
+   "final_end": 28.56,
+   "final_words": [
+    {
+     "text": "Güzel.",
+     "start": 24.78,
+     "end": 25.24
+    },
+    {
+     "text": "Sabah",
+     "start": 26.02,
+     "end": 26.3
+    },
+    {
+     "text": "olduğunda",
+     "start": 26.36,
+     "end": 26.82
+    },
+    {
+     "text": "hiçbir",
+     "start": 26.88,
+     "end": 27.2
+    },
+    {
+     "text": "şey",
+     "start": 27.26,
+     "end": 27.42
+    },
+    {
+     "text": "eskisi",
+     "start": 27.46,
+     "end": 27.78
+    },
+    {
+     "text": "gibi",
+     "start": 27.82,
+     "end": 28.02
+    },
+    {
+     "text": "olmayacak.",
+     "start": 28.06,
+     "end": 28.56
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L07_shadow.wav"
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Buraya bakın. Bunu açıklayabilir misiniz?",
+   "emotion": "kontrollü öfke, otoriter",
+   "spoken_text": "Buraya bakın. Bunu açıklayabilir misiniz?",
+   "orig_start": 31.4,
+   "orig_end": 33.82,
+   "start_frame": 942,
+   "end_frame": 1015,
+   "shot_start": 30.0667,
+   "orig_words": [
+    {
+     "text": "Buraya",
+     "start": 31.4,
+     "end": 31.68
+    },
+    {
+     "text": "bakın.",
+     "start": 31.72,
+     "end": 32.06
+    },
+    {
+     "text": "Bunu",
+     "start": 32.56,
+     "end": 32.74
+    },
+    {
+     "text": "açıklayabilir",
+     "start": 32.8,
+     "end": 33.32
+    },
+    {
+     "text": "misiniz?",
+     "start": 33.38,
+     "end": 33.82
+    }
+   ],
+   "final_start": 31.42,
+   "final_end": 33.84,
+   "final_words": [
+    {
+     "text": "Buraya",
+     "start": 31.42,
+     "end": 31.7
+    },
+    {
+     "text": "bakın.",
+     "start": 31.74,
+     "end": 32.06
+    },
+    {
+     "text": "Bunu",
+     "start": 32.58,
+     "end": 32.759
+    },
+    {
+     "text": "açıklayabilir",
+     "start": 32.82,
+     "end": 33.34
+    },
+    {
+     "text": "misiniz?",
+     "start": 33.4,
+     "end": 33.84
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L08_venedik.wav"
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "abu_dabi",
+   "script": "Bu bizim modelimiz!",
+   "emotion": "şok, öfke",
+   "spoken_text": "Bu bizim modelimiz!",
+   "orig_start": 35.86,
+   "orig_end": 36.96,
+   "start_frame": 1076,
+   "end_frame": 1109,
+   "shot_start": 33.8,
+   "orig_words": [
+    {
+     "text": "Bu",
+     "start": 35.86,
+     "end": 35.96
+    },
+    {
+     "text": "bizim",
+     "start": 36.02,
+     "end": 36.32
+    },
+    {
+     "text": "modelimiz!",
+     "start": 36.36,
+     "end": 36.96
+    }
+   ],
+   "final_start": 35.86,
+   "final_end": 36.98,
+   "final_words": [
+    {
+     "text": "Bu",
+     "start": 35.86,
+     "end": 35.98
+    },
+    {
+     "text": "bizim",
+     "start": 36.04,
+     "end": 36.34
+    },
+    {
+     "text": "modelimiz.",
+     "start": 36.38,
+     "end": 36.98
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 0,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L09_abu_dabi.wav"
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Ama çizimlere sadece bizim ekip erişebiliyordu.",
+   "emotion": "endişeli, şaşkın",
+   "spoken_text": "Ama çizimlere sadece bizim ekip erişebiliyor.",
+   "orig_start": 37.94,
+   "orig_end": 40.9,
+   "start_frame": 1138,
+   "end_frame": 1227,
+   "shot_start": 37.2667,
+   "orig_words": [
+    {
+     "text": "Ama",
+     "start": 37.94,
+     "end": 38.14
+    },
+    {
+     "text": "çizimlere",
+     "start": 38.46,
+     "end": 38.98
+    },
+    {
+     "text": "sadece",
+     "start": 39.18,
+     "end": 39.58
+    },
+    {
+     "text": "bizim",
+     "start": 39.62,
+     "end": 39.86
+    },
+    {
+     "text": "ekip",
+     "start": 39.9,
+     "end": 40.1
+    },
+    {
+     "text": "erişebiliyor.",
+     "start": 40.16,
+     "end": 40.9
+    }
+   ],
+   "final_start": 37.96,
+   "final_end": 40.86,
+   "final_words": [
+    {
+     "text": "Ama",
+     "start": 37.96,
+     "end": 38.16
+    },
+    {
+     "text": "çözümleri",
+     "start": 38.48,
+     "end": 39.0
+    },
+    {
+     "text": "sadece",
+     "start": 39.2,
+     "end": 39.6
+    },
+    {
+     "text": "bizim",
+     "start": 39.64,
+     "end": 39.88
+    },
+    {
+     "text": "ekip",
+     "start": 39.92,
+     "end": 40.14
+    },
+    {
+     "text": "erişebiliyor.",
+     "start": 40.18,
+     "end": 40.86
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": -40,
+    "max_word_offset_ms": 20
+   },
+   "dialogue_file": "dialogue/lines/L10_oslo.wav"
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Demek ki aramızda bir hain var.",
+   "emotion": "ağır, dramatik, kontrollü öfke",
+   "spoken_text": "Demek ki aramızda bir hain var.",
+   "orig_start": 42.68,
+   "orig_end": 44.64,
+   "start_frame": 1280,
+   "end_frame": 1339,
+   "shot_start": 40.9,
+   "orig_words": [
+    {
+     "text": "Demek",
+     "start": 42.68,
+     "end": 42.96
+    },
+    {
+     "text": "ki",
+     "start": 43.02,
+     "end": 43.1
+    },
+    {
+     "text": "aramızda",
+     "start": 43.2,
+     "end": 43.64
+    },
+    {
+     "text": "bir",
+     "start": 43.7,
+     "end": 43.82
+    },
+    {
+     "text": "hain",
+     "start": 43.92,
+     "end": 44.3
+    },
+    {
+     "text": "var.",
+     "start": 44.36,
+     "end": 44.64
+    }
+   ],
+   "final_start": 42.7,
+   "final_end": 44.66,
+   "final_words": [
+    {
+     "text": "Demek",
+     "start": 42.7,
+     "end": 43.0
+    },
+    {
+     "text": "ki",
+     "start": 43.04,
+     "end": 43.12
+    },
+    {
+     "text": "aramızda",
+     "start": 43.22,
+     "end": 43.68
+    },
+    {
+     "text": "bir",
+     "start": 43.72,
+     "end": 43.84
+    },
+    {
+     "text": "hain",
+     "start": 43.94,
+     "end": 44.34
+    },
+    {
+     "text": "var.",
+     "start": 44.4,
+     "end": 44.66
+    }
+   ],
+   "sync": {
+    "start_offset_ms": 20,
+    "end_offset_ms": 20,
+    "max_word_offset_ms": 40
+   },
+   "dialogue_file": "dialogue/lines/L11_venedik.wav"
+  }
+ ],
+ "pauses": [
+  {
+   "after": "L01",
+   "before": "L02",
+   "start": 7.64,
+   "end": 8.5,
+   "dur": 0.86
+  },
+  {
+   "after": "L02",
+   "before": "L03",
+   "start": 12.2,
+   "end": 12.54,
+   "dur": 0.34
+  },
+  {
+   "after": "L03",
+   "before": "L04",
+   "start": 13.54,
+   "end": 16.04,
+   "dur": 2.5
+  },
+  {
+   "after": "L04",
+   "before": "L05",
+   "start": 17.58,
+   "end": 18.06,
+   "dur": 0.48
+  },
+  {
+   "after": "L05",
+   "before": "L06",
+   "start": 19.76,
+   "end": 21.46,
+   "dur": 1.7
+  },
+  {
+   "after": "L06",
+   "before": "L07",
+   "start": 24.36,
+   "end": 24.76,
+   "dur": 0.4
+  },
+  {
+   "after": "L07",
+   "before": "L08",
+   "start": 28.54,
+   "end": 31.4,
+   "dur": 2.86
+  },
+  {
+   "after": "L08",
+   "before": "L09",
+   "start": 33.82,
+   "end": 35.86,
+   "dur": 2.04
+  },
+  {
+   "after": "L09",
+   "before": "L10",
+   "start": 36.96,
+   "end": 37.94,
+   "dur": 0.98
+  },
+  {
+   "after": "L10",
+   "before": "L11",
+   "start": 40.9,
+   "end": 42.68,
+   "dur": 1.78
+  }
+ ]
+}

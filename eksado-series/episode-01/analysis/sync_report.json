@@ -1,0 +1,123 @@
+[
+ {
+  "id": "L01",
+  "character": "abu_dabi",
+  "orig_start": 4.22,
+  "orig_end": 7.64,
+  "final_start": 4.24,
+  "final_end": 7.66,
+  "start_offset_ms": 20,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 40
+ },
+ {
+  "id": "L02",
+  "character": "oslo",
+  "orig_start": 8.5,
+  "orig_end": 12.2,
+  "final_start": 8.52,
+  "final_end": 12.24,
+  "start_offset_ms": 20,
+  "end_offset_ms": 40,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L03",
+  "character": "abu_dabi",
+  "orig_start": 12.54,
+  "orig_end": 13.54,
+  "final_start": 12.56,
+  "final_end": 13.58,
+  "start_offset_ms": 20,
+  "end_offset_ms": 40,
+  "max_word_offset_ms": 40
+ },
+ {
+  "id": "L04",
+  "character": "gizemli",
+  "orig_start": 16.04,
+  "orig_end": 17.58,
+  "final_start": 16.059,
+  "final_end": 17.6,
+  "start_offset_ms": 19,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L05",
+  "character": "shadow",
+  "orig_start": 18.06,
+  "orig_end": 19.76,
+  "final_start": 18.1,
+  "final_end": 19.8,
+  "start_offset_ms": 40,
+  "end_offset_ms": 40,
+  "max_word_offset_ms": 40
+ },
+ {
+  "id": "L06",
+  "character": "gizemli",
+  "orig_start": 21.46,
+  "orig_end": 24.36,
+  "final_start": 21.48,
+  "final_end": 24.4,
+  "start_offset_ms": 20,
+  "end_offset_ms": 40,
+  "max_word_offset_ms": 40
+ },
+ {
+  "id": "L07",
+  "character": "shadow",
+  "orig_start": 24.76,
+  "orig_end": 28.54,
+  "final_start": 24.78,
+  "final_end": 28.56,
+  "start_offset_ms": 20,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L08",
+  "character": "venedik",
+  "orig_start": 31.4,
+  "orig_end": 33.82,
+  "final_start": 31.42,
+  "final_end": 33.84,
+  "start_offset_ms": 20,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L09",
+  "character": "abu_dabi",
+  "orig_start": 35.86,
+  "orig_end": 36.96,
+  "final_start": 35.86,
+  "final_end": 36.98,
+  "start_offset_ms": 0,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L10",
+  "character": "oslo",
+  "orig_start": 37.94,
+  "orig_end": 40.9,
+  "final_start": 37.96,
+  "final_end": 40.86,
+  "start_offset_ms": 20,
+  "end_offset_ms": -40,
+  "max_word_offset_ms": 20
+ },
+ {
+  "id": "L11",
+  "character": "venedik",
+  "orig_start": 42.68,
+  "orig_end": 44.64,
+  "final_start": 42.7,
+  "final_end": 44.66,
+  "start_offset_ms": 20,
+  "end_offset_ms": 20,
+  "max_word_offset_ms": 40
+ }
+]

@@ -1,0 +1,9 @@
+.env
+*.env
+!.env.example
+__pycache__/
+# Yeniden üretilebilir büyük ara dosyalar
+episode-*/analysis/original_audio.wav
+episode-*/analysis/stems/
+episode-*/dialogue/sts_input/*.wav
+episode-*/dialogue/sts_output/*_proc.wav

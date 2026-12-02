@@ -1,0 +1,35 @@
+[Script Info]
+Title: EKSADO EP01 – Gizli Anlaşma
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialog,Montserrat SemiBold,70,&H00FFFFFF,&H00FFFFFF,&H28101010,&H96000000,0,0,0,0,100,100,0.5,0,1,3.2,2.2,2,110,110,420,1
+Style: Drama,Montserrat SemiBold,82,&H00FFFFFF,&H00FFFFFF,&H20101010,&H80000000,0,0,0,0,100,100,1,0,1,3.6,2.8,2,110,110,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.16,0:00:05.54,Dialog,L01,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Sonunda {\1c&HFFFFFF&\1a&H55&\t(519,609,\1a&H00&)}bitti.
+Dialogue: 0,0:00:05.56,0:00:08.21,Dialog,L01,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Yarın {\1c&HFFFFFF&\1a&H55&\t(400,490,\1a&H00&)}herkes {\1c&HFFFFFF&\1a&H55&\t(840,930,\1a&H00&)}yeni\N{\1c&HFFFFFF&\1a&H55&\t(1060,1150,\1a&H00&\1c&H4AC9FF&)}tasarımımızı {\1c&HFFFFFF&\1a&H55&\t(1600,1690,\1a&H00&)}görecek.
+Dialogue: 0,0:00:08.44,0:00:10.50,Dialog,L02,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Aylardır {\1c&HFFFFFF&\1a&H55&\t(599,689,\1a&H00&)}bunun {\1c&HFFFFFF&\1a&H55&\t(839,929,\1a&H00&)}üzerine\N{\1c&HFFFFFF&\1a&H55&\t(1220,1310,\1a&H00&)}çalışıyoruz.
+Dialogue: 0,0:00:10.52,0:00:12.46,Dialog,L02,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Umarım {\1c&HFFFFFF&\1a&H55&\t(400,490,\1a&H00&)}bu {\1c&HFFFFFF&\1a&H55&\t(519,609,\1a&H00&)}kez\N{\1c&HFFFFFF&\1a&H55&\t(740,830,\1a&H00&)}her {\1c&HFFFFFF&\1a&H55&\t(919,1009,\1a&H00&)}şey {\1c&HFFFFFF&\1a&H55&\t(1080,1170,\1a&H00&)}yolunda {\1c&HFFFFFF&\1a&H55&\t(1420,1510,\1a&H00&)}gider.
+Dialogue: 0,0:00:12.48,0:00:14.13,Dialog,L03,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Ne {\1c&HFFFFFF&\1a&H55&\t(240,330,\1a&H00&\1c&H4AC9FF&)}ters {\1c&HFFFFFF&\1a&H55&\t(500,590,\1a&H00&)}gidebilir {\1c&HFFFFFF&\1a&H55&\t(980,1070,\1a&H00&)}ki?
+Dialogue: 0,0:00:15.98,0:00:18.00,Dialog,L04,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}İstediğin {\1c&HFFFFFF&\1a&H55&\t(500,590,\1a&H00&)}bütün\N{\1c&HFFFFFF&\1a&H55&\t(781,871,\1a&H00&\1c&H4AC9FF&)}çizimleri {\1c&HFFFFFF&\1a&H55&\t(1340,1430,\1a&H00&)}aldım.
+Dialogue: 0,0:00:18.02,0:00:19.02,Dialog,L05,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Emin {\1c&HFFFFFF&\1a&H55&\t(339,429,\1a&H00&)}misin?
+Dialogue: 0,0:00:19.04,0:00:20.35,Dialog,L05,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&\1c&H4AC9FF&)}Eksiksiz {\1c&HFFFFFF&\1a&H55&\t(639,729,\1a&H00&)}mi?
+Dialogue: 0,0:00:21.40,0:00:22.34,Dialog,L06,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Evet.
+Dialogue: 0,0:00:22.36,0:00:24.68,Dialog,L06,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Yarın {\1c&HFFFFFF&\1a&H55&\t(359,449,\1a&H00&\1c&H4AC9FF&)}onlardan {\1c&HFFFFFF&\1a&H55&\t(819,909,\1a&H00&\1c&H4AC9FF&)}önce\N{\1c&HFFFFFF&\1a&H55&\t(1039,1129,\1a&H00&)}tanıtımı {\1c&HFFFFFF&\1a&H55&\t(1359,1449,\1a&H00&)}yapabilirsiniz.
+Dialogue: 0,0:00:24.70,0:00:25.79,Dialog,L07,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Güzel.
+Dialogue: 0,0:00:25.94,0:00:26.78,Dialog,L07,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Sabah {\1c&HFFFFFF&\1a&H55&\t(419,509,\1a&H00&)}olduğunda
+Dialogue: 0,0:00:26.80,0:00:29.11,Dialog,L07,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&\1c&H4AC9FF&)}hiçbir {\1c&HFFFFFF&\1a&H55&\t(460,550,\1a&H00&\1c&H4AC9FF&)}şey\N{\1c&HFFFFFF&\1a&H55&\t(660,750,\1a&H00&)}eskisi {\1c&HFFFFFF&\1a&H55&\t(1019,1109,\1a&H00&)}gibi {\1c&HFFFFFF&\1a&H55&\t(1259,1349,\1a&H00&)}olmayacak.
+Dialogue: 0,0:00:31.34,0:00:32.48,Dialog,L08,0,0,575,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Buraya {\1c&HFFFFFF&\1a&H55&\t(399,489,\1a&H00&)}bakın.
+Dialogue: 0,0:00:32.50,0:00:34.39,Dialog,L08,0,0,575,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Bunu {\1c&HFFFFFF&\1a&H55&\t(320,410,\1a&H00&)}açıklayabilir\N{\1c&HFFFFFF&\1a&H55&\t(899,989,\1a&H00&)}misiniz?
+Dialogue: 0,0:00:35.78,0:00:37.53,Dialog,L09,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Bu {\1c&HFFFFFF&\1a&H55&\t(259,349,\1a&H00&)}bizim {\1c&HFFFFFF&\1a&H55&\t(600,690,\1a&H00&\1c&H4AC9FF&)}modelimiz!
+Dialogue: 0,0:00:37.88,0:00:41.41,Dialog,L10,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Ama {\1c&HFFFFFF&\1a&H55&\t(599,689,\1a&H00&)}çizimlere {\1c&HFFFFFF&\1a&H55&\t(1320,1410,\1a&H00&\1c&H4AC9FF&)}sadece\N{\1c&HFFFFFF&\1a&H55&\t(1759,1849,\1a&H00&\1c&H4AC9FF&)}bizim {\1c&HFFFFFF&\1a&H55&\t(2039,2129,\1a&H00&\1c&H4AC9FF&)}ekip {\1c&HFFFFFF&\1a&H55&\t(2299,2389,\1a&H00&)}erişebiliyor.
+Dialogue: 0,0:00:42.62,0:00:43.12,Drama,L11,0,0,420,,{\fad(110,260)\fscx95\fscy95\t(0,170,\fscx100\fscy100)\t(170,499,\fscx104\fscy104)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Demek {\1c&HFFFFFF&\1a&H55&\t(419,509,\1a&H00&)}ki
+Dialogue: 0,0:00:43.14,0:00:44.96,Drama,L11,0,0,420,,{\fad(110,260)\fscx95\fscy95\t(0,170,\fscx100\fscy100)\t(170,1819,\fscx104\fscy104)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}aramızda {\1c&HFFFFFF&\1a&H55&\t(579,669,\1a&H00&)}bir {\1c&HFFFFFF&\1a&H55&\t(799,889,\1a&H00&\1c&H4AC9FF&)}hain {\1c&HFFFFFF&\1a&H55&\t(1259,1349,\1a&H00&)}var.

@@ -1,0 +1,140 @@
+{
+ "ambience": [
+  {
+   "file": "ambience/amb_s1_rain_factory.mp3",
+   "start": 0.0,
+   "end": 15.6,
+   "gain_db": 0,
+   "fade_in": 0.3,
+   "fade_out": 0.8
+  },
+  {
+   "file": "ambience/amb_s2_rain_glass.mp3",
+   "start": 14.8,
+   "end": 30.4,
+   "gain_db": 1,
+   "fade_in": 0.5,
+   "fade_out": 0.5
+  },
+  {
+   "file": "ambience/amb_s1_rain_factory.mp3",
+   "start": 14.8,
+   "end": 30.4,
+   "gain_db": -8,
+   "fade_in": 0.5,
+   "fade_out": 0.5
+  },
+  {
+   "file": "ambience/amb_s3_office.mp3",
+   "start": 29.9,
+   "end": 45.133,
+   "gain_db": -2,
+   "fade_in": 0.4,
+   "fade_out": 0.3
+  },
+  {
+   "file": "ambience/amb_s1_rain_factory.mp3",
+   "start": 29.9,
+   "end": 45.133,
+   "gain_db": -16,
+   "fade_in": 0.4,
+   "fade_out": 0.3
+  }
+ ],
+ "ambience_duck_db": -5,
+ "ambience_under_dialogue_db": -19,
+ "music": {
+  "file": "music/score_ep01_aligned.wav",
+  "duck_db": -6,
+  "under_dialogue_db": -15,
+  "fade_out": 0.3,
+  "automation": [
+   [
+    0,
+    -6
+   ],
+   [
+    3,
+    -2
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    15.1,
+    1
+   ],
+   [
+    28.5,
+    2
+   ],
+   [
+    30.1,
+    -1
+   ],
+   [
+    37,
+    1
+   ],
+   [
+    42,
+    2
+   ],
+   [
+    45.2,
+    2
+   ]
+  ]
+ },
+ "sfx_level_db": 0,
+ "sfx": [
+  {
+   "name": "S1 uzak gök gürültüsü (orijinal videodan)",
+   "orig_slice": [
+    13.62,
+    15.05
+   ],
+   "at": 13.62,
+   "gain_db": 4,
+   "fade_in": 0.08,
+   "fade_out": 0.3
+  },
+  {
+   "name": "S1→S2 geçiş swell",
+   "file": "sfx/transition_riser.mp3",
+   "at": 12.62,
+   "gain_db": -12,
+   "fade_in": 0.5,
+   "fade_out": 0.05
+  },
+  {
+   "name": "S2 telefon bağlantısı",
+   "file": "sfx/phone_connect.mp3",
+   "at": 15.2,
+   "gain_db": -20
+  },
+  {
+   "name": "S2 şimşek + gök gürültüsü (orijinal videodan, şimşek 28.633)",
+   "orig_slice": [
+    28.56,
+    30.5
+   ],
+   "at": 28.56,
+   "gain_db": 9,
+   "fade_in": 0.02,
+   "fade_out": 0.4
+  },
+  {
+   "name": "S3 dramatik final vuruşu (orijinal videodan)",
+   "orig_slice": [
+    44.66,
+    45.133
+   ],
+   "at": 44.66,
+   "gain_db": 14,
+   "fade_in": 0.005,
+   "fade_out": 0.02
+  }
+ ]
+}
