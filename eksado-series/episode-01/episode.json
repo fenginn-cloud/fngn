@@ -31,7 +31,7 @@
    "script": "Sonunda bitti. Yarın herkes yeni tasarımımızı görecek.",
    "emotion": "gururlu, heyecanlı",
    "subtitle": "Sonunda bitti. | Yarın herkes yeni / *tasarımımızı* görecek.",
-   "tts_prompt": "[satisfied, proud] Sonunda bitti! [relieved, smiling] Yarın herkes yeni tasarımımızı görecek."
+   "tts_prompt": "[proudly] Sonunda bitti. [relaxed] Yarın herkes yeni tasarımımızı görecek."
   },
   {
    "id": "L02",
@@ -40,7 +40,7 @@
    "script": "Aylardır bunun üzerinde çalışıyoruz. Umarım bu kez her şey yolunda gider.",
    "emotion": "temkinli, endişeli",
    "subtitle": "Aylardır bunun üzerine / çalışıyoruz. | Umarım bu kez / her şey yolunda gider.",
-   "tts_prompt": "[thoughtful, slightly worried] Aylardır bunun üzerine çalışıyoruz... Umarım bu kez her şey yolunda gider."
+   "tts_prompt": "[worried, thoughtful] Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider."
   },
   {
    "id": "L03",
@@ -49,7 +49,7 @@
    "script": "Ne ters gidebilir ki?",
    "emotion": "gülümseyen, kendinden emin",
    "subtitle": "Ne *ters* gidebilir ki?",
-   "tts_prompt": "[confident, light chuckle] Ne ters gidebilir ki?"
+   "tts_prompt": "[confident, smiling] Ne ters gidebilir ki?"
   },
   {
    "id": "L04",
@@ -58,7 +58,7 @@
    "script": "İstediğin bütün çizimleri aldım.",
    "emotion": "fısıltıya yakın, gergin",
    "subtitle": "İstediğin bütün / *çizimleri* aldım.",
-   "tts_prompt": "[whispering, nervous] İstediğin bütün çizimleri aldım."
+   "tts_prompt": "[whispers, nervous] İstediğin bütün çizimleri aldım."
   },
   {
    "id": "L05",
@@ -68,7 +68,7 @@
    "emotion": "soğuk, sorgulayan",
    "phone": true,
    "subtitle": "Emin misin? | *Eksiksiz* mi?",
-   "tts_prompt": "[cold, suspicious] Emin misin? [slowly] Eksiksiz mi?"
+   "tts_prompt": "[cold, slow] Emin misin? Eksiksiz mi?"
   },
   {
    "id": "L06",
@@ -77,7 +77,7 @@
    "script": "Evet. Yarın onlardan önce tanıtım yapabilirsiniz.",
    "emotion": "fısıltıya yakın, gergin",
    "subtitle": "Evet. | Yarın *onlardan* *önce* / tanıtımı yapabilirsiniz.",
-   "tts_prompt": "[whispering, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz."
+   "tts_prompt": "[whispers, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz."
   },
   {
    "id": "L07",
@@ -87,7 +87,7 @@
    "emotion": "yavaş, manipülatif, tehditkâr",
    "phone": true,
    "subtitle": "Güzel. | Sabah olduğunda | *hiçbir* *şey* / eskisi gibi olmayacak.",
-   "tts_prompt": "[satisfied, menacing] Güzel. [quietly, sinister] Sabah olduğunda hiçbir şey eskisi gibi olmayacak."
+   "tts_prompt": "[menacing, quietly] Güzel. [fast] Sabah olduğunda hiçbir şey eskisi gibi olmayacak."
   },
   {
    "id": "L08",
@@ -99,7 +99,7 @@
    "subtitle_layout": {
     "margin_v": 575
    },
-   "tts_prompt": "[stern, angry] Buraya bakın! Bunu açıklayabilir misiniz?"
+   "tts_prompt": "[serious, stern] Buraya bakın. Bunu açıklayabilir misiniz?"
   },
   {
    "id": "L09",
@@ -108,7 +108,7 @@
    "script": "Bu bizim modelimiz!",
    "emotion": "şok, öfke",
    "subtitle": "Bu bizim *modelimiz!*",
-   "tts_prompt": "[shocked, disbelief] Bu bizim modelimiz!"
+   "tts_prompt": "[shocked, angry] Bu bizim modelimiz!"
   },
   {
    "id": "L10",
@@ -117,7 +117,7 @@
    "script": "Ama çizimlere sadece bizim ekip erişebiliyordu.",
    "emotion": "endişeli, şaşkın",
    "subtitle": "Ama çizimlere *sadece* / *bizim* *ekip* erişebiliyor.",
-   "tts_prompt": "[confused, worried] Ama çizimlere sadece bizim ekip erişebiliyor."
+   "tts_prompt": "[worried, confused] Ama çizimlere sadece bizim ekip erişebiliyor."
   },
   {
    "id": "L11",
@@ -126,7 +126,7 @@
    "script": "Demek ki aramızda bir hain var.",
    "emotion": "ağır, dramatik, kontrollü öfke",
    "subtitle": "Demek ki | aramızda bir *hain* var.",
-   "tts_prompt": "[slowly, controlled anger] Demek ki... aramızda bir hain var."
+   "tts_prompt": "[controlled anger] Demek ki aramızda bir hain var."
   }
  ],
  "text_decisions": {

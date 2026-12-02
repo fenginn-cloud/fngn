@@ -1,15 +1,14 @@
 {
  "L01": {
   "character": "abu_dabi",
-  "voice": "Hasan Yasin",
+  "voice": "Atakan",
   "take": 2,
-  "groups": 3,
-  "tts_speech_s": 4.26,
-  "orig_speech_s": 3.46,
+  "groups": 2,
+  "tts_speech_s": 3.885,
+  "orig_speech_s": 3.44,
   "planned_anchor_offsets_ms": [
-   -6,
-   -3,
-   -1,
+   0,
+   0,
    0,
    0,
    0,
@@ -18,15 +17,15 @@
    0,
    0
   ],
-  "planned_max_abs_ms": 6
+  "planned_max_abs_ms": 0
  },
  "L02": {
   "character": "oslo",
-  "voice": "Yunus",
-  "take": 3,
+  "voice": "Mert",
+  "take": 2,
   "groups": 2,
-  "tts_speech_s": 3.53,
-  "orig_speech_s": 3.74,
+  "tts_speech_s": 3.705,
+  "orig_speech_s": 3.76,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -46,27 +45,27 @@
  },
  "L03": {
   "character": "abu_dabi",
-  "voice": "Hasan Yasin",
+  "voice": "Atakan",
   "take": 1,
   "groups": 1,
-  "tts_speech_s": 1.195,
-  "orig_speech_s": 1.04,
+  "tts_speech_s": 1.215,
+  "orig_speech_s": 1.14,
   "planned_anchor_offsets_ms": [
-   0,
-   0,
-   0,
-   0,
+   1,
+   -29,
+   -22,
+   -5,
    0
   ],
-  "planned_max_abs_ms": 0
+  "planned_max_abs_ms": 29
  },
  "L04": {
   "character": "gizemli",
-  "voice": "Can Seçkin",
-  "take": 2,
+  "voice": "Agit",
+  "take": 1,
   "groups": 1,
-  "tts_speech_s": 1.735,
-  "orig_speech_s": 1.58,
+  "tts_speech_s": 1.565,
+  "orig_speech_s": 1.54,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -78,11 +77,11 @@
  },
  "L05": {
   "character": "shadow",
-  "voice": "Emin",
-  "take": 2,
+  "voice": "Sefik",
+  "take": 1,
   "groups": 2,
-  "tts_speech_s": 2.525,
-  "orig_speech_s": 1.7,
+  "tts_speech_s": 2.06,
+  "orig_speech_s": 1.68,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -95,11 +94,11 @@
  },
  "L06": {
   "character": "gizemli",
-  "voice": "Can Seçkin",
+  "voice": "Agit",
   "take": 1,
   "groups": 2,
-  "tts_speech_s": 2.935,
-  "orig_speech_s": 2.94,
+  "tts_speech_s": 2.93,
+  "orig_speech_s": 3.06,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -114,33 +113,32 @@
  },
  "L07": {
   "character": "shadow",
-  "voice": "Emin",
-  "take": 1,
-  "groups": 3,
-  "tts_speech_s": 5.735,
-  "orig_speech_s": 3.8,
+  "voice": "Sefik",
+  "take": "3 (yeniden üretim, daha hızlı tempo)",
+  "groups": 2,
+  "tts_speech_s": 4.798,
+  "orig_speech_s": 3.82,
   "planned_anchor_offsets_ms": [
    0,
    0,
    0,
    0,
    0,
-   -1,
-   -7,
-   17,
-   12,
-   8,
+   0,
+   0,
+   0,
+   0,
    0
   ],
-  "planned_max_abs_ms": 17
+  "planned_max_abs_ms": 0
  },
  "L08": {
   "character": "venedik",
-  "voice": "Hurrem",
+  "voice": "İrem",
   "take": 2,
   "groups": 2,
-  "tts_speech_s": 2.425,
-  "orig_speech_s": 2.42,
+  "tts_speech_s": 2.43,
+  "orig_speech_s": 2.48,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -154,11 +152,11 @@
  },
  "L09": {
   "character": "abu_dabi",
-  "voice": "Hasan Yasin",
-  "take": 3,
+  "voice": "Atakan",
+  "take": 1,
   "groups": 1,
-  "tts_speech_s": 1.21,
-  "orig_speech_s": 1.12,
+  "tts_speech_s": 1.315,
+  "orig_speech_s": 1.16,
   "planned_anchor_offsets_ms": [
    0,
    0,
@@ -169,10 +167,10 @@
  },
  "L10": {
   "character": "oslo",
-  "voice": "Yunus",
-  "take": 3,
+  "voice": "Mert",
+  "take": 2,
   "groups": 3,
-  "tts_speech_s": 2.445,
+  "tts_speech_s": 2.555,
   "orig_speech_s": 3.0,
   "planned_anchor_offsets_ms": [
    0,
@@ -189,21 +187,20 @@
  },
  "L11": {
   "character": "venedik",
-  "voice": "Hurrem",
-  "take": 3,
-  "groups": 2,
-  "tts_speech_s": 2.66,
-  "orig_speech_s": 1.98,
+  "voice": "İrem",
+  "take": 1,
+  "groups": 1,
+  "tts_speech_s": 1.835,
+  "orig_speech_s": 2.0,
   "planned_anchor_offsets_ms": [
-   -4,
-   -39,
-   9,
    0,
-   0,
-   0,
-   0,
+   3,
+   -16,
+   -11,
+   -9,
+   -3,
    0
   ],
-  "planned_max_abs_ms": 39
+  "planned_max_abs_ms": 16
  }
 }

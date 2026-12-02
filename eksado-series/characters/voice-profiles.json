@@ -1,9 +1,9 @@
 {
- "_note": "EKSADO dizisi karakter ses kimlikleri (v2). Tüm bölümlerde aynen kullanılır. Sesler ElevenLabs Türkçe ses kütüphanesinden, anlatıcı değil oyunculuk/sohbet tonlu seçildi. Yöntem: scripts/gen_tts.py — eleven_v3, replik başına 3 take (stability 0.5/0.5/0.0), her take Scribe ile dinlenip telaffuz hatası sayılır; en az hatalı ve dudak zamanlamasına en uygun take seçilir. Sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama. post: hafif ffmpeg zinciri.",
+ "_note": "EKSADO dizisi KALICI karakter sesleri (kullanıcı onaylı, EP01 a243d90 seslendirmesi). Tüm bölümlerde (≈10) aynı karakter = aynı ses, değiştirilmez (locked). Yöntem: ElevenLabs TTS eleven_v3, Türkçe, replik başına ayrı dosya, İngilizce duygu etiketleri (delivery_style ve ep01_prompts örneklerindeki tarzda), 2 take; orijinal dudak süresine en uygun take seçilir, sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama + 'post' zinciri. rejected_voices: denenip reddedilen sesler.",
  "venedik": {
   "role": "EKSADO'nun sahibi ve patronu",
-  "voice_name": "Hurrem - Clear, Warm and Narrator (orta yaş aktris, güçlü ve kararlı)",
-  "voice_id": "TASY7VCrU29rEMoYFTGG",
+  "voice_name": "İrem - Authoritarian Female Voice",
+  "voice_id": "uvU9jrgGLWNPeNA4NgNT",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 90,
@@ -15,14 +15,14 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "language": "tr",
-   "similarity_boost": 0.8,
-   "style": 0,
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
    "use_speaker_boost": true,
+   "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5,
-    0.0
+    0.5
    ]
   },
   "sts_legacy": {
@@ -33,16 +33,24 @@
    "use_speaker_boost": true,
    "remove_background_noise": false
   },
-  "previous_voice": {
-   "name": "İrem - Authoritarian Female Voice",
-   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
-   "note": "v1, kullanıcı beğenmedi"
-  }
+  "locked": true,
+  "delivery_style": "Otoriter, ciddi; final repliklerde kontrollü öfke. Etiketler: [serious, stern], [controlled anger]",
+  "ep01_prompts": [
+   "[serious, stern] Buraya bakın. Bunu açıklayabilir misiniz?",
+   "[controlled anger] Demek ki aramızda bir hain var."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Hurrem",
+    "voice_id": "TASY7VCrU29rEMoYFTGG",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
  },
  "abu_dabi": {
   "role": "Şirket yöneticisi",
-  "voice_name": "Hasan Yasin - Warm Turkish Narrator (doğal, sohbet tonu)",
-  "voice_id": "tILIOdKERNNbBHVEXk7I",
+  "voice_name": "Atakan - Deep, Warm & Confident",
+  "voice_id": "e9a1KJ0kRpwPORrz92UT",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 70,
@@ -57,14 +65,14 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "language": "tr",
-   "similarity_boost": 0.8,
-   "style": 0,
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
    "use_speaker_boost": true,
+   "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5,
-    0.0
+    0.5
    ]
   },
   "sts_legacy": {
@@ -75,16 +83,25 @@
    "use_speaker_boost": true,
    "remove_background_noise": false
   },
-  "previous_voice": {
-   "name": "Atakan - Deep, Warm & Confident",
-   "voice_id": "e9a1KJ0kRpwPORrz92UT",
-   "note": "v1, kullanıcı beğenmedi"
-  }
+  "locked": true,
+  "delivery_style": "Tok, kendinden emin yönetici; gurur ve rahatlık → şok ve öfke. Etiketler: [proudly], [relaxed], [confident, smiling], [shocked, angry]",
+  "ep01_prompts": [
+   "[proudly] Sonunda bitti. [relaxed] Yarın herkes yeni tasarımımızı görecek.",
+   "[confident, smiling] Ne ters gidebilir ki?",
+   "[shocked, angry] Bu bizim modelimiz!"
+  ],
+  "rejected_voices": [
+   {
+    "name": "Hasan Yasin",
+    "voice_id": "tILIOdKERNNbBHVEXk7I",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
  },
  "oslo": {
   "role": "Teknik ekip üyesi",
-  "voice_name": "Yunus - Charismatic Turkish Male (genç, doğal İstanbul aksanı)",
-  "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+  "voice_name": "Mert - Calm and Articulate",
+  "voice_id": "c5tto6xUVjDFIgUHBmVF",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 90,
@@ -99,14 +116,14 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "language": "tr",
-   "similarity_boost": 0.8,
-   "style": 0,
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
    "use_speaker_boost": true,
+   "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5,
-    0.0
+    0.5
    ]
   },
   "sts_legacy": {
@@ -117,18 +134,26 @@
    "use_speaker_boost": true,
    "remove_background_noise": false
   },
-  "previous_voice": {
-   "name": "Mert - Calm and Articulate",
-   "voice_id": "c5tto6xUVjDFIgUHBmVF",
-   "note": "v1, kullanıcı beğenmedi"
-  }
+  "locked": true,
+  "delivery_style": "Sakin, düşünceli teknik ekip üyesi; endişe ve şaşkınlık. Etiketler: [worried, thoughtful], [worried, confused]",
+  "ep01_prompts": [
+   "[worried, thoughtful] Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "[worried, confused] Ama çizimlere sadece bizim ekip erişebiliyor."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Yunus",
+    "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
  },
  "gizemli": {
   "role": "Şirket içindeki hain (kimliği gizli)",
-  "voice_name": "Can Seçkin - Breathy and Deep (genç, nefesli)",
-  "voice_id": "rSuyucEH95GpZEfLV0AM",
+  "voice_name": "Agit Taşdemir",
+  "voice_id": "qLctY6uJSzrtjp23kPzO",
   "post": {
-   "pitch_semitones": 0,
+   "pitch_semitones": -0.5,
    "highpass_hz": 150,
    "lowpass_hz": 9000,
    "lowshelf": null,
@@ -140,14 +165,15 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "language": "tr",
-   "similarity_boost": 0.8,
-   "style": 0,
+   "stability": 0.4,
+   "similarity_boost": 0.75,
+   "style": 0.0,
    "use_speaker_boost": true,
+   "language": "tr",
+   "prompt_tag": "[whispering]",
    "take_stabilities": [
-    0.5,
-    0.5,
-    0.0
+    0.4,
+    0.4
    ]
   },
   "sts_legacy": {
@@ -158,16 +184,24 @@
    "use_speaker_boost": true,
    "remove_background_noise": false
   },
-  "previous_voice": {
-   "name": "Agit Taşdemir",
-   "voice_id": "qLctY6uJSzrtjp23kPzO",
-   "note": "v1, kullanıcı beğenmedi"
-  }
+  "locked": true,
+  "delivery_style": "Kimliği gizli hain; gergin, aceleci fısıltı. Etiketler: [whispers, nervous], [whispers, hurried]",
+  "ep01_prompts": [
+   "[whispers, nervous] İstediğin bütün çizimleri aldım.",
+   "[whispers, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Can Seçkin",
+    "voice_id": "rSuyucEH95GpZEfLV0AM",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
  },
  "shadow": {
   "role": "Rakip firmanın gizemli patronu",
-  "voice_name": "Emin - Storyteller (ürpertici, gerilim)",
-  "voice_id": "2olWvHmrPO1obgZX9ivZ",
+  "voice_name": "Sefik - Turkish Narrator (deep baritone)",
+  "voice_id": "anu8LIf3pYhCJFkcpxzg",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 55,
@@ -182,14 +216,14 @@
   },
   "tts": {
    "model_id": "eleven_v3",
-   "language": "tr",
-   "similarity_boost": 0.8,
-   "style": 0,
+   "stability": 0.6,
+   "similarity_boost": 0.75,
+   "style": 0.0,
    "use_speaker_boost": true,
+   "language": "tr",
    "take_stabilities": [
-    0.5,
-    0.5,
-    0.0
+    0.6,
+    0.6
    ]
   },
   "sts_legacy": {
@@ -200,10 +234,18 @@
    "use_speaker_boost": true,
    "remove_background_noise": false
   },
-  "previous_voice": {
-   "name": "Sefik - Turkish Narrator (deep baritone)",
-   "voice_id": "anu8LIf3pYhCJFkcpxzg",
-   "note": "v1, kullanıcı beğenmedi"
-  }
+  "locked": true,
+  "delivery_style": "Rakip firmanın gizemli patronu; soğuk, yavaş, tehditkâr. Tempo için [fast] ile hızlandırılabilir. Etiketler: [cold, slow], [menacing, quietly], [fast]",
+  "ep01_prompts": [
+   "[cold, slow] Emin misin? Eksiksiz mi?",
+   "[menacing, quietly] Güzel. [fast] Sabah olduğunda hiçbir şey eskisi gibi olmayacak."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Emin – Storyteller",
+    "voice_id": "2olWvHmrPO1obgZX9ivZ",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
  }
 }

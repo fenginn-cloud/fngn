@@ -12,7 +12,7 @@ Kullanım: python3 align_tts.py <episode_klasörü> <voice-profiles.json>"""
 import sys, json, os, subprocess, tempfile
 import numpy as np, soundfile as sf
 EP, VP = sys.argv[1:3]; SR = 48000
-MIN_R, MAX_R = 0.6, 1.7           # hedef/kaynak süre oranı sınırları (kelime başına)
+MIN_R, MAX_R = 0.55, 1.9          # hedef/kaynak süre oranı sınırları (kelime başına)
 GAP = 0.15                        # öbek ayırma eşiği (s)
 PRE, TAIL = 0.04, 0.10            # öbek ön/arka payı (s)
 tl = json.load(open(f'{EP}/timeline.json', encoding='utf-8')); prof = json.load(open(VP, encoding='utf-8'))

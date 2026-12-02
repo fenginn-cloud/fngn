@@ -2,6 +2,17 @@
 
 Her bölüm için aynı, tekrar çalıştırılabilir akış. Karakter sesleri `characters/voice-profiles.json` dosyasında sabittir ve 10 bölüm boyunca aynen kullanılır.
 
+## Kalıcı karakter sesleri (kullanıcı onaylı — değiştirilmez)
+| Karakter | Ses | voice_id |
+|---|---|---|
+| Venedik | İrem – Authoritarian | uvU9jrgGLWNPeNA4NgNT |
+| Abu Dabi | Atakan – Deep, Warm & Confident | e9a1KJ0kRpwPORrz92UT |
+| Oslo | Mert – Calm and Articulate | c5tto6xUVjDFIgUHBmVF |
+| Gizemli | Agit Taşdemir | qLctY6uJSzrtjp23kPzO |
+| Shadow | Sefik – Turkish Narrator | anu8LIf3pYhCJFkcpxzg |
+
+Seslendirme tarzı, etiketler ve EP01 örnek promptları: `characters/voice-profiles.json` (`delivery_style`, `ep01_prompts`). Referans bölüm: EP01 (commit a243d90).
+
 ## Akış (bölüm klasörü: `episode-XX/`)
 1. `input/source.mov` kaynak videoyu koy; `episode.json` dosyasına senaryo replikleri, duygular, altyazı öbekleri (`|` öbek, `/` satır, `*vurgu*`) yazılır.
 2. `python3 scripts/analyze_video.py ...` → kesmeler, şimşek (luma sıçraması), kare analizi (`analysis/video_analysis.json`).
