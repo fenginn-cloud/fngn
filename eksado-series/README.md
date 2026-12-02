@@ -8,8 +8,8 @@ Her bölüm için aynı, tekrar çalıştırılabilir akış. Karakter sesleri `
 3. Orijinal ses → ElevenLabs Scribe (kelime zamanları) → `analysis/scribe_original_words.json`.
 4. `python3 scripts/build_timeline.py episode-XX` → `timeline.json` (replik başı/sonu, kare numaraları, duraksamalar).
 5. `python3 scripts/separate_mdx.py <ses> episode-XX/analysis/stems` → konuşma / arka plan ayrıştırma (yerel, ücretsiz, UVR MDX ONNX).
-6. `python3 scripts/build_sts_inputs.py episode-XX` → karakter başına STS girişi; ElevenLabs Voice Changer (`eleven_multilingual_sts_v2`) ile karakter sesine dönüştürülür → `dialogue/sts_output/<karakter>.mp3`. `python3 scripts/check_sts.py` zaman kaymasını doğrular.
-7. `python3 scripts/build_dialogue.py episode-XX characters/voice-profiles.json` → her replik ayrı dosya (`dialogue/lines/`) + `output/..._DIALOGUE.wav`.
+6. Her replik ElevenLabs **eleven_v3 TTS** ile karakterin sesinde ayrı dosya olarak üretilir (duygu etiketi, 2 take) → `episode-XX/dialogue/tts/Lxx.mp3`. Seçilen take'ler ve kelime zamanları `dialogue/tts/picks.json` dosyasına yazılır.
+7. `python3 scripts/align_tts.py episode-XX characters/voice-profiles.json` → orijinal kelime zamanlarına perde korumalı hizalama (Rubber Band zaman haritası) + karakter işleme zinciri; her replik ayrı dosya (`dialogue/lines/`) + `output/..._DIALOGUE.wav`. Final diyalog Scribe ile ölçülür; kaymalar `dialogue/tts/sync_correction.json` dosyasına yazılıp 7. adım bir kez daha çalıştırılır (kapalı döngü). Gereksinim: `rubberband-cli`.
 8. Ortam/müzik/efekt (ElevenLabs SFX + Music) `ambience/ music/ sfx/` altına; yerleşim `mix.json`. `python3 scripts/mix_episode.py episode-XX` → kökler + `MASTER_AUDIO.wav` (-14 LUFS / -1.5 dBTP).
 9. Final diyalog → Scribe → `analysis/scribe_final_dialogue_words.json`; `python3 scripts/make_subtitles.py episode-XX` → ASS + SRT.
 10. `python3 scripts/render_episode.py episode-XX assets/fonts` → `FINAL.mp4` ve `NO_SUBTITLES.mp4` (Lanczos 1080x1920, CRF 17, AAC 320k).

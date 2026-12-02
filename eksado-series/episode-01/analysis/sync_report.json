@@ -1,123 +1,219 @@
-[
- {
-  "id": "L01",
-  "character": "abu_dabi",
-  "orig_start": 4.22,
-  "orig_end": 7.64,
-  "final_start": 4.24,
-  "final_end": 7.66,
-  "start_offset_ms": 20,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 40
+{
+ "summary": {
+  "max_abs_ms": 100,
+  "mean_ms": 6.1,
+  "mean_abs_ms": 11.5,
+  "within_1_frame": 67,
+  "within_2_frames": 74,
+  "anchors": 75
  },
- {
-  "id": "L02",
-  "character": "oslo",
-  "orig_start": 8.5,
-  "orig_end": 12.2,
-  "final_start": 8.52,
-  "final_end": 12.24,
-  "start_offset_ms": 20,
-  "end_offset_ms": 40,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L03",
-  "character": "abu_dabi",
-  "orig_start": 12.54,
-  "orig_end": 13.54,
-  "final_start": 12.56,
-  "final_end": 13.58,
-  "start_offset_ms": 20,
-  "end_offset_ms": 40,
-  "max_word_offset_ms": 40
- },
- {
-  "id": "L04",
-  "character": "gizemli",
-  "orig_start": 16.04,
-  "orig_end": 17.58,
-  "final_start": 16.059,
-  "final_end": 17.6,
-  "start_offset_ms": 19,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L05",
-  "character": "shadow",
-  "orig_start": 18.06,
-  "orig_end": 19.76,
-  "final_start": 18.1,
-  "final_end": 19.8,
-  "start_offset_ms": 40,
-  "end_offset_ms": 40,
-  "max_word_offset_ms": 40
- },
- {
-  "id": "L06",
-  "character": "gizemli",
-  "orig_start": 21.46,
-  "orig_end": 24.36,
-  "final_start": 21.48,
-  "final_end": 24.4,
-  "start_offset_ms": 20,
-  "end_offset_ms": 40,
-  "max_word_offset_ms": 40
- },
- {
-  "id": "L07",
-  "character": "shadow",
-  "orig_start": 24.76,
-  "orig_end": 28.54,
-  "final_start": 24.78,
-  "final_end": 28.56,
-  "start_offset_ms": 20,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L08",
-  "character": "venedik",
-  "orig_start": 31.4,
-  "orig_end": 33.82,
-  "final_start": 31.42,
-  "final_end": 33.84,
-  "start_offset_ms": 20,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L09",
-  "character": "abu_dabi",
-  "orig_start": 35.86,
-  "orig_end": 36.96,
-  "final_start": 35.86,
-  "final_end": 36.98,
-  "start_offset_ms": 0,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L10",
-  "character": "oslo",
-  "orig_start": 37.94,
-  "orig_end": 40.9,
-  "final_start": 37.96,
-  "final_end": 40.86,
-  "start_offset_ms": 20,
-  "end_offset_ms": -40,
-  "max_word_offset_ms": 20
- },
- {
-  "id": "L11",
-  "character": "venedik",
-  "orig_start": 42.68,
-  "orig_end": 44.64,
-  "final_start": 42.7,
-  "final_end": 44.66,
-  "start_offset_ms": 20,
-  "end_offset_ms": 20,
-  "max_word_offset_ms": 40
+ "lines": {
+  "L01": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    20,
+    0,
+    0,
+    20,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 5.7,
+   "max_abs_frames": 0.6,
+   "tts_take": 2,
+   "voice": "Atakan",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 100
+  },
+  "L02": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    20,
+    0,
+    0,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20
+   ],
+   "end_offset_ms": -20,
+   "max_abs_ms": 20,
+   "mean_ms": 5.5,
+   "max_abs_frames": 0.6,
+   "tts_take": 2,
+   "voice": "Mert",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 120
+  },
+  "L03": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    20,
+    40
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 40,
+   "mean_ms": 15.0,
+   "max_abs_frames": 1.2,
+   "tts_take": 1,
+   "voice": "Atakan",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 120
+  },
+  "L04": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 0,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.0,
+   "tts_take": 1,
+   "voice": "Agit",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 80
+  },
+  "L05": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    20,
+    60,
+    20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 60,
+   "mean_ms": 25.0,
+   "max_abs_frames": 1.8,
+   "tts_take": 1,
+   "voice": "Sefik",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 180
+  },
+  "L06": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    40,
+    20,
+    40,
+    40,
+    40
+   ],
+   "end_offset_ms": -40,
+   "max_abs_ms": 40,
+   "mean_ms": 30.0,
+   "max_abs_frames": 1.2,
+   "tts_take": 1,
+   "voice": "Agit",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 180
+  },
+  "L07": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    -20,
+    -20,
+    100,
+    -20,
+    20,
+    0,
+    20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 100,
+   "mean_ms": 10.0,
+   "max_abs_frames": 3.0,
+   "tts_take": "3 (yeniden üretim, daha hızlı tempo)",
+   "voice": "Sefik",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 220
+  },
+  "L08": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 0,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.0,
+   "tts_take": 2,
+   "voice": "İrem",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 60
+  },
+  "L09": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    -20,
+    20,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.6,
+   "tts_take": 1,
+   "voice": "Atakan",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 120
+  },
+  "L10": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    20,
+    0,
+    20,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 6.7,
+   "max_abs_frames": 0.6,
+   "tts_take": 2,
+   "voice": "Mert",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 100
+  },
+  "L11": {
+   "method": "ElevenLabs TTS eleven_v3 + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    -20,
+    20,
+    -20,
+    -20,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": -6.7,
+   "max_abs_frames": 0.6,
+   "tts_take": 1,
+   "voice": "İrem",
+   "measurement": "Scribe v1 (20 ms çözünürlük), kapalı döngü geçiş 2",
+   "pass1_max_abs_ms": 140
+  }
  }
-]
+}
