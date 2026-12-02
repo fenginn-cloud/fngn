@@ -1,0 +1,78 @@
+{
+ "abu_dabi": [
+  {
+   "id": "L01",
+   "in_start": 0.0,
+   "in_end": 3.66,
+   "video_start": 4.1
+  },
+  {
+   "id": "L03",
+   "in_start": 4.06,
+   "in_end": 5.3,
+   "video_start": 12.42
+  },
+  {
+   "id": "L09",
+   "in_start": 5.7,
+   "in_end": 7.04,
+   "video_start": 35.74
+  }
+ ],
+ "gizemli": [
+  {
+   "id": "L04",
+   "in_start": 0.0,
+   "in_end": 1.78,
+   "video_start": 15.92
+  },
+  {
+   "id": "L06",
+   "in_start": 2.18,
+   "in_end": 5.32,
+   "video_start": 21.34
+  }
+ ],
+ "oslo": [
+  {
+   "id": "L02",
+   "in_start": 0.0,
+   "in_end": 3.94,
+   "video_start": 8.38
+  },
+  {
+   "id": "L10",
+   "in_start": 4.34,
+   "in_end": 7.54,
+   "video_start": 37.82
+  }
+ ],
+ "shadow": [
+  {
+   "id": "L05",
+   "in_start": 0.0,
+   "in_end": 1.94,
+   "video_start": 17.94
+  },
+  {
+   "id": "L07",
+   "in_start": 2.34,
+   "in_end": 6.36,
+   "video_start": 24.64
+  }
+ ],
+ "venedik": [
+  {
+   "id": "L08",
+   "in_start": 0.0,
+   "in_end": 2.66,
+   "video_start": 31.28
+  },
+  {
+   "id": "L11",
+   "in_start": 3.06,
+   "in_end": 5.26,
+   "video_start": 42.56
+  }
+ ]
+}
