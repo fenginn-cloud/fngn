@@ -87,7 +87,7 @@
     {
      "text": "O",
      "heard": "O",
-     "start": 4.22,
+     "start": 4.2,
      "end": 4.26
     },
     {
@@ -100,38 +100,38 @@
      "text": "dışarıdan",
      "heard": "dışarıdan",
      "start": 4.86,
-     "end": 5.34
+     "end": 5.32
     },
     {
      "text": "kimse",
      "heard": "kimse",
-     "start": 5.4,
-     "end": 5.7
+     "start": 5.38,
+     "end": 5.74
     },
     {
      "text": "ulaşamazdı.",
      "heard": "ulaşamazdı.",
-     "start": 5.74,
-     "end": 6.34
+     "start": 5.76,
+     "end": 6.42
     }
    ],
-   "final_start": 4.22,
-   "final_end": 6.34,
+   "final_start": 4.2,
+   "final_end": 6.42,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
      0,
      0,
      0,
-     0
+     -20,
+     20
     ],
-    "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": 4.0,
-    "max_abs_frames": 0.6,
+    "end_offset_ms": 80,
+    "max_abs_ms": 80,
+    "mean_ms": 0.0,
+    "max_abs_frames": 2.4,
     "voice": "Recep Sağlık",
-    "tts_take": 3,
+    "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L01_los_angeles.wav"
@@ -183,7 +183,7 @@
     "mean_ms": 10.0,
     "max_abs_frames": 0.6,
     "voice": "Atakan",
-    "tts_take": 3,
+    "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L02_abu_dabi.wav"
@@ -222,14 +222,14 @@
     {
      "text": "Bunu",
      "heard": "Bunu",
-     "start": 8.38,
+     "start": 8.4,
      "end": 8.58
     },
     {
      "text": "yapan",
      "heard": "yapan",
-     "start": 8.62,
-     "end": 9.02
+     "start": 8.64,
+     "end": 9.04
     },
     {
      "text": "aramızdan",
@@ -244,22 +244,22 @@
      "end": 10.8
     }
    ],
-   "final_start": 8.38,
+   "final_start": 8.4,
    "final_end": 10.8,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
+     20,
      0,
-     -20,
      0,
      0
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 20,
-    "mean_ms": -5.0,
+    "mean_ms": 5.0,
     "max_abs_frames": 0.6,
     "voice": "Recep Sağlık",
-    "tts_take": 2,
+    "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L03_los_angeles.wav"
@@ -299,24 +299,24 @@
      "text": "O",
      "heard": "O",
      "start": 12.1,
-     "end": 12.14
+     "end": 12.16
     },
     {
      "text": "zaman",
      "heard": "zaman",
      "start": 12.22,
-     "end": 12.5
+     "end": 12.48
     },
     {
      "text": "kimseye",
      "heard": "kimseye",
      "start": 12.56,
-     "end": 13.0
+     "end": 13.02
     },
     {
      "text": "güvenemeyiz.",
      "heard": "güvenemeyiz.",
-     "start": 13.06,
+     "start": 13.08,
      "end": 13.8
     }
    ],
@@ -328,14 +328,14 @@
      0,
      0,
      0,
-     -20
+     0
     ],
     "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": -5.0,
-    "max_abs_frames": 0.6,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
     "voice": "İrem",
-    "tts_take": 2,
+    "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L04_venedik.wav"
@@ -374,44 +374,44 @@
     {
      "text": "Bir",
      "heard": "Bir",
-     "start": 16.76,
-     "end": 16.88
+     "start": 16.78,
+     "end": 16.9
     },
     {
      "text": "şeylerden",
      "heard": "şeylerden",
-     "start": 16.94,
-     "end": 17.68
+     "start": 16.96,
+     "end": 17.64
     },
     {
      "text": "şüpheleniyorlar",
      "heard": "şüpheleniyorlar",
      "start": 17.74,
-     "end": 18.54
+     "end": 18.5
     },
     {
      "text": "mı?",
      "heard": "mı?",
-     "start": 18.6,
+     "start": 18.58,
      "end": 18.7
     }
    ],
-   "final_start": 16.76,
+   "final_start": 16.78,
    "final_end": 18.7,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
-     -20,
+     40,
      0,
-     20
+     0,
+     0
     ],
     "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": 5.0,
-    "max_abs_frames": 0.6,
+    "max_abs_ms": 40,
+    "mean_ms": 10.0,
+    "max_abs_frames": 1.2,
     "voice": "Sefik",
-    "tts_take": 3,
+    "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L05_shadow.wav"
@@ -466,64 +466,64 @@
      "text": "Evet.",
      "heard": "Evet.",
      "start": 20.18,
-     "end": 20.5
+     "end": 20.56
     },
     {
      "text": "Los",
      "heard": "Los",
-     "start": 21.24,
-     "end": 21.42
+     "start": 21.28,
+     "end": 21.44
     },
     {
      "text": "Angeles",
      "heard": "Angeles",
-     "start": 21.5,
-     "end": 21.82
+     "start": 21.48,
+     "end": 21.8
     },
     {
      "text": "da",
      "heard": "da",
-     "start": 21.86,
-     "end": 21.94
+     "start": 21.84,
+     "end": 21.9
     },
     {
      "text": "işin",
      "heard": "işin",
-     "start": 21.98,
-     "end": 22.16
+     "start": 21.96,
+     "end": 22.12
     },
     {
      "text": "içine",
      "heard": "içine",
-     "start": 22.2,
-     "end": 22.42
+     "start": 22.16,
+     "end": 22.38
     },
     {
      "text": "girdi.",
      "heard": "girdi.",
-     "start": 22.46,
-     "end": 22.7
+     "start": 22.4,
+     "end": 22.66
     }
    ],
    "final_start": 20.18,
-   "final_end": 22.7,
+   "final_end": 22.66,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
      0,
+     20,
      -20,
-     0,
-     0,
-     0,
-     0,
-     0
+     -20,
+     -20,
+     -40,
+     -60
     ],
-    "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": -2.9,
-    "max_abs_frames": 0.6,
+    "end_offset_ms": -40,
+    "max_abs_ms": 60,
+    "mean_ms": -20.0,
+    "max_abs_frames": 1.8,
     "voice": "Agit Taşdemir",
-    "tts_take": 3,
+    "tts_take": 2,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L06_gizemli.wav"
@@ -562,44 +562,44 @@
     {
      "text": "O",
      "heard": "O",
-     "start": 23.48,
+     "start": 23.5,
      "end": 23.54
     },
     {
      "text": "zaman",
      "heard": "zaman",
      "start": 23.6,
-     "end": 23.92
+     "end": 23.9
     },
     {
      "text": "acele",
      "heard": "acele",
-     "start": 23.98,
+     "start": 23.96,
      "end": 24.22
     },
     {
      "text": "etmeliyiz.",
      "heard": "etmeliyiz.",
      "start": 24.24,
-     "end": 24.86
+     "end": 24.84
     }
    ],
-   "final_start": 23.48,
-   "final_end": 24.86,
+   "final_start": 23.5,
+   "final_end": 24.84,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
+     20,
      0,
-     0,
-     0,
+     -20,
      0
     ],
-    "end_offset_ms": 20,
+    "end_offset_ms": 0,
     "max_abs_ms": 20,
     "mean_ms": 0.0,
     "max_abs_frames": 0.6,
     "voice": "Sefik",
-    "tts_take": 2,
+    "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L07_shadow.wav"
@@ -645,35 +645,35 @@
      "text": "şimdi",
      "heard": "şimdi",
      "start": 26.1,
-     "end": 26.24
+     "end": 26.28
     },
     {
      "text": "ne",
      "heard": "ne",
-     "start": 26.28,
+     "start": 26.3,
      "end": 26.36
     },
     {
      "text": "yapacağız?",
      "heard": "yapacağız?",
      "start": 26.4,
-     "end": 26.86
+     "end": 26.84
     }
    ],
    "final_start": 25.86,
-   "final_end": 26.86,
+   "final_end": 26.84,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
      0,
      20,
-     60,
+     80,
      -40
     ],
-    "end_offset_ms": 0,
-    "max_abs_ms": 60,
-    "mean_ms": 10.0,
-    "max_abs_frames": 1.8,
+    "end_offset_ms": -20,
+    "max_abs_ms": 80,
+    "mean_ms": 15.0,
+    "max_abs_frames": 2.4,
     "voice": "Agit Taşdemir",
     "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
@@ -715,41 +715,41 @@
      "text": "Bu",
      "heard": "Bu",
      "start": 27.42,
-     "end": 27.54
+     "end": 27.52
     },
     {
      "text": "artık",
      "heard": "artık",
-     "start": 27.64,
-     "end": 27.98
+     "start": 27.58,
+     "end": 27.94
     },
     {
      "text": "senin",
      "heard": "senin",
-     "start": 28.04,
-     "end": 28.4
+     "start": 28.0,
+     "end": 28.36
     },
     {
      "text": "problemin.",
      "heard": "problemin.",
-     "start": 28.5,
-     "end": 29.06
+     "start": 28.48,
+     "end": 29.04
     }
    ],
    "final_start": 27.42,
-   "final_end": 29.06,
+   "final_end": 29.04,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
      0,
-     20,
-     -20,
-     0
+     -40,
+     -60,
+     -20
     ],
-    "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": 0.0,
-    "max_abs_frames": 0.6,
+    "end_offset_ms": -20,
+    "max_abs_ms": 60,
+    "mean_ms": -30.0,
+    "max_abs_frames": 1.8,
     "voice": "Sefik",
     "tts_take": 2,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
@@ -801,7 +801,7 @@
      "text": "Oslo",
      "heard": "Oslo,",
      "start": 31.36,
-     "end": 31.62
+     "end": 31.7
     },
     {
      "text": "sana",
@@ -812,25 +812,25 @@
     {
      "text": "bir",
      "heard": "bir",
-     "start": 32.04,
+     "start": 32.06,
      "end": 32.14
     },
     {
      "text": "şey",
      "heard": "şey",
-     "start": 32.2,
-     "end": 32.34
+     "start": 32.18,
+     "end": 32.32
     },
     {
      "text": "söylemem",
      "heard": "söylemem",
-     "start": 32.42,
-     "end": 32.86
+     "start": 32.4,
+     "end": 32.82
     },
     {
      "text": "gerekiyor.",
      "heard": "gerekiyor.",
-     "start": 32.9,
+     "start": 32.86,
      "end": 33.32
     }
    ],
@@ -841,15 +841,15 @@
     "word_start_offsets_ms": [
      0,
      -20,
+     0,
      -20,
-     0,
-     0,
-     0
+     -20,
+     -40
     ],
     "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": -6.7,
-    "max_abs_frames": 0.6,
+    "max_abs_ms": 40,
+    "mean_ms": -16.7,
+    "max_abs_frames": 1.2,
     "voice": "Fili",
     "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
@@ -880,8 +880,8 @@
     {
      "text": "Ne",
      "heard": "Ne",
-     "start": 34.46,
-     "end": 34.54
+     "start": 34.48,
+     "end": 34.56
     },
     {
      "text": "oldu?",
@@ -890,18 +890,18 @@
      "end": 34.86
     }
    ],
-   "final_start": 34.46,
+   "final_start": 34.48,
    "final_end": 34.86,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     0,
+     20,
      0
     ],
     "end_offset_ms": 0,
-    "max_abs_ms": 0,
-    "mean_ms": 0.0,
-    "max_abs_frames": 0.0,
+    "max_abs_ms": 20,
+    "mean_ms": 10.0,
+    "max_abs_frames": 0.6,
     "voice": "Mert",
     "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
@@ -947,7 +947,7 @@
     {
      "text": "Dün",
      "heard": "Dün",
-     "start": 35.38,
+     "start": 35.36,
      "end": 35.5
     },
     {
@@ -966,7 +966,7 @@
      "text": "birini",
      "heard": "birini",
      "start": 36.3,
-     "end": 36.56
+     "end": 36.58
     },
     {
      "text": "gördüm.",
@@ -975,23 +975,23 @@
      "end": 37.0
     }
    ],
-   "final_start": 35.38,
+   "final_start": 35.36,
    "final_end": 37.0,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
+     0,
      0,
      0,
      0,
      0
     ],
     "end_offset_ms": 0,
-    "max_abs_ms": 20,
-    "mean_ms": 4.0,
-    "max_abs_frames": 0.6,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
     "voice": "Fili",
-    "tts_take": 3,
+    "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L12_pembe_kosk.wav"
@@ -1055,7 +1055,7 @@
     "mean_ms": 0.0,
     "max_abs_frames": 0.0,
     "voice": "Fili",
-    "tts_take": 3,
+    "tts_take": 1,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L13_pembe_kosk.wav"
@@ -1085,7 +1085,7 @@
      "text": "Kimi",
      "heard": "Kimi",
      "start": 39.66,
-     "end": 39.82
+     "end": 39.84
     },
     {
      "text": "gördün?",
@@ -1107,7 +1107,7 @@
     "mean_ms": 0.0,
     "max_abs_frames": 0.0,
     "voice": "Mert",
-    "tts_take": 1,
+    "tts_take": 2,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L14_oslo.wav"
@@ -1151,14 +1151,14 @@
     {
      "text": "Kim",
      "heard": "Kim",
-     "start": 42.0,
-     "end": 42.12
+     "start": 41.98,
+     "end": 42.1
     },
     {
      "text": "olduğunu",
      "heard": "olduğunu",
-     "start": 42.18,
-     "end": 42.46
+     "start": 42.16,
+     "end": 42.44
     },
     {
      "text": "söylersem",
@@ -1170,7 +1170,7 @@
      "text": "bana",
      "heard": "bana",
      "start": 43.04,
-     "end": 43.22
+     "end": 43.24
     },
     {
      "text": "inanmazsın.",
@@ -1179,34 +1179,34 @@
      "end": 43.84
     }
    ],
-   "final_start": 42.0,
+   "final_start": 41.98,
    "final_end": 43.84,
    "sync": {
     "method": "ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
      0,
+     -20,
      0,
      0,
      0
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 20,
-    "mean_ms": 4.0,
+    "mean_ms": -4.0,
     "max_abs_frames": 0.6,
     "voice": "Fili",
-    "tts_take": 2,
+    "tts_take": 3,
     "measurement": "Scribe v1 API (20 ms), geçiş 2"
    },
    "dialogue_file": "dialogue/lines/L15_pembe_kosk.wav"
   }
  ],
  "sync_summary": {
-  "max_abs_ms": 60,
-  "mean_ms": 0.8,
-  "mean_abs_ms": 5.5,
-  "within_1_frame": 74,
-  "within_2_frames": 76,
+  "max_abs_ms": 80,
+  "mean_ms": -2.9,
+  "mean_abs_ms": 11.8,
+  "within_1_frame": 66,
+  "within_2_frames": 74,
   "anchors": 76
  }
 }

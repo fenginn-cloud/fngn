@@ -1,5 +1,5 @@
 {
- "_note": "EKSADO dizisi KALICI karakter sesleri (kullanıcı onaylı, EP01 a243d90 seslendirmesi). Tüm bölümlerde (≈10) aynı karakter = aynı ses, değiştirilmez (locked). Yöntem: ElevenLabs TTS eleven_v3, Türkçe, replik başına ayrı dosya, İngilizce duygu etiketleri (delivery_style ve ep01_prompts örneklerindeki tarzda), 2 take; orijinal dudak süresine en uygun take seçilir, sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama + 'post' zinciri. rejected_voices: denenip reddedilen sesler.",
+ "_note": "EKSADO dizisi KALICI karakter sesleri (kullanıcı onaylı, EP01 a243d90 seslendirmesi). Tüm bölümlerde (≈10) aynı karakter = aynı ses, değiştirilmez (locked). Yöntem: ElevenLabs TTS eleven_v4 (EP02 itibarıyla kullanıcı kararı; EP01 eleven_v3), Türkçe, replik başına ayrı dosya, İngilizce duygu etiketleri (delivery_style ve ep01_prompts örneklerindeki tarzda), 2 take; orijinal dudak süresine en uygun take seçilir, sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama + 'post' zinciri. rejected_voices: denenip reddedilen sesler.",
  "venedik": {
   "role": "EKSADO'nun sahibi ve patronu",
   "voice_name": "İrem - Authoritarian Female Voice",
@@ -14,7 +14,7 @@
    "level_db": -20
   },
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.5,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -22,14 +22,10 @@
    "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
-    0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -70,7 +66,7 @@
    "level_db": -20
   },
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.5,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -78,14 +74,10 @@
    "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
-    0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -132,7 +124,7 @@
    "level_db": -20.5
   },
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.5,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -140,14 +132,10 @@
    "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
-    0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -187,7 +175,7 @@
    "level_db": -22.5
   },
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.4,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -195,15 +183,11 @@
    "language": "tr",
    "prompt_tag": "[whispering]",
    "take_stabilities": [
-    0.4,
-    0.4
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
     0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -244,22 +228,18 @@
    "level_db": -20.5
   },
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.6,
    "similarity_boost": 0.75,
    "style": 0.0,
    "use_speaker_boost": true,
    "language": "tr",
    "take_stabilities": [
-    0.6,
-    0.6
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
     0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "sts_legacy": {
    "model_id": "eleven_multilingual_sts_v2",
@@ -288,7 +268,7 @@
   "voice_name": "Recep Sağlık - Mature, Deep and Clear (yaşlı erkek)",
   "voice_id": "QAABwpMjK3YR9pYW5FDO",
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.5,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -296,14 +276,10 @@
    "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
-    0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "post": {
    "pitch_semitones": 0,
@@ -327,7 +303,7 @@
   "voice_name": "Fili - Warm Turkish Female (doğal, sohbet tonu)",
   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
   "tts": {
-   "model_id": "eleven_v3",
+   "model_id": "eleven_v4",
    "stability": 0.5,
    "similarity_boost": 0.75,
    "style": 0.0,
@@ -335,14 +311,10 @@
    "language": "tr",
    "take_stabilities": [
     0.5,
-    0.5
-   ],
-   "style_v2": 0.3,
-   "take_stabilities_v2": [
-    0.5,
     0.45,
     0.55
-   ]
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
   },
   "post": {
    "pitch_semitones": 0,
@@ -357,5 +329,11 @@
   "since_episode": 2,
   "delivery_style": "Endişeli, doğal genç kadın; tedirgin anlarda kısık ses. Etiketler: [worried, hesitant], [nervous, quietly], [whispers, nervous], [hesitant, scared]",
   "rejected_voices": []
+ },
+ "_model": {
+  "tts_model": "eleven_v4",
+  "since_episode": 2,
+  "why": "Kullanıcı EP02 karşılaştırmasında (eleven_v4 vs eleven_multilingual_v2) v4'ü seçti; sonraki tüm bölümlerde v4.",
+  "pipeline": "gen_tts.py: 1 deneme + 2 take, duygu etiketleri, language_code=tr, Scribe telaffuz kontrolü; align_tts.py esnetme sınırı 0.75–1.35"
  }
 }

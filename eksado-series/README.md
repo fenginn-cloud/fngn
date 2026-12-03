@@ -6,12 +6,16 @@ Her bölüm için aynı, tekrar çalıştırılabilir akış. Karakter sesleri `
 | Karakter | Ses | voice_id |
 |---|---|---|
 | Venedik | İrem – Authoritarian | uvU9jrgGLWNPeNA4NgNT |
-| Abu Dabi | Atakan – Deep, Warm & Confident | e9a1KJ0kRpwPORrz92UT |
+| Abu Dabi | Atakan – Deep, Warm & Confident (geçici: Atakan – Deep, Rich, Sophisticated) | e9a1KJ0kRpwPORrz92UT (geçici GYYjvYBUewPSDNmt60NS) |
+| Los Angeles | Recep Sağlık – Mature, Deep and Clear | QAABwpMjK3YR9pYW5FDO |
+| Pembe Köşk | Fili – Warm Turkish Female | FDs1ZX5J4e4f2c2erxtW |
 | Oslo | Mert – Calm and Articulate | c5tto6xUVjDFIgUHBmVF |
 | Gizemli | Agit Taşdemir | qLctY6uJSzrtjp23kPzO |
 | Shadow | Sefik – Turkish Narrator | anu8LIf3pYhCJFkcpxzg |
 
 Seslendirme tarzı, etiketler ve EP01 örnek promptları: `characters/voice-profiles.json` (`delivery_style`, `ep01_prompts`). Referans bölüm: EP01 (commit a243d90).
+
+**TTS modeli: `eleven_v4`** (EP02 itibarıyla kalıcı, kullanıcı kararı). Abu Dabi'nin orijinal sesi (Atakan e9a1KJ0kRpwPORrz92UT) yalnızca eski ElevenLabs hesabında; yeni hesapta geçici olarak "Atakan – Deep, Rich, Sophisticated" (GYYjvYBUewPSDNmt60NS) kullanılıyor.
 
 ## Akış (bölüm klasörü: `episode-XX/`)
 1. `input/source.mov` kaynak videoyu koy; `episode.json` dosyasına senaryo replikleri, duygular, altyazı öbekleri (`|` öbek, `/` satır, `*vurgu*`) yazılır.
