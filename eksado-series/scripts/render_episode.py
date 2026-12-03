@@ -4,7 +4,7 @@ Kullanım: python3 render_episode.py <episode_klasörü> <font_klasörü>"""
 import sys, json, subprocess
 EP, FONTS = sys.argv[1:3]
 cfg = json.load(open(f'{EP}/episode.json', encoding='utf-8')); E = cfg['episode']
-src = f'{EP}/input/source.mov'
+src = f"{EP}/{cfg.get('source', 'input/source.mov')}"
 pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
                                 'stream=color_space,color_transfer,color_primaries,color_range,duration', '-of', 'json', src],
                                capture_output=True, text=True).stdout)['streams'][0]

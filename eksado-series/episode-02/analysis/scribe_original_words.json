@@ -1,0 +1,884 @@
+{
+ "language_code": "tur",
+ "language_probability": 1.0,
+ "text": "[ayak sesleri] O çizınlara dışarıdan kimse ulaşmazdı. Ne demek istiyorsun? Bunu yapan aramızdan birir. O zaman kimseriye güvenemiyiriz. Bir şeylerlerden şüphe etinuyorlar mı? Evet. Los Angeles de işin içine girdi. O zaman acil etmeliyiz. Peki ya beni bulursa? Bu artık senin problemin. Oslo, sana bir şey söylemem gerekiyor. Ne oldu? Dün gece fabrikada birini gördüm. Gizlice telefonla konuşuyordu. Kimdi? Kim olduğunu söylersem bana inanmazsın.",
+ "words": [
+  {
+   "text": "[ayak sesleri]",
+   "start": 0.0,
+   "end": 4.12,
+   "type": "audio_event",
+   "logprob": -0.07139685159303813
+  },
+  {
+   "text": " ",
+   "start": 4.12,
+   "end": 4.2,
+   "type": "spacing",
+   "logprob": -0.1272403746843338
+  },
+  {
+   "text": "O",
+   "start": 4.2,
+   "end": 4.26,
+   "type": "word",
+   "logprob": -0.1272403746843338
+  },
+  {
+   "text": " ",
+   "start": 4.26,
+   "end": 4.34,
+   "type": "spacing",
+   "logprob": -0.4539874792098999
+  },
+  {
+   "text": "çizınlara",
+   "start": 4.34,
+   "end": 4.82,
+   "type": "word",
+   "logprob": -0.5170372724533081
+  },
+  {
+   "text": " ",
+   "start": 4.82,
+   "end": 4.86,
+   "type": "spacing",
+   "logprob": -0.00012909532233607024
+  },
+  {
+   "text": "dışarıdan",
+   "start": 4.86,
+   "end": 5.34,
+   "type": "word",
+   "logprob": -0.2793112996490284
+  },
+  {
+   "text": " ",
+   "start": 5.34,
+   "end": 5.4,
+   "type": "spacing",
+   "logprob": -0.0009148702956736088
+  },
+  {
+   "text": "kimse",
+   "start": 5.4,
+   "end": 5.7,
+   "type": "word",
+   "logprob": -0.008016666676849128
+  },
+  {
+   "text": " ",
+   "start": 5.7,
+   "end": 5.74,
+   "type": "spacing",
+   "logprob": -0.0045359814539551735
+  },
+  {
+   "text": "ulaşmazdı.",
+   "start": 5.74,
+   "end": 6.34,
+   "type": "word",
+   "logprob": -0.0019249794115239638
+  },
+  {
+   "text": " ",
+   "start": 6.34,
+   "end": 6.34,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Ne",
+   "start": 6.86,
+   "end": 6.92,
+   "type": "word",
+   "logprob": -2.777537883957848e-05
+  },
+  {
+   "text": " ",
+   "start": 6.92,
+   "end": 6.96,
+   "type": "spacing",
+   "logprob": -0.0001134808044298552
+  },
+  {
+   "text": "demek",
+   "start": 6.96,
+   "end": 7.2,
+   "type": "word",
+   "logprob": -0.0001134808044298552
+  },
+  {
+   "text": " ",
+   "start": 7.2,
+   "end": 7.24,
+   "type": "spacing",
+   "logprob": -0.00018880968855228275
+  },
+  {
+   "text": "istiyorsun?",
+   "start": 7.24,
+   "end": 7.7,
+   "type": "word",
+   "logprob": -0.0004546510474690215
+  },
+  {
+   "text": " ",
+   "start": 7.7,
+   "end": 7.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Bunu",
+   "start": 8.38,
+   "end": 8.58,
+   "type": "word",
+   "logprob": -2.7954185497947037e-05
+  },
+  {
+   "text": " ",
+   "start": 8.58,
+   "end": 8.64,
+   "type": "spacing",
+   "logprob": -0.00046039948938414454
+  },
+  {
+   "text": "yapan",
+   "start": 8.64,
+   "end": 9.04,
+   "type": "word",
+   "logprob": -0.00046039948938414454
+  },
+  {
+   "text": " ",
+   "start": 9.04,
+   "end": 9.78,
+   "type": "spacing",
+   "logprob": -0.39818286895751953
+  },
+  {
+   "text": "aramızdan",
+   "start": 9.78,
+   "end": 10.42,
+   "type": "word",
+   "logprob": -0.450454758711405
+  },
+  {
+   "text": " ",
+   "start": 10.42,
+   "end": 10.48,
+   "type": "spacing",
+   "logprob": -0.010823001153767109
+  },
+  {
+   "text": "birir.",
+   "start": 10.48,
+   "end": 10.8,
+   "type": "word",
+   "logprob": -0.007154161132348236
+  },
+  {
+   "text": " ",
+   "start": 10.8,
+   "end": 10.82,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "O",
+   "start": 12.1,
+   "end": 12.14,
+   "type": "word",
+   "logprob": -1.7523612768854946e-05
+  },
+  {
+   "text": " ",
+   "start": 12.14,
+   "end": 12.22,
+   "type": "spacing",
+   "logprob": -5.876845170860179e-05
+  },
+  {
+   "text": "zaman",
+   "start": 12.22,
+   "end": 12.48,
+   "type": "word",
+   "logprob": -5.876845170860179e-05
+  },
+  {
+   "text": " ",
+   "start": 12.48,
+   "end": 12.56,
+   "type": "spacing",
+   "logprob": -0.0013405631761997938
+  },
+  {
+   "text": "kimseriye",
+   "start": 12.56,
+   "end": 13.04,
+   "type": "word",
+   "logprob": -0.0592613706830889
+  },
+  {
+   "text": " ",
+   "start": 13.04,
+   "end": 13.08,
+   "type": "spacing",
+   "logprob": -0.00015829740732442588
+  },
+  {
+   "text": "güvenemiyiriz.",
+   "start": 13.08,
+   "end": 13.8,
+   "type": "word",
+   "logprob": -0.05220562050063953
+  },
+  {
+   "text": " ",
+   "start": 13.8,
+   "end": 13.8,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Bir",
+   "start": 16.74,
+   "end": 16.88,
+   "type": "word",
+   "logprob": -0.0026846816763281822
+  },
+  {
+   "text": " ",
+   "start": 16.88,
+   "end": 16.96,
+   "type": "spacing",
+   "logprob": -0.12818440794944763
+  },
+  {
+   "text": "şeylerlerden",
+   "start": 16.96,
+   "end": 17.66,
+   "type": "word",
+   "logprob": -0.06905839452520013
+  },
+  {
+   "text": " ",
+   "start": 17.66,
+   "end": 17.74,
+   "type": "spacing",
+   "logprob": -0.0001479277852922678
+  },
+  {
+   "text": "şüphe",
+   "start": 17.74,
+   "end": 17.94,
+   "type": "word",
+   "logprob": -0.11311206785030663
+  },
+  {
+   "text": " ",
+   "start": 17.94,
+   "end": 17.98,
+   "type": "spacing",
+   "logprob": -1.03084397315979
+  },
+  {
+   "text": "etinuyorlar",
+   "start": 17.98,
+   "end": 18.52,
+   "type": "word",
+   "logprob": -0.42433503510421194
+  },
+  {
+   "text": " ",
+   "start": 18.52,
+   "end": 18.58,
+   "type": "spacing",
+   "logprob": -0.001022650278173387
+  },
+  {
+   "text": "mı?",
+   "start": 18.58,
+   "end": 18.7,
+   "type": "word",
+   "logprob": -0.0006825218434490429
+  },
+  {
+   "text": " ",
+   "start": 18.7,
+   "end": 18.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Evet.",
+   "start": 20.18,
+   "end": 20.48,
+   "type": "word",
+   "logprob": -0.08579918530886062
+  },
+  {
+   "text": " ",
+   "start": 20.48,
+   "end": 20.48,
+   "type": "spacing",
+   "logprob": -0.0016405232017859817
+  },
+  {
+   "text": "Los",
+   "start": 21.26,
+   "end": 21.42,
+   "type": "word",
+   "logprob": -0.0016405232017859817
+  },
+  {
+   "text": " ",
+   "start": 21.42,
+   "end": 21.5,
+   "type": "spacing",
+   "logprob": -0.002273238729685545
+  },
+  {
+   "text": "Angeles",
+   "start": 21.5,
+   "end": 21.82,
+   "type": "word",
+   "logprob": -0.002273238729685545
+  },
+  {
+   "text": " ",
+   "start": 21.82,
+   "end": 21.86,
+   "type": "spacing",
+   "logprob": -0.0015554246492683887
+  },
+  {
+   "text": "de",
+   "start": 21.86,
+   "end": 21.94,
+   "type": "word",
+   "logprob": -0.0015554246492683887
+  },
+  {
+   "text": " ",
+   "start": 21.94,
+   "end": 21.98,
+   "type": "spacing",
+   "logprob": -8.320462075062096e-05
+  },
+  {
+   "text": "işin",
+   "start": 21.98,
+   "end": 22.14,
+   "type": "word",
+   "logprob": -4.4284512114245445e-05
+  },
+  {
+   "text": " ",
+   "start": 22.14,
+   "end": 22.2,
+   "type": "spacing",
+   "logprob": -0.0003400462737772614
+  },
+  {
+   "text": "içine",
+   "start": 22.2,
+   "end": 22.42,
+   "type": "word",
+   "logprob": -0.0003400462737772614
+  },
+  {
+   "text": " ",
+   "start": 22.42,
+   "end": 22.46,
+   "type": "spacing",
+   "logprob": -0.0005285535007715225
+  },
+  {
+   "text": "girdi.",
+   "start": 22.46,
+   "end": 22.7,
+   "type": "word",
+   "logprob": -0.00044071953722853624
+  },
+  {
+   "text": " ",
+   "start": 22.7,
+   "end": 22.7,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "O",
+   "start": 23.48,
+   "end": 23.54,
+   "type": "word",
+   "logprob": -5.364403477869928e-06
+  },
+  {
+   "text": " ",
+   "start": 23.54,
+   "end": 23.6,
+   "type": "spacing",
+   "logprob": -3.9934315282152966e-05
+  },
+  {
+   "text": "zaman",
+   "start": 23.6,
+   "end": 23.9,
+   "type": "word",
+   "logprob": -3.9934315282152966e-05
+  },
+  {
+   "text": " ",
+   "start": 23.9,
+   "end": 23.98,
+   "type": "spacing",
+   "logprob": -0.0025257135275751352
+  },
+  {
+   "text": "acil",
+   "start": 23.98,
+   "end": 24.18,
+   "type": "word",
+   "logprob": -0.0013265700690681115
+  },
+  {
+   "text": " ",
+   "start": 24.18,
+   "end": 24.24,
+   "type": "spacing",
+   "logprob": -0.00032824851223267615
+  },
+  {
+   "text": "etmeliyiz.",
+   "start": 24.24,
+   "end": 24.84,
+   "type": "word",
+   "logprob": -0.0002640021440015516
+  },
+  {
+   "text": " ",
+   "start": 24.84,
+   "end": 24.84,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Peki",
+   "start": 25.86,
+   "end": 26.04,
+   "type": "word",
+   "logprob": -4.2258714984200196e-05
+  },
+  {
+   "text": " ",
+   "start": 26.04,
+   "end": 26.08,
+   "type": "spacing",
+   "logprob": -0.0024942022282630205
+  },
+  {
+   "text": "ya",
+   "start": 26.08,
+   "end": 26.18,
+   "type": "word",
+   "logprob": -0.0024942022282630205
+  },
+  {
+   "text": " ",
+   "start": 26.18,
+   "end": 26.22,
+   "type": "spacing",
+   "logprob": -0.0001006075763143599
+  },
+  {
+   "text": "beni",
+   "start": 26.22,
+   "end": 26.42,
+   "type": "word",
+   "logprob": -0.0001006075763143599
+  },
+  {
+   "text": " ",
+   "start": 26.42,
+   "end": 26.44,
+   "type": "spacing",
+   "logprob": -0.0004124982515349984
+  },
+  {
+   "text": "bulursa?",
+   "start": 26.44,
+   "end": 26.86,
+   "type": "word",
+   "logprob": -0.002138035950338235
+  },
+  {
+   "text": " ",
+   "start": 26.86,
+   "end": 27.42,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Bu",
+   "start": 27.42,
+   "end": 27.52,
+   "type": "word",
+   "logprob": -4.6967357775429264e-05
+  },
+  {
+   "text": " ",
+   "start": 27.52,
+   "end": 27.62,
+   "type": "spacing",
+   "logprob": -3.8742269680369645e-05
+  },
+  {
+   "text": "artık",
+   "start": 27.62,
+   "end": 27.92,
+   "type": "word",
+   "logprob": -3.8742269680369645e-05
+  },
+  {
+   "text": " ",
+   "start": 27.92,
+   "end": 28.06,
+   "type": "spacing",
+   "logprob": -0.00037901371251791716
+  },
+  {
+   "text": "senin",
+   "start": 28.06,
+   "end": 28.4,
+   "type": "word",
+   "logprob": -0.00037901371251791716
+  },
+  {
+   "text": " ",
+   "start": 28.4,
+   "end": 28.48,
+   "type": "spacing",
+   "logprob": -0.030836043879389763
+  },
+  {
+   "text": "problemin.",
+   "start": 28.5,
+   "end": 29.06,
+   "type": "word",
+   "logprob": -0.01866615617327625
+  },
+  {
+   "text": " ",
+   "start": 29.06,
+   "end": 29.06,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Oslo,",
+   "start": 31.36,
+   "end": 31.62,
+   "type": "word",
+   "logprob": -0.27935643231030555
+  },
+  {
+   "text": " ",
+   "start": 31.62,
+   "end": 31.86,
+   "type": "spacing",
+   "logprob": -7.331102824537084e-05
+  },
+  {
+   "text": "sana",
+   "start": 31.86,
+   "end": 32.04,
+   "type": "word",
+   "logprob": -7.331102824537084e-05
+  },
+  {
+   "text": " ",
+   "start": 32.04,
+   "end": 32.06,
+   "type": "spacing",
+   "logprob": -4.31528314948082e-05
+  },
+  {
+   "text": "bir",
+   "start": 32.06,
+   "end": 32.14,
+   "type": "word",
+   "logprob": -4.31528314948082e-05
+  },
+  {
+   "text": " ",
+   "start": 32.14,
+   "end": 32.2,
+   "type": "spacing",
+   "logprob": -0.00035613393993116915
+  },
+  {
+   "text": "şey",
+   "start": 32.2,
+   "end": 32.36,
+   "type": "word",
+   "logprob": -0.00035613393993116915
+  },
+  {
+   "text": " ",
+   "start": 32.36,
+   "end": 32.42,
+   "type": "spacing",
+   "logprob": -0.16833779215812683
+  },
+  {
+   "text": "söylemem",
+   "start": 32.42,
+   "end": 32.86,
+   "type": "word",
+   "logprob": -0.10534824531714548
+  },
+  {
+   "text": " ",
+   "start": 32.86,
+   "end": 32.9,
+   "type": "spacing",
+   "logprob": -0.024665607139468193
+  },
+  {
+   "text": "gerekiyor.",
+   "start": 32.9,
+   "end": 33.32,
+   "type": "word",
+   "logprob": -0.022199344448290505
+  },
+  {
+   "text": " ",
+   "start": 33.32,
+   "end": 33.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Ne",
+   "start": 34.46,
+   "end": 34.56,
+   "type": "word",
+   "logprob": -0.0001934579631779343
+  },
+  {
+   "text": " ",
+   "start": 34.56,
+   "end": 34.62,
+   "type": "spacing",
+   "logprob": -0.00010966652916977182
+  },
+  {
+   "text": "oldu?",
+   "start": 34.62,
+   "end": 34.86,
+   "type": "word",
+   "logprob": -8.801932542610303e-05
+  },
+  {
+   "text": " ",
+   "start": 34.86,
+   "end": 34.86,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Dün",
+   "start": 35.36,
+   "end": 35.5,
+   "type": "word",
+   "logprob": -0.00018073819592245854
+  },
+  {
+   "text": " ",
+   "start": 35.5,
+   "end": 35.54,
+   "type": "spacing",
+   "logprob": -0.011180724948644638
+  },
+  {
+   "text": "gece",
+   "start": 35.54,
+   "end": 35.78,
+   "type": "word",
+   "logprob": -0.011180724948644638
+  },
+  {
+   "text": " ",
+   "start": 35.78,
+   "end": 35.82,
+   "type": "spacing",
+   "logprob": -0.001557924086228013
+  },
+  {
+   "text": "fabrikada",
+   "start": 35.82,
+   "end": 36.26,
+   "type": "word",
+   "logprob": -0.001047159280157454
+  },
+  {
+   "text": " ",
+   "start": 36.26,
+   "end": 36.3,
+   "type": "spacing",
+   "logprob": -0.00010191874753218144
+  },
+  {
+   "text": "birini",
+   "start": 36.3,
+   "end": 36.56,
+   "type": "word",
+   "logprob": -6.419142937375e-05
+  },
+  {
+   "text": " ",
+   "start": 36.56,
+   "end": 36.62,
+   "type": "spacing",
+   "logprob": -0.000271521887043491
+  },
+  {
+   "text": "gördüm.",
+   "start": 36.62,
+   "end": 37.0,
+   "type": "word",
+   "logprob": -0.00020140606024402326
+  },
+  {
+   "text": " ",
+   "start": 37.0,
+   "end": 37.0,
+   "type": "spacing",
+   "logprob": -0.021756432950496674
+  },
+  {
+   "text": "Gizlice",
+   "start": 37.46,
+   "end": 37.86,
+   "type": "word",
+   "logprob": -0.0857448588524546
+  },
+  {
+   "text": " ",
+   "start": 37.86,
+   "end": 37.9,
+   "type": "spacing",
+   "logprob": -0.0009891861118376255
+  },
+  {
+   "text": "telefonla",
+   "start": 37.9,
+   "end": 38.38,
+   "type": "word",
+   "logprob": -0.0007759631254076441
+  },
+  {
+   "text": " ",
+   "start": 38.38,
+   "end": 38.42,
+   "type": "spacing",
+   "logprob": -3.5523738915799186e-05
+  },
+  {
+   "text": "konuşuyordu.",
+   "start": 38.42,
+   "end": 39.06,
+   "type": "word",
+   "logprob": -0.0003326388731845024
+  },
+  {
+   "text": " ",
+   "start": 39.06,
+   "end": 39.06,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Kimdi?",
+   "start": 39.68,
+   "end": 40.02,
+   "type": "word",
+   "logprob": -0.020926329761702316
+  },
+  {
+   "text": " ",
+   "start": 40.02,
+   "end": 40.02,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Kim",
+   "start": 41.98,
+   "end": 42.12,
+   "type": "word",
+   "logprob": -0.0007828985108062625
+  },
+  {
+   "text": " ",
+   "start": 42.12,
+   "end": 42.18,
+   "type": "spacing",
+   "logprob": -5.23315102327615e-05
+  },
+  {
+   "text": "olduğunu",
+   "start": 42.18,
+   "end": 42.44,
+   "type": "word",
+   "logprob": -5.23315102327615e-05
+  },
+  {
+   "text": " ",
+   "start": 42.44,
+   "end": 42.5,
+   "type": "spacing",
+   "logprob": -0.011445574462413788
+  },
+  {
+   "text": "söylersem",
+   "start": 42.5,
+   "end": 43.0,
+   "type": "word",
+   "logprob": -0.0028630707173659983
+  },
+  {
+   "text": " ",
+   "start": 43.0,
+   "end": 43.02,
+   "type": "spacing",
+   "logprob": -0.029801908880472183
+  },
+  {
+   "text": "bana",
+   "start": 43.04,
+   "end": 43.22,
+   "type": "word",
+   "logprob": -0.029801908880472183
+  },
+  {
+   "text": " ",
+   "start": 43.22,
+   "end": 43.26,
+   "type": "spacing",
+   "logprob": -0.022232692688703537
+  },
+  {
+   "text": "inanmazsın.",
+   "start": 43.26,
+   "end": 43.84,
+   "type": "word",
+   "logprob": -0.00997681488264458
+  }
+ ],
+ "transcription_id": "2Ck2sGcmLJUpfeV6B8QV",
+ "audio_duration_secs": 45.20925
+}

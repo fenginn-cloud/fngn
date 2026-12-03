@@ -1,0 +1,192 @@
+{
+ "episode": 2,
+ "title": "Şüphe",
+ "source": "input/ep02_source.mp4",
+ "duration": 45.2,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Yönetim kurulu odası",
+   "start": 0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Gizemli telefon görüşmesi (iki karakter de kendi mekânında kamerada: telefon efekti yok)",
+   "start": 15.067,
+   "end": 30.133
+  },
+  {
+   "id": 3,
+   "name": "Fabrika",
+   "start": 30.133,
+   "end": 45.2
+  }
+ ],
+ "text_decisions": "Kullanıcı kararı: senaryo replikleri + ağzın boşta oynadığı 3 yere videodaki replikler (L09, L13, L15). L14 'Kimi gördün?' videodaki 'Kimdi?' ağız hareketine yerleşir. TTS'te 'Los Angeles' → 'Los Ancelıs' (yalnızca telaffuz için).",
+ "mix": "Orijinal müzik/ortam/efekt korunur: orijinal konuşma MDX ile ayrıştırılıp çıkarılır, arka plan kökü olduğu gibi kullanılır.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L15"
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "emotion": "bilge, ağırbaşlı",
+   "tts_prompt": "[wise, serious, slowly] O çizimlere dışarıdan kimse ulaşamazdı.",
+   "subtitle": "O çizimlere dışarıdan | kimse *ulaşamazdı.*",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Ne demek istiyorsun?",
+   "emotion": "şaşkın, sorgulayıcı",
+   "tts_prompt": "[surprised, questioning] Ne demek istiyorsun?",
+   "subtitle": "Ne demek istiyorsun?",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bunu yapan, aramızdan biri.",
+   "emotion": "ciddi, kararlı",
+   "tts_prompt": "[serious, determined] Bunu yapan... aramızdan biri.",
+   "subtitle": "Bunu yapan, | *aramızdan* *biri.*",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "venedik",
+   "script": "O zaman kimseye güvenemeyiz.",
+   "emotion": "otoriter, ciddi",
+   "tts_prompt": "[serious, stern] O zaman kimseye güvenemeyiz.",
+   "subtitle": "O zaman / *kimseye* güvenemeyiz.",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Bir şeylerden şüpheleniyorlar mı?",
+   "emotion": "derin, karanlık, gizemli",
+   "tts_prompt": "[cold, slow] Bir şeylerden şüpheleniyorlar mı?",
+   "subtitle": "Bir şeylerden / *şüpheleniyorlar* mı?",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Evet. Los Angeles da işin içine girdi.",
+   "emotion": "tedirgin, alçak ses",
+   "tts_prompt": "[whispers, nervous] Evet. [whispers, hurried] Los Ancelıs da işin içine girdi.",
+   "subtitle": "Evet. | *Los* *Angeles* da / işin içine girdi.",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "shadow",
+   "script": "O zaman acele etmeliyiz.",
+   "emotion": "soğukkanlı, tehditkâr",
+   "tts_prompt": "[menacing, quietly] O zaman acele etmeliyiz.",
+   "subtitle": "O zaman / *acele* etmeliyiz.",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L08",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Peki, şimdi ne yapacağız?",
+   "emotion": "tedirgin",
+   "tts_prompt": "[whispers, worried] Peki, şimdi ne yapacağız?",
+   "subtitle": "Peki, şimdi / ne *yapacağız?*",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L09",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Bu artık senin problemin.",
+   "emotion": "soğuk, tehditkâr",
+   "tts_prompt": "[cold, menacing] Bu artık senin problemin.",
+   "subtitle": "Bu artık / *senin* *problemin.*",
+   "text_source": "video (kullanıcı onaylı ek replik)"
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Oslo, sana bir şey söylemem gerekiyor.",
+   "emotion": "endişeli, doğal",
+   "tts_prompt": "[worried, hesitant] Oslo, sana bir şey söylemem gerekiyor.",
+   "subtitle": "Oslo, | sana bir şey / söylemem gerekiyor.",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Ne oldu?",
+   "emotion": "meraklı, ciddi",
+   "tts_prompt": "[curious, serious] Ne oldu?",
+   "subtitle": "Ne oldu?",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L12",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Dün gece fabrikada birini gördüm.",
+   "emotion": "tedirgin, kısık ses",
+   "tts_prompt": "[nervous, quietly] Dün gece fabrikada birini gördüm.",
+   "subtitle": "Dün gece fabrikada / *birini* gördüm.",
+   "text_source": "senaryo"
+  },
+  {
+   "id": "L13",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Gizlice telefonla konuşuyordu.",
+   "emotion": "tedirgin, fısıltı",
+   "tts_prompt": "[whispers, nervous] Gizlice telefonla konuşuyordu.",
+   "subtitle": "*Gizlice* / telefonla konuşuyordu.",
+   "text_source": "video (kullanıcı onaylı ek replik)"
+  },
+  {
+   "id": "L14",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Kimi gördün?",
+   "emotion": "şaşkın",
+   "tts_prompt": "[surprised, quickly] Kimi gördün?",
+   "subtitle": "*Kimi* gördün?",
+   "text_source": "senaryo (videoda 'Kimdi?' ağız hareketine yerleşir)"
+  },
+  {
+   "id": "L15",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Kim olduğunu söylersem bana inanmazsın.",
+   "emotion": "çekingen, korkmuş",
+   "tts_prompt": "[hesitant, scared] Kim olduğunu söylersem... bana inanmazsın.",
+   "subtitle": "Kim olduğunu söylersem | bana *inanmazsın.*",
+   "text_source": "video (kullanıcı onaylı ek replik; cevap verilmeden biter)"
+  }
+ ]
+}

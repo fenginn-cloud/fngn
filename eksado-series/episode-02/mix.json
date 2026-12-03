@@ -1,0 +1,24 @@
+{
+ "_note": "EP02: orijinal müzik/ortam/efektler korunur. Orijinal konuşma MDX ile ayrıştırılıp atılır; arka plan kökü 'music' kanalında orijinal dengesinde kullanılır. Ek ortam/efekt yok.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/background.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -26.9,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    45.2,
+    0
+   ]
+  ],
+  "fade_out": 0.3
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

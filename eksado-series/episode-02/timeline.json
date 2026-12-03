@@ -1,0 +1,527 @@
+{
+ "episode": 2,
+ "title": "Şüphe",
+ "fps": 30,
+ "duration": 45.2,
+ "source": "input/ep02_source.mp4",
+ "cuts": [
+  2.7,
+  6.1,
+  7.6333,
+  10.8667,
+  13.8,
+  15.0667,
+  18.7667,
+  23.0667,
+  24.0,
+  25.0333,
+  27.1667,
+  28.0,
+  30.1333,
+  33.3,
+  35.1,
+  38.9667,
+  40.3333,
+  43.4333,
+  43.6,
+  44.9,
+  44.9667
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Yönetim kurulu odası",
+   "start": 0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Gizemli telefon görüşmesi (iki karakter de kendi mekânında kamerada: telefon efekti yok)",
+   "start": 15.067,
+   "end": 30.133
+  },
+  {
+   "id": 3,
+   "name": "Fabrika",
+   "start": 30.133,
+   "end": 45.2
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "spoken_original": "O çizınlara dışarıdan kimse ulaşmazdı.",
+   "orig_start": 4.2,
+   "orig_end": 6.34,
+   "orig_words": [
+    {
+     "text": "O",
+     "start": 4.2,
+     "end": 4.26
+    },
+    {
+     "text": "çizimlere",
+     "start": 4.34,
+     "end": 4.82
+    },
+    {
+     "text": "dışarıdan",
+     "start": 4.86,
+     "end": 5.34
+    },
+    {
+     "text": "kimse",
+     "start": 5.4,
+     "end": 5.7
+    },
+    {
+     "text": "ulaşamazdı.",
+     "start": 5.74,
+     "end": 6.34
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Ne demek istiyorsun?",
+   "spoken_original": "Ne demek istiyorsun?",
+   "orig_start": 6.86,
+   "orig_end": 7.7,
+   "orig_words": [
+    {
+     "text": "Ne",
+     "start": 6.86,
+     "end": 6.92
+    },
+    {
+     "text": "demek",
+     "start": 6.96,
+     "end": 7.2
+    },
+    {
+     "text": "istiyorsun?",
+     "start": 7.24,
+     "end": 7.7
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bunu yapan, aramızdan biri.",
+   "spoken_original": "Bunu yapan aramızdan birir.",
+   "orig_start": 8.38,
+   "orig_end": 10.8,
+   "orig_words": [
+    {
+     "text": "Bunu",
+     "start": 8.38,
+     "end": 8.58
+    },
+    {
+     "text": "yapan",
+     "start": 8.64,
+     "end": 9.04
+    },
+    {
+     "text": "aramızdan",
+     "start": 9.78,
+     "end": 10.42
+    },
+    {
+     "text": "biri.",
+     "start": 10.48,
+     "end": 10.8
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "venedik",
+   "script": "O zaman kimseye güvenemeyiz.",
+   "spoken_original": "O zaman kimseriye güvenemiyiriz.",
+   "orig_start": 12.1,
+   "orig_end": 13.8,
+   "orig_words": [
+    {
+     "text": "O",
+     "start": 12.1,
+     "end": 12.14
+    },
+    {
+     "text": "zaman",
+     "start": 12.22,
+     "end": 12.48
+    },
+    {
+     "text": "kimseye",
+     "start": 12.56,
+     "end": 13.04
+    },
+    {
+     "text": "güvenemeyiz.",
+     "start": 13.08,
+     "end": 13.8
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Bir şeylerden şüpheleniyorlar mı?",
+   "spoken_original": "Bir şeylerlerden  mı?",
+   "orig_start": 16.74,
+   "orig_end": 18.7,
+   "orig_words": [
+    {
+     "text": "Bir",
+     "start": 16.74,
+     "end": 16.88
+    },
+    {
+     "text": "şeylerden",
+     "start": 16.96,
+     "end": 17.66
+    },
+    {
+     "text": "şüpheleniyorlar",
+     "start": 17.74,
+     "end": 18.52
+    },
+    {
+     "text": "mı?",
+     "start": 18.58,
+     "end": 18.7
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Evet. Los Angeles da işin içine girdi.",
+   "spoken_original": "Evet. Los Angeles de işin içine girdi.",
+   "orig_start": 20.18,
+   "orig_end": 22.7,
+   "orig_words": [
+    {
+     "text": "Evet.",
+     "start": 20.18,
+     "end": 20.48
+    },
+    {
+     "text": "Los",
+     "start": 21.26,
+     "end": 21.42
+    },
+    {
+     "text": "Angeles",
+     "start": 21.5,
+     "end": 21.82
+    },
+    {
+     "text": "da",
+     "start": 21.86,
+     "end": 21.94
+    },
+    {
+     "text": "işin",
+     "start": 21.98,
+     "end": 22.14
+    },
+    {
+     "text": "içine",
+     "start": 22.2,
+     "end": 22.42
+    },
+    {
+     "text": "girdi.",
+     "start": 22.46,
+     "end": 22.7
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "shadow",
+   "script": "O zaman acele etmeliyiz.",
+   "spoken_original": "O zaman acil etmeliyiz.",
+   "orig_start": 23.48,
+   "orig_end": 24.84,
+   "orig_words": [
+    {
+     "text": "O",
+     "start": 23.48,
+     "end": 23.54
+    },
+    {
+     "text": "zaman",
+     "start": 23.6,
+     "end": 23.9
+    },
+    {
+     "text": "acele",
+     "start": 23.98,
+     "end": 24.18
+    },
+    {
+     "text": "etmeliyiz.",
+     "start": 24.24,
+     "end": 24.84
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Peki, şimdi ne yapacağız?",
+   "spoken_original": "Peki ya beni bulursa?",
+   "orig_start": 25.86,
+   "orig_end": 26.86,
+   "orig_words": [
+    {
+     "text": "Peki",
+     "start": 25.86,
+     "end": 26.04
+    },
+    {
+     "text": "şimdi",
+     "start": 26.08,
+     "end": 26.18
+    },
+    {
+     "text": "ne",
+     "start": 26.22,
+     "end": 26.42
+    },
+    {
+     "text": "yapacağız?",
+     "start": 26.44,
+     "end": 26.86
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Bu artık senin problemin.",
+   "spoken_original": "Bu artık senin problemin.",
+   "orig_start": 27.42,
+   "orig_end": 29.06,
+   "orig_words": [
+    {
+     "text": "Bu",
+     "start": 27.42,
+     "end": 27.52
+    },
+    {
+     "text": "artık",
+     "start": 27.62,
+     "end": 27.92
+    },
+    {
+     "text": "senin",
+     "start": 28.06,
+     "end": 28.4
+    },
+    {
+     "text": "problemin.",
+     "start": 28.5,
+     "end": 29.06
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Oslo, sana bir şey söylemem gerekiyor.",
+   "spoken_original": "Oslo, sana bir şey söylemem gerekiyor.",
+   "orig_start": 31.36,
+   "orig_end": 33.32,
+   "orig_words": [
+    {
+     "text": "Oslo",
+     "start": 31.36,
+     "end": 31.62
+    },
+    {
+     "text": "sana",
+     "start": 31.86,
+     "end": 32.04
+    },
+    {
+     "text": "bir",
+     "start": 32.06,
+     "end": 32.14
+    },
+    {
+     "text": "şey",
+     "start": 32.2,
+     "end": 32.36
+    },
+    {
+     "text": "söylemem",
+     "start": 32.42,
+     "end": 32.86
+    },
+    {
+     "text": "gerekiyor.",
+     "start": 32.9,
+     "end": 33.32
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Ne oldu?",
+   "spoken_original": "Ne oldu?",
+   "orig_start": 34.46,
+   "orig_end": 34.86,
+   "orig_words": [
+    {
+     "text": "Ne",
+     "start": 34.46,
+     "end": 34.56
+    },
+    {
+     "text": "oldu?",
+     "start": 34.62,
+     "end": 34.86
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Dün gece fabrikada birini gördüm.",
+   "spoken_original": "Dün gece fabrikada birini gördüm.",
+   "orig_start": 35.36,
+   "orig_end": 37.0,
+   "orig_words": [
+    {
+     "text": "Dün",
+     "start": 35.36,
+     "end": 35.5
+    },
+    {
+     "text": "gece",
+     "start": 35.54,
+     "end": 35.78
+    },
+    {
+     "text": "fabrikada",
+     "start": 35.82,
+     "end": 36.26
+    },
+    {
+     "text": "birini",
+     "start": 36.3,
+     "end": 36.56
+    },
+    {
+     "text": "gördüm.",
+     "start": 36.62,
+     "end": 37.0
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Gizlice telefonla konuşuyordu.",
+   "spoken_original": "Gizlice telefonla konuşuyordu.",
+   "orig_start": 37.46,
+   "orig_end": 39.06,
+   "orig_words": [
+    {
+     "text": "Gizlice",
+     "start": 37.46,
+     "end": 37.86
+    },
+    {
+     "text": "telefonla",
+     "start": 37.9,
+     "end": 38.38
+    },
+    {
+     "text": "konuşuyordu.",
+     "start": 38.42,
+     "end": 39.06
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Kimi gördün?",
+   "spoken_original": "",
+   "orig_start": 39.66,
+   "orig_end": 40.22,
+   "orig_words": [
+    {
+     "text": "Kimi",
+     "start": 39.66,
+     "end": 39.86
+    },
+    {
+     "text": "gördün?",
+     "start": 39.88,
+     "end": 40.22
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "scene": 3,
+   "character": "pembe_kosk",
+   "script": "Kim olduğunu söylersem bana inanmazsın.",
+   "spoken_original": "Kim olduğunu söylersem bana inanmazsın.",
+   "orig_start": 41.98,
+   "orig_end": 43.84,
+   "orig_words": [
+    {
+     "text": "Kim",
+     "start": 41.98,
+     "end": 42.12
+    },
+    {
+     "text": "olduğunu",
+     "start": 42.18,
+     "end": 42.44
+    },
+    {
+     "text": "söylersem",
+     "start": 42.5,
+     "end": 43.0
+    },
+    {
+     "text": "bana",
+     "start": 43.04,
+     "end": 43.22
+    },
+    {
+     "text": "inanmazsın.",
+     "start": 43.26,
+     "end": 43.84
+    }
+   ]
+  }
+ ]
+}

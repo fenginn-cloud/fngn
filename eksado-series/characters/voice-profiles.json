@@ -247,5 +247,68 @@
     "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
    }
   ]
+ },
+ "los_angeles": {
+  "role": "Yönetim kurulunun yaşlı, bilge üyesi",
+  "voice_name": "Recep Sağlık - Mature, Deep and Clear (yaşlı erkek)",
+  "voice_id": "QAABwpMjK3YR9pYW5FDO",
+  "tts": {
+   "model_id": "eleven_v3",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.5
+   ]
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 70,
+   "lowshelf": [
+    130,
+    1.5
+   ],
+   "presence_db": 1.0,
+   "deess": 0.3,
+   "comp_ratio": 2.5,
+   "level_db": -20
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Yaşlı, bilge, ağırbaşlı; yavaş ve kararlı. Etiketler: [wise, serious, slowly], [serious, determined]",
+  "rejected_voices": []
+ },
+ "pembe_kosk": {
+  "role": "Fabrika çalışanı, Oslo'nun yakını",
+  "voice_name": "Fili - Warm Turkish Female (doğal, sohbet tonu)",
+  "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+  "tts": {
+   "model_id": "eleven_v3",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.5
+   ]
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 100,
+   "lowshelf": null,
+   "presence_db": 1.0,
+   "deess": 0.35,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Endişeli, doğal genç kadın; tedirgin anlarda kısık ses. Etiketler: [worried, hesitant], [nervous, quietly], [whispers, nervous], [hesitant, scared]",
+  "rejected_voices": []
  }
 }
