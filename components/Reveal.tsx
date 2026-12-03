@@ -42,7 +42,7 @@ export function Reveal({
       variants={variants}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once, margin: "-80px" }}
+      viewport={{ once, margin: "0px 0px -80px 0px" }}
     >
       {children}
     </MotionTag>
@@ -64,7 +64,7 @@ export function StaggerGroup({
       className={className}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-80px" }}
+      viewport={{ once: true, margin: "0px 0px -80px 0px" }}
       variants={{
         hidden: {},
         visible: { transition: { staggerChildren: stagger } },

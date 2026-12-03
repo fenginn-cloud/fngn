@@ -8,11 +8,11 @@ export function personSchema() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: site.fullName,
-    alternateName: site.name,
     url: site.url,
     email: `mailto:${site.email}`,
     telephone: site.phone,
-    jobTitle: site.role,
+    jobTitle: `Founder, ${site.brand}`,
+    worksFor: { "@type": "Organization", name: site.brand, url: site.url },
     address: {
       "@type": "PostalAddress",
       addressLocality: site.location,
@@ -46,8 +46,8 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: site.name,
-    legalName: `${site.fullName} — FNGN`,
+    name: site.brand,
+    legalName: site.brand,
     url: site.url,
     email: `mailto:${site.email}`,
     telephone: site.phone,
@@ -82,7 +82,7 @@ export function articleSchema(slug: string) {
     keywords: post.tags.join(", "),
     url: `${site.url}/blog/${post.slug}`,
     author: { "@type": "Person", name: site.fullName, url: site.url },
-    publisher: { "@type": "Organization", name: site.name, url: site.url },
+    publisher: { "@type": "Organization", name: site.brand, url: site.url },
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
   };
 }
@@ -103,9 +103,9 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: `${site.name} — ${site.fullName}`,
+    name: site.brand,
     url: site.url,
-    inLanguage: "en",
+    inLanguage: ["tr", "en"],
   };
 }
 
@@ -113,7 +113,7 @@ export function portfolioSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: `Selected Works — ${site.name}`,
+    name: `Works — ${site.brand}`,
     url: `${site.url}/#work`,
     hasPart: projects.map((p) => ({
       "@type": "CreativeWork",

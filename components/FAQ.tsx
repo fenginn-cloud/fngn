@@ -14,10 +14,7 @@ export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section
-      id="faq"
-      className="relative border-y border-line bg-surface/30 py-24 sm:py-32"
-    >
+    <section id="faq" className="relative bg-surface py-20 sm:py-28">
       <div className="container-x">
         <SectionHeading
           eyebrow={f.eyebrow}
@@ -25,7 +22,7 @@ export function FAQ() {
           description={f.description}
         />
 
-        <div className="mx-auto mt-12 max-w-3xl">
+        <div className="mt-12 max-w-4xl border-t border-line">
           {f.items.map((item, i) => {
             const isOpen = open === i;
             return (
@@ -37,13 +34,13 @@ export function FAQ() {
                     aria-expanded={isOpen}
                     className="flex w-full items-center justify-between gap-6 py-6 text-left"
                   >
-                    <span className="font-display text-lg font-semibold text-foreground sm:text-xl">
+                    <span className="text-lg font-medium text-foreground sm:text-xl">
                       {item.q}
                     </span>
                     <span
                       className={cn(
-                        "flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-accent transition-all duration-300",
-                        isOpen && "rotate-45 border-accent bg-accent text-[#080808]",
+                        "flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-foreground text-white transition-all duration-300",
+                        isOpen && "rotate-45 bg-accent",
                       )}
                     >
                       <Plus className="h-4 w-4" />

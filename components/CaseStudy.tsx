@@ -35,7 +35,7 @@ export function CaseStudy({
         <div className="container-x">
           <Reveal>
             <Link
-              href="/#work"
+              href="/isler"
               className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-foreground"
             >
               <ArrowLeft className="h-4 w-4" />
@@ -169,7 +169,7 @@ export function CaseStudy({
               key={i}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
+              viewport={{ once: true, margin: "0px 0px -60px 0px" }}
               transition={{ duration: 0.6, delay: (i % 2) * 0.1 }}
               className={
                 i === 0
@@ -214,7 +214,7 @@ export function CaseStudy({
       <section className="container-x mt-24">
         <Link
           href={`/work/${next.slug}`}
-          className="group relative block overflow-hidden rounded-4xl border border-line bg-surface p-10 transition-colors duration-500 hover:border-white/15 sm:p-14"
+          className="group relative block overflow-hidden rounded-4xl border border-line bg-surface p-10 transition-colors duration-500 hover:border-foreground/20 sm:p-14"
         >
           <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/10 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
           <span className="text-xs uppercase tracking-[0.25em] text-muted">
@@ -224,7 +224,7 @@ export function CaseStudy({
             <h3 className="font-display text-3xl font-bold leading-tight transition-colors duration-300 group-hover:text-accent sm:text-4xl">
               {next.title}
             </h3>
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-line text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-[#080808]">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-line text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-white">
               <ArrowUpRight className="h-5 w-5" />
             </span>
           </div>

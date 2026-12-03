@@ -1,9 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Bricolage_Grotesque,
-  Hanken_Grotesk,
-  Instrument_Serif,
-} from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
 import {
@@ -12,7 +8,6 @@ import {
   websiteSchema,
 } from "@/lib/jsonld";
 import { JsonLd } from "@/components/JsonLd";
-import { Grain } from "@/components/Grain";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { ConsentProvider } from "@/components/ConsentProvider";
 import { CookieConsent } from "@/components/CookieConsent";
@@ -21,30 +16,17 @@ import { ChatAssistant } from "@/components/ChatAssistant";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { Analytics } from "@vercel/analytics/next";
 
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
+// One grotesque family, contrast through weight (light vs. semibold) —
+// matching the reference's typographic voice.
 const sans = Hanken_Grotesk({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-sans",
   display: "swap",
   weight: ["300", "400", "500", "600", "700"],
 });
 
-const serif = Instrument_Serif({
-  subsets: ["latin"],
-  variable: "--font-serif",
-  display: "swap",
-  weight: ["400"],
-  style: ["normal", "italic"],
-});
-
 export const viewport: Viewport = {
-  themeColor: "#080808",
+  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
@@ -52,19 +34,26 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — ${site.fullName} | ${site.roleTr}`,
-    template: `%s — ${site.name}`,
+    default: `${site.brand} — ${site.roleTr} | Sakarya`,
+    template: `%s — ${site.brand}`,
   },
   description: site.descriptionTr,
-  applicationName: site.name,
+  applicationName: site.brand,
   authors: [{ name: site.fullName, url: site.url }],
   creator: site.fullName,
-  publisher: site.name,
+  publisher: site.brand,
   keywords: [
     // Brand & name
-    "Mahmud Feyzullah Engin",
-    "FNGN",
+    "FNGN Digital",
     "FNGN Dijital",
+    "FNGN",
+    "Mahmud Feyzullah Engin",
+    // Ajans
+    "dijital reklam ajansı",
+    "dijital ajans",
+    "reklam ajansı",
+    "Sakarya reklam ajansı",
+    "Sakarya dijital ajans",
     // English
     "Digital Designer",
     "Creative Technologist",
@@ -100,16 +89,15 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     alternateLocale: ["en_US"],
     url: site.url,
-    siteName: site.name,
-    title: `${site.name} — ${site.fullName}`,
+    siteName: site.brand,
+    title: `${site.brand} — ${site.roleTr}`,
     description: site.descriptionTr,
     // Social preview image is generated automatically by app/opengraph-image.tsx
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — ${site.fullName}`,
+    title: `${site.brand} — ${site.roleTr}`,
     description: site.descriptionTr,
-    creator: "@fenginn",
   },
   robots: {
     index: true,
@@ -124,7 +112,7 @@ export const metadata: Metadata = {
   },
   // Favicon + apple icon are provided by app/icon.svg and app/apple-icon.tsx
   manifest: "/site.webmanifest",
-  category: "portfolio",
+  category: "business",
 };
 
 export default function RootLayout({
@@ -133,18 +121,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="tr"
-      className={`${display.variable} ${sans.variable} ${serif.variable}`}
-    >
+    <html lang="tr" className={sans.variable}>
       <body className="bg-background text-foreground">
         <JsonLd data={personSchema()} />
         <JsonLd data={organizationSchema()} />
         <JsonLd data={websiteSchema()} />
-        <Grain />
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-accent focus:px-5 focus:py-2 focus:text-sm focus:font-medium focus:text-[#080808]"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-accent focus:px-5 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
         >
           Skip to content
         </a>

@@ -22,7 +22,7 @@ export function BlogList() {
             <motion.article key={post.slug} variants={childVariants}>
               <Link
                 href={`/blog/${post.slug}`}
-                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:-translate-y-1 hover:border-white/15 hover:bg-surface-2 sm:p-8"
+                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:-translate-y-1 hover:border-foreground/20 hover:bg-surface-2 sm:p-8"
               >
                 <div className="flex items-center gap-3 text-xs text-muted">
                   <time dateTime={post.date}>{formatDate(post.date, lang)}</time>

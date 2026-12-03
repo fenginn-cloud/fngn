@@ -94,7 +94,7 @@ export function ChatAssistant() {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.7, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="fixed bottom-5 right-5 z-[61] flex h-14 w-14 items-center justify-center rounded-full bg-accent text-[#080808] shadow-[0_14px_40px_-10px_rgba(226,98,5,0.7)] transition-colors duration-300 hover:bg-accent-hover sm:bottom-6 sm:right-6"
+        className="fixed bottom-5 right-5 z-[61] flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-[0_14px_40px_-10px_rgba(226,98,5,0.7)] transition-colors duration-300 hover:bg-accent-hover sm:bottom-6 sm:right-6"
       >
         <AnimatePresence mode="wait" initial={false}>
           {open ? (
@@ -135,7 +135,7 @@ export function ChatAssistant() {
           >
             {/* header */}
             <div className="flex items-center gap-3 border-b border-line bg-surface/60 p-4">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-accent font-display text-sm font-bold text-[#080808]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-accent font-display text-sm font-bold text-white">
                 FN
               </span>
               <div className="flex-1">
@@ -151,7 +151,7 @@ export function ChatAssistant() {
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label={a.close}
-                className="flex h-8 w-8 items-center justify-center rounded-full text-muted transition-colors hover:bg-white/5 hover:text-foreground"
+                className="flex h-8 w-8 items-center justify-center rounded-full text-muted transition-colors hover:bg-foreground/5 hover:text-foreground"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -172,7 +172,7 @@ export function ChatAssistant() {
                   <div
                     className={
                       m.from === "user"
-                        ? "max-w-[85%] rounded-2xl rounded-br-md bg-accent px-3.5 py-2.5 text-sm text-[#080808]"
+                        ? "max-w-[85%] rounded-2xl rounded-br-md bg-accent px-3.5 py-2.5 text-sm text-white"
                         : "max-w-[85%] rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm text-foreground/90"
                     }
                   >
@@ -218,7 +218,7 @@ export function ChatAssistant() {
               <a
                 href={`mailto:${site.email}`}
                 onClick={() => track("chat_email")}
-                className="flex items-center justify-center gap-2 rounded-xl border border-line bg-background px-3 py-2.5 text-xs font-semibold text-foreground transition-colors hover:border-white/25"
+                className="flex items-center justify-center gap-2 rounded-xl border border-line bg-background px-3 py-2.5 text-xs font-semibold text-foreground transition-colors hover:border-foreground/30"
               >
                 <MailIcon className="h-4 w-4" />
                 {a.email}

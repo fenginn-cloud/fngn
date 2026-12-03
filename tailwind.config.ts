@@ -9,34 +9,33 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#080808",
-        surface: "#111111",
-        "surface-2": "#181818",
-        foreground: "#F5F5F5",
-        muted: "#A0A0A0",
+        background: "#FFFFFF",
+        surface: "#F5F5F3",
+        "surface-2": "#ECECE9",
+        foreground: "#0B0B0B",
+        muted: "#6B6B6B",
         accent: {
           DEFAULT: "#E26205",
-          hover: "#FF7A1A",
+          hover: "#C95600",
         },
-        line: "rgba(255,255,255,0.08)",
+        line: "rgba(11,11,11,0.1)",
       },
       fontFamily: {
-        display: ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
-        serif: ["var(--font-serif)", "ui-serif", "Georgia", "serif"],
       },
       letterSpacing: {
-        tightest: "-0.045em",
+        tightest: "-0.035em",
       },
       borderRadius: {
         "4xl": "2rem",
       },
       maxWidth: {
-        container: "1280px",
+        container: "1200px",
       },
       boxShadow: {
-        soft: "0 1px 0 0 rgba(255,255,255,0.04) inset, 0 24px 60px -20px rgba(0,0,0,0.7)",
-        glow: "0 0 0 1px rgba(226,98,5,0.18), 0 18px 60px -18px rgba(226,98,5,0.45)",
+        soft: "0 1px 2px rgba(11,11,11,0.04), 0 12px 32px -12px rgba(11,11,11,0.12)",
+        glow: "0 0 0 1px rgba(226,98,5,0.18), 0 14px 40px -16px rgba(226,98,5,0.45)",
       },
       keyframes: {
         "fade-up": {

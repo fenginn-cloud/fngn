@@ -2,10 +2,11 @@ import { ImageResponse } from "next/og";
 import { site } from "@/data/site";
 
 export const runtime = "edge";
-export const alt = `${site.name} — ${site.role}`;
+export const alt = `${site.brand} — ${site.role}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
+// English copy on purpose: the edge default font has limited Turkish glyphs.
 export default function OpengraphImage() {
   return new ImageResponse(
     (
@@ -17,55 +18,39 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           background:
-            "radial-gradient(900px 600px at 80% -10%, rgba(226,98,5,0.35), transparent 60%), #080808",
+            "radial-gradient(700px 500px at 100% 0%, rgba(226,98,5,0.18), transparent 60%), #ffffff",
           padding: "72px",
           fontFamily: "sans-serif",
+          color: "#0b0b0b",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
           <div
             style={{
-              width: 56,
-              height: 56,
-              borderRadius: 14,
-              background: "#E26205",
-              color: "#080808",
-              fontSize: 32,
-              fontWeight: 800,
+              width: 44,
+              height: 44,
+              borderRadius: 999,
+              background: "#0b0b0b",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
             }}
           >
-            F
+            <div style={{ width: 13, height: 13, borderRadius: 999, background: "#E26205" }} />
           </div>
-          <div style={{ color: "#F5F5F5", fontSize: 34, fontWeight: 700 }}>
-            FNGN
+          <div style={{ display: "flex", fontSize: 32 }}>
+            <span style={{ fontWeight: 700 }}>FNGN</span>
+            <span style={{ marginLeft: 8, fontWeight: 300 }}>Digital</span>
           </div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div
-            style={{
-              color: "#F5F5F5",
-              fontSize: 76,
-              fontWeight: 800,
-              lineHeight: 1.02,
-              letterSpacing: "-0.03em",
-              maxWidth: 900,
-            }}
-          >
-            Digital Designer &amp; Creative Technologist
+          <div style={{ fontSize: 72, fontWeight: 300, letterSpacing: "-0.03em", lineHeight: 1.05 }}>
+            We turn your ideas into
           </div>
-          <div
-            style={{
-              marginTop: 28,
-              color: "#A0A0A0",
-              fontSize: 30,
-              maxWidth: 820,
-            }}
-          >
-            {site.fullName} — design, brand, software &amp; digital experiences.
+          <div style={{ display: "flex", alignItems: "center", fontSize: 72, fontWeight: 700, letterSpacing: "-0.03em", lineHeight: 1.1 }}>
+            Digital Experiences
+            <div style={{ marginLeft: 22, width: 90, height: 6, borderRadius: 3, background: "#E26205" }} />
           </div>
         </div>
 
@@ -73,12 +58,14 @@ export default function OpengraphImage() {
           style={{
             display: "flex",
             justifyContent: "space-between",
-            color: "#A0A0A0",
-            fontSize: 26,
+            color: "#6b6b6b",
+            fontSize: 24,
+            borderTop: "1px solid rgba(11,11,11,0.12)",
+            paddingTop: 24,
           }}
         >
           <span>{site.domain}</span>
-          <span>UI/UX · Branding · Frontend · Real Estate</span>
+          <span>Digital Advertising &amp; Design Agency · Sakarya</span>
         </div>
       </div>
     ),

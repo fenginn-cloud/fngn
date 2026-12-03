@@ -29,15 +29,9 @@ export function SelectedWorks() {
     filter === "All" ? t.work.filterAll : t.categories[filter] ?? filter;
 
   return (
-    <section id="work" className="relative scroll-mt-24 py-24 sm:py-32">
+    <section id="work" className="relative pb-24 pt-[120px] sm:pt-[140px]">
       <div className="container-x">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading
-            eyebrow={t.work.eyebrow}
-            title={t.work.title}
-            description={t.work.description}
-          />
-        </div>
+        <SectionHeading title={t.work.title} description={t.work.description} />
 
         {/* filter bar */}
         <div
@@ -55,10 +49,10 @@ export function SelectedWorks() {
                 aria-selected={isActive}
                 onClick={() => setActive(filter)}
                 className={cn(
-                  "relative rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300",
+                  "relative rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-300",
                   isActive
-                    ? "text-[#080808]"
-                    : "text-muted hover:text-foreground",
+                    ? "border-transparent text-white"
+                    : "border-line text-muted hover:border-foreground/40 hover:text-foreground",
                 )}
               >
                 {isActive && (
@@ -78,7 +72,7 @@ export function SelectedWorks() {
         <LayoutGroup>
           <motion.div
             layout
-            className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+            className="mt-10 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3"
           >
             <AnimatePresence mode="popLayout">
               {visible.map((project) => (

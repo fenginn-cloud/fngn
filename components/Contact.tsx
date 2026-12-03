@@ -70,8 +70,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="relative scroll-mt-24 py-24 sm:py-32">
-      <div className="pointer-events-none absolute inset-x-0 top-1/2 -z-10 mx-auto h-72 max-w-4xl -translate-y-1/2 rounded-full bg-accent/10 blur-[120px]" />
+    <section id="contact" className="relative scroll-mt-20 py-20 sm:py-28">
       <div className="container-x">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
           <div>
@@ -93,9 +92,9 @@ export function Contact() {
                 key={c.key}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
+                viewport={{ once: true, margin: "0px 0px -60px 0px" }}
                 transition={{ duration: 0.5, delay: i * 0.06 }}
-                className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 transition-all duration-300 hover:border-white/15 hover:bg-surface-2"
+                className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 transition-all duration-300 hover:border-foreground/20 hover:bg-surface-2"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line bg-background text-accent transition-colors duration-300 group-hover:border-accent/40">
                   <c.Icon className="h-5 w-5" />
@@ -111,7 +110,7 @@ export function Contact() {
                   onClick={() => track("contact_click", { channel: c.key })}
                   className="min-w-0 flex-1"
                 >
-                  <span className="block text-xs uppercase tracking-[0.18em] text-muted">
+                  <span className="block text-xs text-muted">
                     {t.contact.labels[c.key]}
                   </span>
                   <span className="block truncate text-base font-medium text-foreground transition-colors group-hover:text-accent">

@@ -30,7 +30,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             aria-label={opt === "en" ? "English" : "Türkçe"}
             className={cn(
               "relative z-10 rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wide transition-colors duration-300",
-              active ? "text-[#080808]" : "text-muted hover:text-foreground",
+              active ? "text-white" : "text-muted hover:text-foreground",
             )}
           >
             {active && (

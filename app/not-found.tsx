@@ -8,7 +8,7 @@ export default function NotFound() {
         <div className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/10 blur-[120px]" />
       </div>
       <div className="text-center">
-        <p className="font-display text-[22vw] font-bold leading-none tracking-tightest text-white/5 sm:text-[12rem]">
+        <p className="font-display text-[22vw] font-bold leading-none tracking-tightest text-foreground/5 sm:text-[12rem]">
           404
         </p>
         <h1 className="mt-2 font-display text-2xl font-semibold sm:text-3xl">

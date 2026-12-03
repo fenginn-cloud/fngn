@@ -1,15 +1,14 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { Stats } from "@/components/Stats";
-import { About } from "@/components/About";
-import { Expertise } from "@/components/Expertise";
-import { Services } from "@/components/Services";
-import { Clients } from "@/components/Clients";
-import { SelectedWorks } from "@/components/SelectedWorks";
-import { Process } from "@/components/Process";
+import { ClientStrip } from "@/components/ClientStrip";
+import { Manifesto } from "@/components/Manifesto";
+import { ServicesAccordion } from "@/components/ServicesAccordion";
+import { WorksCarousel } from "@/components/WorksCarousel";
 import { Testimonials } from "@/components/Testimonials";
+import { Process } from "@/components/Process";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
+import { CtaBanner } from "@/components/CtaBanner";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { portfolioSchema, faqSchema } from "@/lib/jsonld";
@@ -22,16 +21,15 @@ export default function Home() {
       <Navbar />
       <main id="main">
         <Hero />
-        <Stats />
-        <About />
-        <Expertise />
-        <Services />
-        <Clients />
-        <SelectedWorks />
-        <Process />
+        <ClientStrip />
+        <Manifesto />
+        <ServicesAccordion />
+        <WorksCarousel />
         <Testimonials />
+        <Process />
         <FAQ />
         <Contact />
+        <CtaBanner />
       </main>
       <Footer />
     </>

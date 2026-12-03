@@ -1,5 +1,12 @@
 export type Lang = "en" | "tr";
 
+export interface RichToken {
+  text?: string;
+  bold?: boolean;
+  icon?: boolean;
+  dash?: boolean;
+}
+
 export interface HeadlineToken {
   text: string;
   accent?: boolean;
@@ -18,143 +25,100 @@ const en = {
     home: "home",
   },
   hero: {
-    badge: "Digital Design Studio",
-    titleBold: "We transform your ideas",
-    titleItalic: "into digital experiences.",
+    titleLight: "We turn your ideas into",
+    titleBold: "Digital Experiences",
     subhead:
-      "We craft websites, brands and digital solutions that feel considered, not rushed — for businesses that care about design.",
-    viewProjects: "View Projects",
-    getInTouch: "Get In Touch",
-    scroll: "Scroll",
+      "FNGN Digital creates websites, brand identities, social media and digital marketing for brands, real estate projects and modern businesses.",
+    getInTouch: "Let's talk",
+    imageAlt: "FNGN Digital work",
   },
-  stats: {
-    items: [
-      { value: 50, suffix: "+", label: "Design Projects" },
-      { value: 100, suffix: "+", label: "Web Projects" },
-      { value: 20, suffix: "+", label: "Brand Identity Systems" },
-      { value: 1000, suffix: "+", label: "Social Media Designs" },
+  agency: {
+    heroCards: [
+      { value: 100, suffix: "+", label: "Web projects" },
+      { value: 20, suffix: "+", label: "Brand identities" },
     ],
+    clientsLabel: "Brands we work with",
+    manifesto: [
+      { text: "Driven by " },
+      { text: "creativity", bold: true },
+      { dash: true },
+      { text: " shaped by " },
+      { text: "innovation, FNGN Digital", bold: true },
+      { text: " turns your ideas into " },
+      { icon: true },
+      { text: " powerful digital solutions.", bold: true },
+    ] as RichToken[],
+    stats: [
+      { value: 50, suffix: "+", label: "Design projects" },
+      { value: 100, suffix: "+", label: "Web projects" },
+      { value: 1000, suffix: "+", label: "Social media designs" },
+    ],
+    statsText:
+      "We are a creative studio focused on turning ideas into compelling digital experiences — solutions that don't just look good, but deliver results.",
+    services: {
+      title: "Our creative expertise",
+      description:
+        "Strategy, design and technology under one roof — built to bring your brand measurable results.",
+      items: [
+        {
+          title: "Web Design & Development",
+          description:
+            "Fast, user-friendly websites that capture your brand's essence and turn visitors into customers.",
+        },
+        {
+          title: "Social Media & Digital Marketing",
+          description:
+            "Content systems, campaigns and ad creatives that grow your reach and engagement.",
+        },
+        {
+          title: "Branding & Identity",
+          description:
+            "Logo, colour, typography and guidelines that give your brand a distinct, lasting identity.",
+        },
+        {
+          title: "UI/UX Design",
+          description:
+            "Clear, intuitive interfaces and product flows built around real user behaviour.",
+        },
+        {
+          title: "Real Estate Marketing",
+          description:
+            "Project, residence and listing campaigns that sell the experience, not just the property.",
+        },
+        {
+          title: "Motion Graphics & Video",
+          description:
+            "Kinetic typography and animation that tell your brand's story in motion.",
+        },
+      ],
+    },
+    works: {
+      title: "Our featured work",
+      explore: "Explore more",
+      viewProject: "View project",
+    },
+    cta: {
+      light: "TRANSFORM YOUR",
+      boldA: "VISION INTO",
+      boldB: "REALITY",
+      text: "Ready to elevate your brand? Let's bring your vision to life with solutions that drive results.",
+      button: "Let's talk",
+    },
   },
-  about: {
-    eyebrow: "About",
-    title:
-      "A multidisciplinary creative working where design meets technology.",
-    p1: "Mahmud Feyzullah Engin is a multidisciplinary creative professional working at the intersection of design, technology and digital marketing. His work spans web design, software interfaces, branding, social media campaigns and real estate marketing solutions.",
-    p2: "The goal is always the same — work that performs as beautifully as it looks, built with intention from the first idea to the final pixel.",
-    tags: ["Design", "Technology", "Branding", "Marketing", "Real Estate"],
-    experienceEyebrow: "Experience",
-    timeline: [
-      {
-        company: "RE/MAX Dream",
-        role: "Social Media & IT",
-        description:
-          "Driving social media strategy, creative production and IT operations for a leading real estate brand.",
-      },
-      {
-        company: "Ertemel Investment",
-        role: "Marketing & Design",
-        description:
-          "Leading marketing creative and brand communication for an investment-focused real estate venture.",
-      },
-      {
-        company: "Cabir Group",
-        role: "Visual Design",
-        description:
-          "Producing visual design and brand collateral across the group's ventures.",
-      },
-      {
-        company: "TRT",
-        role: "Broadcast Coordination",
-        description:
-          "Broadcast coordination experience within Türkiye's national public broadcaster.",
-      },
-      {
-        company: "Ipsi Initiative",
-        role: "Social Media Editor",
-        description:
-          "Editing and shaping social media content for a purpose-driven initiative.",
-      },
-      {
-        company: "Copy BA",
-        role: "Graphic Designer & Illustrator",
-        description:
-          "Crafting graphic design systems and original illustration work for clients.",
-      },
+  footer: {
+    tagline: "We craft work that doesn't just look good — it performs.",
+    navHeading: "Quick links",
+    navLinks: [
+      { label: "Work", href: "/#work" },
+      { label: "Services", href: "/#services" },
+      { label: "Blog", href: "/blog" },
+      { label: "Contact", href: "/#contact" },
     ],
-    downloadCv: "Download CV",
-    languagesEyebrow: "Languages",
-    languages: [
-      { name: "Turkish", level: "Native", value: 100 },
-      { name: "English", level: "C1 · Advanced", value: 85 },
-      { name: "Bosnian", level: "A2 · Elementary", value: 35 },
-    ],
-  },
-  expertise: {
-    eyebrow: "Expertise",
-    title: "Capabilities that span the whole creative stack.",
-    description:
-      "From the first strategic idea to a shipped, production-grade product — design, brand and code under one roof.",
-    items: [
-      {
-        title: "UI/UX Design",
-        description:
-          "Intuitive interfaces and product flows built around real user behaviour and clarity.",
-      },
-      {
-        title: "Web Design",
-        description:
-          "High-end marketing sites and web experiences that convert and feel alive.",
-      },
-      {
-        title: "Software Interfaces",
-        description:
-          "Dashboards, tools and SaaS surfaces designed for speed and confidence.",
-      },
-      {
-        title: "Brand Identity",
-        description:
-          "Logos, systems and guidelines that give brands a distinct, lasting voice.",
-      },
-      {
-        title: "Social Media Design",
-        description:
-          "Scroll-stopping campaign systems engineered for reach and recognition.",
-      },
-      {
-        title: "Creative Direction",
-        description:
-          "Holistic art direction that aligns visuals, message and business goals.",
-      },
-      {
-        title: "Motion Graphics",
-        description:
-          "Kinetic typography and animation that bring static identities to life.",
-      },
-      {
-        title: "Real Estate Marketing",
-        description:
-          "Listing, residence and development campaigns that sell the experience.",
-      },
-      {
-        title: "Frontend Development",
-        description:
-          "Production React / Next.js builds — pixel-faithful, fast and accessible.",
-      },
-    ],
-  },
-  clients: {
-    eyebrow: "Featured Clients & Projects",
-    title: "Trusted by brands building something lasting.",
-    description:
-      "A selection of clients and ventures across real estate, sport, product and digital.",
-    items: [
-      { name: "RE/MAX Dream", field: "Real Estate" },
-      { name: "Dream Residence", field: "Residential Development" },
-      { name: "Eksado", field: "Product & Industry" },
-      { name: "Sapanca Kurtköyspor", field: "Sports Club" },
-      { name: "Hece Group", field: "Holding" },
-      { name: "Kartvizit.up", field: "Digital Business Cards" },
-    ],
+    companyHeading: "Company",
+    connectHeading: "Social media",
+    rights: "© 2026 FNGN Digital. All rights reserved.",
+    privacy: "Privacy & Cookies",
+    cookiePrefs: "Cookie settings",
   },
   work: {
     eyebrow: "Selected Works",
@@ -220,20 +184,6 @@ const en = {
       success: "Thanks! Your message is on its way — we'll reply soon.",
       error: "Something went wrong. Please email hello@fngn.com.tr instead.",
     },
-  },
-  footer: {
-    tagline: ["Designed with purpose.", "Built with precision.", "Crafted by FNGN."],
-    navHeading: "Navigate",
-    navLinks: [
-      { label: "Work", href: "/#work" },
-      { label: "Services", href: "/#services" },
-      { label: "Blog", href: "/blog" },
-      { label: "Contact", href: "/#contact" },
-    ],
-    connectHeading: "Connect",
-    rights: "© 2026 FNGN. All rights reserved.",
-    privacy: "Privacy & Cookies",
-    cookiePrefs: "Cookie settings",
   },
   consent: {
     title: "We value your privacy",
@@ -309,59 +259,6 @@ const en = {
     aria: "Message on WhatsApp",
     label: "WhatsApp",
     message: "Hi Mahmud, I'd like to talk about a project with you.",
-  },
-  services: {
-    eyebrow: "Services",
-    title: "What we can do for your brand.",
-    description:
-      "Clear, end-to-end offerings — pick a single focus or combine them into a full engagement.",
-    cta: "Discuss a project",
-    items: [
-      {
-        title: "Brand & Identity",
-        description:
-          "A distinctive identity system your brand can grow with.",
-        points: [
-          "Logo & wordmark",
-          "Brand guidelines",
-          "Color & type system",
-          "Templates & assets",
-        ],
-      },
-      {
-        title: "Web & Interface",
-        description:
-          "High-end websites and product interfaces, designed and built.",
-        points: [
-          "Landing & corporate sites",
-          "UI/UX design",
-          "Frontend (Next.js)",
-          "Fast & responsive",
-        ],
-      },
-      {
-        title: "Social Media & Content",
-        description:
-          "A recognisable, scalable content system that performs.",
-        points: [
-          "Post & campaign templates",
-          "Content direction",
-          "Monthly design support",
-          "Ad creatives",
-        ],
-      },
-      {
-        title: "Real Estate Marketing",
-        description:
-          "Marketing that sells the experience, not just the property.",
-        points: [
-          "Listing & residence campaigns",
-          "Project branding",
-          "Social & print collateral",
-          "Launch support",
-        ],
-      },
-    ],
   },
   testimonials: {
     eyebrow: "Testimonials",
@@ -450,151 +347,110 @@ const tr: Dict = {
     links: [
       { label: "İşler", href: "/#work" },
       { label: "Hizmetler", href: "/#services" },
-      { label: "Hakkımda", href: "/#about" },
+      { label: "Hakkımızda", href: "/#about" },
       { label: "Blog", href: "/blog" },
       { label: "İletişim", href: "/#contact" },
     ],
-    letsTalk: "İletişime geç",
+    letsTalk: "İletişime Geç",
     home: "ana sayfa",
   },
   hero: {
-    badge: "Dijital Tasarım Stüdyosu",
-    titleBold: "Fikirlerinizi dijital deneyimlere",
-    titleItalic: "dönüştürüyoruz.",
+    titleLight: "Fikirlerinizi dijital deneyimlere",
+    titleBold: "dönüştürüyoruz",
     subhead:
-      "Markalar, gayrimenkul ve modern ürünler için aceleye gelmemiş, özenle kurgulanmış web siteleri, kimlikler ve dijital çözümler üretiyoruz.",
-    viewProjects: "Projeleri Gör",
+      "FNGN Digital olarak markalar, gayrimenkul projeleri ve modern işletmeler için web sitesi, marka kimliği, sosyal medya ve dijital pazarlama çözümleri üretiyoruz.",
     getInTouch: "İletişime Geç",
-    scroll: "Kaydır",
+    imageAlt: "FNGN Digital çalışmaları",
   },
-  stats: {
-    items: [
-      { value: 50, suffix: "+", label: "Tasarım Projesi" },
-      { value: 100, suffix: "+", label: "Web Projesi" },
-      { value: 20, suffix: "+", label: "Marka Kimliği Sistemi" },
-      { value: 1000, suffix: "+", label: "Sosyal Medya Tasarımı" },
+  agency: {
+    heroCards: [
+      { value: 100, suffix: "+", label: "Web projesi" },
+      { value: 20, suffix: "+", label: "Marka kimliği" },
     ],
+    clientsLabel: "Birlikte çalıştığımız markalar",
+    manifesto: [
+      { text: "Yaratıcılıkla", bold: true },
+      { text: " beslenen" },
+      { dash: true },
+      { text: " yenilikle", bold: true },
+      { text: " şekillenen " },
+      { text: "FNGN Digital,", bold: true },
+      { text: " fikirlerinizi " },
+      { icon: true },
+      { text: " güçlü dijital çözümlere", bold: true },
+      { text: " dönüştürür." },
+    ],
+    stats: [
+      { value: 50, suffix: "+", label: "Tasarım projesi" },
+      { value: 100, suffix: "+", label: "Web projesi" },
+      { value: 1000, suffix: "+", label: "Sosyal medya tasarımı" },
+    ],
+    statsText:
+      "Fikirleri etkileyici dijital deneyimlere dönüştürmeye odaklanan bir kreatif stüdyoyuz. Sadece iyi görünen değil, sonuç da getiren çözümler tasarlıyoruz.",
+    services: {
+      title: "Yaratıcı uzmanlıklarımız",
+      description:
+        "Strateji, tasarım ve teknolojiyi tek çatı altında birleştirerek markanıza ölçülebilir sonuçlar sağlıyoruz.",
+      items: [
+        {
+          title: "Web Tasarım & Geliştirme",
+          description:
+            "Markanızın özünü yansıtan, ziyaretçiyi müşteriye dönüştüren hızlı ve kullanıcı dostu web siteleri.",
+        },
+        {
+          title: "Sosyal Medya & Dijital Pazarlama",
+          description:
+            "İçerik sistemleri, kampanyalar ve reklam görselleriyle erişiminizi ve etkileşiminizi büyütüyoruz.",
+        },
+        {
+          title: "Marka Kimliği",
+          description:
+            "Logo, renk, tipografi ve kılavuzlarla markanıza ayırt edici ve kalıcı bir kimlik kazandırıyoruz.",
+        },
+        {
+          title: "UI/UX Tasarımı",
+          description:
+            "Gerçek kullanıcı davranışına dayanan sade, sezgisel arayüzler ve ürün akışları kurguluyoruz.",
+        },
+        {
+          title: "Gayrimenkul Pazarlama",
+          description:
+            "Proje, rezidans ve ilan kampanyalarıyla mülkü değil, deneyimi satan pazarlama üretiyoruz.",
+        },
+        {
+          title: "Hareketli Grafik & Video",
+          description:
+            "Kinetik tipografi ve animasyonla markanızın hikâyesini hareketle anlatıyoruz.",
+        },
+      ],
+    },
+    works: {
+      title: "Öne çıkan işlerimiz",
+      explore: "Tümünü gör",
+      viewProject: "Projeyi incele",
+    },
+    cta: {
+      light: "VİZYONUNUZU",
+      boldA: "GERÇEĞE",
+      boldB: "DÖNÜŞTÜRELİM",
+      text: "Markanızı bir üst seviyeye taşımaya hazır mısınız? Vizyonunuzu sonuç getiren çözümlerle birlikte hayata geçirelim.",
+      button: "Hadi konuşalım",
+    },
   },
-  about: {
-    eyebrow: "Hakkımda",
-    title:
-      "Tasarımın teknolojiyle buluştuğu noktada çalışan çok disiplinli bir kreatif.",
-    p1: "Mahmud Feyzullah Engin; tasarım, teknoloji ve dijital pazarlamanın kesişiminde çalışan çok disiplinli bir kreatif profesyoneldir. Çalışmaları web tasarımı, yazılım arayüzleri, marka kimliği, sosyal medya kampanyaları ve gayrimenkul pazarlama çözümlerini kapsar.",
-    p2: "Amaç her zaman aynı — göründüğü kadar iyi performans gösteren, ilk fikirden son piksele kadar bilinçli kurgulanmış işler üretmek.",
-    tags: ["Tasarım", "Teknoloji", "Marka", "Pazarlama", "Gayrimenkul"],
-    experienceEyebrow: "Deneyim",
-    timeline: [
-      {
-        company: "RE/MAX Dream",
-        role: "Sosyal Medya & BT",
-        description:
-          "Önde gelen bir gayrimenkul markası için sosyal medya stratejisi, kreatif üretim ve BT operasyonlarını yönetmek.",
-      },
-      {
-        company: "Ertemel Investment",
-        role: "Pazarlama & Tasarım",
-        description:
-          "Yatırım odaklı bir gayrimenkul girişimi için pazarlama kreatifi ve marka iletişimini yürütmek.",
-      },
-      {
-        company: "Cabir Group",
-        role: "Görsel Tasarım",
-        description:
-          "Grubun girişimleri genelinde görsel tasarım ve marka materyalleri üretmek.",
-      },
-      {
-        company: "TRT",
-        role: "Yayın Koordinasyonu",
-        description:
-          "Türkiye'nin ulusal kamu yayıncısında yayın koordinasyonu deneyimi.",
-      },
-      {
-        company: "Ipsi Initiative",
-        role: "Sosyal Medya Editörü",
-        description:
-          "Amaç odaklı bir girişim için sosyal medya içeriklerini düzenlemek ve şekillendirmek.",
-      },
-      {
-        company: "Copy BA",
-        role: "Grafik Tasarımcı & İllüstratör",
-        description:
-          "Müşteriler için grafik tasarım sistemleri ve özgün illüstrasyon çalışmaları üretmek.",
-      },
+  footer: {
+    tagline: "Sadece iyi görünen değil, sonuç getiren işler üretiyoruz.",
+    navHeading: "Hızlı Linkler",
+    navLinks: [
+      { label: "İşler", href: "/#work" },
+      { label: "Hizmetler", href: "/#services" },
+      { label: "Blog", href: "/blog" },
+      { label: "İletişim", href: "/#contact" },
     ],
-    downloadCv: "CV İndir",
-    languagesEyebrow: "Diller",
-    languages: [
-      { name: "Türkçe", level: "Ana dil", value: 100 },
-      { name: "İngilizce", level: "C1 · İleri", value: 85 },
-      { name: "Boşnakça", level: "A2 · Başlangıç", value: 35 },
-    ],
-  },
-  expertise: {
-    eyebrow: "Uzmanlık",
-    title: "Tüm kreatif yelpazeyi kapsayan yetkinlikler.",
-    description:
-      "İlk stratejik fikirden, yayına hazır profesyonel ürüne kadar — tasarım, marka ve kod tek çatı altında.",
-    items: [
-      {
-        title: "UI/UX Tasarımı",
-        description:
-          "Gerçek kullanıcı davranışı ve sadelik üzerine kurulu sezgisel arayüzler ve ürün akışları.",
-      },
-      {
-        title: "Web Tasarımı",
-        description:
-          "Dönüşüm sağlayan ve canlı hisseden üst düzey tanıtım siteleri ve web deneyimleri.",
-      },
-      {
-        title: "Yazılım Arayüzleri",
-        description:
-          "Hız ve güven için tasarlanmış paneller, araçlar ve SaaS ekranları.",
-      },
-      {
-        title: "Marka Kimliği",
-        description:
-          "Markalara ayırt edici ve kalıcı bir ses kazandıran logolar, sistemler ve kılavuzlar.",
-      },
-      {
-        title: "Sosyal Medya Tasarımı",
-        description:
-          "Erişim ve tanınırlık için kurgulanmış, akışı durduran kampanya sistemleri.",
-      },
-      {
-        title: "Kreatif Direksiyon",
-        description:
-          "Görseli, mesajı ve iş hedeflerini hizalayan bütünsel sanat yönetimi.",
-      },
-      {
-        title: "Hareketli Grafik",
-        description:
-          "Statik kimlikleri hayata geçiren kinetik tipografi ve animasyon.",
-      },
-      {
-        title: "Gayrimenkul Pazarlama",
-        description:
-          "Deneyimi satan ilan, rezidans ve proje kampanyaları.",
-      },
-      {
-        title: "Frontend Geliştirme",
-        description:
-          "Üretim seviyesinde React / Next.js geliştirme — piksele sadık, hızlı ve erişilebilir.",
-      },
-    ],
-  },
-  clients: {
-    eyebrow: "Öne Çıkan Müşteriler & Projeler",
-    title: "Kalıcı işler kuran markaların güvendiği isim.",
-    description:
-      "Gayrimenkul, spor, ürün ve dijital alanlardan seçili müşteriler ve girişimler.",
-    items: [
-      { name: "RE/MAX Dream", field: "Gayrimenkul" },
-      { name: "Dream Residence", field: "Konut Geliştirme" },
-      { name: "Eksado", field: "Ürün & Endüstri" },
-      { name: "Sapanca Kurtköyspor", field: "Spor Kulübü" },
-      { name: "Hece Group", field: "Holding" },
-      { name: "Kartvizit.up", field: "Dijital Kartvizit" },
-    ],
+    companyHeading: "Kurumsal",
+    connectHeading: "Sosyal Medya",
+    rights: "© 2026 FNGN Digital. Tüm hakları saklıdır.",
+    privacy: "Gizlilik & Çerezler",
+    cookiePrefs: "Çerez ayarları",
   },
   work: {
     eyebrow: "Seçili İşler",
@@ -660,20 +516,6 @@ const tr: Dict = {
       success: "Teşekkürler! Mesajın yola çıktı — en kısa sürede döneceğiz.",
       error: "Bir şeyler ters gitti. Bunun yerine hello@fngn.com.tr adresine yazabilirsin.",
     },
-  },
-  footer: {
-    tagline: ["Amaçla tasarlandı.", "Özenle inşa edildi.", "FNGN tarafından üretildi."],
-    navHeading: "Gezin",
-    navLinks: [
-      { label: "İşler", href: "/#work" },
-      { label: "Hizmetler", href: "/#services" },
-      { label: "Blog", href: "/blog" },
-      { label: "İletişim", href: "/#contact" },
-    ],
-    connectHeading: "Bağlan",
-    rights: "© 2026 FNGN. Tüm hakları saklıdır.",
-    privacy: "Gizlilik & Çerezler",
-    cookiePrefs: "Çerez ayarları",
   },
   consent: {
     title: "Gizliliğinize önem veriyoruz",
@@ -749,55 +591,6 @@ const tr: Dict = {
     aria: "WhatsApp'tan yaz",
     label: "WhatsApp",
     message: "Merhaba Mahmud, sizinle bir proje hakkında konuşmak istiyorum.",
-  },
-  services: {
-    eyebrow: "Hizmetler",
-    title: "Markan için neler yapabiliriz.",
-    description:
-      "Net, uçtan uca hizmetler — tek bir alana odaklan ya da hepsini birleştirip tam kapsamlı çalışalım.",
-    cta: "Proje konuşalım",
-    items: [
-      {
-        title: "Marka & Kimlik",
-        description: "Markanın birlikte büyüyebileceği ayırt edici bir kimlik sistemi.",
-        points: [
-          "Logo & logotype",
-          "Marka kılavuzu",
-          "Renk & tipografi sistemi",
-          "Şablonlar & materyaller",
-        ],
-      },
-      {
-        title: "Web & Arayüz",
-        description: "Tasarlanıp geliştirilen üst düzey web siteleri ve ürün arayüzleri.",
-        points: [
-          "Tanıtım & kurumsal site",
-          "UI/UX tasarımı",
-          "Frontend (Next.js)",
-          "Hızlı & duyarlı",
-        ],
-      },
-      {
-        title: "Sosyal Medya & İçerik",
-        description: "Tanınabilir, ölçeklenebilir ve sonuç getiren bir içerik sistemi.",
-        points: [
-          "Gönderi & kampanya şablonları",
-          "İçerik yönetimi",
-          "Aylık tasarım desteği",
-          "Reklam görselleri",
-        ],
-      },
-      {
-        title: "Gayrimenkul Pazarlama",
-        description: "Sadece mülkü değil, deneyimi satan pazarlama.",
-        points: [
-          "İlan & rezidans kampanyaları",
-          "Proje markalaşması",
-          "Sosyal & basılı materyal",
-          "Lansman desteği",
-        ],
-      },
-    ],
   },
   testimonials: {
     eyebrow: "Referanslar",

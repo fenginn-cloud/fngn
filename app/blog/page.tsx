@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${site.url}/blog`,
-    title: `Blog — ${site.name}`,
+    title: `Blog — ${site.brand}`,
     description:
       "Marka, sosyal medya ve dijital pazarlama üzerine pratik yazılar.",
   },
