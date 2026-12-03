@@ -1,0 +1,731 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L01_t1.mp3",
+   "heard": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "errors": 0,
+   "timing_cost": 0.114,
+   "duration_ratio": 0.968,
+   "words": [
+    [
+     "Güvenlik",
+     0.1,
+     0.44
+    ],
+    [
+     "kayıtlarını",
+     0.48,
+     0.98
+    ],
+    [
+     "izledim.",
+     1.02,
+     1.44
+    ],
+    [
+     "Çizimler",
+     1.8,
+     2.18
+    ],
+    [
+     "çalınmadan",
+     2.26,
+     2.76
+    ],
+    [
+     "önce",
+     2.82,
+     3.04
+    ],
+    [
+     "sisteme",
+     3.1,
+     3.48
+    ],
+    [
+     "giriş",
+     3.54,
+     3.78
+    ],
+    [
+     "yapılmış.",
+     3.82,
+     4.3
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.97,
+   "file": "episode-03/dialogue/tts_v2/takes/L01_t2.mp3",
+   "heard": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "errors": 0,
+   "timing_cost": 0.124,
+   "duration_ratio": 0.935,
+   "words": [
+    [
+     "Güvenlik",
+     0.1,
+     0.42
+    ],
+    [
+     "kayıtlarını",
+     0.46,
+     0.94
+    ],
+    [
+     "izledim.",
+     0.98,
+     1.4
+    ],
+    [
+     "Çizimler",
+     1.72,
+     2.12
+    ],
+    [
+     "çalınmadan",
+     2.18,
+     2.64
+    ],
+    [
+     "önce",
+     2.7,
+     2.9
+    ],
+    [
+     "sisteme",
+     2.96,
+     3.32
+    ],
+    [
+     "giriş",
+     3.38,
+     3.62
+    ],
+    [
+     "yapılmış.",
+     3.66,
+     4.16
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.97,
+   "file": "episode-03/dialogue/tts_v2/takes/L01_t3.mp3",
+   "heard": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "errors": 0,
+   "timing_cost": 0.134,
+   "duration_ratio": 0.954,
+   "words": [
+    [
+     "Güvenlik",
+     0.1,
+     0.44
+    ],
+    [
+     "kayıtlarını",
+     0.48,
+     0.96
+    ],
+    [
+     "izledim.",
+     1.0,
+     1.38
+    ],
+    [
+     "Çizimler",
+     1.74,
+     2.14
+    ],
+    [
+     "çalınmadan",
+     2.22,
+     2.7
+    ],
+    [
+     "önce",
+     2.76,
+     2.96
+    ],
+    [
+     "sisteme",
+     3.02,
+     3.4
+    ],
+    [
+     "giriş",
+     3.44,
+     3.7
+    ],
+    [
+     "yapılmış.",
+     3.74,
+     4.24
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L02_t1.mp3",
+   "heard": "Kimin hesabından?",
+   "errors": 0,
+   "timing_cost": 0.221,
+   "duration_ratio": 1.119,
+   "words": [
+    [
+     "Kimin",
+     0.16,
+     0.4
+    ],
+    [
+     "hesabından?",
+     0.44,
+     1.1
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.12,
+   "file": "episode-03/dialogue/tts_v2/takes/L02_t2.mp3",
+   "heard": "Kimin hesabından?",
+   "errors": 0,
+   "timing_cost": 0.072,
+   "duration_ratio": 0.976,
+   "words": [
+    [
+     "Kimin",
+     0.22,
+     0.42
+    ],
+    [
+     "hesabından?",
+     0.46,
+     1.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.12,
+   "file": "episode-03/dialogue/tts_v2/takes/L02_t3.mp3",
+   "heard": "Kimin hesabından?",
+   "errors": 0,
+   "timing_cost": 0.173,
+   "duration_ratio": 1.024,
+   "words": [
+    [
+     "Kimin",
+     0.24,
+     0.42
+    ],
+    [
+     "hesabından?",
+     0.46,
+     1.1
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L03_t1.mp3",
+   "heard": "Los Angeles'ın hesabından.",
+   "errors": 1,
+   "timing_cost": 0.315,
+   "duration_ratio": 1.154,
+   "words": [
+    [
+     "Los",
+     0.16,
+     0.34
+    ],
+    [
+     "Angeles'ın",
+     0.4,
+     0.92
+    ],
+    [
+     "hesabından.",
+     0.96,
+     1.66
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.15,
+   "file": "episode-03/dialogue/tts_v2/takes/L03_t2.mp3",
+   "heard": "Los Angeles'in hesabından.",
+   "errors": 1,
+   "timing_cost": 0.316,
+   "duration_ratio": 1.169,
+   "words": [
+    [
+     "Los",
+     0.2,
+     0.36
+    ],
+    [
+     "Angeles'in",
+     0.4,
+     0.9
+    ],
+    [
+     "hesabından.",
+     0.92,
+     1.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.15,
+   "file": "episode-03/dialogue/tts_v2/takes/L03_t3.mp3",
+   "heard": "Los Angeles'ın hesabından.",
+   "errors": 1,
+   "timing_cost": 0.299,
+   "duration_ratio": 1.169,
+   "words": [
+    [
+     "Los",
+     0.2,
+     0.36
+    ],
+    [
+     "Angeles'ın",
+     0.42,
+     0.92
+    ],
+    [
+     "hesabından.",
+     0.96,
+     1.72
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L04_t1.mp3",
+   "heard": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
+   "errors": 0,
+   "timing_cost": 0.147,
+   "duration_ratio": 1.059,
+   "words": [
+    [
+     "Demek",
+     0.16,
+     0.48
+    ],
+    [
+     "yıllar",
+     0.54,
+     0.82
+    ],
+    [
+     "önce",
+     0.88,
+     1.06
+    ],
+    [
+     "başlayan",
+     1.1,
+     1.5
+    ],
+    [
+     "mesele",
+     1.54,
+     1.88
+    ],
+    [
+     "hâlâ",
+     1.96,
+     2.28
+    ],
+    [
+     "kapanmamış.",
+     2.36,
+     3.02
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-03/dialogue/tts_v2/takes/L04_t2.mp3",
+   "heard": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
+   "errors": 0,
+   "timing_cost": 0.165,
+   "duration_ratio": 1.081,
+   "words": [
+    [
+     "Demek",
+     0.18,
+     0.5
+    ],
+    [
+     "yıllar",
+     0.58,
+     0.86
+    ],
+    [
+     "önce",
+     0.92,
+     1.12
+    ],
+    [
+     "başlayan",
+     1.14,
+     1.56
+    ],
+    [
+     "mesele",
+     1.58,
+     1.94
+    ],
+    [
+     "hâlâ",
+     2.0,
+     2.32
+    ],
+    [
+     "kapanmamış.",
+     2.38,
+     3.1
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-03/dialogue/tts_v2/takes/L04_t3.mp3",
+   "heard": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
+   "errors": 0,
+   "timing_cost": 0.167,
+   "duration_ratio": 1.059,
+   "words": [
+    [
+     "Demek",
+     0.18,
+     0.48
+    ],
+    [
+     "yıllar",
+     0.56,
+     0.84
+    ],
+    [
+     "önce",
+     0.9,
+     1.08
+    ],
+    [
+     "başlayan",
+     1.12,
+     1.54
+    ],
+    [
+     "mesele",
+     1.58,
+     1.92
+    ],
+    [
+     "hâlâ",
+     1.98,
+     2.3
+    ],
+    [
+     "kapanmamış.",
+     2.36,
+     3.04
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L05_t1.mp3",
+   "heard": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
+   "errors": 0,
+   "timing_cost": 0.124,
+   "duration_ratio": 1.03,
+   "words": [
+    [
+     "Geçmişi",
+     0.14,
+     0.54
+    ],
+    [
+     "kurcalamayı",
+     0.6,
+     1.12
+    ],
+    [
+     "bırak.",
+     1.18,
+     1.48
+    ],
+    [
+     "Yoksa",
+     1.86,
+     2.18
+    ],
+    [
+     "herkes",
+     2.24,
+     2.6
+    ],
+    [
+     "gerçeği",
+     2.66,
+     3.04
+    ],
+    [
+     "öğrenir.",
+     3.12,
+     3.56
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.03,
+   "file": "episode-03/dialogue/tts_v2/takes/L05_t2.mp3",
+   "heard": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
+   "errors": 0,
+   "timing_cost": 0.116,
+   "duration_ratio": 1.018,
+   "words": [
+    [
+     "Geçmişi",
+     0.16,
+     0.56
+    ],
+    [
+     "kurcalamayı",
+     0.6,
+     1.12
+    ],
+    [
+     "bırak.",
+     1.18,
+     1.48
+    ],
+    [
+     "Yoksa",
+     1.86,
+     2.16
+    ],
+    [
+     "herkes",
+     2.22,
+     2.6
+    ],
+    [
+     "gerçeği",
+     2.66,
+     3.04
+    ],
+    [
+     "öğrenir.",
+     3.12,
+     3.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.03,
+   "file": "episode-03/dialogue/tts_v2/takes/L05_t3.mp3",
+   "heard": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
+   "errors": 0,
+   "timing_cost": 0.087,
+   "duration_ratio": 1.036,
+   "words": [
+    [
+     "Geçmişi",
+     0.18,
+     0.58
+    ],
+    [
+     "kurcalamayı",
+     0.64,
+     1.16
+    ],
+    [
+     "bırak.",
+     1.22,
+     1.5
+    ],
+    [
+     "Yoksa",
+     1.88,
+     2.2
+    ],
+    [
+     "herkes",
+     2.26,
+     2.66
+    ],
+    [
+     "gerçeği",
+     2.72,
+     3.12
+    ],
+    [
+     "öğrenir.",
+     3.2,
+     3.62
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v2/takes/L06_t1.mp3",
+   "heard": "Beni de bulmuşlar.",
+   "errors": 0,
+   "timing_cost": 0.1,
+   "duration_ratio": 0.979,
+   "words": [
+    [
+     "Beni",
+     0.16,
+     0.36
+    ],
+    [
+     "de",
+     0.38,
+     0.48
+    ],
+    [
+     "bulmuşlar.",
+     0.52,
+     1.1
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-03/dialogue/tts_v2/takes/L06_t2.mp3",
+   "heard": "Beni de bulmuşlar.",
+   "errors": 0,
+   "timing_cost": 0.126,
+   "duration_ratio": 0.958,
+   "words": [
+    [
+     "Beni",
+     0.16,
+     0.36
+    ],
+    [
+     "de",
+     0.38,
+     0.48
+    ],
+    [
+     "bulmuşlar.",
+     0.52,
+     1.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-03/dialogue/tts_v2/takes/L06_t3.mp3",
+   "heard": "Beni de bulmuşlar.",
+   "errors": 0,
+   "timing_cost": 0.051,
+   "duration_ratio": 0.958,
+   "words": [
+    [
+     "Beni",
+     0.16,
+     0.36
+    ],
+    [
+     "de",
+     0.4,
+     0.48
+    ],
+    [
+     "bulmuşlar.",
+     0.52,
+     1.08
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

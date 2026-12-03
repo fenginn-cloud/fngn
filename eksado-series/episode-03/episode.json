@@ -37,8 +37,9 @@
    "character": "havana",
    "script": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
    "emotion": "ciddi, endişeli",
-   "tts_prompt": "[serious, concerned] Güvenlik kayıtlarını izledim. [lowering voice] Çizimler çalınmadan önce sisteme giriş yapılmış.",
-   "subtitle": "Güvenlik kayıtlarını / izledim. | Çizimler çalınmadan önce / sisteme *giriş* yapılmış."
+   "tts_prompt": "[serious] [fast-paced] Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "subtitle": "Güvenlik kayıtlarını / izledim. | Çizimler çalınmadan önce / sisteme *giriş* yapılmış.",
+   "tts_prompt_v1": "[serious, concerned] Güvenlik kayıtlarını izledim. [lowering voice] Çizimler çalınmadan önce sisteme giriş yapılmış."
   },
   {
    "id": "L02",
@@ -46,8 +47,9 @@
    "character": "venedik",
    "script": "Kimin hesabından?",
    "emotion": "sert, sorgulayıcı",
-   "tts_prompt": "[sharp, demanding] Kimin hesabından?",
-   "subtitle": "*Kimin* hesabından?"
+   "tts_prompt": "[sharp] [quickly] Kimin hesabından?",
+   "subtitle": "*Kimin* hesabından?",
+   "tts_prompt_v1": "[sharp, demanding] Kimin hesabından?"
   },
   {
    "id": "L03",
@@ -55,8 +57,9 @@
    "character": "havana",
    "script": "Los Angeles'ın hesabından.",
    "emotion": "tedirgin, çekingen",
-   "tts_prompt": "[hesitant, uneasy] Los Ancelıs'ın hesabından.",
-   "subtitle": "*Los* *Angeles'ın* hesabından."
+   "tts_prompt": "[uneasy] [quickly] Los Angeles'ın hesabından.",
+   "subtitle": "*Los* *Angeles'ın* hesabından.",
+   "tts_prompt_v1": "[hesitant, uneasy] Los Ancelıs'ın hesabından."
   },
   {
    "id": "L04",
@@ -64,8 +67,9 @@
    "character": "los_angeles",
    "script": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
    "emotion": "kendi kendine, düşünceli, endişeli",
-   "tts_prompt": "[quietly, thoughtful, worried] Demek yıllar önce başlayan mesele... hâlâ kapanmamış.",
-   "subtitle": "Demek yıllar önce / başlayan mesele | hâlâ *kapanmamış.*"
+   "tts_prompt": "[worried] [fast-paced] Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
+   "subtitle": "Demek yıllar önce / başlayan mesele | hâlâ *kapanmamış.*",
+   "tts_prompt_v1": "[quietly, thoughtful, worried] Demek yıllar önce başlayan mesele... hâlâ kapanmamış."
   },
   {
    "id": "L05",
@@ -73,9 +77,10 @@
    "character": "shadow",
    "script": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
    "emotion": "tehditkâr, soğuk (telefondan)",
-   "tts_prompt": "[menacing, cold] Geçmişi kurcalamayı bırak. [threatening] Yoksa herkes gerçeği öğrenir.",
+   "tts_prompt": "[menacing] [fast-paced] Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
    "subtitle": "Geçmişi kurcalamayı / *bırak.* | Yoksa herkes / *gerçeği* öğrenir.",
-   "fx": "phone"
+   "fx": "phone",
+   "tts_prompt_v1": "[menacing, cold] Geçmişi kurcalamayı bırak. [threatening] Yoksa herkes gerçeği öğrenir."
   },
   {
    "id": "L06",
@@ -83,8 +88,9 @@
    "character": "los_angeles",
    "script": "Beni de bulmuşlar.",
    "emotion": "şokta, fısıltı",
-   "tts_prompt": "[shocked, whispering] Beni de bulmuşlar.",
-   "subtitle": "Beni de *bulmuşlar.*"
+   "tts_prompt": "[shocked] [quickly] Beni de bulmuşlar.",
+   "subtitle": "Beni de *bulmuşlar.*",
+   "tts_prompt_v1": "[shocked, whispering] Beni de bulmuşlar."
   }
  ]
 }

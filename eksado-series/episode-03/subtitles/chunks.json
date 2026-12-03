@@ -14,7 +14,7 @@
     "text": "kayıtlarını",
     "hl": false,
     "start": 1.9,
-    "end": 2.4,
+    "end": 2.42,
     "br": false,
     "heard": "kayıtlarını"
    },
@@ -22,7 +22,7 @@
     "text": "izledim.",
     "hl": false,
     "start": 2.44,
-    "end": 2.9,
+    "end": 2.92,
     "br": true,
     "heard": "izledim."
    }
@@ -39,7 +39,7 @@
     "text": "Çizimler",
     "hl": false,
     "start": 3.36,
-    "end": 3.78,
+    "end": 3.76,
     "br": false,
     "heard": "Çizimler"
    },
@@ -55,14 +55,14 @@
     "text": "önce",
     "hl": false,
     "start": 4.36,
-    "end": 4.6,
+    "end": 4.56,
     "br": false,
     "heard": "önce"
    },
    {
     "text": "sisteme",
     "hl": false,
-    "start": 4.64,
+    "start": 4.62,
     "end": 4.98,
     "br": true,
     "heard": "sisteme"
@@ -104,7 +104,7 @@
     "text": "hesabından?",
     "hl": false,
     "start": 7.2,
-    "end": 7.8,
+    "end": 7.78,
     "br": false,
     "heard": "hesabından?"
    }
@@ -112,7 +112,7 @@
   "mv": 420,
   "drama": false,
   "start": 6.86,
-  "end": 8.35
+  "end": 8.33
  },
  {
   "line": "L03",
@@ -120,16 +120,16 @@
    {
     "text": "Los",
     "hl": true,
-    "start": 9.08,
-    "end": 9.24,
+    "start": 9.12,
+    "end": 9.28,
     "br": false,
     "heard": "Los"
    },
    {
     "text": "Angeles'ın",
     "hl": true,
-    "start": 9.3,
-    "end": 9.8,
+    "start": 9.34,
+    "end": 9.78,
     "br": false,
     "heard": "Angeles'ın"
    },
@@ -144,7 +144,7 @@
   ],
   "mv": 420,
   "drama": false,
-  "start": 9.0,
+  "start": 9.04,
   "end": 11.05
  },
  {
@@ -154,22 +154,22 @@
     "text": "Demek",
     "hl": false,
     "start": 16.9,
-    "end": 17.18,
+    "end": 17.2,
     "br": false,
     "heard": "Demek"
    },
    {
     "text": "yıllar",
     "hl": false,
-    "start": 17.28,
-    "end": 17.64,
+    "start": 17.26,
+    "end": 17.62,
     "br": false,
     "heard": "yıllar"
    },
    {
     "text": "önce",
     "hl": false,
-    "start": 17.68,
+    "start": 17.66,
     "end": 17.94,
     "br": false,
     "heard": "önce"
@@ -178,15 +178,15 @@
     "text": "başlayan",
     "hl": false,
     "start": 17.98,
-    "end": 18.36,
+    "end": 18.34,
     "br": true,
     "heard": "başlayan"
    },
    {
     "text": "mesele",
     "hl": false,
-    "start": 18.4,
-    "end": 18.74,
+    "start": 18.38,
+    "end": 18.7,
     "br": false,
     "heard": "mesele"
    }
@@ -194,7 +194,7 @@
   "mv": 420,
   "drama": false,
   "start": 16.82,
-  "end": 18.68
+  "end": 18.66
  },
  {
   "line": "L04",
@@ -202,7 +202,7 @@
    {
     "text": "hâlâ",
     "hl": false,
-    "start": 18.78,
+    "start": 18.76,
     "end": 19.04,
     "br": false,
     "heard": "hâlâ"
@@ -210,16 +210,16 @@
    {
     "text": "kapanmamış.",
     "hl": true,
-    "start": 19.1,
-    "end": 19.66,
+    "start": 19.08,
+    "end": 19.6,
     "br": false,
     "heard": "kapanmamış."
    }
   ],
   "mv": 420,
   "drama": false,
-  "start": 18.700000000000003,
-  "end": 20.21
+  "start": 18.680000000000003,
+  "end": 20.150000000000002
  },
  {
   "line": "L05",
@@ -227,7 +227,7 @@
    {
     "text": "Geçmişi",
     "hl": false,
-    "start": 21.54,
+    "start": 21.52,
     "end": 21.96,
     "br": false,
     "heard": "Geçmişi"
@@ -236,7 +236,7 @@
     "text": "kurcalamayı",
     "hl": false,
     "start": 22.02,
-    "end": 22.54,
+    "end": 22.58,
     "br": false,
     "heard": "kurcalamayı"
    },
@@ -244,15 +244,15 @@
     "text": "bırak.",
     "hl": true,
     "start": 22.62,
-    "end": 22.88,
+    "end": 22.9,
     "br": true,
-    "heard": "bırak"
+    "heard": "bırak."
    }
   ],
   "mv": 420,
   "drama": false,
-  "start": 21.46,
-  "end": 23.0
+  "start": 21.44,
+  "end": 23.02
  },
  {
   "line": "L05",
@@ -260,10 +260,10 @@
    {
     "text": "Yoksa",
     "hl": false,
-    "start": 23.1,
-    "end": 23.46,
+    "start": 23.12,
+    "end": 23.48,
     "br": false,
-    "heard": "yoksa"
+    "heard": "Yoksa"
    },
    {
     "text": "herkes",
@@ -292,7 +292,7 @@
   ],
   "mv": 420,
   "drama": false,
-  "start": 23.020000000000003,
+  "start": 23.040000000000003,
   "end": 25.39
  },
  {
@@ -301,7 +301,7 @@
    {
     "text": "Beni",
     "hl": false,
-    "start": 28.58,
+    "start": 28.6,
     "end": 28.78,
     "br": false,
     "heard": "Beni"
@@ -325,7 +325,7 @@
   ],
   "mv": 420,
   "drama": true,
-  "start": 28.5,
+  "start": 28.520000000000003,
   "end": 29.84
  }
 ]

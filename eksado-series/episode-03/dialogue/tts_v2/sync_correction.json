@@ -1,0 +1,65 @@
+{
+ "pass": 2,
+ "L01": {
+  "starts": [
+   40,
+   0,
+   -20,
+   0,
+   0,
+   -20,
+   -20,
+   -40,
+   -20
+  ],
+  "end": 40
+ },
+ "L02": {
+  "starts": [
+   20,
+   -20
+  ],
+  "end": 60
+ },
+ "L03": {
+  "starts": [
+   60,
+   0,
+   -60
+  ],
+  "end": 0
+ },
+ "L04": {
+  "starts": [
+   100,
+   20,
+   -20,
+   -40,
+   -20,
+   -40,
+   -40
+  ],
+  "end": 20
+ },
+ "L05": {
+  "starts": [
+   80,
+   0,
+   0,
+   0,
+   -20,
+   -20,
+   -60
+  ],
+  "end": 20
+ },
+ "L06": {
+  "starts": [
+   60,
+   0,
+   0
+  ],
+  "end": 0
+ },
+ "_note": "Scribe \u00f6l\u00e7\u00fcmlerinin birikimli toplam\u0131 (ms); align_tts.py \u00e7apalar\u0131 bu kadar erkene al\u0131r"
+}

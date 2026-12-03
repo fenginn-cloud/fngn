@@ -368,5 +368,6 @@
   "delivery_style": "Ciddi, sakin, profesyonel genç kadın; kötü haberi verirken tedirgin. Etiketler: [serious, concerned], [lowering voice], [hesitant, uneasy]",
   "rejected_voices": []
  },
- "_phone_fx": "Telefon efekti yalnızca karşı taraftan telefonda duyulan sese (episode/timeline 'fx':'phone'): 300–3400 Hz bant, hafif doyum, kısa oda; kamera konuşanın mekânındaysa doğal ses."
+ "_phone_fx": "Telefon efekti yalnızca karşı taraftan telefonda duyulan sese (episode/timeline 'fx':'phone'): 300–3400 Hz bant, hafif doyum, kısa oda; kamera konuşanın mekânındaysa doğal ses.",
+ "_v4_prompting": "eleven_v4 kuralları (EP03 dersi): v4'te speed parametresi etkisiz. Tempo yalnızca etiketle ayarlanır: [fast-paced] / [quickly]. Yavaşlatan etiketlerden ([hesitant], [thoughtful], [quietly], [lowering voice]) ve '...' kullanımından kaçın; bunlar okumayı %30–50 uzatıyor ve ağza oturtmak için yapılan sıkıştırma telaffuzu bozuyor. Hedef: ham take süresi ağız süresinin %95–110'u. Yabancı özel isimleri olduğu gibi yaz (\"Los Angeles'ın\"); fonetik Türkçe yazım (\"Ancelıs\") v4'te bozuk okunuyor."
 }

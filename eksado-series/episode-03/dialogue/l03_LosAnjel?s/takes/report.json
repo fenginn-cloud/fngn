@@ -1,0 +1,91 @@
+{
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/l03_LosAnjel?s/takes/L03_t1.mp3",
+   "heard": "Los Angeles'ın hesabından.",
+   "errors": 1,
+   "timing_cost": 0.223,
+   "duration_ratio": 1.092,
+   "words": [
+    [
+     "Los",
+     0.2,
+     0.36
+    ],
+    [
+     "Angeles'ın",
+     0.44,
+     0.88
+    ],
+    [
+     "hesabından.",
+     0.9,
+     1.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.09,
+   "file": "episode-03/dialogue/l03_LosAnjel?s/takes/L03_t2.mp3",
+   "heard": "Los Angeles'ın hesabından.",
+   "errors": 1,
+   "timing_cost": 0.243,
+   "duration_ratio": 1.077,
+   "words": [
+    [
+     "Los",
+     0.14,
+     0.28
+    ],
+    [
+     "Angeles'ın",
+     0.34,
+     0.8
+    ],
+    [
+     "hesabından.",
+     0.82,
+     1.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.09,
+   "file": "episode-03/dialogue/l03_LosAnjel?s/takes/L03_t3.mp3",
+   "heard": "Los Angeles'ın hesabından.",
+   "errors": 1,
+   "timing_cost": 0.17,
+   "duration_ratio": 1.062,
+   "words": [
+    [
+     "Los",
+     0.18,
+     0.34
+    ],
+    [
+     "Angeles'ın",
+     0.38,
+     0.84
+    ],
+    [
+     "hesabından.",
+     0.88,
+     1.56
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

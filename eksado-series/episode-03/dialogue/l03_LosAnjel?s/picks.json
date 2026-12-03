@@ -1,0 +1,33 @@
+{
+ "lines": {
+  "L03": {
+   "voice": "Ecem",
+   "voice_id": "PVbzZmwmdI99VcmuRK7G",
+   "take": 3,
+   "prompt": "[uneasy] [quickly] Los Anjelıs'ın hesabından.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.09,
+   "pronunciation_errors": 1,
+   "heard": "Los Angeles'ın hesabından.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.18,
+     0.34
+    ],
+    [
+     "Angeles'ın",
+     0.38,
+     0.84
+    ],
+    [
+     "hesabından.",
+     0.88,
+     1.56
+    ]
+   ]
+  }
+ }
+}

@@ -28,31 +28,36 @@ Bu bölüm için senaryo verilmedi. Videodaki orijinal konuşma Scribe ile dök�
 ## Seslendirme ve senkron
 Her replik ElevenLabs **eleven_v4** ile ayrı bir dosya olarak üretildi. Replik başına 3 take üretildi.
 
+**2. sürüm (telaffuz düzeltmesi).** İlk sürümde v4 replikleri ağız süresinden %7–54 uzun okudu (yavaşlatan duygu etiketleri ve "..." yüzünden; v4'te `speed` etkisiz). Ağza oturtmak için %25–35 sıkıştırma gerekti ve bu telaffuzu bozdu. "Los Ancelıs'ın" yazımı da "Losan Çelison" gibi duyuldu.
+- Yeni prompt'larda tempo etiketleri ([fast-paced] / [quickly]) kullanıldı. Yavaşlatan etiketler ve "..." kaldırıldı. Ham take'ler artık ağız süresinin %94–108'i.
+- L03'te düz yazım "Los Angeles'ın" seçildi; v4 bunu doğru okuyor (3 yazım denendi).
+- Yeni seslendirme `dialogue/tts_v2/` klasöründe, ilk sürüm `dialogue/tts/` klasöründe. Kurallar `voice-profiles.json → _v4_prompting` altında.
+
 Her take Scribe ile dinlendi. Seçimde önce telaffuz hatası en az olan, sonra dudak zamanlamasına en uygun olan take tercih edildi.
 
 Hizalama:
 - Kelime başları orijinal kelime başlarına çapalandı.
-- Rubber Band ile **perde korunarak** esnetildi. Oran sınırı 0,75–1,35. L03'te bu sınır 0,6'ya kadar açıldı.
+- Rubber Band ile **perde korunarak** esnetildi. Oran sınırı 0,75–1,35. Yalnızca L03'te alt sınır 0,7.
 - Ölçülen kaymalar kapalı döngüyle düzeltildi ve son ses Scribe ile yeniden ölçüldü.
 
 | Replik | Take | İlk kelime | Bitiş | En büyük fark |
 |---|---|---|---|---|
-| L01 | 3 | 0 | 0 | 20 ms |
-| L02 | 3 | 0 | +20 | 20 ms |
-| L03 | 1 | −20 | +100 | 100 ms |
-| L04 | 3 | 0 | +60 | 60 ms |
-| L05 | 3 | +20 | 0 | 20 ms |
-| L06 | 2 | 0 | 0 | 0 ms |
+| L01 | 1 | 0 | 0 | 20 ms |
+| L02 | 2 | 0 | 0 | 0 ms |
+| L03 | 1 | +20 | +100 | 100 ms |
+| L04 | 1 | 0 | 0 | 20 ms |
+| L05 | 3 | 0 | 0 | 20 ms |
+| L06 | 3 | +20 | 0 | 20 ms |
 
 **Sonuç (37 çapa = 31 kelime başı ve 6 replik sonu):**
-- Ortalama +1,1 ms, ortalama mutlak fark 9,7 ms.
-- 34/37 çapa ≤1 kare, 36/37 çapa ≤2 kare.
+- Ortalama −1,6 ms, ortalama mutlak fark 9,2 ms.
+- 36/37 çapa ≤1 kare.
 - Final diyalogun Scribe dökümü metinle birebir aynı.
 
 ## Miks
 - Orijinal yapay zekâ konuşması MDX ile ayrıştırılıp çıkarıldı.
 - Orijinal müzik, ortam ve efektler (arka plan kökü) orijinal dengesinde korundu. Diyalog altında −27,1 dB, ducking −2 dB.
-- Master: −14,1 LUFS, −1,5 dBTP, 48 kHz stereo.
+- Master: −14,0 LUFS, −1,5 dBTP, 48 kHz stereo.
 
 ## Altyazı
 - Stil:
@@ -63,5 +68,5 @@ Hizalama:
 - Kontrol: 6 karede yüzlerin, isim rozetlerinin (Havana / Venedik / Los Angeles) ve logonun kapanmadığı görüldü.
 
 ## Dikkat
-1. **L03 sonu +100 ms (3 kare).** eleven_v4 "Los Angeles'ın hesabından" kısmını orijinalden yaklaşık %46 daha uzun okuyor. Sıkıştırma 0,6'ya kadar açıldı. Ses yine de 10,53 sn'deki kesmeden önce bitiyor.
+1. **L03 sonu +100 ms (3 kare).** "hesabından" kelimesinin son hecesi orijinalden uzun. Telaffuzu bozmamak için daha fazla sıkıştırılmadı.
 2. **Abu Dabi'nin orijinal sesi (Atakan e9a1…):** Bu ses henüz yeni hesaba taşınmadı. Bu bölümde Abu Dabi konuşmadığı için etkisi yok.
