@@ -1,0 +1,497 @@
+{
+ "language_code": "tur",
+ "language_probability": 1.0,
+ "text": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış. Kimin hesabından? Los Angeles'ın hesabından. Demek yıllar önce başlayan mesele hâlâ kapanmamış. Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir. Beni de bulmuşlar.",
+ "words": [
+  {
+   "text": "Güvenlik",
+   "start": 1.48,
+   "end": 1.86,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.02615137179964222
+  },
+  {
+   "text": " ",
+   "start": 1.86,
+   "end": 1.9,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.00037543877260759473
+  },
+  {
+   "text": "kayıtlarını",
+   "start": 1.9,
+   "end": 2.4,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0005971697339026088
+  },
+  {
+   "text": " ",
+   "start": 2.4,
+   "end": 2.44,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.09982345253229141
+  },
+  {
+   "text": "izledim.",
+   "start": 2.44,
+   "end": 2.94,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.12134349729967653
+  },
+  {
+   "text": " ",
+   "start": 2.94,
+   "end": 3.36,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0018007030012086034
+  },
+  {
+   "text": "Çizimler",
+   "start": 3.36,
+   "end": 3.78,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.00031553039855225506
+  },
+  {
+   "text": " ",
+   "start": 3.78,
+   "end": 3.86,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0009046276099979877
+  },
+  {
+   "text": "çalınmadan",
+   "start": 3.86,
+   "end": 4.36,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0004045783120091073
+  },
+  {
+   "text": " ",
+   "start": 4.36,
+   "end": 4.38,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -4.577531944960356e-05
+  },
+  {
+   "text": "önce",
+   "start": 4.38,
+   "end": 4.58,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -4.577531944960356e-05
+  },
+  {
+   "text": " ",
+   "start": 4.58,
+   "end": 4.64,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0010302717564627528
+  },
+  {
+   "text": "sisteme",
+   "start": 4.64,
+   "end": 5.0,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0006531459844804236
+  },
+  {
+   "text": " ",
+   "start": 5.0,
+   "end": 5.04,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.20446442067623138
+  },
+  {
+   "text": "giriş",
+   "start": 5.04,
+   "end": 5.22,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.20446442067623138
+  },
+  {
+   "text": " ",
+   "start": 5.22,
+   "end": 5.24,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.019364243373274803
+  },
+  {
+   "text": "yapılmış.",
+   "start": 5.4,
+   "end": 5.82,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.006777976478689298
+  },
+  {
+   "text": " ",
+   "start": 5.82,
+   "end": 5.82,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": 0.0
+  },
+  {
+   "text": "Kimin",
+   "start": 6.94,
+   "end": 7.16,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.0017681380733847619
+  },
+  {
+   "text": " ",
+   "start": 7.16,
+   "end": 7.18,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.26430773735046387
+  },
+  {
+   "text": "hesabından?",
+   "start": 7.2,
+   "end": 7.78,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.12024390607472345
+  },
+  {
+   "text": " ",
+   "start": 7.78,
+   "end": 7.78,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": 0.0
+  },
+  {
+   "text": "Los",
+   "start": 9.1,
+   "end": 9.26,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0004887578543275595
+  },
+  {
+   "text": " ",
+   "start": 9.26,
+   "end": 9.34,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0009650102583691478
+  },
+  {
+   "text": "Angeles'ın",
+   "start": 9.34,
+   "end": 9.8,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.07158599441172556
+  },
+  {
+   "text": " ",
+   "start": 9.8,
+   "end": 9.82,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": -0.003766111796721816
+  },
+  {
+   "text": "hesabından.",
+   "start": 9.94,
+   "end": 10.4,
+   "type": "word",
+   "speaker_id": "speaker_0",
+   "logprob": -0.0017913207506022775
+  },
+  {
+   "text": " ",
+   "start": 10.4,
+   "end": 10.4,
+   "type": "spacing",
+   "speaker_id": "speaker_0",
+   "logprob": 0.0
+  },
+  {
+   "text": "Demek",
+   "start": 16.9,
+   "end": 17.22,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.005327591484910954
+  },
+  {
+   "text": " ",
+   "start": 17.22,
+   "end": 17.28,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.000654602306894958
+  },
+  {
+   "text": "yıllar",
+   "start": 17.28,
+   "end": 17.6,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.00043886518748574116
+  },
+  {
+   "text": " ",
+   "start": 17.6,
+   "end": 17.68,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.000348268891684711
+  },
+  {
+   "text": "önce",
+   "start": 17.68,
+   "end": 17.94,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.000348268891684711
+  },
+  {
+   "text": " ",
+   "start": 17.94,
+   "end": 17.98,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.11611101031303406
+  },
+  {
+   "text": "başlayan",
+   "start": 17.98,
+   "end": 18.38,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.11611101031303406
+  },
+  {
+   "text": " ",
+   "start": 18.38,
+   "end": 18.4,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.008616412989795208
+  },
+  {
+   "text": "mesele",
+   "start": 18.4,
+   "end": 18.74,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.026818339402476948
+  },
+  {
+   "text": " ",
+   "start": 18.74,
+   "end": 18.78,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.0029799600597471
+  },
+  {
+   "text": "hâlâ",
+   "start": 18.78,
+   "end": 19.06,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.0016048472025431693
+  },
+  {
+   "text": " ",
+   "start": 19.06,
+   "end": 19.1,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.008650568313896656
+  },
+  {
+   "text": "kapanmamış.",
+   "start": 19.1,
+   "end": 19.6,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.021246394965353167
+  },
+  {
+   "text": " ",
+   "start": 19.6,
+   "end": 19.62,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": 0.0
+  },
+  {
+   "text": "Geçmişi",
+   "start": 21.52,
+   "end": 21.96,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -0.013150821404711419
+  },
+  {
+   "text": " ",
+   "start": 21.96,
+   "end": 22.02,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -0.00037865620106458664
+  },
+  {
+   "text": "kurcalamayı",
+   "start": 22.02,
+   "end": 22.58,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -0.013375498312102123
+  },
+  {
+   "text": " ",
+   "start": 22.58,
+   "end": 22.62,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -0.0027783624827861786
+  },
+  {
+   "text": "bırak.",
+   "start": 22.62,
+   "end": 22.9,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -0.040377842262387276
+  },
+  {
+   "text": " ",
+   "start": 22.9,
+   "end": 23.12,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -8.928377064876258e-05
+  },
+  {
+   "text": "Yoksa",
+   "start": 23.12,
+   "end": 23.48,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -5.762335786130279e-05
+  },
+  {
+   "text": " ",
+   "start": 23.48,
+   "end": 23.54,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -2.5987286790041253e-05
+  },
+  {
+   "text": "herkes",
+   "start": 23.54,
+   "end": 23.94,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -2.5987286790041253e-05
+  },
+  {
+   "text": " ",
+   "start": 23.94,
+   "end": 24.0,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -0.00121412449516356
+  },
+  {
+   "text": "gerçeği",
+   "start": 24.0,
+   "end": 24.44,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -0.0006030282550325085
+  },
+  {
+   "text": " ",
+   "start": 24.44,
+   "end": 24.48,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": -0.0020549625623971224
+  },
+  {
+   "text": "öğrenir.",
+   "start": 24.48,
+   "end": 24.84,
+   "type": "word",
+   "speaker_id": "speaker_2",
+   "logprob": -0.0012904460653544447
+  },
+  {
+   "text": " ",
+   "start": 24.84,
+   "end": 24.84,
+   "type": "spacing",
+   "speaker_id": "speaker_2",
+   "logprob": 0.0
+  },
+  {
+   "text": "Beni",
+   "start": 28.58,
+   "end": 28.78,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.001384638606396038
+  },
+  {
+   "text": " ",
+   "start": 28.78,
+   "end": 28.82,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -2.145764938177308e-06
+  },
+  {
+   "text": "de",
+   "start": 28.82,
+   "end": 28.9,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -2.145764938177308e-06
+  },
+  {
+   "text": " ",
+   "start": 28.9,
+   "end": 28.94,
+   "type": "spacing",
+   "speaker_id": "speaker_1",
+   "logprob": -0.00011383838864276186
+  },
+  {
+   "text": "bulmuşlar.",
+   "start": 28.94,
+   "end": 29.54,
+   "type": "word",
+   "speaker_id": "speaker_1",
+   "logprob": -0.00011686130446832976
+  }
+ ],
+ "transcription_id": "gNVAKbDPjshCFWdFgngP",
+ "audio_duration_secs": 30.1395
+}

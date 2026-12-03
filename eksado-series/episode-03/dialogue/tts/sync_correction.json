@@ -1,0 +1,65 @@
+{
+ "pass": 1,
+ "L01": {
+  "starts": [
+   40,
+   0,
+   -20,
+   0,
+   -20,
+   -20,
+   0,
+   -20,
+   -20
+  ],
+  "end": 20
+ },
+ "L02": {
+  "starts": [
+   40,
+   0
+  ],
+  "end": 40
+ },
+ "L03": {
+  "starts": [
+   60,
+   80,
+   -40
+  ],
+  "end": 0
+ },
+ "L04": {
+  "starts": [
+   0,
+   20,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "end": 60
+ },
+ "L05": {
+  "starts": [
+   40,
+   0,
+   -20,
+   0,
+   -20,
+   0,
+   -20
+  ],
+  "end": 20
+ },
+ "L06": {
+  "starts": [
+   20,
+   0,
+   0
+  ],
+  "end": 0
+ },
+ "_note": "Scribe ölçümlerinin birikimli toplamı (ms); align_tts.py çapaları bu kadar erkene alır"
+}

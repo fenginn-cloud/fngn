@@ -335,5 +335,38 @@
   "since_episode": 2,
   "why": "Kullanıcı EP02 karşılaştırmasında (eleven_v4 vs eleven_multilingual_v2) v4'ü seçti; sonraki tüm bölümlerde v4.",
   "pipeline": "gen_tts.py: 1 deneme + 2 take, duygu etiketleri, language_code=tr, Scribe telaffuz kontrolü; align_tts.py esnetme sınırı 0.75–1.35"
- }
+ },
+ "havana": {
+  "role": "EKSADO çalışanı (güvenlik kayıtlarını inceleyen)",
+  "voice_name": "Ecem - Steady, Serious and Calm (genç kadın, ciddi)",
+  "voice_id": "PVbzZmwmdI99VcmuRK7G",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 100,
+   "lowshelf": null,
+   "presence_db": 1.0,
+   "deess": 0.35,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "locked": true,
+  "since_episode": 3,
+  "delivery_style": "Ciddi, sakin, profesyonel genç kadın; kötü haberi verirken tedirgin. Etiketler: [serious, concerned], [lowering voice], [hesitant, uneasy]",
+  "rejected_voices": []
+ },
+ "_phone_fx": "Telefon efekti yalnızca karşı taraftan telefonda duyulan sese (episode/timeline 'fx':'phone'): 300–3400 Hz bant, hafif doyum, kısa oda; kamera konuşanın mekânındaysa doğal ses."
 }

@@ -1,0 +1,372 @@
+{
+ "_note": "EKSADO dizisi KALICI karakter sesleri (kullanıcı onaylı, EP01 a243d90 seslendirmesi). Tüm bölümlerde (≈10) aynı karakter = aynı ses, değiştirilmez (locked). Yöntem: ElevenLabs TTS eleven_v4 (EP02 itibarıyla kullanıcı kararı; EP01 eleven_v3), Türkçe, replik başına ayrı dosya, İngilizce duygu etiketleri (delivery_style ve ep01_prompts örneklerindeki tarzda), 2 take; orijinal dudak süresine en uygun take seçilir, sonra scripts/align_tts.py ile kelime düzeyinde perde korumalı hizalama + 'post' zinciri. rejected_voices: denenip reddedilen sesler.",
+ "venedik": {
+  "role": "EKSADO'nun sahibi ve patronu",
+  "voice_name": "İrem - Authoritarian Female Voice",
+  "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 90,
+   "lowshelf": null,
+   "presence_db": 1.5,
+   "deess": 0.35,
+   "comp_ratio": 3.0,
+   "level_db": -20
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "sts_legacy": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "remove_background_noise": false
+  },
+  "locked": true,
+  "delivery_style": "Otoriter, ciddi; final repliklerde kontrollü öfke. Etiketler: [serious, stern], [controlled anger]",
+  "ep01_prompts": [
+   "[serious, stern] Buraya bakın. Bunu açıklayabilir misiniz?",
+   "[controlled anger] Demek ki aramızda bir hain var."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Hurrem",
+    "voice_id": "TASY7VCrU29rEMoYFTGG",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
+ },
+ "abu_dabi": {
+  "role": "Şirket yöneticisi",
+  "voice_name": "Atakan - Deep, Rich, Sophisticated (geçici: orijinal Atakan yeni hesapta yok)",
+  "voice_id": "GYYjvYBUewPSDNmt60NS",
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 70,
+   "lowshelf": [
+    140,
+    2.0
+   ],
+   "presence_db": 1.0,
+   "deess": 0.3,
+   "comp_ratio": 3.0,
+   "level_db": -20
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "sts_legacy": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "remove_background_noise": false
+  },
+  "locked": true,
+  "delivery_style": "Tok, kendinden emin yönetici; gurur ve rahatlık → şok ve öfke. Etiketler: [proudly], [relaxed], [confident, smiling], [shocked, angry]",
+  "ep01_prompts": [
+   "[proudly] Sonunda bitti. [relaxed] Yarın herkes yeni tasarımımızı görecek.",
+   "[confident, smiling] Ne ters gidebilir ki?",
+   "[shocked, angry] Bu bizim modelimiz!"
+  ],
+  "rejected_voices": [
+   {
+    "name": "Hasan Yasin",
+    "voice_id": "tILIOdKERNNbBHVEXk7I",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ],
+  "original_voice": {
+   "name": "Atakan - Deep, Warm & Confident",
+   "voice_id": "e9a1KJ0kRpwPORrz92UT",
+   "note": "Kullanıcı onaylı kilitli ses; yalnızca eski ElevenLabs hesabında var (kütüphanede yok). Yeni hesaba taşınınca geri alınacak."
+  }
+ },
+ "oslo": {
+  "role": "Teknik ekip üyesi",
+  "voice_name": "Mert - Calm and Articulate",
+  "voice_id": "c5tto6xUVjDFIgUHBmVF",
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 90,
+   "lowshelf": [
+    160,
+    -1.5
+   ],
+   "presence_db": 0.5,
+   "deess": 0.3,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "sts_legacy": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "remove_background_noise": false
+  },
+  "locked": true,
+  "delivery_style": "Sakin, düşünceli teknik ekip üyesi; endişe ve şaşkınlık. Etiketler: [worried, thoughtful], [worried, confused]",
+  "ep01_prompts": [
+   "[worried, thoughtful] Aylardır bunun üzerine çalışıyoruz. Umarım bu kez her şey yolunda gider.",
+   "[worried, confused] Ama çizimlere sadece bizim ekip erişebiliyor."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Yunus",
+    "voice_id": "Q5n6GDIjpN0pLOlycRFT",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
+ },
+ "gizemli": {
+  "role": "Şirket içindeki hain (kimliği gizli)",
+  "voice_name": "Agit Taşdemir",
+  "voice_id": "qLctY6uJSzrtjp23kPzO",
+  "post": {
+   "pitch_semitones": -0.5,
+   "highpass_hz": 150,
+   "lowpass_hz": 9000,
+   "lowshelf": null,
+   "presence_db": -1.0,
+   "deess": 0.4,
+   "comp_ratio": 3.5,
+   "note": "Kimlik gizleme: hafif perde düşürme + bant daraltma; robotik efekt yok",
+   "level_db": -22.5
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.4,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "prompt_tag": "[whispering]",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "sts_legacy": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "remove_background_noise": false
+  },
+  "locked": true,
+  "delivery_style": "Kimliği gizli hain; gergin, aceleci fısıltı. Etiketler: [whispers, nervous], [whispers, hurried]",
+  "ep01_prompts": [
+   "[whispers, nervous] İstediğin bütün çizimleri aldım.",
+   "[whispers, hurried] Evet. Yarın onlardan önce tanıtımı yapabilirsiniz."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Can Seçkin",
+    "voice_id": "rSuyucEH95GpZEfLV0AM",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
+ },
+ "shadow": {
+  "role": "Rakip firmanın gizemli patronu",
+  "voice_name": "Sefik - Turkish Narrator (deep baritone)",
+  "voice_id": "anu8LIf3pYhCJFkcpxzg",
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 55,
+   "lowshelf": [
+    110,
+    2.5
+   ],
+   "presence_db": 0.5,
+   "deess": 0.3,
+   "comp_ratio": 3.0,
+   "level_db": -20.5
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.6,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "sts_legacy": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "remove_background_noise": false
+  },
+  "locked": true,
+  "delivery_style": "Rakip firmanın gizemli patronu; soğuk, yavaş, tehditkâr. Tempo için [fast] ile hızlandırılabilir. Etiketler: [cold, slow], [menacing, quietly], [fast]",
+  "ep01_prompts": [
+   "[cold, slow] Emin misin? Eksiksiz mi?",
+   "[menacing, quietly] Güzel. [fast] Sabah olduğunda hiçbir şey eskisi gibi olmayacak."
+  ],
+  "rejected_voices": [
+   {
+    "name": "Emin – Storyteller",
+    "voice_id": "2olWvHmrPO1obgZX9ivZ",
+    "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
+   }
+  ]
+ },
+ "los_angeles": {
+  "role": "Yönetim kurulunun yaşlı, bilge üyesi",
+  "voice_name": "Recep Sağlık - Mature, Deep and Clear (yaşlı erkek)",
+  "voice_id": "QAABwpMjK3YR9pYW5FDO",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 70,
+   "lowshelf": [
+    130,
+    1.5
+   ],
+   "presence_db": 1.0,
+   "deess": 0.3,
+   "comp_ratio": 2.5,
+   "level_db": -20
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Yaşlı, bilge, ağırbaşlı; yavaş ve kararlı. Etiketler: [wise, serious, slowly], [serious, determined]",
+  "rejected_voices": []
+ },
+ "pembe_kosk": {
+  "role": "Fabrika çalışanı, Oslo'nun yakını",
+  "voice_name": "Fili - Warm Turkish Female (doğal, sohbet tonu)",
+  "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 100,
+   "lowshelf": null,
+   "presence_db": 1.0,
+   "deess": 0.35,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Endişeli, doğal genç kadın; tedirgin anlarda kısık ses. Etiketler: [worried, hesitant], [nervous, quietly], [whispers, nervous], [hesitant, scared]",
+  "rejected_voices": []
+ },
+ "_model": {
+  "tts_model": "eleven_v4",
+  "since_episode": 2,
+  "why": "Kullanıcı EP02 karşılaştırmasında (eleven_v4 vs eleven_multilingual_v2) v4'ü seçti; sonraki tüm bölümlerde v4.",
+  "pipeline": "gen_tts.py: 1 deneme + 2 take, duygu etiketleri, language_code=tr, Scribe telaffuz kontrolü; align_tts.py esnetme sınırı 0.75–1.35"
+ },
+ "havana": {
+  "role": "EKSADO çalışanı (güvenlik kayıtlarını inceleyen)",
+  "voice_name": "Ecem - Steady, Serious and Calm (genç kadın, ciddi)",
+  "voice_id": "PVbzZmwmdI99VcmuRK7G",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 100,
+   "lowshelf": null,
+   "presence_db": 1.0,
+   "deess": 0.35,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "locked": true,
+  "since_episode": 3,
+  "delivery_style": "Ciddi, sakin, profesyonel genç kadın; kötü haberi verirken tedirgin. Etiketler: [serious, concerned], [lowering voice], [hesitant, uneasy]",
+  "rejected_voices": []
+ },
+ "_phone_fx": "Telefon efekti yalnızca karşı taraftan telefonda duyulan sese (episode/timeline 'fx':'phone'): 300–3400 Hz bant, hafif doyum, kısa oda; kamera konuşanın mekânındaysa doğal ses."
+}

@@ -43,13 +43,14 @@ def refine(x, words):
     if len(act): last[2] = min(last[2], float(t[act[-1]] + hop / SR))
     return w
 
-def solve(src, tgt):
+def solve(src, tgt, lo=None, hi=None):
+    lo = MIN_R if lo is None else lo; hi = MAX_R if hi is None else hi
     """Çapa aralıklarının oranlarını sınırla; toplam hedef süreyi mümkün olduğunca koru."""
     ds, dt = np.diff(src), np.diff(tgt).astype(float); total = dt.sum()
     d = dt.copy()
     for _ in range(12):
-        d = np.clip(d, ds * MIN_R, ds * MAX_R)
-        free = (d > ds * MIN_R + 1e-6) & (d < ds * MAX_R - 1e-6); err = total - d.sum()
+        d = np.clip(d, ds * lo, ds * hi)
+        free = (d > ds * lo + 1e-6) & (d < ds * hi - 1e-6); err = total - d.sum()
         if abs(err) < 1e-4 or not free.any(): break
         d[free] += err * d[free] / d[free].sum()
     return tgt[0] + np.concatenate([[0], np.cumsum(d)])
@@ -105,7 +106,7 @@ for l in tl['lines']:
         src = np.array([s_beg] + [w[j][1] for j in g] + [w[b][2], s_end])
         tgt = np.array([o[a]['start'] - PRE] + [o[j]['start'] for j in g] + [o[b]['end'], o[b]['end'] + (s_end - w[b][2])])
         keep = np.concatenate([[True], np.diff(src) > .005]); src, tgt = src[keep], tgt[keep]
-        tgt = solve(src, tgt)
+        tgt = solve(src, tgt, l.get('min_ratio'), l.get('max_ratio'))  # replik bazında sınır (timeline.json)
         seg = x[int(s_beg * SR):int(s_end * SR)]
         y = stretch(seg, src - s_beg, tgt)
         f = int(.008 * SR); y[:f] *= np.linspace(0, 1, f); y[-f * 3:] *= np.linspace(1, 0, f * 3)
@@ -117,6 +118,14 @@ for l in tl['lines']:
     act = np.abs(out) > np.abs(out).max() * .05
     out *= 10 ** (post.get('level_db', -20) / 20) / (np.sqrt((out[act] ** 2).mean()) + 1e-12)
     out = process(out, post)
+    if l.get('fx') == 'phone':  # yalnızca karşı taraftan telefonda duyulan ses
+        i_, o_ = f'{TMP}/ph_in.wav', f'{TMP}/ph_out.wav'; sf.write(i_, out, SR, subtype='FLOAT')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', i_, '-af',
+                        'highpass=f=320:poles=2,highpass=f=320:poles=2,lowpass=f=3400:poles=2,lowpass=f=3400:poles=2,'
+                        'equalizer=f=1700:t=q:w=1:g=5,asoftclip=type=tanh:param=1.6,acompressor=threshold=-20dB:ratio=4:attack=3:release=60,'
+                        'aecho=0.8:0.3:12:0.12', '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', o_], check=True)
+        y_, _ = sf.read(o_); y_ = y_[:len(out)]
+        out = y_ * (np.sqrt((out ** 2).mean()) / (np.sqrt((y_ ** 2).mean()) + 1e-12)) * 10 ** (-1.5 / 20)
     sf.write(f'{EP}/dialogue/lines/{k}_{ch}.wav', out, SR, subtype='PCM_24')
     j = int(round(line_t0 * SR)); dlg[j:j + len(out)] += out[:N - j]
     offs = [round((t - want) * 1000) for want, t in mapped]

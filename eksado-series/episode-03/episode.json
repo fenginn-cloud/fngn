@@ -1,0 +1,90 @@
+{
+ "episode": 3,
+ "title": "Geçmiş",
+ "source": "input/ep03_source.mp4",
+ "duration": 30.1,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Venedik'in ofisi",
+   "start": 0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Los Angeles'ın çalışma odası (gece)",
+   "start": 15.067,
+   "end": 30.1
+  }
+ ],
+ "text_decisions": "Senaryo verilmedi: videodaki konuşma (Scribe) esas alındı. L05 tehdit sesi Los Angeles'ın telefonundan duyuluyor → yalnızca bu replikte telefon efekti; ses olarak Shadow. TTS'te 'Los Angeles'ın' → 'Los Ancelıs'ın' (yalnızca telaffuz).",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L06"
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "havana",
+   "script": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "emotion": "ciddi, endişeli",
+   "tts_prompt": "[serious, concerned] Güvenlik kayıtlarını izledim. [lowering voice] Çizimler çalınmadan önce sisteme giriş yapılmış.",
+   "subtitle": "Güvenlik kayıtlarını / izledim. | Çizimler çalınmadan önce / sisteme *giriş* yapılmış."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Kimin hesabından?",
+   "emotion": "sert, sorgulayıcı",
+   "tts_prompt": "[sharp, demanding] Kimin hesabından?",
+   "subtitle": "*Kimin* hesabından?"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "havana",
+   "script": "Los Angeles'ın hesabından.",
+   "emotion": "tedirgin, çekingen",
+   "tts_prompt": "[hesitant, uneasy] Los Ancelıs'ın hesabından.",
+   "subtitle": "*Los* *Angeles'ın* hesabından."
+  },
+  {
+   "id": "L04",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
+   "emotion": "kendi kendine, düşünceli, endişeli",
+   "tts_prompt": "[quietly, thoughtful, worried] Demek yıllar önce başlayan mesele... hâlâ kapanmamış.",
+   "subtitle": "Demek yıllar önce / başlayan mesele | hâlâ *kapanmamış.*"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
+   "emotion": "tehditkâr, soğuk (telefondan)",
+   "tts_prompt": "[menacing, cold] Geçmişi kurcalamayı bırak. [threatening] Yoksa herkes gerçeği öğrenir.",
+   "subtitle": "Geçmişi kurcalamayı / *bırak.* | Yoksa herkes / *gerçeği* öğrenir.",
+   "fx": "phone"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "Beni de bulmuşlar.",
+   "emotion": "şokta, fısıltı",
+   "tts_prompt": "[shocked, whispering] Beni de bulmuşlar.",
+   "subtitle": "Beni de *bulmuşlar.*"
+  }
+ ]
+}

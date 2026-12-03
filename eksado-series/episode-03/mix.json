@@ -1,0 +1,24 @@
+{
+ "_note": "EP03: orijinal müzik/ortam/efektler korunur; orijinal konuşma MDX ile çıkarılır, arka plan kökü orijinal dengesinde.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/background.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -27.1,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    30.1,
+    0
+   ]
+  ],
+  "fade_out": 0.3
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}
