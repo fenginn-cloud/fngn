@@ -1,0 +1,1577 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L01_t1.mp3",
+   "heard": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "errors": 0,
+   "timing_cost": 0.347,
+   "duration_ratio": 1.346,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "çizimlere",
+     0.28,
+     0.86
+    ],
+    [
+     "dışarıdan",
+     0.9,
+     1.48
+    ],
+    [
+     "kimse",
+     1.66,
+     2.12
+    ],
+    [
+     "ulaşamazdı.",
+     2.18,
+     3.02
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L01_t2.mp3",
+   "heard": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "errors": 0,
+   "timing_cost": 0.352,
+   "duration_ratio": 1.355,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "çizimlere",
+     0.28,
+     0.86
+    ],
+    [
+     "dışarıdan",
+     0.9,
+     1.5
+    ],
+    [
+     "kimse",
+     1.68,
+     2.14
+    ],
+    [
+     "ulaşamazdı.",
+     2.22,
+     3.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L01_t3.mp3",
+   "heard": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "errors": 0,
+   "timing_cost": 0.376,
+   "duration_ratio": 1.449,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "çizimlere",
+     0.28,
+     0.92
+    ],
+    [
+     "dışarıdan",
+     1.22,
+     1.8
+    ],
+    [
+     "kimse",
+     1.96,
+     2.42
+    ],
+    [
+     "ulaşamazdı.",
+     2.48,
+     3.24
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L02_t1.mp3",
+   "heard": "Nasıl yani?",
+   "errors": 0,
+   "timing_cost": 0.098,
+   "duration_ratio": 0.976,
+   "words": [
+    [
+     "Nasıl",
+     0.3,
+     0.66
+    ],
+    [
+     "yani?",
+     0.7,
+     1.12
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-02/dialogue/tts_v4/takes/L02_t2.mp3",
+   "heard": "Nasıl yani?",
+   "errors": 0,
+   "timing_cost": 0.144,
+   "duration_ratio": 0.929,
+   "words": [
+    [
+     "Nasıl",
+     0.28,
+     0.62
+    ],
+    [
+     "yani?",
+     0.66,
+     1.06
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-02/dialogue/tts_v4/takes/L02_t3.mp3",
+   "heard": "Nasıl yani?",
+   "errors": 0,
+   "timing_cost": 0.144,
+   "duration_ratio": 0.929,
+   "words": [
+    [
+     "Nasıl",
+     0.28,
+     0.62
+    ],
+    [
+     "yani?",
+     0.66,
+     1.06
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L03_t1.mp3",
+   "heard": "Bunu yapan aramızdan biri.",
+   "errors": 0,
+   "timing_cost": 0.173,
+   "duration_ratio": 0.893,
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.32
+    ],
+    [
+     "yapan",
+     0.36,
+     0.74
+    ],
+    [
+     "aramızdan",
+     1.44,
+     1.96
+    ],
+    [
+     "biri.",
+     2.02,
+     2.28
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.89,
+   "file": "episode-02/dialogue/tts_v4/takes/L03_t2.mp3",
+   "heard": "Bunu yapan aramızdan biri.",
+   "errors": 0,
+   "timing_cost": 0.207,
+   "duration_ratio": 0.86,
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.32
+    ],
+    [
+     "yapan",
+     0.36,
+     0.72
+    ],
+    [
+     "aramızdan",
+     1.34,
+     1.9
+    ],
+    [
+     "biri.",
+     1.96,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.89,
+   "file": "episode-02/dialogue/tts_v4/takes/L03_t3.mp3",
+   "heard": "Bunu yapan aramızdan biri.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 0.893,
+   "words": [
+    [
+     "Bunu",
+     0.14,
+     0.34
+    ],
+    [
+     "yapan",
+     0.4,
+     0.76
+    ],
+    [
+     "aramızdan",
+     1.42,
+     1.98
+    ],
+    [
+     "biri.",
+     2.04,
+     2.3
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L04_t1.mp3",
+   "heard": "O zaman kimseye güvenemeyiz.",
+   "errors": 0,
+   "timing_cost": 0.171,
+   "duration_ratio": 1.047,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "zaman",
+     0.26,
+     0.56
+    ],
+    [
+     "kimseye",
+     0.68,
+     1.14
+    ],
+    [
+     "güvenemeyiz.",
+     1.2,
+     1.92
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.05,
+   "file": "episode-02/dialogue/tts_v4/takes/L04_t2.mp3",
+   "heard": "O zaman kimseye güvenemeyiz.",
+   "errors": 0,
+   "timing_cost": 0.192,
+   "duration_ratio": 1.035,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "zaman",
+     0.24,
+     0.56
+    ],
+    [
+     "kimseye",
+     0.68,
+     1.12
+    ],
+    [
+     "güvenemeyiz.",
+     1.18,
+     1.9
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.05,
+   "file": "episode-02/dialogue/tts_v4/takes/L04_t3.mp3",
+   "heard": "O zaman kimseye güvenemeyiz.",
+   "errors": 0,
+   "timing_cost": 0.165,
+   "duration_ratio": 1.035,
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "zaman",
+     0.26,
+     0.56
+    ],
+    [
+     "kimseye",
+     0.66,
+     1.12
+    ],
+    [
+     "güvenemeyiz.",
+     1.18,
+     1.9
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L05_t1.mp3",
+   "heard": "Bir şeylerden şüpheleniyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.187,
+   "duration_ratio": 1.184,
+   "words": [
+    [
+     "Bir",
+     0.32,
+     0.44
+    ],
+    [
+     "şeylerden",
+     0.5,
+     1.18
+    ],
+    [
+     "şüpheleniyorlar",
+     1.58,
+     2.42
+    ],
+    [
+     "mı?",
+     2.5,
+     2.64
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.18,
+   "file": "episode-02/dialogue/tts_v4/takes/L05_t2.mp3",
+   "heard": "Bir şeylerden şüpheleniyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.203,
+   "duration_ratio": 1.143,
+   "words": [
+    [
+     "Bir",
+     0.34,
+     0.44
+    ],
+    [
+     "şeylerden",
+     0.5,
+     1.18
+    ],
+    [
+     "şüpheleniyorlar",
+     1.56,
+     2.36
+    ],
+    [
+     "mı?",
+     2.44,
+     2.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.18,
+   "file": "episode-02/dialogue/tts_v4/takes/L05_t3.mp3",
+   "heard": "Bir şeylerden şüpheleniyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.236,
+   "duration_ratio": 1.194,
+   "words": [
+    [
+     "Bir",
+     0.32,
+     0.42
+    ],
+    [
+     "şeylerden",
+     0.48,
+     1.18
+    ],
+    [
+     "şüpheleniyorlar",
+     1.56,
+     2.42
+    ],
+    [
+     "mı?",
+     2.52,
+     2.66
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L06_t1.mp3",
+   "heard": "Evet, Los Angeles da işin içine girdi.",
+   "errors": 1,
+   "timing_cost": 0.173,
+   "duration_ratio": 1.079,
+   "words": [
+    [
+     "Evet,",
+     0.16,
+     0.48
+    ],
+    [
+     "Los",
+     1.36,
+     1.52
+    ],
+    [
+     "Angeles",
+     1.58,
+     1.92
+    ],
+    [
+     "da",
+     1.96,
+     2.02
+    ],
+    [
+     "işin",
+     2.06,
+     2.24
+    ],
+    [
+     "içine",
+     2.26,
+     2.54
+    ],
+    [
+     "girdi.",
+     2.56,
+     2.88
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.08,
+   "file": "episode-02/dialogue/tts_v4/takes/L06_t2.mp3",
+   "heard": "Evet, Los Angeles da işin içine girdi.",
+   "errors": 1,
+   "timing_cost": 0.135,
+   "duration_ratio": 1.04,
+   "words": [
+    [
+     "Evet,",
+     0.16,
+     0.5
+    ],
+    [
+     "Los",
+     1.22,
+     1.38
+    ],
+    [
+     "Angeles",
+     1.42,
+     1.8
+    ],
+    [
+     "da",
+     1.84,
+     1.92
+    ],
+    [
+     "işin",
+     1.94,
+     2.12
+    ],
+    [
+     "içine",
+     2.16,
+     2.42
+    ],
+    [
+     "girdi.",
+     2.46,
+     2.78
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.08,
+   "file": "episode-02/dialogue/tts_v4/takes/L06_t3.mp3",
+   "heard": "Evet, Los Angeles da işin içine girdi.",
+   "errors": 1,
+   "timing_cost": 0.17,
+   "duration_ratio": 1.056,
+   "words": [
+    [
+     "Evet,",
+     0.14,
+     0.5
+    ],
+    [
+     "Los",
+     1.2,
+     1.34
+    ],
+    [
+     "Angeles",
+     1.42,
+     1.78
+    ],
+    [
+     "da",
+     1.82,
+     1.9
+    ],
+    [
+     "işin",
+     1.94,
+     2.12
+    ],
+    [
+     "içine",
+     2.16,
+     2.44
+    ],
+    [
+     "girdi.",
+     2.48,
+     2.8
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L07_t1.mp3",
+   "heard": "O zaman acele etmeliyiz.",
+   "errors": 0,
+   "timing_cost": 0.313,
+   "duration_ratio": 1.279,
+   "words": [
+    [
+     "O",
+     0.24,
+     0.3
+    ],
+    [
+     "zaman",
+     0.36,
+     0.76
+    ],
+    [
+     "acele",
+     1.0,
+     1.3
+    ],
+    [
+     "etmeliyiz.",
+     1.34,
+     1.98
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L07_t2.mp3",
+   "heard": "O zaman acele etmeliyiz.",
+   "errors": 0,
+   "timing_cost": 0.336,
+   "duration_ratio": 1.309,
+   "words": [
+    [
+     "O",
+     0.2,
+     0.26
+    ],
+    [
+     "zaman",
+     0.32,
+     0.74
+    ],
+    [
+     "acele",
+     1.0,
+     1.3
+    ],
+    [
+     "etmeliyiz.",
+     1.34,
+     1.98
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L07_t3.mp3",
+   "heard": "O zaman acele etmeliyiz.",
+   "errors": 0,
+   "timing_cost": 0.3,
+   "duration_ratio": 1.279,
+   "words": [
+    [
+     "O",
+     0.18,
+     0.24
+    ],
+    [
+     "zaman",
+     0.3,
+     0.68
+    ],
+    [
+     "acele",
+     0.94,
+     1.24
+    ],
+    [
+     "etmeliyiz.",
+     1.28,
+     1.92
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L08_t1.mp3",
+   "heard": "Peki şimdi ne yapacağız?",
+   "errors": 0,
+   "timing_cost": 1.073,
+   "duration_ratio": 1.72,
+   "words": [
+    [
+     "Peki",
+     0.14,
+     0.54
+    ],
+    [
+     "şimdi",
+     0.94,
+     1.2
+    ],
+    [
+     "ne",
+     1.22,
+     1.28
+    ],
+    [
+     "yapacağız?",
+     1.32,
+     1.86
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L08_t2.mp3",
+   "heard": "Peki şimdi ne yapacağız?",
+   "errors": 0,
+   "timing_cost": 1.173,
+   "duration_ratio": 1.74,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.48
+    ],
+    [
+     "şimdi",
+     0.9,
+     1.18
+    ],
+    [
+     "ne",
+     1.22,
+     1.26
+    ],
+    [
+     "yapacağız?",
+     1.32,
+     1.86
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L08_t3.mp3",
+   "heard": "Peki şimdi ne yapacağız?",
+   "errors": 0,
+   "timing_cost": 0.908,
+   "duration_ratio": 1.68,
+   "words": [
+    [
+     "Peki",
+     0.14,
+     0.5
+    ],
+    [
+     "şimdi",
+     0.9,
+     1.16
+    ],
+    [
+     "ne",
+     1.18,
+     1.28
+    ],
+    [
+     "yapacağız?",
+     1.28,
+     1.82
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L09_t1.mp3",
+   "heard": "Bu artık senin problemin.",
+   "errors": 0,
+   "timing_cost": 0.125,
+   "duration_ratio": 0.976,
+   "words": [
+    [
+     "Bu",
+     0.16,
+     0.26
+    ],
+    [
+     "artık",
+     0.36,
+     0.76
+    ],
+    [
+     "senin",
+     0.84,
+     1.14
+    ],
+    [
+     "problemin.",
+     1.22,
+     1.76
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-02/dialogue/tts_v4/takes/L09_t2.mp3",
+   "heard": "Bu artık senin problemin.",
+   "errors": 0,
+   "timing_cost": 0.063,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Bu",
+     0.16,
+     0.26
+    ],
+    [
+     "artık",
+     0.38,
+     0.72
+    ],
+    [
+     "senin",
+     0.86,
+     1.16
+    ],
+    [
+     "problemin.",
+     1.24,
+     1.8
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-02/dialogue/tts_v4/takes/L09_t3.mp3",
+   "heard": "Bu artık senin problemin.",
+   "errors": 0,
+   "timing_cost": 0.142,
+   "duration_ratio": 1.037,
+   "words": [
+    [
+     "Bu",
+     0.28,
+     0.38
+    ],
+    [
+     "artık",
+     0.54,
+     0.96
+    ],
+    [
+     "senin",
+     1.06,
+     1.36
+    ],
+    [
+     "problemin.",
+     1.44,
+     1.98
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L10_t1.mp3",
+   "heard": "Oslo, sana bir şey söylemem gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.305,
+   "duration_ratio": 1.378,
+   "words": [
+    [
+     "Oslo,",
+     0.16,
+     0.6
+    ],
+    [
+     "sana",
+     1.16,
+     1.4
+    ],
+    [
+     "bir",
+     1.42,
+     1.5
+    ],
+    [
+     "şey",
+     1.56,
+     1.72
+    ],
+    [
+     "söylemem",
+     1.78,
+     2.26
+    ],
+    [
+     "gerekiyor.",
+     2.3,
+     2.86
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L10_t2.mp3",
+   "heard": "Oslo, sana bir şey söylemem gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.345,
+   "duration_ratio": 1.367,
+   "words": [
+    [
+     "Oslo,",
+     0.24,
+     0.66
+    ],
+    [
+     "sana",
+     1.22,
+     1.46
+    ],
+    [
+     "bir",
+     1.48,
+     1.58
+    ],
+    [
+     "şey",
+     1.62,
+     1.8
+    ],
+    [
+     "söylemem",
+     1.86,
+     2.34
+    ],
+    [
+     "gerekiyor.",
+     2.38,
+     2.92
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L10_t3.mp3",
+   "heard": "Oslo, sana bir şey söylemem gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.27,
+   "duration_ratio": 1.347,
+   "words": [
+    [
+     "Oslo,",
+     0.18,
+     0.62
+    ],
+    [
+     "sana",
+     1.16,
+     1.38
+    ],
+    [
+     "bir",
+     1.4,
+     1.48
+    ],
+    [
+     "şey",
+     1.54,
+     1.7
+    ],
+    [
+     "söylemem",
+     1.76,
+     2.22
+    ],
+    [
+     "gerekiyor.",
+     2.28,
+     2.82
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L11_t1.mp3",
+   "heard": "Ne oldu?",
+   "errors": 0,
+   "timing_cost": 0.438,
+   "duration_ratio": 1.2,
+   "words": [
+    [
+     "Ne",
+     0.42,
+     0.5
+    ],
+    [
+     "oldu?",
+     0.58,
+     0.9
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L11_t2.mp3",
+   "heard": "Ne oldu?",
+   "errors": 0,
+   "timing_cost": 0.458,
+   "duration_ratio": 1.25,
+   "words": [
+    [
+     "Ne",
+     0.42,
+     0.54
+    ],
+    [
+     "oldu?",
+     0.6,
+     0.92
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L11_t3.mp3",
+   "heard": "Ne oldu?",
+   "errors": 0,
+   "timing_cost": 0.537,
+   "duration_ratio": 1.25,
+   "words": [
+    [
+     "Ne",
+     0.28,
+     0.36
+    ],
+    [
+     "oldu?",
+     0.42,
+     0.78
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L12_t1.mp3",
+   "heard": "Dün gece fabrikada birini gördüm.",
+   "errors": 0,
+   "timing_cost": 0.341,
+   "duration_ratio": 1.402,
+   "words": [
+    [
+     "Dün",
+     0.24,
+     0.38
+    ],
+    [
+     "gece",
+     0.44,
+     0.78
+    ],
+    [
+     "fabrikada",
+     1.1,
+     1.66
+    ],
+    [
+     "birini",
+     1.7,
+     2.02
+    ],
+    [
+     "gördüm.",
+     2.06,
+     2.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L12_t2.mp3",
+   "heard": "Dün gece fabrikada birini gördüm.",
+   "errors": 0,
+   "timing_cost": 0.389,
+   "duration_ratio": 1.463,
+   "words": [
+    [
+     "Dün",
+     0.2,
+     0.34
+    ],
+    [
+     "gece",
+     0.42,
+     0.74
+    ],
+    [
+     "fabrikada",
+     1.06,
+     1.64
+    ],
+    [
+     "birini",
+     1.68,
+     2.02
+    ],
+    [
+     "gördüm.",
+     2.06,
+     2.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L12_t3.mp3",
+   "heard": "Dün gece fabrikada birini gördüm.",
+   "errors": 0,
+   "timing_cost": 0.372,
+   "duration_ratio": 1.415,
+   "words": [
+    [
+     "Dün",
+     0.2,
+     0.34
+    ],
+    [
+     "gece",
+     0.4,
+     0.76
+    ],
+    [
+     "fabrikada",
+     1.06,
+     1.62
+    ],
+    [
+     "birini",
+     1.64,
+     1.96
+    ],
+    [
+     "gördüm.",
+     2.0,
+     2.52
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L13_t1.mp3",
+   "heard": "Gizlice telefonla konuşuyordu.",
+   "errors": 0,
+   "timing_cost": 0.246,
+   "duration_ratio": 1.187,
+   "words": [
+    [
+     "Gizlice",
+     0.14,
+     0.62
+    ],
+    [
+     "telefonla",
+     0.7,
+     1.2
+    ],
+    [
+     "konuşuyordu.",
+     1.28,
+     2.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.19,
+   "file": "episode-02/dialogue/tts_v4/takes/L13_t2.mp3",
+   "heard": "Gizlice telefonla konuşuyordu.",
+   "errors": 0,
+   "timing_cost": 0.375,
+   "duration_ratio": 1.262,
+   "words": [
+    [
+     "Gizlice",
+     0.18,
+     0.68
+    ],
+    [
+     "telefonla",
+     0.74,
+     1.32
+    ],
+    [
+     "konuşuyordu.",
+     1.38,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.19,
+   "file": "episode-02/dialogue/tts_v4/takes/L13_t3.mp3",
+   "heard": "Gizlice telefonla konuşuyordu.",
+   "errors": 0,
+   "timing_cost": 0.369,
+   "duration_ratio": 1.262,
+   "words": [
+    [
+     "Gizlice",
+     0.18,
+     0.72
+    ],
+    [
+     "telefonla",
+     0.8,
+     1.34
+    ],
+    [
+     "konuşuyordu.",
+     1.4,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L14": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L14_t1.mp3",
+   "heard": "Kimi gördün?",
+   "errors": 0,
+   "timing_cost": 0.215,
+   "duration_ratio": 1.143,
+   "words": [
+    [
+     "Kimi",
+     0.06,
+     0.26
+    ],
+    [
+     "gördün?",
+     0.3,
+     0.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.14,
+   "file": "episode-02/dialogue/tts_v4/takes/L14_t2.mp3",
+   "heard": "Kimi gördün?",
+   "errors": 0,
+   "timing_cost": 0.189,
+   "duration_ratio": 1.143,
+   "words": [
+    [
+     "Kimi",
+     0.08,
+     0.28
+    ],
+    [
+     "gördün?",
+     0.34,
+     0.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.14,
+   "file": "episode-02/dialogue/tts_v4/takes/L14_t3.mp3",
+   "heard": "Kimi gördün?",
+   "errors": 0,
+   "timing_cost": 0.323,
+   "duration_ratio": 1.179,
+   "words": [
+    [
+     "Kimi",
+     0.08,
+     0.26
+    ],
+    [
+     "gördün?",
+     0.32,
+     0.74
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L15": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-02/dialogue/tts_v4/takes/L15_t1.mp3",
+   "heard": "Kim olduğunu söylersem bana inanmazsın.",
+   "errors": 0,
+   "timing_cost": 0.53,
+   "duration_ratio": 1.667,
+   "words": [
+    [
+     "Kim",
+     0.14,
+     0.32
+    ],
+    [
+     "olduğunu",
+     0.4,
+     0.8
+    ],
+    [
+     "söylersem",
+     0.86,
+     1.56
+    ],
+    [
+     "bana",
+     2.16,
+     2.4
+    ],
+    [
+     "inanmazsın.",
+     2.44,
+     3.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L15_t2.mp3",
+   "heard": "Kim olduğunu söylersem bana inanmazsın.",
+   "errors": 0,
+   "timing_cost": 0.534,
+   "duration_ratio": 1.667,
+   "words": [
+    [
+     "Kim",
+     0.14,
+     0.34
+    ],
+    [
+     "olduğunu",
+     0.42,
+     0.8
+    ],
+    [
+     "söylersem",
+     0.86,
+     1.6
+    ],
+    [
+     "bana",
+     2.18,
+     2.4
+    ],
+    [
+     "inanmazsın.",
+     2.44,
+     3.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-02/dialogue/tts_v4/takes/L15_t3.mp3",
+   "heard": "Kim olduğunu söylersem bana inanmazsın.",
+   "errors": 0,
+   "timing_cost": 0.494,
+   "duration_ratio": 1.656,
+   "words": [
+    [
+     "Kim",
+     0.1,
+     0.28
+    ],
+    [
+     "olduğunu",
+     0.36,
+     0.74
+    ],
+    [
+     "söylersem",
+     0.8,
+     1.48
+    ],
+    [
+     "bana",
+     2.12,
+     2.34
+    ],
+    [
+     "inanmazsın.",
+     2.38,
+     3.18
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

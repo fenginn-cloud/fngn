@@ -4,6 +4,7 @@
 Kullanım: python3 measure_sync.py <episode_klasörü> [--correct]"""
 import sys, os, json, subprocess, statistics, uuid, urllib.request
 EP = sys.argv[1]; CORRECT = '--correct' in sys.argv
+TTSDIR = next((a.split('=', 1)[1] for a in sys.argv[2:] if a.startswith('--tts=')), 'tts')
 KEY = os.environ.get('ELEVENLABS_API_KEY') or 'proxy-injected'
 tp = f'{EP}/timeline.json'; tl = json.load(open(tp, encoding='utf-8'))
 mp3 = f'{EP}/analysis/final_dialogue_for_scribe.mp3'
@@ -18,8 +19,8 @@ ws = [w for w in s['words'] if w.get('type') == 'word']
 print('Scribe:', s['text'])
 n_exp = sum(len(l['orig_words']) for l in tl['lines']); assert len(ws) == n_exp, (len(ws), n_exp)
 json.dump({'words': ws}, open(f'{EP}/analysis/scribe_final_dialogue_words.json', 'w'), ensure_ascii=False)
-picks = json.load(open(f'{EP}/dialogue/tts/picks.json', encoding='utf-8'))['lines']
-cp = f'{EP}/dialogue/tts/sync_correction.json'; corr = json.load(open(cp)) if os.path.exists(cp) else {'pass': 0}
+picks = json.load(open(f'{EP}/dialogue/{TTSDIR}/picks.json', encoding='utf-8'))['lines']
+cp = f'{EP}/dialogue/{TTSDIR}/sync_correction.json'; corr = json.load(open(cp)) if os.path.exists(cp) else {'pass': 0}
 i = 0; allo = []; rep = {}
 for l in tl['lines']:
     n = len(l['orig_words']); fw = ws[i:i + n]; i += n
