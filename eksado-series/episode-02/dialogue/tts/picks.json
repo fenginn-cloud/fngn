@@ -179,6 +179,289 @@
      2.22
     ]
    ]
+  },
+  "L07": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 2,
+   "prompt": "[menacing, quietly] O zaman acele etmeliyiz.",
+   "stability": 0.6,
+   "pronunciation_errors": 0,
+   "heard": "O zaman acele etmeliyiz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.16,
+     0.22
+    ],
+    [
+     "zaman",
+     0.28,
+     0.72
+    ],
+    [
+     "acele",
+     1.28,
+     1.62
+    ],
+    [
+     "etmeliyiz.",
+     1.68,
+     2.42
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 2,
+   "prompt": "[whispers, worried] Peki, şimdi ne yapacağız?",
+   "stability": 0.4,
+   "pronunciation_errors": 0,
+   "heard": "Peki şimdi ne yapacağız?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.08,
+     0.38
+    ],
+    [
+     "şimdi",
+     0.6,
+     0.86
+    ],
+    [
+     "ne",
+     0.9,
+     0.94
+    ],
+    [
+     "yapacağız?",
+     0.98,
+     1.42
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 1,
+   "prompt": "[cold, menacing] Bu artık senin problemin.",
+   "stability": 0.6,
+   "pronunciation_errors": 0,
+   "heard": "Bu artık senin problemin.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.26,
+     0.38
+    ],
+    [
+     "artık",
+     0.44,
+     0.84
+    ],
+    [
+     "senin",
+     0.92,
+     1.22
+    ],
+    [
+     "problemin.",
+     1.32,
+     1.8
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 2,
+   "prompt": "[worried, hesitant] Oslo, sana bir şey söylemem gerekiyor.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Oslo, sana bir şey söylemem gerekiyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Oslo,",
+     0.16,
+     0.54
+    ],
+    [
+     "sana",
+     1.04,
+     1.22
+    ],
+    [
+     "bir",
+     1.26,
+     1.32
+    ],
+    [
+     "şey",
+     1.36,
+     1.5
+    ],
+    [
+     "söylemem",
+     1.56,
+     1.98
+    ],
+    [
+     "gerekiyor.",
+     2.02,
+     2.46
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[curious, serious] Ne oldu?",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Ne oldu?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ne",
+     0.34,
+     0.44
+    ],
+    [
+     "oldu?",
+     0.52,
+     0.76
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 1,
+   "prompt": "[nervous, quietly] Dün gece fabrikada birini gördüm.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Dün gece fabrikada birini gördüm.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Dün",
+     0.16,
+     0.28
+    ],
+    [
+     "gece",
+     0.32,
+     0.6
+    ],
+    [
+     "fabrikada",
+     0.82,
+     1.28
+    ],
+    [
+     "birini",
+     1.32,
+     1.58
+    ],
+    [
+     "gördüm.",
+     1.64,
+     2.04
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 1,
+   "prompt": "[whispers, nervous] Gizlice telefonla konuşuyordu.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Gizlice telefonla konuşuyordu.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Gizlice",
+     0.16,
+     0.54
+    ],
+    [
+     "telefonla",
+     0.58,
+     1.02
+    ],
+    [
+     "konuşuyordu.",
+     1.1,
+     1.72
+    ]
+   ]
+  },
+  "L14": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[surprised, quickly] Kimi gördün?",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Kimi gördün?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Kimi",
+     0.14,
+     0.32
+    ],
+    [
+     "gördün?",
+     0.36,
+     0.68
+    ]
+   ]
+  },
+  "L15": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 1,
+   "prompt": "[hesitant, scared] Kim olduğunu söylersem... bana inanmazsın.",
+   "stability": 0.5,
+   "pronunciation_errors": 0,
+   "heard": "Kim olduğunu söylersem bana inanmazsın.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Kim",
+     0.12,
+     0.26
+    ],
+    [
+     "olduğunu",
+     0.34,
+     0.64
+    ],
+    [
+     "söylersem",
+     0.7,
+     1.32
+    ],
+    [
+     "bana",
+     1.82,
+     2.02
+    ],
+    [
+     "inanmazsın.",
+     2.06,
+     2.72
+    ]
+   ]
   }
  }
 }

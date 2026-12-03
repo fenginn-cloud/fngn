@@ -20,7 +20,7 @@ picks = json.load(open(f'{EP}/dialogue/tts/picks.json', encoding='utf-8'))['line
 # Kapalı döngü düzeltmesi: son ses üzerinde Scribe ile ölçülen kelime kaymaları (ms) varsa çapalar ters yönde kaydırılır.
 CP = f'{EP}/dialogue/tts/sync_correction.json'
 CORR = json.load(open(CP)) if os.path.exists(CP) else {}
-N = int(round(tl['duration'] * SR)); os.makedirs(f'{EP}/dialogue/lines', exist_ok=True)
+N = int(round(tl['duration'] * SR)); os.makedirs(f'{EP}/dialogue/lines', exist_ok=True); os.makedirs(f'{EP}/output', exist_ok=True)
 TMP = tempfile.mkdtemp()
 
 def load(p):
@@ -82,7 +82,9 @@ def process(x, p):
 
 dlg = np.zeros(N); report = {}
 for l in tl['lines']:
-    k, ch = l['id'], l['character']; pk = picks[k]; post = prof[ch]['post']
+    k, ch = l['id'], l['character']
+    if k not in picks: print(k, ch, 'ATLANDI: TTS yok'); continue
+    pk = picks[k]; post = prof[ch]['post']
     x = load(f'{EP}/dialogue/tts/{k}.mp3'); w = refine(x, pk['words'])
     c = CORR.get(k, {}); cs = c.get('starts', [0] * len(l['orig_words'])); ce = c.get('end', 0)
     o = [dict(ow, start=ow['start'] - cs[j] / 1000) for j, ow in enumerate(l['orig_words'])]
