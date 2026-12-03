@@ -16,20 +16,25 @@ req = urllib.request.Request('https://api.elevenlabs.io/v1/speech-to-text', data
                              headers={'xi-api-key': KEY, 'Content-Type': f'multipart/form-data; boundary={b}'})
 s = json.loads(urllib.request.urlopen(req, timeout=300).read())
 ws = [w for w in s['words'] if w.get('type') == 'word']
+# sözsüz replikler (nonverbal: nefes, mırıltı) ölçülmez; o pencerede duyulan kelimeler atılır
+NV = [(l['orig_start'] - .2, l['orig_end'] + .4) for l in tl['lines'] if l.get('nonverbal')]
+ws = [w for w in ws if not any(a <= w['start'] <= b for a, b in NV)]
 print('Scribe:', s['text'])
-n_exp = sum(len(l['orig_words']) for l in tl['lines']); assert len(ws) == n_exp, (len(ws), n_exp)
+n_exp = sum(len(l['orig_words']) for l in tl['lines'] if not l.get('nonverbal')); assert len(ws) == n_exp, (len(ws), n_exp)
 json.dump({'words': ws}, open(f'{EP}/analysis/scribe_final_dialogue_words.json', 'w'), ensure_ascii=False)
 picks = json.load(open(f'{EP}/dialogue/{TTSDIR}/picks.json', encoding='utf-8'))['lines']
 cp = f'{EP}/dialogue/{TTSDIR}/sync_correction.json'; corr = json.load(open(cp)) if os.path.exists(cp) else {'pass': 0}
 i = 0; allo = []; rep = {}
 for l in tl['lines']:
+    if l.get('nonverbal'):
+        l['dialogue_file'] = f"dialogue/lines/{l['id']}_{l['character']}.wav"; l['sync'] = {'nonverbal': True}; continue
     n = len(l['orig_words']); fw = ws[i:i + n]; i += n
     offs = [round((a['start'] - o['start']) * 1000) for a, o in zip(fw, l['orig_words'])]
     endo = round((fw[-1]['end'] - l['orig_end']) * 1000)
     l['final_words'] = [{'text': o.get('text'), 'heard': a['text'], 'start': a['start'], 'end': a['end']} for a, o in zip(fw, l['orig_words'])]
     l['final_start'], l['final_end'] = fw[0]['start'], fw[-1]['end']
     pk = picks[l['id']]
-    l['sync'] = {'method': 'ElevenLabs TTS eleven_v3 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası',
+    l['sync'] = {'method': f"ElevenLabs TTS {pk.get('model', 'eleven_v4')} (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
                  'word_start_offsets_ms': offs, 'end_offset_ms': endo, 'max_abs_ms': max(map(abs, offs + [endo])),
                  'mean_ms': round(sum(offs) / n, 1), 'max_abs_frames': round(max(map(abs, offs + [endo])) / 33.333, 2),
                  'voice': pk['voice'], 'tts_take': pk['take'], 'measurement': f"Scribe v1 API (20 ms), geçiş {corr.get('pass', 0) + 1}"}

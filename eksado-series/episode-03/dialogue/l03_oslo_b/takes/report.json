@@ -1,0 +1,121 @@
+{
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/l03_oslo_b/takes/L03_t1.mp3",
+   "heard": "Venüs'ün bundan haberi var mı?",
+   "errors": 1,
+   "timing_cost": 0.291,
+   "duration_ratio": 0.808,
+   "words": [
+    [
+     "Venüs'ün",
+     0.14,
+     0.52
+    ],
+    [
+     "bundan",
+     0.56,
+     0.8
+    ],
+    [
+     "haberi",
+     0.84,
+     1.06
+    ],
+    [
+     "var",
+     1.1,
+     1.24
+    ],
+    [
+     "mı?",
+     1.3,
+     1.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.81,
+   "file": "episode-03/dialogue/l03_oslo_b/takes/L03_t2.mp3",
+   "heard": "Veneti'nin bundan haberi var mı?",
+   "errors": 1,
+   "timing_cost": 0.281,
+   "duration_ratio": 0.846,
+   "words": [
+    [
+     "Veneti'nin",
+     0.16,
+     0.56
+    ],
+    [
+     "bundan",
+     0.6,
+     0.84
+    ],
+    [
+     "haberi",
+     0.88,
+     1.12
+    ],
+    [
+     "var",
+     1.16,
+     1.3
+    ],
+    [
+     "mı?",
+     1.36,
+     1.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.81,
+   "file": "episode-03/dialogue/l03_oslo_b/takes/L03_t3.mp3",
+   "heard": "Venedy'nin bundan haberi var mı?",
+   "errors": 1,
+   "timing_cost": 0.259,
+   "duration_ratio": 0.859,
+   "words": [
+    [
+     "Venedy'nin",
+     0.12,
+     0.52
+    ],
+    [
+     "bundan",
+     0.56,
+     0.82
+    ],
+    [
+     "haberi",
+     0.86,
+     1.1
+    ],
+    [
+     "var",
+     1.14,
+     1.28
+    ],
+    [
+     "mı?",
+     1.34,
+     1.46
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

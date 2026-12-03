@@ -1,0 +1,388 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v3/takes/L01_t1.mp3",
+   "heard": "Yüzünü görebildin mi?",
+   "errors": 0,
+   "timing_cost": 0.129,
+   "duration_ratio": 0.922,
+   "words": [
+    [
+     "Yüzünü",
+     0.2,
+     0.46
+    ],
+    [
+     "görebildin",
+     0.5,
+     0.98
+    ],
+    [
+     "mi?",
+     1.04,
+     1.14
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.92,
+   "file": "episode-03/dialogue/tts_v3/takes/L01_t2.mp3",
+   "heard": "Yüzünü görebildin mi?",
+   "errors": 0,
+   "timing_cost": 0.09,
+   "duration_ratio": 0.941,
+   "words": [
+    [
+     "Yüzünü",
+     0.24,
+     0.52
+    ],
+    [
+     "görebildin",
+     0.56,
+     1.04
+    ],
+    [
+     "mi?",
+     1.1,
+     1.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.92,
+   "file": "episode-03/dialogue/tts_v3/takes/L01_t3.mp3",
+   "heard": "Yüzünü görebildin mi?",
+   "errors": 0,
+   "timing_cost": 0.179,
+   "duration_ratio": 0.922,
+   "words": [
+    [
+     "Yüzünü",
+     0.1,
+     0.38
+    ],
+    [
+     "görebildin",
+     0.42,
+     0.9
+    ],
+    [
+     "mi?",
+     0.96,
+     1.04
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v3/takes/L02_t1.mp3",
+   "heard": "Hayır. Ama Venedi'nin odasından çıkıyordu.",
+   "errors": 1,
+   "timing_cost": 0.152,
+   "duration_ratio": 1.057,
+   "words": [
+    [
+     "Hayır.",
+     0.38,
+     0.78
+    ],
+    [
+     "Ama",
+     1.36,
+     1.56
+    ],
+    [
+     "Venedi'nin",
+     1.74,
+     2.18
+    ],
+    [
+     "odasından",
+     2.22,
+     2.74
+    ],
+    [
+     "çıkıyordu.",
+     2.8,
+     3.34
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-03/dialogue/tts_v3/takes/L02_t2.mp3",
+   "heard": "Hayır ama Venedik'in odasından çıkıyordu.",
+   "errors": 0,
+   "timing_cost": 0.206,
+   "duration_ratio": 1.071,
+   "words": [
+    [
+     "Hayır",
+     0.42,
+     0.84
+    ],
+    [
+     "ama",
+     1.42,
+     1.64
+    ],
+    [
+     "Venedik'in",
+     1.76,
+     2.2
+    ],
+    [
+     "odasından",
+     2.24,
+     2.74
+    ],
+    [
+     "çıkıyordu.",
+     2.8,
+     3.42
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-03/dialogue/tts_v3/takes/L02_t3.mp3",
+   "heard": "Hayır, ama Venedik'in odasından çıkıyordu.",
+   "errors": 0,
+   "timing_cost": 0.196,
+   "duration_ratio": 1.086,
+   "words": [
+    [
+     "Hayır,",
+     0.36,
+     0.78
+    ],
+    [
+     "ama",
+     1.36,
+     1.56
+    ],
+    [
+     "Venedik'in",
+     1.78,
+     2.2
+    ],
+    [
+     "odasından",
+     2.24,
+     2.76
+    ],
+    [
+     "çıkıyordu.",
+     2.82,
+     3.4
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v3/takes/L03_t1.mp3",
+   "heard": "Venüs'ün bundan haberi var mı?",
+   "errors": 1,
+   "timing_cost": 0.22,
+   "duration_ratio": 0.846,
+   "words": [
+    [
+     "Venüs'ün",
+     0.12,
+     0.52
+    ],
+    [
+     "bundan",
+     0.56,
+     0.82
+    ],
+    [
+     "haberi",
+     0.86,
+     1.08
+    ],
+    [
+     "var",
+     1.12,
+     1.28
+    ],
+    [
+     "mı?",
+     1.34,
+     1.44
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.85,
+   "file": "episode-03/dialogue/tts_v3/takes/L03_t2.mp3",
+   "heard": "Venedik'in bundan haberi var mı?",
+   "errors": 0,
+   "timing_cost": 0.229,
+   "duration_ratio": 0.846,
+   "words": [
+    [
+     "Venedik'in",
+     0.16,
+     0.56
+    ],
+    [
+     "bundan",
+     0.6,
+     0.86
+    ],
+    [
+     "haberi",
+     0.9,
+     1.14
+    ],
+    [
+     "var",
+     1.18,
+     1.32
+    ],
+    [
+     "mı?",
+     1.38,
+     1.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.85,
+   "file": "episode-03/dialogue/tts_v3/takes/L03_t3.mp3",
+   "heard": "Venüs'ün bundan haberi var mı?",
+   "errors": 1,
+   "timing_cost": 0.269,
+   "duration_ratio": 0.833,
+   "words": [
+    [
+     "Venüs'ün",
+     0.16,
+     0.56
+    ],
+    [
+     "bundan",
+     0.62,
+     0.86
+    ],
+    [
+     "haberi",
+     0.9,
+     1.12
+    ],
+    [
+     "var",
+     1.16,
+     1.3
+    ],
+    [
+     "mı?",
+     1.36,
+     1.46
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/tts_v3/takes/L04_t1.mp3",
+   "heard": "",
+   "errors": 1,
+   "timing_cost": 5.022,
+   "duration_ratio": 5.333,
+   "words": [
+    [
+     "Hıh.",
+     0.8,
+     1.44
+    ]
+   ],
+   "word_source": "tts_alignment"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-03/dialogue/tts_v3/takes/L04_t2.mp3",
+   "heard": "",
+   "errors": 1,
+   "timing_cost": 5.375,
+   "duration_ratio": 6.0,
+   "words": [
+    [
+     "Hıh.",
+     1.12,
+     1.84
+    ]
+   ],
+   "word_source": "tts_alignment"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-03/dialogue/tts_v3/takes/L04_t3.mp3",
+   "heard": "",
+   "errors": 1,
+   "timing_cost": 5.375,
+   "duration_ratio": 6.0,
+   "words": [
+    [
+     "Hıh.",
+     0.88,
+     1.6
+    ]
+   ],
+   "word_source": "tts_alignment"
+  }
+ ]
+}

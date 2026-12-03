@@ -2,23 +2,29 @@
  "episode": 3,
  "title": "Geçmiş",
  "source": "input/ep03_source.mp4",
- "duration": 30.1,
+ "duration": 45.2,
  "fps": 30,
  "scenes": [
   {
    "id": 1,
-   "name": "Venedik'in ofisi",
+   "name": "Depo (Oslo ve Pembe Köşk)",
    "start": 0,
    "end": 15.067
   },
   {
    "id": 2,
-   "name": "Los Angeles'ın çalışma odası (gece)",
+   "name": "Venedik'in ofisi",
    "start": 15.067,
-   "end": 30.1
+   "end": 30.133
+  },
+  {
+   "id": 3,
+   "name": "Los Angeles'ın çalışma odası (gece)",
+   "start": 30.133,
+   "end": 45.2
   }
  ],
- "text_decisions": "Senaryo verilmedi: videodaki konuşma (Scribe) esas alındı. L05 tehdit sesi Los Angeles'ın telefonundan duyuluyor → yalnızca bu replikte telefon efekti; ses olarak Shadow. TTS'te 'Los Angeles'ın' → 'Los Ancelıs'ın' (yalnızca telaffuz).",
+ "text_decisions": "Senaryo verilmedi: videodaki konuşma (Scribe) esas alındı. Tam bölüm 45,2 sn; ilk 15,067 sn yeni depo sahnesi (Oslo/Pembe Köşk), geri kalanı önceki 30 sn'lik sürümle aynı. Scribe 'Vendekin/Venelgi'nin' → Venedik'in; 'izlerdim' → izledim. L09 tehdit sesi telefondan → yalnızca bu replikte telefon efekti, ses Shadow.",
  "subtitle_style": {
   "font": "Montserrat SemiBold",
   "size": 70,
@@ -27,13 +33,50 @@
   "margin_lr": 110,
   "accent": "#FFC94A",
   "drama_lines": [
-   "L06"
+   "L10"
   ]
  },
  "lines": [
   {
    "id": "L01",
    "scene": 1,
+   "character": "oslo",
+   "script": "Yüzünü görebildin mi?",
+   "emotion": "alçak sesle, endişeli",
+   "tts_prompt": "[worried] [quickly] Yüzünü görebildin mi?",
+   "subtitle": "Yüzünü *görebildin* mi?"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "pembe_kosk",
+   "script": "Hayır ama Venedik'in odasından çıkıyordu.",
+   "emotion": "tedirgin, fısıltıya yakın",
+   "tts_prompt": "[nervous] [fast-paced] Hayır. Ama Venedik'in odasından çıkıyordu.",
+   "subtitle": "Hayır ama | *Venedik'in* odasından / çıkıyordu."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Venedik'in bundan haberi var mı?",
+   "emotion": "şüpheli, ciddi",
+   "tts_prompt": "[serious] [quickly] Venedikin bundan haberi var mı?",
+   "subtitle": "*Venedik'in* bundan / haberi var mı?"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "pembe_kosk",
+   "script": "Hıh.",
+   "emotion": "kararsız, gergin mırıltı",
+   "tts_prompt": "[nervous] Hıh.",
+   "subtitle": "",
+   "nonverbal": true
+  },
+  {
+   "id": "L05",
+   "scene": 2,
    "character": "havana",
    "script": "Güvenlik kayıtlarını izledim. Çizimler çalınmadan önce sisteme giriş yapılmış.",
    "emotion": "ciddi, endişeli",
@@ -42,8 +85,8 @@
    "tts_prompt_v1": "[serious, concerned] Güvenlik kayıtlarını izledim. [lowering voice] Çizimler çalınmadan önce sisteme giriş yapılmış."
   },
   {
-   "id": "L02",
-   "scene": 1,
+   "id": "L06",
+   "scene": 2,
    "character": "venedik",
    "script": "Kimin hesabından?",
    "emotion": "sert, sorgulayıcı",
@@ -52,8 +95,8 @@
    "tts_prompt_v1": "[sharp, demanding] Kimin hesabından?"
   },
   {
-   "id": "L03",
-   "scene": 1,
+   "id": "L07",
+   "scene": 2,
    "character": "havana",
    "script": "Los Angeles'ın hesabından.",
    "emotion": "tedirgin, çekingen",
@@ -62,8 +105,8 @@
    "tts_prompt_v1": "[hesitant, uneasy] Los Ancelıs'ın hesabından."
   },
   {
-   "id": "L04",
-   "scene": 2,
+   "id": "L08",
+   "scene": 3,
    "character": "los_angeles",
    "script": "Demek yıllar önce başlayan mesele hâlâ kapanmamış.",
    "emotion": "kendi kendine, düşünceli, endişeli",
@@ -72,8 +115,8 @@
    "tts_prompt_v1": "[quietly, thoughtful, worried] Demek yıllar önce başlayan mesele... hâlâ kapanmamış."
   },
   {
-   "id": "L05",
-   "scene": 2,
+   "id": "L09",
+   "scene": 3,
    "character": "shadow",
    "script": "Geçmişi kurcalamayı bırak. Yoksa herkes gerçeği öğrenir.",
    "emotion": "tehditkâr, soğuk (telefondan)",
@@ -83,8 +126,8 @@
    "tts_prompt_v1": "[menacing, cold] Geçmişi kurcalamayı bırak. [threatening] Yoksa herkes gerçeği öğrenir."
   },
   {
-   "id": "L06",
-   "scene": 2,
+   "id": "L10",
+   "scene": 3,
    "character": "los_angeles",
    "script": "Beni de bulmuşlar.",
    "emotion": "şokta, fısıltı",

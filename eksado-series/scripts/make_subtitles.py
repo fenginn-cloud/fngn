@@ -13,6 +13,7 @@ def bgr(h): h = h.lstrip('#'); return f'&H{h[4:6]}{h[2:4]}{h[0:2]}&'.upper()
 ACC = bgr(st['accent'])
 chunks = []; i = 0
 for l in cfg['lines']:
+    if not l.get('subtitle'): continue  # sözsüz replik (nefes/mırıltı): altyazı yok
     for part in l['subtitle'].split('|'):
         rows = [r.split() for r in part.strip().split('/')]
         words = []

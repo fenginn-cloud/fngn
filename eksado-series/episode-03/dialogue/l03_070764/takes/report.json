@@ -1,0 +1,121 @@
+{
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-03/dialogue/l03_070764/takes/L03_t1.mp3",
+   "heard": "Venedik'in bundan haberi var mı?",
+   "errors": 0,
+   "timing_cost": 0.235,
+   "duration_ratio": 0.846,
+   "words": [
+    [
+     "Venedik'in",
+     0.14,
+     0.56
+    ],
+    [
+     "bundan",
+     0.6,
+     0.84
+    ],
+    [
+     "haberi",
+     0.88,
+     1.12
+    ],
+    [
+     "var",
+     1.16,
+     1.3
+    ],
+    [
+     "mı?",
+     1.36,
+     1.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.85,
+   "file": "episode-03/dialogue/l03_070764/takes/L03_t2.mp3",
+   "heard": "Venedik'in bundan haberi var mı?",
+   "errors": 0,
+   "timing_cost": 0.275,
+   "duration_ratio": 0.821,
+   "words": [
+    [
+     "Venedik'in",
+     0.18,
+     0.58
+    ],
+    [
+     "bundan",
+     0.62,
+     0.84
+    ],
+    [
+     "haberi",
+     0.88,
+     1.12
+    ],
+    [
+     "var",
+     1.16,
+     1.3
+    ],
+    [
+     "mı?",
+     1.36,
+     1.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.85,
+   "file": "episode-03/dialogue/l03_070764/takes/L03_t3.mp3",
+   "heard": "Venedik'in bundan haberi var mı?",
+   "errors": 0,
+   "timing_cost": 0.248,
+   "duration_ratio": 0.91,
+   "words": [
+    [
+     "Venedik'in",
+     0.16,
+     0.6
+    ],
+    [
+     "bundan",
+     0.66,
+     0.92
+    ],
+    [
+     "haberi",
+     0.96,
+     1.2
+    ],
+    [
+     "var",
+     1.24,
+     1.38
+    ],
+    [
+     "mı?",
+     1.44,
+     1.58
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

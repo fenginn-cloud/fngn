@@ -1,0 +1,43 @@
+{
+ "lines": {
+  "L03": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 1,
+   "prompt": "[serious] [quickly] Venedikin bundan haberi var mı?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Venedik'in bundan haberi var mı?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik'in",
+     0.14,
+     0.56
+    ],
+    [
+     "bundan",
+     0.6,
+     0.84
+    ],
+    [
+     "haberi",
+     0.88,
+     1.12
+    ],
+    [
+     "var",
+     1.16,
+     1.3
+    ],
+    [
+     "mı?",
+     1.36,
+     1.46
+    ]
+   ]
+  }
+ }
+}
