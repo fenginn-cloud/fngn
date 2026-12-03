@@ -1,0 +1,135 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[wise, serious, slowly] O çizimlere dışarıdan kimse ulaşamazdı.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "çizimlere",
+     0.28,
+     0.86
+    ],
+    [
+     "dışarıdan",
+     0.9,
+     1.48
+    ],
+    [
+     "kimse",
+     1.66,
+     2.12
+    ],
+    [
+     "ulaşamazdı.",
+     2.18,
+     3.02
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 1,
+   "prompt": "[surprised, questioning] Nasıl yani?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Nasıl yani?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Nasıl",
+     0.3,
+     0.66
+    ],
+    [
+     "yani?",
+     0.7,
+     1.12
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[serious, determined] Bunu yapan... aramızdan biri.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.89,
+   "pronunciation_errors": 0,
+   "heard": "Bunu yapan aramızdan biri.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bunu",
+     0.14,
+     0.34
+    ],
+    [
+     "yapan",
+     0.4,
+     0.76
+    ],
+    [
+     "aramızdan",
+     1.42,
+     1.98
+    ],
+    [
+     "biri.",
+     2.04,
+     2.3
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[serious, stern] O zaman kimseye güvenemeyiz.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.05,
+   "pronunciation_errors": 0,
+   "heard": "O zaman kimseye güvenemeyiz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.14,
+     0.2
+    ],
+    [
+     "zaman",
+     0.26,
+     0.56
+    ],
+    [
+     "kimseye",
+     0.66,
+     1.12
+    ],
+    [
+     "güvenemeyiz.",
+     1.18,
+     1.9
+    ]
+   ]
+  }
+ }
+}

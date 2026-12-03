@@ -23,6 +23,12 @@
    "take_stabilities": [
     0.5,
     0.5
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "sts_legacy": {
@@ -49,8 +55,8 @@
  },
  "abu_dabi": {
   "role": "Şirket yöneticisi",
-  "voice_name": "Atakan - Deep, Warm & Confident",
-  "voice_id": "e9a1KJ0kRpwPORrz92UT",
+  "voice_name": "Atakan - Deep, Rich, Sophisticated (geçici: orijinal Atakan yeni hesapta yok)",
+  "voice_id": "GYYjvYBUewPSDNmt60NS",
   "post": {
    "pitch_semitones": 0,
    "highpass_hz": 70,
@@ -73,6 +79,12 @@
    "take_stabilities": [
     0.5,
     0.5
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "sts_legacy": {
@@ -96,7 +108,12 @@
     "voice_id": "tILIOdKERNNbBHVEXk7I",
     "note": "EP01 v2 denemesi; kullanıcı hiç beğenmedi, kullanılmayacak"
    }
-  ]
+  ],
+  "original_voice": {
+   "name": "Atakan - Deep, Warm & Confident",
+   "voice_id": "e9a1KJ0kRpwPORrz92UT",
+   "note": "Kullanıcı onaylı kilitli ses; yalnızca eski ElevenLabs hesabında var (kütüphanede yok). Yeni hesaba taşınınca geri alınacak."
+  }
  },
  "oslo": {
   "role": "Teknik ekip üyesi",
@@ -124,6 +141,12 @@
    "take_stabilities": [
     0.5,
     0.5
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "sts_legacy": {
@@ -174,6 +197,12 @@
    "take_stabilities": [
     0.4,
     0.4
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "sts_legacy": {
@@ -224,6 +253,12 @@
    "take_stabilities": [
     0.6,
     0.6
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "sts_legacy": {
@@ -262,6 +297,12 @@
    "take_stabilities": [
     0.5,
     0.5
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "post": {
@@ -295,6 +336,12 @@
    "take_stabilities": [
     0.5,
     0.5
+   ],
+   "style_v2": 0.3,
+   "take_stabilities_v2": [
+    0.5,
+    0.45,
+    0.55
    ]
   },
   "post": {

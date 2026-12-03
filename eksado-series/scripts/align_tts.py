@@ -12,13 +12,14 @@ Kullanım: python3 align_tts.py <episode_klasörü> <voice-profiles.json>"""
 import sys, json, os, subprocess, tempfile
 import numpy as np, soundfile as sf
 EP, VP = sys.argv[1:3]; SR = 48000
-MIN_R, MAX_R = 0.55, 1.9          # hedef/kaynak süre oranı sınırları (kelime başına)
+TTSDIR = sys.argv[3] if len(sys.argv) > 3 else 'tts'  # dialogue/<TTSDIR>/
+MIN_R, MAX_R = 0.75, 1.35         # hedef/kaynak süre oranı sınırları (kelime başına)
 GAP = 0.15                        # öbek ayırma eşiği (s)
 PRE, TAIL = 0.04, 0.10            # öbek ön/arka payı (s)
 tl = json.load(open(f'{EP}/timeline.json', encoding='utf-8')); prof = json.load(open(VP, encoding='utf-8'))
-picks = json.load(open(f'{EP}/dialogue/tts/picks.json', encoding='utf-8'))['lines']
+picks = json.load(open(f'{EP}/dialogue/{TTSDIR}/picks.json', encoding='utf-8'))['lines']
 # Kapalı döngü düzeltmesi: son ses üzerinde Scribe ile ölçülen kelime kaymaları (ms) varsa çapalar ters yönde kaydırılır.
-CP = f'{EP}/dialogue/tts/sync_correction.json'
+CP = f'{EP}/dialogue/{TTSDIR}/sync_correction.json'
 CORR = json.load(open(CP)) if os.path.exists(CP) else {}
 N = int(round(tl['duration'] * SR)); os.makedirs(f'{EP}/dialogue/lines', exist_ok=True); os.makedirs(f'{EP}/output', exist_ok=True)
 TMP = tempfile.mkdtemp()
@@ -85,7 +86,7 @@ for l in tl['lines']:
     k, ch = l['id'], l['character']
     if k not in picks: print(k, ch, 'ATLANDI: TTS yok'); continue
     pk = picks[k]; post = prof[ch]['post']
-    x = load(f'{EP}/dialogue/tts/{k}.mp3'); w = refine(x, pk['words'])
+    x = load(f'{EP}/dialogue/{TTSDIR}/{k}.mp3'); w = refine(x, pk['words'])
     c = CORR.get(k, {}); cs = c.get('starts', [0] * len(l['orig_words'])); ce = c.get('end', 0)
     o = [dict(ow, start=ow['start'] - cs[j] / 1000) for j, ow in enumerate(l['orig_words'])]
     o[-1]['end'] -= ce / 1000
@@ -125,4 +126,4 @@ for l in tl['lines']:
     print(k, ch, f"tts {report[k]['tts_speech_s']}s -> orig {report[k]['orig_speech_s']}s", 'planned offsets ms', offs)
 dlg *= 10 ** (-6 / 20) / (np.abs(dlg).max() + 1e-9)
 sf.write(f"{EP}/output/EKSADO_EP{tl['episode']:02d}_DIALOGUE.wav", np.stack([dlg, dlg], 1), SR, subtype='PCM_24')
-json.dump(report, open(f'{EP}/dialogue/tts/align_report.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(report, open(f'{EP}/dialogue/{TTSDIR}/align_report.json', 'w'), ensure_ascii=False, indent=1)

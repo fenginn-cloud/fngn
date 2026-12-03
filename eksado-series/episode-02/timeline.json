@@ -88,23 +88,18 @@
    "id": "L02",
    "scene": 1,
    "character": "abu_dabi",
-   "script": "Ne demek istiyorsun?",
+   "script": "Nasıl yani?",
    "spoken_original": "Ne demek istiyorsun?",
    "orig_start": 6.86,
    "orig_end": 7.7,
    "orig_words": [
     {
-     "text": "Ne",
+     "text": "Nasıl",
      "start": 6.86,
-     "end": 6.92
-    },
-    {
-     "text": "demek",
-     "start": 6.96,
      "end": 7.2
     },
     {
-     "text": "istiyorsun?",
+     "text": "yani?",
      "start": 7.24,
      "end": 7.7
     }

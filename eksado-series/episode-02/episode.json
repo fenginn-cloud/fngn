@@ -52,11 +52,11 @@
    "id": "L02",
    "scene": 1,
    "character": "abu_dabi",
-   "script": "Ne demek istiyorsun?",
+   "script": "Nasıl yani?",
    "emotion": "şaşkın, sorgulayıcı",
-   "tts_prompt": "[surprised, questioning] Ne demek istiyorsun?",
-   "subtitle": "Ne demek istiyorsun?",
-   "text_source": "senaryo"
+   "tts_prompt": "[surprised, questioning] Nasıl yani?",
+   "subtitle": "*Nasıl* yani?",
+   "text_source": "kullanıcı düzeltmesi (videoda Abu Dabi'nin ağız hareketi)"
   },
   {
    "id": "L03",

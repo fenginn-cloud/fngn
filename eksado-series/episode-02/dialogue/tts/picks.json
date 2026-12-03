@@ -321,22 +321,24 @@
   "L11": {
    "voice": "Mert",
    "voice_id": "c5tto6xUVjDFIgUHBmVF",
-   "take": 2,
+   "take": 1,
    "prompt": "[curious, serious] Ne oldu?",
    "stability": 0.5,
+   "model": "eleven_multilingual_v2",
+   "speed": 1.0,
    "pronunciation_errors": 0,
    "heard": "Ne oldu?",
    "word_source": "scribe",
    "words": [
     [
      "Ne",
-     0.34,
-     0.44
+     0.06,
+     0.16
     ],
     [
      "oldu?",
-     0.52,
-     0.76
+     0.22,
+     0.46
     ]
    ]
   },
@@ -460,6 +462,30 @@
      "inanmazsın.",
      2.06,
      2.72
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 2,
+   "prompt": "[surprised, questioning] Nasıl yani?",
+   "stability": 0.45,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.71,
+   "pronunciation_errors": 0,
+   "heard": "Nasıl yani?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Nasıl",
+     0.12,
+     0.52
+    ],
+    [
+     "yani?",
+     0.58,
+     1.06
     ]
    ]
   }

@@ -1,0 +1,218 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[wise, serious, slowly] O çizimlere dışarıdan kimse ulaşamazdı.",
+   "stability": 0.55,
+   "model": "eleven_multilingual_v2",
+   "speed": 1.06,
+   "pronunciation_errors": 0,
+   "heard": "O çizimlere dışarıdan kimse ulaşamazdı.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "çizimlere",
+     0.18,
+     0.64
+    ],
+    [
+     "dışarıdan",
+     0.7,
+     1.2
+    ],
+    [
+     "kimse",
+     1.24,
+     1.5
+    ],
+    [
+     "ulaşamazdı.",
+     1.54,
+     2.24
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 3,
+   "prompt": "[surprised, questioning] Nasıl yani?",
+   "stability": 0.55,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.7,
+   "pronunciation_errors": 0,
+   "heard": "Nasıl yani?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Nasıl",
+     0.14,
+     0.5
+    ],
+    [
+     "yani?",
+     0.54,
+     0.98
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[serious, determined] Bunu yapan... aramızdan biri.",
+   "stability": 0.45,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.83,
+   "pronunciation_errors": 0,
+   "heard": "Bunu yapan aramızdan biri.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bunu",
+     0.1,
+     0.32
+    ],
+    [
+     "yapan",
+     0.38,
+     0.84
+    ],
+    [
+     "aramızdan",
+     1.24,
+     1.88
+    ],
+    [
+     "biri.",
+     1.92,
+     2.26
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[serious, stern] O zaman kimseye güvenemeyiz.",
+   "stability": 0.45,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.83,
+   "pronunciation_errors": 0,
+   "heard": "O zaman kimseye güvenemeyiz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.1,
+     0.16
+    ],
+    [
+     "zaman",
+     0.22,
+     0.5
+    ],
+    [
+     "kimseye",
+     0.56,
+     0.94
+    ],
+    [
+     "güvenemeyiz.",
+     1.02,
+     1.72
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 3,
+   "prompt": "[cold, slow] Bir şeylerden şüpheleniyorlar mı?",
+   "stability": 0.55,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.73,
+   "pronunciation_errors": 0,
+   "heard": "Bir şeylerden şüpheleniyorlar mı?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bir",
+     0.12,
+     0.24
+    ],
+    [
+     "şeylerden",
+     0.3,
+     0.94
+    ],
+    [
+     "şüpheleniyorlar",
+     1.02,
+     1.98
+    ],
+    [
+     "mı?",
+     2.04,
+     2.14
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 3,
+   "prompt": "[whispers, nervous] Evet. [whispers, hurried] Los Ancelıs da işin içine girdi.",
+   "stability": 0.55,
+   "model": "eleven_multilingual_v2",
+   "speed": 0.89,
+   "pronunciation_errors": 1,
+   "heard": "Evet, Los Angeles da işin içine girdi.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Evet,",
+     0.16,
+     0.44
+    ],
+    [
+     "Los",
+     0.78,
+     0.94
+    ],
+    [
+     "Angeles",
+     1.02,
+     1.34
+    ],
+    [
+     "da",
+     1.38,
+     1.44
+    ],
+    [
+     "işin",
+     1.48,
+     1.68
+    ],
+    [
+     "içine",
+     1.74,
+     1.96
+    ],
+    [
+     "girdi.",
+     1.98,
+     2.26
+    ]
+   ]
+  }
+ }
+}
