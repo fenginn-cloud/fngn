@@ -46,7 +46,7 @@ Kaynak: `input/ep04_source.mp4`. Görüntü 1080×1920, 30 fps, 1636 kare, 54,53
   - 'Efendim?' 49,44'te bitiyor, gizemli ses 49,72'de başlıyor.
   - 'Paris'ten sonra kısa duraklama var; 'Ama' 51,52 sn'de.
   - Replik 53,42'de bitiyor; sonrasındaki tepki payı ve müzik vurgusu korundu.
-- **10,0–33,2 sn:** L09 sonrasındaki dramatik sessizlik (30,3–33,2 sn) boş bırakıldı.
+- **Dramatik sessizlik:** L09 sonrasındaki dramatik sessizlik (30,3–33,2 sn) boş bırakıldı.
 - **Tam miks dökümü:** Tam miks iki bağımsız Scribe dökümünde de metinle birebir aynı. 76 kelimenin tamamı doğru, fazladan veya eski konuşma yok, son kelimeler kesilmiyor.
 - **Eski sesler:** Orijinal konuşma MDX (Kim_Vocal_2) ile ayrıldı ve replik aralıklarında tamamen kapatıldı. Arka plan kökünde konuşma bulunmadı (Scribe ile doğrulandı).
 - **Korunan orijinal sesler:** Kapı, koridor, fabrika, horlama (35,8–39,4 sn), Paris'in uyanma tepkisi, telefon zili ve final müzik vurgusu orijinal ses kayıtlarından geliyor. Konuşmasız anlarda konuşma köküne kaymış efekt parçaları da geri eklendi. Yeni efekt eklenmedi, hiçbir efekt iki kez kullanılmadı.
