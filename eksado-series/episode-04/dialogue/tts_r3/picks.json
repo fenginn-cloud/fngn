@@ -1,0 +1,23 @@
+{
+ "lines": {
+  "L13": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[sleepy] [quickly] Efendim?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Efendim?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Efendim?",
+     0.12,
+     0.62
+    ]
+   ]
+  }
+ }
+}

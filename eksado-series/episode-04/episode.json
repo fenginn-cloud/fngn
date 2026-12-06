@@ -1,0 +1,159 @@
+{
+ "episode": 4,
+ "title": "Geri Dönüş",
+ "source": "input/ep04_source.mp4",
+ "duration": 54.533,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Venedik'in odası",
+   "start": 0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Koridor ve fabrikaya yürüyüş",
+   "start": 15.067,
+   "end": 19.433
+  },
+  {
+   "id": 3,
+   "name": "Fabrikadaki tartışma",
+   "start": 19.433,
+   "end": 39.5
+  },
+  {
+   "id": 4,
+   "name": "Oslo ve Pembe Köşk",
+   "start": 39.5,
+   "end": 45.067
+  },
+  {
+   "id": 5,
+   "name": "Paris ve telefon",
+   "start": 45.067,
+   "end": 54.533
+  }
+ ],
+ "no_subtitles": true,
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe dökümü yalnızca zamanlama için; bozuk kelimeleri kullanılmadı. Scribe \"şimdi de\" → tek kelime \"şimdilik\". TTS metninde özel isim + ek kesme işaretsiz (Venediki).",
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Çizimlerin çalındığı gece hesabına giriş yapılmış.",
+   "emotion": "Ciddi, sorgulayıcı",
+   "tts_prompt": "[serious, questioning] Çizimlerin çalındığı gece hesabına giriş yapılmış."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "O hesabı üç yıl önce kapattırmıştım.",
+   "emotion": "Savunmacı, kendinden emin",
+   "tts_prompt": "[defensive, confident] O hesabı üç yıl önce kapattırmıştım."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Peki, bunu kim yapmış olabilir?",
+   "emotion": "Kuşkulu, cevap bekleyen",
+   "tts_prompt": "[suspicious] Peki, bunu kim yapmış olabilir?"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Üç yıl önce şirketten ayrılan birini hatırlıyor musun?",
+   "emotion": "Ölçülü, geçmişi hatırlatan",
+   "tts_prompt": "[serious, measured] Üç yıl önce şirketten ayrılan birini hatırlıyor musun?"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "Venedik! Daha konuşmamız bitmedi!",
+   "emotion": "Arkasından sesleniyor; kararlı ve gergin",
+   "tts_prompt": "[calling out, tense] Venedik! Daha konuşmamız bitmedi!"
+  },
+  {
+   "id": "L06",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Ama onun şirketle bütün bağlantısını kesmiştik!",
+   "emotion": "Öfkeli ve şaşkın",
+   "tts_prompt": "[angry, shocked] Ama onun şirketle bütün bağlantısını kesmiştik!"
+  },
+  {
+   "id": "L07",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Sen öyle sanıyorsun!",
+   "emotion": "Keskin karşılık",
+   "tts_prompt": "[sharp] Sen öyle sanıyorsun!"
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Ayrılmadan önce benimle görüşmüştü.",
+   "emotion": "Ciddi, sakladığı bilgiyi açıklıyor",
+   "tts_prompt": "[serious] Ayrılmadan önce benimle görüşmüştü."
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Bunu neden bana daha önce söylemedin?",
+   "emotion": "Kırgınlık ve öfke",
+   "tts_prompt": "[hurt, bitter] Bunu neden bana daha önce söylemedin?",
+   "tts_prompt_v1": "[hurt, angry] Bunu neden bana daha önce söylemedin?"
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Çünkü bana senden uzak durmamı söylemişti.",
+   "emotion": "Alçak, ciddi, yüzleşme",
+   "tts_prompt": "[serious, low voice] Çünkü bana senden uzak durmamı söylemişti."
+  },
+  {
+   "id": "L11",
+   "scene": 4,
+   "character": "oslo",
+   "script": "Venedik'i daha önce hiç böyle görmemiştim.",
+   "emotion": "Endişeli, etkilenmiş",
+   "tts_prompt": "[worried] Venediki daha önce hiç böyle görmemiştim."
+  },
+  {
+   "id": "L12",
+   "scene": 4,
+   "character": "pembe_kosk",
+   "script": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "emotion": "Kaygılı, temkinli; anlaşılır",
+   "tts_prompt": "[anxious] [quickly] Bence ikisi de bize bir şeyler anlatmıyor.",
+   "tts_prompt_v1": "[anxious, careful] Bence ikisi de bize bir şeyler anlatmıyor."
+  },
+  {
+   "id": "L13",
+   "scene": 5,
+   "character": "paris",
+   "script": "Efendim?",
+   "emotion": "Yeni uyanmış, doğal ve kısa",
+   "tts_prompt": "[sleepy] [quickly] Efendim?",
+   "tts_prompt_v1": "[sleepy, just woke up] Efendim?"
+  },
+  {
+   "id": "L14",
+   "scene": 5,
+   "character": "gizemli_arayan",
+   "script": "Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "emotion": "Sakin, gizli bilgi veriyor",
+   "tts_prompt": "[calm, mysterious] Paris. Geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "tts_prompt_v1": "[calm, mysterious] Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın."
+  }
+ ]
+}

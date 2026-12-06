@@ -1,0 +1,344 @@
+{
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04/dialogue/tts_r2/takes/L09_t1.mp3",
+   "heard": "Bunu neden bana daha önce söylemedin?",
+   "errors": 0,
+   "timing_cost": 0.234,
+   "duration_ratio": 0.852,
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.34
+    ],
+    [
+     "neden",
+     0.4,
+     0.76
+    ],
+    [
+     "bana",
+     0.78,
+     0.98
+    ],
+    [
+     "daha",
+     1.02,
+     1.2
+    ],
+    [
+     "önce",
+     1.24,
+     1.42
+    ],
+    [
+     "söylemedin?",
+     1.5,
+     2.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.85,
+   "file": "episode-04/dialogue/tts_r2/takes/L09_t2.mp3",
+   "heard": "Bunu neden bana daha önce söylemedin?",
+   "errors": 0,
+   "timing_cost": 0.236,
+   "duration_ratio": 0.852,
+   "words": [
+    [
+     "Bunu",
+     0.1,
+     0.32
+    ],
+    [
+     "neden",
+     0.4,
+     0.74
+    ],
+    [
+     "bana",
+     0.78,
+     0.98
+    ],
+    [
+     "daha",
+     1.02,
+     1.22
+    ],
+    [
+     "önce",
+     1.24,
+     1.42
+    ],
+    [
+     "söylemedin?",
+     1.5,
+     2.06
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.85,
+   "file": "episode-04/dialogue/tts_r2/takes/L09_t3.mp3",
+   "heard": "Bunu neden bana daha önce söylemedin?",
+   "errors": 0,
+   "timing_cost": 0.221,
+   "duration_ratio": 0.861,
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.34
+    ],
+    [
+     "neden",
+     0.4,
+     0.74
+    ],
+    [
+     "bana",
+     0.78,
+     0.98
+    ],
+    [
+     "daha",
+     1.02,
+     1.2
+    ],
+    [
+     "önce",
+     1.26,
+     1.44
+    ],
+    [
+     "söylemedin?",
+     1.52,
+     2.1
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04/dialogue/tts_r2/takes/L12_t1.mp3",
+   "heard": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "errors": 0,
+   "timing_cost": 0.132,
+   "duration_ratio": 0.963,
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.46
+    ],
+    [
+     "ikisi",
+     0.5,
+     0.78
+    ],
+    [
+     "de",
+     0.82,
+     0.9
+    ],
+    [
+     "bize",
+     0.92,
+     1.1
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şeyler",
+     1.24,
+     1.52
+    ],
+    [
+     "anlatmıyor.",
+     1.58,
+     2.22
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.96,
+   "file": "episode-04/dialogue/tts_r2/takes/L12_t2.mp3",
+   "heard": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "errors": 0,
+   "timing_cost": 0.146,
+   "duration_ratio": 0.953,
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.46
+    ],
+    [
+     "ikisi",
+     0.52,
+     0.78
+    ],
+    [
+     "de",
+     0.82,
+     0.9
+    ],
+    [
+     "bize",
+     0.92,
+     1.1
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şeyler",
+     1.24,
+     1.54
+    ],
+    [
+     "anlatmıyor.",
+     1.6,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.96,
+   "file": "episode-04/dialogue/tts_r2/takes/L12_t3.mp3",
+   "heard": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "errors": 0,
+   "timing_cost": 0.141,
+   "duration_ratio": 0.963,
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.46
+    ],
+    [
+     "ikisi",
+     0.5,
+     0.76
+    ],
+    [
+     "de",
+     0.8,
+     0.88
+    ],
+    [
+     "bize",
+     0.9,
+     1.08
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şeyler",
+     1.24,
+     1.5
+    ],
+    [
+     "anlatmıyor.",
+     1.54,
+     2.22
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04/dialogue/tts_r2/takes/L13_t1.mp3",
+   "heard": "Efendim?",
+   "errors": 0,
+   "timing_cost": 1.216,
+   "duration_ratio": 1.5,
+   "words": [
+    [
+     "Efendim?",
+     0.22,
+     0.94
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-04/dialogue/tts_r2/takes/L13_t2.mp3",
+   "heard": "Handım.",
+   "errors": 1,
+   "timing_cost": 0.24,
+   "duration_ratio": 1.083,
+   "words": [
+    [
+     "Handım.",
+     0.32,
+     0.84
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-04/dialogue/tts_r2/takes/L13_t3.mp3",
+   "heard": "Efendim?",
+   "errors": 0,
+   "timing_cost": 1.045,
+   "duration_ratio": 1.417,
+   "words": [
+    [
+     "Efendim?",
+     0.24,
+     0.92
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

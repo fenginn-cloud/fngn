@@ -1,0 +1,61 @@
+{
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04/dialogue/tts_r3/takes/L13_t1.mp3",
+   "heard": "Efendim?",
+   "errors": 0,
+   "timing_cost": 0.122,
+   "duration_ratio": 1.042,
+   "words": [
+    [
+     "Efendim?",
+     0.12,
+     0.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.04,
+   "file": "episode-04/dialogue/tts_r3/takes/L13_t2.mp3",
+   "heard": "Efendim?",
+   "errors": 0,
+   "timing_cost": 0.122,
+   "duration_ratio": 1.042,
+   "words": [
+    [
+     "Efendim?",
+     0.12,
+     0.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.04,
+   "file": "episode-04/dialogue/tts_r3/takes/L13_t3.mp3",
+   "heard": "Efendim?",
+   "errors": 0,
+   "timing_cost": 0.128,
+   "duration_ratio": 0.958,
+   "words": [
+    [
+     "Efendim?",
+     0.14,
+     0.6
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

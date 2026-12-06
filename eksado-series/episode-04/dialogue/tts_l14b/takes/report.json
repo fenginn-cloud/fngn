@@ -1,0 +1,166 @@
+{
+ "L14": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04/dialogue/tts_l14b/takes/L14_t1.mp3",
+   "heard": "Paz, geri dönüyorum ama şimdilik kimsenin haberi olmasın.",
+   "errors": 1,
+   "timing_cost": 0.119,
+   "duration_ratio": 1.053,
+   "words": [
+    [
+     "Paz,",
+     0.1,
+     0.52
+    ],
+    [
+     "geri",
+     0.94,
+     1.12
+    ],
+    [
+     "dönüyorum",
+     1.16,
+     1.6
+    ],
+    [
+     "ama",
+     2.12,
+     2.26
+    ],
+    [
+     "şimdilik",
+     2.32,
+     2.76
+    ],
+    [
+     "kimsenin",
+     2.82,
+     3.26
+    ],
+    [
+     "haberi",
+     3.3,
+     3.56
+    ],
+    [
+     "olmasın.",
+     3.62,
+     4.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.05,
+   "file": "episode-04/dialogue/tts_l14b/takes/L14_t2.mp3",
+   "heard": "Peki, geri dönüyorum ama şimdilik kimsenin haberi olmasın.",
+   "errors": 1,
+   "timing_cost": 0.146,
+   "duration_ratio": 1.059,
+   "words": [
+    [
+     "Peki,",
+     0.1,
+     0.54
+    ],
+    [
+     "geri",
+     0.96,
+     1.16
+    ],
+    [
+     "dönüyorum",
+     1.18,
+     1.62
+    ],
+    [
+     "ama",
+     2.12,
+     2.28
+    ],
+    [
+     "şimdilik",
+     2.32,
+     2.76
+    ],
+    [
+     "kimsenin",
+     2.82,
+     3.26
+    ],
+    [
+     "haberi",
+     3.3,
+     3.58
+    ],
+    [
+     "olmasın.",
+     3.64,
+     4.059
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.05,
+   "file": "episode-04/dialogue/tts_l14b/takes/L14_t3.mp3",
+   "heard": "Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "errors": 0,
+   "timing_cost": 0.159,
+   "duration_ratio": 1.064,
+   "words": [
+    [
+     "Paris,",
+     0.12,
+     0.54
+    ],
+    [
+     "geri",
+     0.98,
+     1.16
+    ],
+    [
+     "dönüyorum.",
+     1.18,
+     1.64
+    ],
+    [
+     "Ama",
+     2.1,
+     2.28
+    ],
+    [
+     "şimdilik",
+     2.38,
+     2.84
+    ],
+    [
+     "kimsenin",
+     2.9,
+     3.32
+    ],
+    [
+     "haberi",
+     3.36,
+     3.62
+    ],
+    [
+     "olmasın.",
+     3.68,
+     4.1
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

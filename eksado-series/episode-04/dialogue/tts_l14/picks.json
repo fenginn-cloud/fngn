@@ -1,0 +1,58 @@
+{
+ "lines": {
+  "L14": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 2,
+   "prompt": "[calm, mysterious] Paris. Geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.04,
+   "pronunciation_errors": 0,
+   "heard": "Paris, geri dönüyorum ama şimdilik kimsenin haberi olmasın.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Paris,",
+     0.12,
+     0.58
+    ],
+    [
+     "geri",
+     1.14,
+     1.34
+    ],
+    [
+     "dönüyorum",
+     1.36,
+     1.78
+    ],
+    [
+     "ama",
+     2.3,
+     2.44
+    ],
+    [
+     "şimdilik",
+     2.48,
+     2.9
+    ],
+    [
+     "kimsenin",
+     2.96,
+     3.38
+    ],
+    [
+     "haberi",
+     3.42,
+     3.66
+    ],
+    [
+     "olmasın.",
+     3.72,
+     4.12
+    ]
+   ]
+  }
+ }
+}

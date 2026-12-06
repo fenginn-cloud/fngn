@@ -369,5 +369,76 @@
   "rejected_voices": []
  },
  "_phone_fx": "Telefon efekti yalnızca karşı taraftan telefonda duyulan sese (episode/timeline 'fx':'phone'): 300–3400 Hz bant, hafif doyum, kısa oda; kamera konuşanın mekânındaysa doğal ses.",
- "_v4_prompting": "eleven_v4 kuralları (EP03 dersi): v4'te speed parametresi etkisiz. Tempo yalnızca etiketle ayarlanır: [fast-paced] / [quickly]. Yavaşlatan etiketlerden ([hesitant], [thoughtful], [quietly], [lowering voice]) ve '...' kullanımından kaçın; bunlar okumayı %30–50 uzatıyor ve ağza oturtmak için yapılan sıkıştırma telaffuzu bozuyor. Hedef: ham take süresi ağız süresinin %95–110'u. Yabancı özel isimleri olduğu gibi yaz (\"Los Angeles'ın\"); fonetik Türkçe yazım (\"Ancelıs\") v4'te bozuk okunuyor. Türkçe özel isim + ek: kesme işaretli yazım (\"Venedik'in\") bazı seslerde bozuk okunuyor (Mert: Venüs'ün/Veneti'nin); TTS metninde kesme işaretsiz yaz (\"Venedikin\"), altyazıda doğru yazım kalır. Her take Scribe ile kontrol edilir; hatalı take seçilmez."
+ "_v4_prompting": "eleven_v4 kuralları (EP03 dersi): v4'te speed parametresi etkisiz. Tempo yalnızca etiketle ayarlanır: [fast-paced] / [quickly]. Yavaşlatan etiketlerden ([hesitant], [thoughtful], [quietly], [lowering voice]) ve '...' kullanımından kaçın; bunlar okumayı %30–50 uzatıyor ve ağza oturtmak için yapılan sıkıştırma telaffuzu bozuyor. Hedef: ham take süresi ağız süresinin %95–110'u. Yabancı özel isimleri olduğu gibi yaz (\"Los Angeles'ın\"); fonetik Türkçe yazım (\"Ancelıs\") v4'te bozuk okunuyor. Türkçe özel isim + ek: kesme işaretli yazım (\"Venedik'in\") bazı seslerde bozuk okunuyor (Mert: Venüs'ün/Veneti'nin); TTS metninde kesme işaretsiz yaz (\"Venedikin\"), altyazıda doğru yazım kalır. Her take Scribe ile kontrol edilir; hatalı take seçilmez.",
+ "paris": {
+  "role": "EKSADO çalışanı (fabrikada uyuyakalan genç kadın, telefonu açan)",
+  "voice_name": "Kardelen - Warm Female Narrator (30–35 yaş, doğal sohbet tonu, İstanbul)",
+  "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 100,
+   "lowshelf": null,
+   "presence_db": 1.0,
+   "deess": 0.35,
+   "comp_ratio": 2.5,
+   "level_db": -20.5
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Doğal, yetişkin genç kadın; EP04: yeni uyanmış, uykulu, kısa. Etiketler: [sleepy, just woke up]",
+  "rejected_voices": [],
+  "first_episode": 4,
+  "selection_note": "EP04: projede Paris sesi yoktu; görüntüye (genç yetişkin kadın) uygun, diğer kadın seslerinden (İrem, Fili, Ecem) farklı, doğal Türkçe sohbet sesi seçildi."
+ },
+ "gizemli_arayan": {
+  "role": "Telefondaki gizemli ses (3 yıl önce şirketten ayrılan kişi olduğu ima ediliyor; kimliği açıklanmaz)",
+  "voice_name": "Kerem - Refined, Articulate & Poised (olgun erkek, orta-pes, sakin)",
+  "voice_id": "JxVRMGmWEfJgf2BnzIup",
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 70,
+   "lowshelf": [
+    130,
+    1.5
+   ],
+   "presence_db": 1.0,
+   "deess": 0.3,
+   "comp_ratio": 2.5,
+   "level_db": -20
+  },
+  "locked": true,
+  "since_episode": 2,
+  "delivery_style": "Olgun, sakin, kontrollü, gizemli; yalnızca telefondan duyulur (fx phone_light). Etiketler: [calm, mysterious]",
+  "rejected_voices": [],
+  "first_episode": 4,
+  "selection_note": "EP04: kullanıcı 'olgun erkek, sakin, kontrollü, gizemli' istedi. Kayıtlı 'gizemli' (Agit, EP01 hain) genç erkek ve gergin fısıltı profilinde → ayrı karakter olarak yeni ses. Diğer erkek seslerinden (Sefik, Recep Sağlık, Atakan, Mert) farklı."
+ }
 }

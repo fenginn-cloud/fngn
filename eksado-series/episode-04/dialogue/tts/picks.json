@@ -1,0 +1,582 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[serious, questioning] Çizimlerin çalındığı gece hesabına giriş yapılmış.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Çizimlerin çalındığı gece hesabına giriş yapılmış.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çizimlerin",
+     0.12,
+     0.64
+    ],
+    [
+     "çalındığı",
+     0.72,
+     1.16
+    ],
+    [
+     "gece",
+     1.24,
+     1.52
+    ],
+    [
+     "hesabına",
+     1.62,
+     2.14
+    ],
+    [
+     "giriş",
+     2.2,
+     2.46
+    ],
+    [
+     "yapılmış.",
+     2.52,
+     3.06
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[defensive, confident] O hesabı üç yıl önce kapattırmıştım.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.09,
+   "pronunciation_errors": 0,
+   "heard": "O hesabı üç yıl önce kapattırmıştım.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.14,
+     0.18
+    ],
+    [
+     "hesabı",
+     0.24,
+     0.74
+    ],
+    [
+     "üç",
+     0.82,
+     0.96
+    ],
+    [
+     "yıl",
+     1.0,
+     1.1
+    ],
+    [
+     "önce",
+     1.14,
+     1.34
+    ],
+    [
+     "kapattırmıştım.",
+     1.4,
+     2.22
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[suspicious] Peki, bunu kim yapmış olabilir?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Peki, bunu kim yapmış olabilir?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki,",
+     0.2,
+     0.58
+    ],
+    [
+     "bunu",
+     1.24,
+     1.48
+    ],
+    [
+     "kim",
+     1.54,
+     1.7
+    ],
+    [
+     "yapmış",
+     1.76,
+     2.1
+    ],
+    [
+     "olabilir?",
+     2.16,
+     2.66
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[serious, measured] Üç yıl önce şirketten ayrılan birini hatırlıyor musun?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Üç yıl önce şirketten ayrılan birini hatırlıyor musun?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Üç",
+     0.14,
+     0.28
+    ],
+    [
+     "yıl",
+     0.34,
+     0.44
+    ],
+    [
+     "önce",
+     0.52,
+     0.84
+    ],
+    [
+     "şirketten",
+     1.06,
+     1.54
+    ],
+    [
+     "ayrılan",
+     1.6,
+     1.96
+    ],
+    [
+     "birini",
+     2.0,
+     2.28
+    ],
+    [
+     "hatırlıyor",
+     2.32,
+     2.78
+    ],
+    [
+     "musun?",
+     2.84,
+     3.12
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[calling out, tense] Venedik! Daha konuşmamız bitmedi!",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.97,
+   "pronunciation_errors": 0,
+   "heard": "Venedik! Daha konuşmamız bitmedi.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik!",
+     0.12,
+     0.58
+    ],
+    [
+     "Daha",
+     0.98,
+     1.14
+    ],
+    [
+     "konuşmamız",
+     1.2,
+     1.76
+    ],
+    [
+     "bitmedi.",
+     1.82,
+     2.28
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[angry, shocked] Ama onun şirketle bütün bağlantısını kesmiştik!",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Ama onun şirketle bütün bağlantısını kesmiştik.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ama",
+     0.14,
+     0.34
+    ],
+    [
+     "onun",
+     0.4,
+     0.6
+    ],
+    [
+     "şirketle",
+     0.68,
+     1.14
+    ],
+    [
+     "bütün",
+     1.18,
+     1.44
+    ],
+    [
+     "bağlantısını",
+     1.48,
+     2.1
+    ],
+    [
+     "kesmiştik.",
+     2.16,
+     2.88
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[sharp] Sen öyle sanıyorsun!",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.88,
+   "pronunciation_errors": 0,
+   "heard": "Sen öyle sanıyorsun.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sen",
+     0.18,
+     0.38
+    ],
+    [
+     "öyle",
+     0.44,
+     0.66
+    ],
+    [
+     "sanıyorsun.",
+     0.72,
+     1.3
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[serious] Ayrılmadan önce benimle görüşmüştü.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.03,
+   "pronunciation_errors": 0,
+   "heard": "Ayrılmadan önce benimle görüşmüştü.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ayrılmadan",
+     0.14,
+     0.72
+    ],
+    [
+     "önce",
+     0.8,
+     1.06
+    ],
+    [
+     "benimle",
+     1.28,
+     1.64
+    ],
+    [
+     "görüşmüştü.",
+     1.68,
+     2.32
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[hurt, bitter] Bunu neden bana daha önce söylemedin?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.85,
+   "pronunciation_errors": 0,
+   "heard": "Bunu neden bana daha önce söylemedin?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.34
+    ],
+    [
+     "neden",
+     0.4,
+     0.74
+    ],
+    [
+     "bana",
+     0.78,
+     0.98
+    ],
+    [
+     "daha",
+     1.02,
+     1.2
+    ],
+    [
+     "önce",
+     1.26,
+     1.44
+    ],
+    [
+     "söylemedin?",
+     1.52,
+     2.1
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[serious, low voice] Çünkü bana senden uzak durmamı söylemişti.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Çünkü bana senden uzak durmamı söylemişti.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çünkü",
+     0.2,
+     0.5
+    ],
+    [
+     "bana",
+     0.54,
+     0.82
+    ],
+    [
+     "senden",
+     1.1,
+     1.48
+    ],
+    [
+     "uzak",
+     1.54,
+     1.8
+    ],
+    [
+     "durmamı",
+     1.84,
+     2.2
+    ],
+    [
+     "söylemişti.",
+     2.26,
+     2.88
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 3,
+   "prompt": "[worried] Venediki daha önce hiç böyle görmemiştim.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.99,
+   "pronunciation_errors": 0,
+   "heard": "Venedik'i daha önce hiç böyle görmemiştim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik'i",
+     0.26,
+     0.76
+    ],
+    [
+     "daha",
+     0.9,
+     1.1
+    ],
+    [
+     "önce",
+     1.16,
+     1.38
+    ],
+    [
+     "hiç",
+     1.46,
+     1.64
+    ],
+    [
+     "böyle",
+     1.7,
+     1.94
+    ],
+    [
+     "görmemiştim.",
+     1.98,
+     2.68
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 1,
+   "prompt": "[anxious] [quickly] Bence ikisi de bize bir şeyler anlatmıyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.46
+    ],
+    [
+     "ikisi",
+     0.5,
+     0.78
+    ],
+    [
+     "de",
+     0.82,
+     0.9
+    ],
+    [
+     "bize",
+     0.92,
+     1.1
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şeyler",
+     1.24,
+     1.52
+    ],
+    [
+     "anlatmıyor.",
+     1.58,
+     2.22
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[sleepy] [quickly] Efendim?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Efendim?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Efendim?",
+     0.12,
+     0.62
+    ]
+   ]
+  },
+  "L14": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 3,
+   "prompt": "[calm, mysterious] Paris. Geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.04,
+   "pronunciation_errors": 0,
+   "heard": "Paris. Geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Paris.",
+     0.12,
+     0.58
+    ],
+    [
+     "Geri",
+     1.14,
+     1.32
+    ],
+    [
+     "dönüyorum.",
+     1.36,
+     1.78
+    ],
+    [
+     "Ama",
+     2.28,
+     2.44
+    ],
+    [
+     "şimdilik",
+     2.48,
+     2.86
+    ],
+    [
+     "kimsenin",
+     2.96,
+     3.36
+    ],
+    [
+     "haberi",
+     3.4,
+     3.66
+    ],
+    [
+     "olmasın.",
+     3.72,
+     4.12
+    ]
+   ],
+   "source_dir": "tts_l14",
+   "note": "Telefon filtresi sonrası Scribe 2/2 \"Paris\" duydu"
+  }
+ }
+}

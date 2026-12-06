@@ -14,7 +14,9 @@ for k, o in [('color_space', '-colorspace'), ('color_transfer', '-color_trc'), (
 if '-colorspace' not in col: col += ['-colorspace', 'bt709', '-color_trc', 'bt709', '-color_primaries', 'bt709', '-color_range', 'tv']
 scale = 'scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,setsar=1'
 ass = f'{EP}/subtitles/EKSADO_EP{E:02d}_SUBTITLES.ass'
-for name, vf in [('NO_SUBTITLES', scale), ('FINAL', f"{scale},ass={ass}:fontsdir={FONTS}")]:
+outs = [('NO_SUBTITLES', scale), ('FINAL', f"{scale},ass={ass}:fontsdir={FONTS}")]
+if cfg.get('no_subtitles'): outs = [('FINAL', scale)]  # bölüm altyazısız teslim (ör. EP04 kullanıcı isteği)
+for name, vf in outs:
     out = f'{EP}/output/EKSADO_EP{E:02d}_{name}.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-i', f'{EP}/output/EKSADO_EP{E:02d}_MASTER_AUDIO.wav',
                     '-map', '0:v:0', '-map', '1:a:0', '-vf', vf + ',format=yuv420p', '-r', '30', '-fps_mode', 'cfr',

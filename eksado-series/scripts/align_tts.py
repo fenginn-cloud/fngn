@@ -118,12 +118,15 @@ for l in tl['lines']:
     act = np.abs(out) > np.abs(out).max() * .05
     out *= 10 ** (post.get('level_db', -20) / 20) / (np.sqrt((out[act] ** 2).mean()) + 1e-12)
     out = process(out, post)
-    if l.get('fx') == 'phone':  # yalnızca karşı taraftan telefonda duyulan ses
+    PHONE = {'phone': 'highpass=f=320:poles=2,highpass=f=320:poles=2,lowpass=f=3400:poles=2,lowpass=f=3400:poles=2,'
+                      'equalizer=f=1700:t=q:w=1:g=5,asoftclip=type=tanh:param=1.6,acompressor=threshold=-20dB:ratio=4:attack=3:release=60,'
+                      'aecho=0.8:0.3:12:0.12',
+             # hafif telefon: dar bant ama anlaşılır; doyum ve oda yankısı yok (EP04 kullanıcı isteği)
+             'phone_light': 'highpass=f=300:poles=2,highpass=f=300:poles=2,lowpass=f=4500:poles=2,lowpass=f=4500:poles=2,'
+                            'equalizer=f=1800:t=q:w=1:g=3,acompressor=threshold=-22dB:ratio=3:attack=4:release=80'}
+    if l.get('fx') in PHONE:  # yalnızca karşı taraftan telefonda duyulan ses
         i_, o_ = f'{TMP}/ph_in.wav', f'{TMP}/ph_out.wav'; sf.write(i_, out, SR, subtype='FLOAT')
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', i_, '-af',
-                        'highpass=f=320:poles=2,highpass=f=320:poles=2,lowpass=f=3400:poles=2,lowpass=f=3400:poles=2,'
-                        'equalizer=f=1700:t=q:w=1:g=5,asoftclip=type=tanh:param=1.6,acompressor=threshold=-20dB:ratio=4:attack=3:release=60,'
-                        'aecho=0.8:0.3:12:0.12', '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', o_], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', i_, '-af', PHONE[l['fx']], '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', o_], check=True)
         y_, _ = sf.read(o_); y_ = y_[:len(out)]
         out = y_ * (np.sqrt((out ** 2).mean()) / (np.sqrt((y_ ** 2).mean()) + 1e-12)) * 10 ** (-1.5 / 20)
     sf.write(f'{EP}/dialogue/lines/{k}_{ch}.wav', out, SR, subtype='PCM_24')

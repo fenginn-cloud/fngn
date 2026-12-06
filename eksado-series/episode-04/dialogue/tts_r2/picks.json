@@ -1,0 +1,116 @@
+{
+ "lines": {
+  "L09": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[hurt, bitter] Bunu neden bana daha önce söylemedin?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.85,
+   "pronunciation_errors": 0,
+   "heard": "Bunu neden bana daha önce söylemedin?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bunu",
+     0.12,
+     0.34
+    ],
+    [
+     "neden",
+     0.4,
+     0.74
+    ],
+    [
+     "bana",
+     0.78,
+     0.98
+    ],
+    [
+     "daha",
+     1.02,
+     1.2
+    ],
+    [
+     "önce",
+     1.26,
+     1.44
+    ],
+    [
+     "söylemedin?",
+     1.52,
+     2.1
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Fili",
+   "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+   "take": 1,
+   "prompt": "[anxious] [quickly] Bence ikisi de bize bir şeyler anlatmıyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bence ikisi de bize bir şeyler anlatmıyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.46
+    ],
+    [
+     "ikisi",
+     0.5,
+     0.78
+    ],
+    [
+     "de",
+     0.82,
+     0.9
+    ],
+    [
+     "bize",
+     0.92,
+     1.1
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şeyler",
+     1.24,
+     1.52
+    ],
+    [
+     "anlatmıyor.",
+     1.58,
+     2.22
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 3,
+   "prompt": "[drowsy] Efendim?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Efendim?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Efendim?",
+     0.24,
+     0.92
+    ]
+   ]
+  }
+ }
+}

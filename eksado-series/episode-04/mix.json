@@ -1,0 +1,24 @@
+{
+ "_note": "EP04: orijinal müzik/ortam/efektler korunur. Yatak = MDX arka plan kökü + konuşma kökünün yalnızca konuşmasız anları (horlama, nefes, zil artığı, uyanma tepkisi); replik aralarında orijinal konuşma kökü tamamen kapalı. Seviye: orijinal denge (konuşma anlarında yatak/orijinal konuşma = -20.2 dB).",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -20.2,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    54.533,
+    0
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}
