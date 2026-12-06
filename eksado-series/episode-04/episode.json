@@ -36,7 +36,7 @@
    "end": 54.533
   }
  ],
- "no_subtitles": true,
+ "no_subtitles": false,
  "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe dökümü yalnızca zamanlama için; bozuk kelimeleri kullanılmadı. Scribe \"şimdi de\" → tek kelime \"şimdilik\". TTS metninde özel isim + ek kesme işaretsiz (Venediki).",
  "lines": [
   {
@@ -45,7 +45,8 @@
    "character": "venedik",
    "script": "Çizimlerin çalındığı gece hesabına giriş yapılmış.",
    "emotion": "Ciddi, sorgulayıcı",
-   "tts_prompt": "[serious, questioning] Çizimlerin çalındığı gece hesabına giriş yapılmış."
+   "tts_prompt": "[serious, questioning] Çizimlerin çalındığı gece hesabına giriş yapılmış.",
+   "subtitle": "Çizimlerin çalındığı gece / *hesabına* giriş yapılmış."
   },
   {
    "id": "L02",
@@ -53,7 +54,8 @@
    "character": "los_angeles",
    "script": "O hesabı üç yıl önce kapattırmıştım.",
    "emotion": "Savunmacı, kendinden emin",
-   "tts_prompt": "[defensive, confident] O hesabı üç yıl önce kapattırmıştım."
+   "tts_prompt": "[defensive, confident] O hesabı üç yıl önce kapattırmıştım.",
+   "subtitle": "O hesabı *üç* *yıl* *önce* / kapattırmıştım."
   },
   {
    "id": "L03",
@@ -61,7 +63,8 @@
    "character": "venedik",
    "script": "Peki, bunu kim yapmış olabilir?",
    "emotion": "Kuşkulu, cevap bekleyen",
-   "tts_prompt": "[suspicious] Peki, bunu kim yapmış olabilir?"
+   "tts_prompt": "[suspicious] Peki, bunu kim yapmış olabilir?",
+   "subtitle": "Peki, bunu kim / yapmış olabilir?"
   },
   {
    "id": "L04",
@@ -69,7 +72,8 @@
    "character": "los_angeles",
    "script": "Üç yıl önce şirketten ayrılan birini hatırlıyor musun?",
    "emotion": "Ölçülü, geçmişi hatırlatan",
-   "tts_prompt": "[serious, measured] Üç yıl önce şirketten ayrılan birini hatırlıyor musun?"
+   "tts_prompt": "[serious, measured] Üç yıl önce şirketten ayrılan birini hatırlıyor musun?",
+   "subtitle": "*Üç* *yıl* *önce* şirketten / ayrılan birini | hatırlıyor musun?"
   },
   {
    "id": "L05",
@@ -77,7 +81,8 @@
    "character": "los_angeles",
    "script": "Venedik! Daha konuşmamız bitmedi!",
    "emotion": "Arkasından sesleniyor; kararlı ve gergin",
-   "tts_prompt": "[calling out, tense] Venedik! Daha konuşmamız bitmedi!"
+   "tts_prompt": "[calling out, tense] Venedik! Daha konuşmamız bitmedi!",
+   "subtitle": "*Venedik!* | Daha konuşmamız bitmedi!"
   },
   {
    "id": "L06",
@@ -85,7 +90,8 @@
    "character": "venedik",
    "script": "Ama onun şirketle bütün bağlantısını kesmiştik!",
    "emotion": "Öfkeli ve şaşkın",
-   "tts_prompt": "[angry, shocked] Ama onun şirketle bütün bağlantısını kesmiştik!"
+   "tts_prompt": "[angry, shocked] Ama onun şirketle bütün bağlantısını kesmiştik!",
+   "subtitle": "Ama onun şirketle / bütün bağlantısını | *kesmiştik!*"
   },
   {
    "id": "L07",
@@ -93,7 +99,8 @@
    "character": "los_angeles",
    "script": "Sen öyle sanıyorsun!",
    "emotion": "Keskin karşılık",
-   "tts_prompt": "[sharp] Sen öyle sanıyorsun!"
+   "tts_prompt": "[sharp] Sen öyle sanıyorsun!",
+   "subtitle": "Sen öyle *sanıyorsun!*"
   },
   {
    "id": "L08",
@@ -101,7 +108,8 @@
    "character": "los_angeles",
    "script": "Ayrılmadan önce benimle görüşmüştü.",
    "emotion": "Ciddi, sakladığı bilgiyi açıklıyor",
-   "tts_prompt": "[serious] Ayrılmadan önce benimle görüşmüştü."
+   "tts_prompt": "[serious] Ayrılmadan önce benimle görüşmüştü.",
+   "subtitle": "Ayrılmadan önce / benimle *görüşmüştü.*"
   },
   {
    "id": "L09",
@@ -110,7 +118,8 @@
    "script": "Bunu neden bana daha önce söylemedin?",
    "emotion": "Kırgınlık ve öfke",
    "tts_prompt": "[hurt, bitter] Bunu neden bana daha önce söylemedin?",
-   "tts_prompt_v1": "[hurt, angry] Bunu neden bana daha önce söylemedin?"
+   "tts_prompt_v1": "[hurt, angry] Bunu neden bana daha önce söylemedin?",
+   "subtitle": "Bunu neden bana / daha önce *söylemedin?*"
   },
   {
    "id": "L10",
@@ -118,7 +127,8 @@
    "character": "los_angeles",
    "script": "Çünkü bana senden uzak durmamı söylemişti.",
    "emotion": "Alçak, ciddi, yüzleşme",
-   "tts_prompt": "[serious, low voice] Çünkü bana senden uzak durmamı söylemişti."
+   "tts_prompt": "[serious, low voice] Çünkü bana senden uzak durmamı söylemişti.",
+   "subtitle": "Çünkü bana senden / *uzak* *durmamı* söylemişti."
   },
   {
    "id": "L11",
@@ -126,7 +136,8 @@
    "character": "oslo",
    "script": "Venedik'i daha önce hiç böyle görmemiştim.",
    "emotion": "Endişeli, etkilenmiş",
-   "tts_prompt": "[worried] Venediki daha önce hiç böyle görmemiştim."
+   "tts_prompt": "[worried] Venediki daha önce hiç böyle görmemiştim.",
+   "subtitle": "Venedik'i daha önce / hiç böyle görmemiştim."
   },
   {
    "id": "L12",
@@ -135,7 +146,8 @@
    "script": "Bence ikisi de bize bir şeyler anlatmıyor.",
    "emotion": "Kaygılı, temkinli; anlaşılır",
    "tts_prompt": "[anxious] [quickly] Bence ikisi de bize bir şeyler anlatmıyor.",
-   "tts_prompt_v1": "[anxious, careful] Bence ikisi de bize bir şeyler anlatmıyor."
+   "tts_prompt_v1": "[anxious, careful] Bence ikisi de bize bir şeyler anlatmıyor.",
+   "subtitle": "Bence ikisi de bize / bir şeyler *anlatmıyor.*"
   },
   {
    "id": "L13",
@@ -144,7 +156,8 @@
    "script": "Efendim?",
    "emotion": "Yeni uyanmış, doğal ve kısa",
    "tts_prompt": "[sleepy] [quickly] Efendim?",
-   "tts_prompt_v1": "[sleepy, just woke up] Efendim?"
+   "tts_prompt_v1": "[sleepy, just woke up] Efendim?",
+   "subtitle": "Efendim?"
   },
   {
    "id": "L14",
@@ -153,7 +166,19 @@
    "script": "Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
    "emotion": "Sakin, gizli bilgi veriyor",
    "tts_prompt": "[calm, mysterious] Paris. Geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
-   "tts_prompt_v1": "[calm, mysterious] Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın."
+   "tts_prompt_v1": "[calm, mysterious] Paris, geri dönüyorum. Ama şimdilik kimsenin haberi olmasın.",
+   "subtitle": "*Paris,* geri dönüyorum. | Ama şimdilik / *kimsenin* *haberi* *olmasın.*"
   }
- ]
+ ],
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L14"
+  ]
+ }
 }

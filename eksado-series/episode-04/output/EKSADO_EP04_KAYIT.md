@@ -1,6 +1,6 @@
 # EKSADO – Bölüm 4 · Seslendirme Kaydı
 
-Kaynak: `input/ep04_source.mp4`. Görüntü 1080×1920, 30 fps, 1636 kare, 54,533 sn; kurgu, hız ve süre değiştirilmedi, altyazı eklenmedi.
+Kaynak: `input/ep04_source.mp4`. Görüntü 1080×1920, 30 fps, 1636 kare, 54,533 sn; kurgu, hız ve süre değiştirilmedi.
 
 ## Karakter sesleri (ElevenLabs eleven_v4, Türkçe)
 
@@ -57,8 +57,20 @@ Kaynak: `input/ep04_source.mp4`. Görüntü 1080×1920, 30 fps, 1636 kare, 54,53
 - Yeniden üretilen replikler: L09, L12, L13 süre uyumu için; L14 'Paris' netliği için. L14'teki ses 'Paris'i bazı take'lerde 'Pais', 'Nice', 'Pace' gibi okudu. Seçilen take, telefon filtresinden geçirilmiş hâlinde ve tam mikste 'Paris' olarak duyuluyor.
 - TTS metninde 'Venedik'i' kesme işaretsiz yazıldı (Venediki); bu, kayıtlı telaffuz kuralıdır.
 
+## Altyazı (sonradan kullanıcı isteğiyle eklendi)
+- Stil:
+  - Montserrat SemiBold, beyaz yazı, ince kontur.
+  - Sıcak sarı vurgu (#FFC94A); son replik biraz daha büyük.
+- Yerleşim: Reels güvenli alanı (alt kenar 1500 px).
+- Kontrol: Yüzleri, isim rozetlerini (Venedik, Los Angeles, Oslo, Paris) ve logoları kapatmadığı kontrol edildi.
+- Zamanlama: Final sesin Scribe kelime zamanları kullanıldı; kelimeler söylendiği anda belirginleşiyor.
+- `EKSADO_EP04_FINAL.mp4` altyazılı, `EKSADO_EP04_NO_SUBTITLES.mp4` altyazısız.
+- Ayrıca `EKSADO_EP04_SUBTITLES.srt` ve `.ass`.
+
 ## Dosyalar
-- `EKSADO_EP04_FINAL.mp4`
+- `EKSADO_EP04_FINAL.mp4` (altyazılı)
+- `EKSADO_EP04_NO_SUBTITLES.mp4` (altyazısız)
+- `EKSADO_EP04_SUBTITLES.srt` / `.ass`
 - `EKSADO_EP04_DIALOGUE.wav` (temiz diyalog)
 - `EKSADO_EP04_MASTER_AUDIO.wav` (tam miks)
 - `EKSADO_EP04_KAYIT.md`, `timeline.json`, `voice-profiles.json`

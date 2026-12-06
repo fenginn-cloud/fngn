@@ -1,0 +1,34 @@
+[Script Info]
+Title: EKSADO EP04 – Geri Dönüş
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialog,Montserrat SemiBold,70,&H00FFFFFF,&H00FFFFFF,&H28101010,&H96000000,0,0,0,0,100,100,0.5,0,1,3.2,2.2,2,110,110,420,1
+Style: Drama,Montserrat SemiBold,82,&H00FFFFFF,&H00FFFFFF,&H20101010,&H80000000,0,0,0,0,100,100,1,0,1,3.6,2.8,2,110,110,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.22,0:00:04.39,Dialog,L01,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Çizimlerin {\1c&HFFFFFF&\1a&H55&\t(620,710,\1a&H00&)}çalındığı {\1c&HFFFFFF&\1a&H55&\t(1099,1189,\1a&H00&)}gece\N{\1c&HFFFFFF&\1a&H55&\t(1380,1470,\1a&H00&\1c&H4AC9FF&)}hesabına {\1c&HFFFFFF&\1a&H55&\t(1840,1930,\1a&H00&)}giriş {\1c&HFFFFFF&\1a&H55&\t(2120,2210,\1a&H00&)}yapılmış.
+Dialogue: 0,0:00:05.18,0:00:07.69,Dialog,L02,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}O {\1c&HFFFFFF&\1a&H55&\t(180,270,\1a&H00&)}hesabı {\1c&HFFFFFF&\1a&H55&\t(600,690,\1a&H00&\1c&H4AC9FF&)}üç {\1c&HFFFFFF&\1a&H55&\t(760,850,\1a&H00&\1c&H4AC9FF&)}yıl {\1c&HFFFFFF&\1a&H55&\t(919,1009,\1a&H00&\1c&H4AC9FF&)}önce\N{\1c&HFFFFFF&\1a&H55&\t(1160,1250,\1a&H00&)}kapattırmıştım.
+Dialogue: 0,0:00:07.72,0:00:10.43,Dialog,L03,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}Peki, {\1c&HFFFFFF&\1a&H55&\t(1020,1110,\1a&H00&)}bunu {\1c&HFFFFFF&\1a&H55&\t(1280,1370,\1a&H00&)}kim\N{\1c&HFFFFFF&\1a&H55&\t(1460,1550,\1a&H00&)}yapmış {\1c&HFFFFFF&\1a&H55&\t(1740,1830,\1a&H00&)}olabilir?
+Dialogue: 0,0:00:11.46,0:00:13.42,Dialog,L04,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&\1c&H4AC9FF&)}Üç {\1c&HFFFFFF&\1a&H55&\t(240,330,\1a&H00&\1c&H4AC9FF&)}yıl {\1c&HFFFFFF&\1a&H55&\t(400,490,\1a&H00&\1c&H4AC9FF&)}önce {\1c&HFFFFFF&\1a&H55&\t(700,790,\1a&H00&)}şirketten\N{\1c&HFFFFFF&\1a&H55&\t(1280,1370,\1a&H00&)}ayrılan {\1c&HFFFFFF&\1a&H55&\t(1760,1850,\1a&H00&)}birini
+Dialogue: 0,0:00:13.44,0:00:14.83,Dialog,L04,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(80,170,\1a&H00&)}hatırlıyor {\1c&HFFFFFF&\1a&H55&\t(560,650,\1a&H00&)}musun?
+Dialogue: 0,0:00:16.36,0:00:17.34,Dialog,L05,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&\1c&H4AC9FF&)}Venedik!
+Dialogue: 0,0:00:17.36,0:00:19.19,Dialog,L05,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Daha {\1c&HFFFFFF&\1a&H55&\t(319,409,\1a&H00&)}konuşmamız {\1c&HFFFFFF&\1a&H55&\t(839,929,\1a&H00&)}bitmedi!
+Dialogue: 0,0:00:19.82,0:00:22.14,Dialog,L06,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Ama {\1c&HFFFFFF&\1a&H55&\t(359,449,\1a&H00&)}onun {\1c&HFFFFFF&\1a&H55&\t(699,789,\1a&H00&)}şirketle\N{\1c&HFFFFFF&\1a&H55&\t(1359,1449,\1a&H00&)}bütün {\1c&HFFFFFF&\1a&H55&\t(1699,1789,\1a&H00&)}bağlantısını
+Dialogue: 0,0:00:22.16,0:00:23.44,Dialog,L06,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&\1c&H4AC9FF&)}kesmiştik!
+Dialogue: 0,0:00:23.46,0:00:25.26,Dialog,L07,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Sen {\1c&HFFFFFF&\1a&H55&\t(379,469,\1a&H00&)}öyle {\1c&HFFFFFF&\1a&H55&\t(699,789,\1a&H00&\1c&H4AC9FF&)}sanıyorsun!
+Dialogue: 0,0:00:25.28,0:00:27.92,Dialog,L08,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Ayrılmadan {\1c&HFFFFFF&\1a&H55&\t(679,769,\1a&H00&)}önce\N{\1c&HFFFFFF&\1a&H55&\t(980,1070,\1a&H00&)}benimle {\1c&HFFFFFF&\1a&H55&\t(1439,1529,\1a&H00&\1c&H4AC9FF&)}görüşmüştü.
+Dialogue: 0,0:00:27.94,0:00:30.87,Dialog,L09,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Bunu {\1c&HFFFFFF&\1a&H55&\t(619,709,\1a&H00&)}neden {\1c&HFFFFFF&\1a&H55&\t(1000,1090,\1a&H00&)}bana\N{\1c&HFFFFFF&\1a&H55&\t(1299,1389,\1a&H00&)}daha {\1c&HFFFFFF&\1a&H55&\t(1519,1609,\1a&H00&)}önce {\1c&HFFFFFF&\1a&H55&\t(1820,1910,\1a&H00&\1c&H4AC9FF&)}söylemedin?
+Dialogue: 0,0:00:33.08,0:00:36.29,Dialog,L10,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Çünkü {\1c&HFFFFFF&\1a&H55&\t(380,470,\1a&H00&)}bana {\1c&HFFFFFF&\1a&H55&\t(700,790,\1a&H00&)}senden\N{\1c&HFFFFFF&\1a&H55&\t(1240,1330,\1a&H00&\1c&H4AC9FF&)}uzak {\1c&HFFFFFF&\1a&H55&\t(1539,1629,\1a&H00&\1c&H4AC9FF&)}durmamı {\1c&HFFFFFF&\1a&H55&\t(2000,2090,\1a&H00&)}söylemişti.
+Dialogue: 0,0:00:39.90,0:00:42.52,Dialog,L11,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Venedik'i {\1c&HFFFFFF&\1a&H55&\t(679,769,\1a&H00&)}daha {\1c&HFFFFFF&\1a&H55&\t(960,1050,\1a&H00&)}önce\N{\1c&HFFFFFF&\1a&H55&\t(1240,1330,\1a&H00&)}hiç {\1c&HFFFFFF&\1a&H55&\t(1480,1570,\1a&H00&)}böyle {\1c&HFFFFFF&\1a&H55&\t(1759,1849,\1a&H00&)}görmemiştim.
+Dialogue: 0,0:00:42.54,0:00:45.29,Dialog,L12,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Bence {\1c&HFFFFFF&\1a&H55&\t(460,550,\1a&H00&)}ikisi {\1c&HFFFFFF&\1a&H55&\t(800,890,\1a&H00&)}de {\1c&HFFFFFF&\1a&H55&\t(939,1029,\1a&H00&)}bize\N{\1c&HFFFFFF&\1a&H55&\t(1179,1269,\1a&H00&)}bir {\1c&HFFFFFF&\1a&H55&\t(1320,1410,\1a&H00&)}şeyler {\1c&HFFFFFF&\1a&H55&\t(1640,1730,\1a&H00&\1c&H4AC9FF&)}anlatmıyor.
+Dialogue: 0,0:00:48.90,0:00:49.62,Dialog,L13,0,0,420,,{\fad(110,140)\fscx96\fscy96\t(0,170,\fscx100\fscy100)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Efendim?
+Dialogue: 0,0:00:49.64,0:00:51.28,Drama,L14,0,0,420,,{\fad(110,260)\fscx95\fscy95\t(0,170,\fscx100\fscy100)\t(170,1639,\fscx104\fscy104)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&\1c&H4AC9FF&)}Paris, {\1c&HFFFFFF&\1a&H55&\t(719,809,\1a&H00&)}geri {\1c&HFFFFFF&\1a&H55&\t(939,1029,\1a&H00&)}dönüyorum.
+Dialogue: 0,0:00:51.44,0:00:53.72,Drama,L14,0,0,420,,{\fad(110,260)\fscx95\fscy95\t(0,170,\fscx100\fscy100)\t(170,2279,\fscx104\fscy104)}{\1c&HFFFFFF&\1a&H55&\t(79,169,\1a&H00&)}Ama {\1c&HFFFFFF&\1a&H55&\t(279,369,\1a&H00&)}şimdilik\N{\1c&HFFFFFF&\1a&H55&\t(759,849,\1a&H00&\1c&H4AC9FF&)}kimsenin {\1c&HFFFFFF&\1a&H55&\t(1199,1289,\1a&H00&\1c&H4AC9FF&)}haberi {\1c&HFFFFFF&\1a&H55&\t(1519,1609,\1a&H00&\1c&H4AC9FF&)}olmasın.
