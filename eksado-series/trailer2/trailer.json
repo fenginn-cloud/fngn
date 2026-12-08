@@ -1,13 +1,13 @@
 {
  "title": "EKSADO – Sempatik fragman (konuşmasız, yazılı)",
- "voice_name": "Fili - Warm Turkish Female (Pembe Köşk'ün kayıtlı sesi)",
- "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+ "voice_name": "Deniz - Warm Turkish Storyteller (animasyon, enerjik, sıcak)",
+ "voice_id": "2w5twzryiFg9VNnXphRP",
  "phrases": [
   {
-   "id": "P1",
-   "text": "Yakında Eksado Tivide!",
-   "say": "[cheerful, excited, smiling] Yakında Eksado Tivide!",
-   "target_s": 1.6
+   "id": "P2",
+   "text": "Hikâyeyi kaçırmamak için Eksado Tiviyi takip et!",
+   "say": "[cheerful, playful, smiling] Hikâyeyi kaçırmamak için, Eksado Tiviyi takip et!",
+   "target_s": 2.8
   }
  ],
  "duration": 15.0,
@@ -128,31 +128,38 @@
  ],
  "end_texts": [
   {
-   "t0": 11.75,
+   "t0": 11.35,
    "text": "YAKINDA",
-   "size": 110,
+   "size": 100,
    "color": "Y",
-   "y": 830
+   "y": 700
   },
   {
-   "t0": 12.45,
-   "text": "EKSADO TV'de",
-   "size": 138,
+   "t0": 11.4,
+   "text": "Hikâyeyi kaçırmamak için",
+   "size": 66,
    "color": "W",
-   "y": 960
+   "y": 840
   },
   {
-   "t0": 13.5,
-   "text": "@eksadobuy",
-   "size": 60,
+   "t0": 13.2,
+   "text": "@eksadotv",
+   "size": 140,
    "color": "W",
-   "y": 1380
+   "y": 985
+  },
+  {
+   "t0": 14.0,
+   "text": "takip et!",
+   "size": 104,
+   "color": "Y",
+   "y": 1130
   }
  ],
  "vo": [
   {
-   "id": "P1",
-   "at": 11.6
+   "id": "P2",
+   "at": 11.3
   }
  ],
  "music": {
@@ -171,5 +178,6 @@
    "gain_db": -10,
    "fade_out": 0.3
   }
- ]
+ ],
+ "ending_history": "v2.0: Pembe Köşk sesiyle \"Yakında EKSADO TV'de!\" (kullanıcı beğenmedi) → v2.1: Deniz sesiyle \"Hikâyeyi kaçırmamak için EKSADO TV'yi takip et!\""
 }

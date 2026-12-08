@@ -8,5 +8,15 @@
   "dur": 2.06,
   "say": "[cheerful, excited, smiling] Yakında Eksado Tivide!",
   "note": "t2 Exodo duyuldu; t3 Eksado doğru"
+ },
+ "P2": {
+  "take": 2,
+  "stability": 0.45,
+  "file": "takes/P2_t2.mp3",
+  "heard": "Hikayeyi kaçırmamak için Exado TV'yi takip et.",
+  "errors": 3,
+  "dur": 3.27,
+  "say": "[cheerful, playful, smiling] Hikâyeyi kaçırmamak için, Eksado Tiviyi takip et!",
+  "note": "3 take de doğru okundu; en kısası"
  }
 }
