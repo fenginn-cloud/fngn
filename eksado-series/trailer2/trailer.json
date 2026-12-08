@@ -1,0 +1,175 @@
+{
+ "title": "EKSADO – Sempatik fragman (konuşmasız, yazılı)",
+ "voice_name": "Fili - Warm Turkish Female (Pembe Köşk'ün kayıtlı sesi)",
+ "voice_id": "FDs1ZX5J4e4f2c2erxtW",
+ "phrases": [
+  {
+   "id": "P1",
+   "text": "Yakında Eksado Tivide!",
+   "say": "[cheerful, excited, smiling] Yakında Eksado Tivide!",
+   "target_s": 1.6
+  }
+ ],
+ "duration": 15.0,
+ "fps": 30,
+ "shots": [
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 19.6,
+   "at": 0.0,
+   "dur": 2.0,
+   "what": "Fabrika: ev kafalı çalışanlar"
+  },
+  {
+   "src": "episode-03/input/ep03_source.mp4",
+   "in": 0.3,
+   "at": 2.0,
+   "dur": 1.5,
+   "what": "Oslo ve Pembe Köşk yan yana"
+  },
+  {
+   "src": "episode-01/input/source.mov",
+   "in": 37.9,
+   "at": 3.5,
+   "dur": 1.5,
+   "what": "Oslo düşünceli"
+  },
+  {
+   "src": "episode-02/input/ep02_source.mp4",
+   "in": 36.4,
+   "at": 5.0,
+   "dur": 1.5,
+   "what": "Pembe Köşk şaşkın"
+  },
+  {
+   "src": "episode-02/input/ep02_source.mp4",
+   "in": 11.0,
+   "at": 6.5,
+   "dur": 1.5,
+   "what": "Venedik sert bakış"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 45.1,
+   "at": 8.0,
+   "dur": 1.25,
+   "what": "Paris sandalyede uyuyor"
+  },
+  {
+   "src": "episode-03/input/ep03_source.mp4",
+   "in": 10.6,
+   "at": 9.25,
+   "dur": 0.5,
+   "what": "Oslo yakın"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 13.0,
+   "at": 9.75,
+   "dur": 0.5,
+   "what": "Los Angeles yakın"
+  },
+  {
+   "src": "episode-03/input/ep03_source.mp4",
+   "in": 12.8,
+   "at": 10.25,
+   "dur": 0.5,
+   "what": "Pembe Köşk yan bakış"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 35.5,
+   "at": 10.75,
+   "dur": 0.5,
+   "what": "Venedik ve Los Angeles göz göze"
+  }
+ ],
+ "end_card": {
+  "at": 11.25,
+  "bg_src": "episode-02/input/ep02_source.mp4",
+  "bg_in": 0.5
+ },
+ "texts": [
+  {
+   "t0": 0.2,
+   "t1": 1.95,
+   "ass": "Herkesin kafasında / bir {Y}ev{W}…"
+  },
+  {
+   "t0": 2.05,
+   "t1": 3.45,
+   "ass": "…ve her evde / bir {Y}sır!{W}"
+  },
+  {
+   "t0": 3.55,
+   "t1": 4.95,
+   "ass": "Kimi {Y}meraklı{W}…"
+  },
+  {
+   "t0": 5.05,
+   "t1": 6.45,
+   "ass": "kimi {Y}telaşlı{W}…"
+  },
+  {
+   "t0": 6.55,
+   "t1": 7.95,
+   "ass": "kimi {Y}sinirli{W}…"
+  },
+  {
+   "t0": 8.05,
+   "t1": 9.2,
+   "ass": "kimi de / {Y}mışıl mışıl!{W}"
+  },
+  {
+   "t0": 9.3,
+   "t1": 11.2,
+   "ass": "Peki kim ne / {Y}saklıyor?{W}"
+  }
+ ],
+ "end_texts": [
+  {
+   "t0": 11.75,
+   "text": "YAKINDA",
+   "size": 110,
+   "color": "Y",
+   "y": 830
+  },
+  {
+   "t0": 12.45,
+   "text": "EKSADO TV'de",
+   "size": 138,
+   "color": "W",
+   "y": 960
+  },
+  {
+   "t0": 13.5,
+   "text": "@eksadobuy",
+   "size": 60,
+   "color": "W",
+   "y": 1380
+  }
+ ],
+ "vo": [
+  {
+   "id": "P1",
+   "at": 11.6
+  }
+ ],
+ "music": {
+  "file": "trailer2/music/try1.mp3",
+  "in": 0,
+  "level_db": -14,
+  "duck_db": -6
+ },
+ "sfx": [
+  {
+   "name": "horlama (EP04 orijinal ses, Paris uyurken)",
+   "file": "episode-04/input/ep04_source.mp4",
+   "in": 36.0,
+   "at": 8.0,
+   "dur": 1.3,
+   "gain_db": -10,
+   "fade_out": 0.3
+  }
+ ]
+}

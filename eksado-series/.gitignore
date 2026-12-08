@@ -8,3 +8,4 @@ episode-*/analysis/stems/
 episode-*/dialogue/sts_input/*.wav
 episode-*/dialogue/sts_output/*_proc.wav
 trailer/build/
+trailer2/build/

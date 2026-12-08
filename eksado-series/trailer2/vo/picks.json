@@ -1,0 +1,12 @@
+{
+ "P1": {
+  "take": 3,
+  "stability": 0.45,
+  "file": "takes/P1_t3.mp3",
+  "heard": "Yakında Exado TV'de.",
+  "errors": 2,
+  "dur": 2.06,
+  "say": "[cheerful, excited, smiling] Yakında Eksado Tivide!",
+  "note": "t2 Exodo duyuldu; t3 Eksado doğru"
+ }
+}
