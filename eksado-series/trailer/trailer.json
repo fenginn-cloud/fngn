@@ -1,0 +1,201 @@
+{
+ "title": "EKSADO – Fragman (spoiler'sız)",
+ "platform": "Instagram Reels / @eksadobuy",
+ "voice_name": "Alp - Deep & Cinematic Baritone (fragman anlatıcısı)",
+ "voice_id": "HV5rAif1q1ITHdvxqyMw",
+ "phrases": [
+  {
+   "id": "P1",
+   "text": "Her evin bir hikâyesi var.",
+   "say": "[deep, mysterious] Her evin bir hikâyesi var.",
+   "target_s": 1.9
+  },
+  {
+   "id": "P2",
+   "text": "Ama bazı hikâyeler, kapalı kapılar ardında yazılır.",
+   "say": "[deep, mysterious] Ama bazı hikâyeler, kapalı kapılar ardında yazılır.",
+   "target_s": 3.2
+  },
+  {
+   "id": "P3",
+   "text": "Bir gece, her şey değişti.",
+   "say": "[ominous] Bir gece, her şey değişti.",
+   "target_s": 1.9
+  },
+  {
+   "id": "P4",
+   "text": "Kime güveneceksin?",
+   "say": "[intense, low voice] Kime güveneceksin?",
+   "target_s": 1.3
+  },
+  {
+   "id": "P5",
+   "text": "Eksado. Yakında, Eksado Tivide.",
+   "say": "[powerful, cinematic] Eksado. Yakında, Eksado Tivide.",
+   "target_s": 2.8
+  }
+ ],
+ "duration": 15.0,
+ "fps": 30,
+ "shots": [
+  {
+   "src": "episode-01/input/source.mov",
+   "in": 0.0,
+   "at": 0.0,
+   "dur": 2.8,
+   "what": "Gece, yağmur, fabrika dış geniş plan"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 19.6,
+   "at": 2.8,
+   "dur": 1.9,
+   "what": "Fabrika içi geniş plan, ev kafalı çalışanlar"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 15.74,
+   "at": 4.7,
+   "dur": 2.2,
+   "what": "Kapıdan çıkış ve koridor ('kapalı kapılar')"
+  },
+  {
+   "src": "episode-01/input/source.mov",
+   "in": 15.4,
+   "at": 6.9,
+   "dur": 1.3,
+   "what": "Yağmurda EKSADO tabelası önünde siluet ('Bir gece')"
+  },
+  {
+   "src": "episode-01/input/source.mov",
+   "in": 28.0,
+   "at": 8.2,
+   "dur": 1.4,
+   "what": "Pencerede şimşek, siluet (şimşek 'değişti' kelimesinde)"
+  },
+  {
+   "src": "episode-02/input/ep02_source.mp4",
+   "in": 11.0,
+   "at": 9.6,
+   "dur": 0.44,
+   "what": "Venedik bakış"
+  },
+  {
+   "src": "episode-01/input/source.mov",
+   "in": 37.9,
+   "at": 10.04,
+   "dur": 0.44,
+   "what": "Oslo düşünceli"
+  },
+  {
+   "src": "episode-02/input/ep02_source.mp4",
+   "in": 36.4,
+   "at": 10.48,
+   "dur": 0.44,
+   "what": "Pembe Köşk endişeli"
+  },
+  {
+   "src": "episode-04/input/ep04_source.mp4",
+   "in": 13.0,
+   "at": 10.92,
+   "dur": 0.43,
+   "what": "Los Angeles yakın plan"
+  }
+ ],
+ "end_card": {
+  "at": 11.35,
+  "bg_src": "episode-01/input/source.mov",
+  "bg_in": 19.6,
+  "texts": [
+   {
+    "text": "EKSADO",
+    "font": "Montserrat-Bold.ttf",
+    "size": 190,
+    "color": "white",
+    "y": 760,
+    "t": 11.45
+   },
+   {
+    "text": "YAKINDA",
+    "font": "Montserrat-SemiBold.ttf",
+    "size": 66,
+    "color": "#FFC94A",
+    "y": 1000,
+    "t": 12.6
+   },
+   {
+    "text": "EKSADO TV'de",
+    "font": "Montserrat-SemiBold.ttf",
+    "size": 80,
+    "color": "white",
+    "y": 1090,
+    "t": 13.45
+   },
+   {
+    "text": "@eksadobuy",
+    "font": "Montserrat-SemiBold.ttf",
+    "size": 46,
+    "color": "white@0.85",
+    "y": 1420,
+    "t": 13.9
+   }
+  ]
+ },
+ "vo": [
+  {
+   "id": "P1",
+   "at": 0.3
+  },
+  {
+   "id": "P2",
+   "at": 2.95
+  },
+  {
+   "id": "P3",
+   "at": 6.95
+  },
+  {
+   "id": "P4",
+   "at": 9.6
+  },
+  {
+   "id": "P5",
+   "at": 11.35
+  }
+ ],
+ "music": {
+  "file": "episode-01/music/score_ep01.mp3",
+  "in": 27.5,
+  "duck_db": -5,
+  "level_db": -12
+ },
+ "sfx": [
+  {
+   "name": "yağmur ambiyansı",
+   "file": "episode-01/ambience/amb_s1_rain_factory.mp3",
+   "in": 0,
+   "at": 0.0,
+   "dur": 9.6,
+   "gain_db": -16,
+   "fade_out": 0.6
+  },
+  {
+   "name": "gök gürültüsü (EP01 orijinal, şimşekle eş)",
+   "stem": "episode-01/analysis/stems/background.wav",
+   "in": 28.56,
+   "at": 8.76,
+   "dur": 1.9,
+   "gain_db": 0,
+   "fade_out": 0.5
+  },
+  {
+   "name": "final vuruşu (EP01 orijinal)",
+   "stem": "episode-01/analysis/stems/background.wav",
+   "in": 44.66,
+   "at": 11.33,
+   "dur": 0.47,
+   "gain_db": 2,
+   "fade_out": 0.05
+  }
+ ]
+}

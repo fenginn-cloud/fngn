@@ -1,0 +1,47 @@
+{
+ "P1": {
+  "take": 3,
+  "stability": 0.55,
+  "file": "/home/user/fngn/eksado-series/trailer/takes/P1_t3.mp3",
+  "heard": "Her evin bir hikayesi var.",
+  "errors": 1,
+  "dur": 1.89,
+  "say": "[deep, mysterious] Her evin bir hikâyesi var."
+ },
+ "P2": {
+  "take": 1,
+  "stability": 0.5,
+  "file": "/home/user/fngn/eksado-series/trailer/takes/P2_t1.mp3",
+  "heard": "Ama bazı hikâyeler kapalı kapılar ardında yazılır.",
+  "errors": 0,
+  "dur": 3.46,
+  "say": "[deep, mysterious] Ama bazı hikâyeler, kapalı kapılar ardında yazılır."
+ },
+ "P3": {
+  "take": 3,
+  "stability": 0.55,
+  "file": "/home/user/fngn/eksado-series/trailer/takes/P3_t3.mp3",
+  "heard": "Bir gece her şey değişti.",
+  "errors": 0,
+  "dur": 2.12,
+  "say": "[ominous] Bir gece, her şey değişti."
+ },
+ "P4": {
+  "take": 1,
+  "stability": 0.5,
+  "file": "/home/user/fngn/eksado-series/trailer/takes/P4_t1.mp3",
+  "heard": "Kime güveneceksin?",
+  "errors": 0,
+  "dur": 1.08,
+  "say": "[intense, low voice] Kime güveneceksin?"
+ },
+ "P5": {
+  "take": 3,
+  "stability": 0.55,
+  "file": "/home/user/fngn/eksado-series/trailer/takes/P5_t3.mp3",
+  "heard": "Exado. Yakında Exado TV'de.",
+  "errors": 3,
+  "dur": 2.98,
+  "say": "[powerful, cinematic] Eksado. Yakında, Eksado Tivide."
+ }
+}
