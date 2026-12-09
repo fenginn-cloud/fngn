@@ -9,13 +9,7 @@ import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 import { useLanguage } from "./LanguageProvider";
 import { ContactForm } from "./ContactForm";
-import {
-  BehanceIcon,
-  InstagramIcon,
-  LinkedInIcon,
-  MailIcon,
-  PhoneIcon,
-} from "./icons";
+import { InstagramIcon, MailIcon, PhoneIcon } from "./icons";
 
 const channels = [
   {
@@ -37,20 +31,6 @@ const channels = [
     value: "@fngndijital",
     href: site.socials.instagram,
     Icon: InstagramIcon,
-    copyable: false,
-  },
-  {
-    key: "linkedin" as const,
-    value: "Mahmud Feyzullah Engin",
-    href: site.socials.linkedin,
-    Icon: LinkedInIcon,
-    copyable: false,
-  },
-  {
-    key: "behance" as const,
-    value: "mahmutengin",
-    href: site.socials.behance,
-    Icon: BehanceIcon,
     copyable: false,
   },
 ];

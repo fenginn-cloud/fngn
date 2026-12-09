@@ -7,7 +7,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Markalar ve gayrimenkul için marka, sosyal medya, web ve dijital pazarlama üzerine pratik yazılar — FNGN / Mahmud Feyzullah Engin.",
+    "Markalar ve gayrimenkul için marka, sosyal medya, web ve dijital pazarlama üzerine pratik yazılar — FNGN Digital.",
   alternates: { canonical: "/blog" },
   openGraph: {
     type: "website",

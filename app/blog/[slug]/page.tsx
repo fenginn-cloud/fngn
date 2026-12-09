@@ -33,7 +33,7 @@ export function generateMetadata({
       title: post.title,
       description: post.excerpt,
       publishedTime: post.date,
-      authors: [site.fullName],
+      authors: [site.brand],
       tags: post.tags,
     },
     twitter: {

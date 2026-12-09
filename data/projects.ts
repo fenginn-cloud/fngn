@@ -1,4 +1,3 @@
-import { site } from "./site";
 import { projectImages } from "./projectImages.generated";
 
 /**
@@ -83,7 +82,6 @@ export const projects: Project[] = [
       { label: "Positioning", value: "Premium" },
     ],
     accent: "#2D6CDF",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -108,7 +106,6 @@ export const projects: Project[] = [
       { label: "Touchpoints", value: "20+" },
     ],
     accent: "#E26205",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -133,7 +130,6 @@ export const projects: Project[] = [
       { label: "Designs", value: "100+" },
     ],
     accent: "#FF7A1A",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -158,7 +154,6 @@ export const projects: Project[] = [
       { label: "Perception", value: "Premium" },
     ],
     accent: "#C97A3A",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -183,7 +178,6 @@ export const projects: Project[] = [
       { label: "Identity", value: "Cohesive" },
     ],
     accent: "#8FA76B",
-    behanceUrl: site.socials.behance,
   },
   {
     slug: "real-estate-agent-logo",
@@ -207,7 +201,6 @@ export const projects: Project[] = [
       { label: "Touchpoints", value: "10+" },
     ],
     accent: "#E26205",
-    behanceUrl: site.socials.behance,
   },
   {
     slug: "eksatent-portable-shelter",
@@ -231,7 +224,6 @@ export const projects: Project[] = [
       { label: "Conversion", value: "Optimised" },
     ],
     accent: "#FF7A1A",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -256,7 +248,6 @@ export const projects: Project[] = [
       { label: "Applications", value: "12+" },
     ],
     accent: "#5B6CFF",
-    behanceUrl: site.socials.behance,
   },
   {
     slug: "hiddengarden-villas",
@@ -280,7 +271,6 @@ export const projects: Project[] = [
       { label: "Experience", value: "Cinematic" },
     ],
     accent: "#3FA796",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -305,7 +295,6 @@ export const projects: Project[] = [
       { label: "Presentation", value: "Premium" },
     ],
     accent: "#E2A305",
-    behanceUrl: site.socials.behance,
   },
   {
     slug: "hece-gayrimenkul-branding",
@@ -329,7 +318,6 @@ export const projects: Project[] = [
       { label: "Collateral", value: "Full Suite" },
     ],
     accent: "#E26205",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
   {
@@ -354,7 +342,6 @@ export const projects: Project[] = [
       { label: "Finish", value: "Premium" },
     ],
     accent: "#A0A0A0",
-    behanceUrl: site.socials.behance,
   },
   {
     slug: "art-movements-poster-collection",
@@ -378,7 +365,6 @@ export const projects: Project[] = [
       { label: "Style", value: "Distinct" },
     ],
     accent: "#D94F70",
-    behanceUrl: site.socials.behance,
     featured: true,
   },
 ];

@@ -199,7 +199,7 @@ const en = {
     sections: [
       {
         heading: "Who we are",
-        body: "This website (fngn.com.tr) is operated by Mahmud Feyzullah Engin (FNGN), the data controller. For any request you can reach us at hello@fngn.com.tr.",
+        body: "This website (fngn.com.tr) is operated by FNGN Digital, the data controller. For any request you can reach us at hello@fngn.com.tr.",
       },
       {
         heading: "What data we collect",
@@ -219,7 +219,7 @@ const en = {
       },
       {
         heading: "Contact",
-        body: "Mahmud Feyzullah Engin — Sakarya, Türkiye — hello@fngn.com.tr",
+        body: "FNGN Digital — Sakarya, Türkiye — hello@fngn.com.tr — 0533 460 61 54",
       },
     ],
   },
@@ -258,7 +258,7 @@ const en = {
   whatsapp: {
     aria: "Message on WhatsApp",
     label: "WhatsApp",
-    message: "Hi Mahmud, I'd like to talk about a project with you.",
+    message: "Hi, I'd like to talk about a project with you.",
   },
   testimonials: {
     eyebrow: "Testimonials",
@@ -305,7 +305,7 @@ const en = {
       },
       {
         q: "Which languages do you work in?",
-        a: "We work in Turkish (native level) and English (C1 · Advanced), comfortably with both local and international clients.",
+        a: "We work in Turkish and English, comfortably with both local and international clients.",
       },
       {
         q: "Do you work remotely?",
@@ -531,7 +531,7 @@ const tr: Dict = {
     sections: [
       {
         heading: "Biz kimiz",
-        body: "Bu web sitesi (fngn.com.tr) veri sorumlusu Mahmud Feyzullah Engin (FNGN) tarafından işletilmektedir. Her türlü talebiniz için hello@fngn.com.tr adresinden bize ulaşabilirsiniz.",
+        body: "Bu web sitesi (fngn.com.tr) veri sorumlusu FNGN Digital tarafından işletilmektedir. Her türlü talebiniz için hello@fngn.com.tr adresinden bize ulaşabilirsiniz.",
       },
       {
         heading: "Hangi verileri topluyoruz",
@@ -551,7 +551,7 @@ const tr: Dict = {
       },
       {
         heading: "İletişim",
-        body: "Mahmud Feyzullah Engin — Sakarya, Türkiye — hello@fngn.com.tr",
+        body: "FNGN Digital — Sakarya, Türkiye — hello@fngn.com.tr — 0533 460 61 54",
       },
     ],
   },
@@ -590,7 +590,7 @@ const tr: Dict = {
   whatsapp: {
     aria: "WhatsApp'tan yaz",
     label: "WhatsApp",
-    message: "Merhaba Mahmud, sizinle bir proje hakkında konuşmak istiyorum.",
+    message: "Merhaba, sizinle bir proje hakkında konuşmak istiyorum.",
   },
   testimonials: {
     eyebrow: "Referanslar",
@@ -637,7 +637,7 @@ const tr: Dict = {
       },
       {
         q: "Hangi dillerde çalışıyorsunuz?",
-        a: "Türkçe (ana dil) ve İngilizce (C1 · İleri) — hem yerel hem uluslararası müşterilerle rahatça çalışıyoruz.",
+        a: "Türkçe ve İngilizce hizmet veriyoruz; hem yerel hem uluslararası müşterilerle rahatça çalışıyoruz.",
       },
       {
         q: "Uzaktan çalışıyor musunuz?",

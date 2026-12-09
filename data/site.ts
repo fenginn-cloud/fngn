@@ -1,7 +1,6 @@
 export const site = {
   name: "FNGN",
   brand: "FNGN Digital",
-  fullName: "Mahmud Feyzullah Engin",
   role: "Digital Advertising & Design Agency",
   roleTr: "Dijital Reklam & Tasarım Ajansı",
   url: "https://fngn.com.tr",
@@ -13,20 +12,12 @@ export const site = {
   email: "hello@fngn.com.tr",
   // Formspree endpoint for the contact form. Empty = fall back to mailto.
   formEndpoint: "https://formspree.io/f/maeqalzk",
-  // CV files are kept in /public/cv/ but no longer linked from the site.
-  cv: {
-    tr: "/cv/Mahmud-Feyzullah-Engin-CV-TR.pdf",
-    en: "/cv/Mahmud-Feyzullah-Engin-CV-EN.pdf",
-  },
-  phone: "+90 553 686 07 04",
-  phoneHref: "+905536860704",
-  whatsapp: "905334606154", // +90 533 460 61 54 (WhatsApp line)
+  phone: "0533 460 61 54",
+  phoneHref: "+905334606154",
+  whatsapp: "905334606154", // same line as the phone
   location: "Sakarya, Türkiye",
   socials: {
     instagram: "https://www.instagram.com/fngndijital",
-    linkedin:
-      "https://www.linkedin.com/in/mahmud-feyzullah-engin-93766723a/",
-    behance: "https://www.behance.net/mahmutengin",
   },
   /**
    * Hero photos (reference layout: one large + one small image).

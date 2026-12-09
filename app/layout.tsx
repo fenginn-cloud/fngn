@@ -3,7 +3,6 @@ import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
 import {
-  personSchema,
   organizationSchema,
   websiteSchema,
 } from "@/lib/jsonld";
@@ -39,15 +38,14 @@ export const metadata: Metadata = {
   },
   description: site.descriptionTr,
   applicationName: site.brand,
-  authors: [{ name: site.fullName, url: site.url }],
-  creator: site.fullName,
+  authors: [{ name: site.brand, url: site.url }],
+  creator: site.brand,
   publisher: site.brand,
   keywords: [
     // Brand & name
     "FNGN Digital",
     "FNGN Dijital",
     "FNGN",
-    "Mahmud Feyzullah Engin",
     // Ajans
     "dijital reklam ajansı",
     "dijital ajans",
@@ -123,7 +121,6 @@ export default function RootLayout({
   return (
     <html lang="tr" className={sans.variable}>
       <body className="bg-background text-foreground">
-        <JsonLd data={personSchema()} />
         <JsonLd data={organizationSchema()} />
         <JsonLd data={websiteSchema()} />
         <a

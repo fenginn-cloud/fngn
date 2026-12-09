@@ -3,37 +3,8 @@ import { projects } from "@/data/projects";
 import { dictionaries } from "@/data/translations";
 import { getPost } from "@/data/posts";
 
-export function personSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: site.fullName,
-    url: site.url,
-    email: `mailto:${site.email}`,
-    telephone: site.phone,
-    jobTitle: `Founder, ${site.brand}`,
-    worksFor: { "@type": "Organization", name: site.brand, url: site.url },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: site.location,
-    },
-    sameAs: [
-      site.socials.instagram,
-      site.socials.linkedin,
-      site.socials.behance,
-    ],
-    knowsAbout: [
-      "UI/UX Design",
-      "Web Design",
-      "Brand Identity",
-      "Social Media Design",
-      "Creative Direction",
-      "Motion Graphics",
-      "Real Estate Marketing",
-      "Frontend Development",
-    ],
-  };
-}
+// All structured data speaks for the agency only — no personal data.
+const agency = { "@type": "Organization", name: site.brand, url: site.url } as const;
 
 export function organizationSchema() {
   // Real client testimonials as Review structured data (no fabricated ratings).
@@ -47,11 +18,9 @@ export function organizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: site.brand,
-    legalName: site.brand,
     url: site.url,
     email: `mailto:${site.email}`,
-    telephone: site.phone,
-    founder: site.fullName,
+    telephone: site.phoneHref,
     description: site.descriptionTr,
     address: {
       "@type": "PostalAddress",
@@ -59,11 +28,7 @@ export function organizationSchema() {
       addressCountry: "TR",
     },
     areaServed: "TR",
-    sameAs: [
-      site.socials.instagram,
-      site.socials.linkedin,
-      site.socials.behance,
-    ],
+    sameAs: [site.socials.instagram],
     review: reviews,
   };
 }
@@ -81,8 +46,8 @@ export function articleSchema(slug: string) {
     inLanguage: "tr",
     keywords: post.tags.join(", "),
     url: `${site.url}/blog/${post.slug}`,
-    author: { "@type": "Person", name: site.fullName, url: site.url },
-    publisher: { "@type": "Organization", name: site.brand, url: site.url },
+    author: agency,
+    publisher: agency,
     mainEntityOfPage: `${site.url}/blog/${post.slug}`,
   };
 }
@@ -120,7 +85,7 @@ export function portfolioSchema() {
       name: p.title,
       url: `${site.url}/work/${p.slug}`,
       about: p.category,
-      creator: { "@type": "Person", name: site.fullName },
+      creator: agency,
     })),
   };
 }
@@ -138,10 +103,6 @@ export function projectSchema(slug: string) {
     dateCreated: project.year,
     about: project.category,
     keywords: [project.category, ...(project.tags ?? [])].join(", "),
-    creator: {
-      "@type": "Person",
-      name: site.fullName,
-      url: site.url,
-    },
+    creator: agency,
   };
 }

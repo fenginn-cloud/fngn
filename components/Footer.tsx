@@ -7,11 +7,7 @@ import { useConsent } from "./ConsentProvider";
 import { Logo } from "./Logo";
 import { Starburst } from "./Decor";
 
-const socials = [
-  { label: "Instagram", href: site.socials.instagram },
-  { label: "LinkedIn", href: site.socials.linkedin },
-  { label: "Behance", href: site.socials.behance },
-];
+const socials = [{ label: "Instagram", href: site.socials.instagram }];
 
 export function Footer() {
   const { t } = useLanguage();

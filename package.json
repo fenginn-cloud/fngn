@@ -2,8 +2,8 @@
   "name": "fngn-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Premium personal portfolio for Mahmud Feyzullah Engin (FNGN)",
-  "author": "Mahmud Feyzullah Engin",
+  "description": "FNGN Digital — agency website",
+  "author": "FNGN Digital",
   "license": "MIT",
   "scripts": {
     "images": "node scripts/generate-image-manifest.mjs",

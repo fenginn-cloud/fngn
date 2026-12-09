@@ -6,7 +6,7 @@ import { PrivacyContent } from "@/components/PrivacyContent";
 export const metadata: Metadata = {
   title: "Privacy & Cookie Policy",
   description:
-    "How FNGN (Mahmud Feyzullah Engin) uses cookies and handles data, in line with KVKK and GDPR.",
+    "How FNGN Digital uses cookies and handles data, in line with KVKK and GDPR.",
   alternates: { canonical: "/gizlilik" },
   robots: { index: true, follow: true },
 };
