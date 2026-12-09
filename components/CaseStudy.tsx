@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { imageSizes } from "@/data/projectImages.generated";
 import { ArrowLeft } from "lucide-react";
 import type { Project } from "@/data/projects";
 import { ProjectImage, Placeholder } from "./ProjectImage";
@@ -22,11 +24,11 @@ export function CaseStudy({
   const project = localizeProject(rawProject, lang);
   const next = localizeProject(rawNext, lang);
 
-  // Build a gallery: real images if present, otherwise four placeholders.
-  const gallery =
-    project.galleryImages && project.galleryImages.length > 0
-      ? project.galleryImages
-      : [undefined, undefined, undefined, undefined];
+  // Real images when present, otherwise four placeholders.
+  const hasGallery = Boolean(project.galleryImages?.length);
+  const gallery = hasGallery
+    ? project.galleryImages!
+    : [undefined, undefined, undefined, undefined];
 
   return (
     <article className="pb-24">
@@ -84,15 +86,16 @@ export function CaseStudy({
 
         <Reveal delay={0.1}>
           <div className="container-x mt-12">
-            <div className="relative aspect-[16/9] overflow-hidden rounded-4xl border border-line">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-4xl bg-surface">
               <ProjectImage
                 src={project.coverImage}
-                alt={`${project.title} hero`}
+                alt={project.title}
                 title={project.title}
                 accent={project.accent}
                 category={project.category}
                 className="absolute inset-0"
                 sizes="100vw"
+                fit="contain"
                 priority
               />
             </div>
@@ -124,6 +127,7 @@ export function CaseStudy({
             </ul>
           </div>
 
+          {project.results?.length ? (
           <div>
             <h3 className="eyebrow mb-4">
               <span className="h-px w-6 bg-accent" /> {cs.results}
@@ -142,6 +146,7 @@ export function CaseStudy({
               ))}
             </div>
           </div>
+          ) : null}
 
           {project.behanceUrl ? (
             <a
@@ -163,6 +168,33 @@ export function CaseStudy({
         <h3 className="eyebrow mb-6">
           <span className="h-px w-6 bg-accent" /> {cs.gallery}
         </h3>
+        {hasGallery ? (
+          // Real artwork: keep each image's own aspect ratio (no cropping).
+          <div className="columns-1 gap-5 sm:columns-2">
+            {project.galleryImages!.map((src, i) => {
+              const [w, h] = imageSizes[src] ?? [1600, 1200];
+              return (
+                <motion.figure
+                  key={src}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -60px 0px" }}
+                  transition={{ duration: 0.6, delay: (i % 2) * 0.08 }}
+                  className="mb-5 break-inside-avoid overflow-hidden rounded-3xl bg-surface"
+                >
+                  <Image
+                    src={src}
+                    alt={`${project.title} — ${i + 1}`}
+                    width={w}
+                    height={h}
+                    sizes="(max-width: 640px) 100vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </motion.figure>
+              );
+            })}
+          </div>
+        ) : (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {gallery.map((src, i) => (
             <motion.div
@@ -197,17 +229,7 @@ export function CaseStudy({
             </motion.div>
           ))}
         </div>
-        <p className="mt-4 text-sm text-muted">
-          {cs.galleryNote.pre}{" "}
-          <code className="rounded bg-surface px-1.5 py-0.5 text-foreground">
-            /public/projects/{project.slug}/
-          </code>{" "}
-          {cs.galleryNote.mid}{" "}
-          <code className="rounded bg-surface px-1.5 py-0.5 text-foreground">
-            data/projects.ts
-          </code>
-          {cs.galleryNote.post}
-        </p>
+        )}
       </section>
 
       {/* Next project */}

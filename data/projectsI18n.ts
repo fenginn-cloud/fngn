@@ -4,7 +4,7 @@ import type { Project } from "./projects";
 /** Turkish overrides for the translatable fields of each project. */
 type ProjectTr = Pick<
   Project,
-  "description" | "overview" | "challenge" | "solution" | "tags" | "results"
+  "description" | "overview" | "challenge" | "solution" | "tags"
 >;
 
 const trBySlug: Record<string, ProjectTr> = {
@@ -18,11 +18,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Bosna motiflerinden, el sanatından ve renginden beslenen rafine bir sistem — ambalaj, yüzey deseni ve lansman görsellerine uygulandı — ürünü saklamaya değer bir tasarım objesine dönüştürdü.",
     tags: ["Ambalaj", "Sınırlı Seri", "Sanat Yönetimi"],
-    results: [
-      { label: "Konsept", value: "Koleksiyonluk" },
-      { label: "Miras", value: "Yeniden Yorum" },
-      { label: "Konumlandırma", value: "Premium" },
-    ],
   },
   "doga-real-estate-tourism": {
     description:
@@ -34,11 +29,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Toprak tonları, akışkan formlar ve güçlü tipografiyle organik bir görsel dil kurduk; ilanlar, sosyal kampanyalar ve satış materyallerinde tutarlı, premium bir varlık oluşturduk.",
     tags: ["Marka", "Pazarlama", "Baskı"],
-    results: [
-      { label: "Marka Hatırlanırlığı", value: "+%45" },
-      { label: "Müşteri Niteliği", value: "Daha Yüksek" },
-      { label: "Temas Noktası", value: "20+" },
-    ],
   },
   "talu-textile-social-media": {
     description:
@@ -50,11 +40,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Güçlü bir renk ve tipografi ritmine sahip modüler şablon sistemi, ekibin hızla markaya uygun paylaşımlar üretmesini sağladı ve tutarlı, premium bir akış oluşturdu.",
     tags: ["Sosyal", "Kampanya", "İçerik Sistemi"],
-    results: [
-      { label: "Etkileşim", value: "+%60" },
-      { label: "Üretim Süresi", value: "-%50" },
-      { label: "Tasarım", value: "100+" },
-    ],
   },
   "woodora-brand-design": {
     description:
@@ -66,11 +51,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Özgün bir logotype, sıcak palet ve dokunsal dokular; ambalaj, tabela ve dijitalde el işçiliğini ve kaliteyi ifade ediyor.",
     tags: ["Kimlik", "Logo", "Kılavuz"],
-    results: [
-      { label: "Kimlik Sistemi", value: "Eksiksiz" },
-      { label: "Uygulama", value: "15+" },
-      { label: "Algı", value: "Premium" },
-    ],
   },
   "natural-skin-care-branding": {
     description:
@@ -82,11 +62,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Yumuşak nötr tonlar, zarif botanik işaretler ve cömert boşluk; ürün yelpazesine ölçeklenen güvenilir, premium bir his yaratıyor.",
     tags: ["Kimlik", "Ambalaj", "Güzellik"],
-    results: [
-      { label: "Raf Çekiciliği", value: "Yükseldi" },
-      { label: "Ürün", value: "8+" },
-      { label: "Kimlik", value: "Tutarlı" },
-    ],
   },
   "real-estate-agent-logo": {
     description:
@@ -98,27 +73,17 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Geometrik bir monogram ve güçlü bir logotype, her ölçekte varlık sunarak eksiksiz bir kişisel kimliği taşıyor.",
     tags: ["Logo", "Kişisel Marka"],
-    results: [
-      { label: "Tanınırlık", value: "Güçlü" },
-      { label: "Format", value: "Duyarlı" },
-      { label: "Temas Noktası", value: "10+" },
-    ],
   },
   "eksatent-portable-shelter": {
     description:
-      "Taşınabilir bir barınak sistemi için ürün lansman kimliği ve web varlığı.",
+      "Taşınabilir, depreme dayanıklı bir barınak için ürün görselleri ve tanıtım tasarımları.",
     overview:
-      "Eksatent için lansman kimliği ve web varlığı — hızlı kurulum için tasarlanmış taşınabilir bir barınak, netlik ve güvenle pazarlandı.",
+      "Taşınabilir ve depreme dayanıklı bir barınak olan Eksatent için 3D ürün görselleri ve tanıtım tasarımları.",
     challenge:
-      "Teknik bir ürünün, faydalarını farklı alıcılara anında anlatan bir pazarlama hikâyesine ve web deneyimine ihtiyacı vardı.",
+      "Teknik bir ürünün yapısını ve amacını ilk bakışta anlatan görsellere ihtiyacı vardı.",
     solution:
-      "Cesur bir ürün anlatısı, temiz teknik sunum ve dönüşüm odaklı bir açılış deneyimi, mühendisliği arzuya çeviriyor.",
-    tags: ["Ürün", "Web", "Pazarlama"],
-    results: [
-      { label: "Netlik", value: "Yüksek" },
-      { label: "Lansman", value: "Zamanında" },
-      { label: "Dönüşüm", value: "Optimize" },
-    ],
+      "Barınağın sade 3D render'ları, ürünü ve kullanımını anlatan güçlü tanıtım panolarıyla bir araya getirildi.",
+    tags: ["Ürün Görseli", "Tanıtım", "Sosyal Medya"],
   },
   "pav-visual-identity": {
     description: "İddialı bir marka için cesur, modern görsel kimlik sistemi.",
@@ -129,27 +94,17 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Ayırt edici bir işaret, disiplinli bir tipografi ölçeği ve güçlü bir renk hikâyesi; anında tanınabilen ve genişletilmesi kolay bir sistem yaratıyor.",
     tags: ["Kimlik", "Sistem", "Strateji"],
-    results: [
-      { label: "Sistem", value: "Ölçeklenebilir" },
-      { label: "Tutarlılık", value: "%100" },
-      { label: "Uygulama", value: "12+" },
-    ],
   },
   "hiddengarden-villas": {
     description:
-      "Lüks bir villa projesi deneyimi için sürükleyici UI/UX.",
+      "Sapanca'da butik bir villa projesi için logo ve marka kimliği.",
     overview:
-      "HiddenGarden Villas için sürükleyici bir dijital deneyim — yüksek niyetli alıcıları, sinematik bir arayüzle lüks bir proje boyunca yönlendiriyor.",
+      "Hidden Garden Villa Sapanca için logo ve marka kimliği — kırtasiye ve marka temas noktalarına uygulanan rafine bir işaret ve görsel sistem.",
     challenge:
-      "Lüks alıcılar, ürünle örtüşen bir deneyim bekler. Sitenin, villaların kendisi kadar rafine hissettirmesi gerekiyordu.",
+      "Sapanca'daki butik bir villa projesinin sakin, doğal ve premium hissettiren bir kimliğe ihtiyacı vardı.",
     solution:
-      "Sinematik, kaydırma odaklı bir arayüz; zarif galeriler, etkileşimli planlar ve sürtünmesiz bir talep akışıyla algılanan değeri yükseltiyor.",
-    tags: ["Web", "Gayrimenkul", "Ürün"],
-    results: [
-      { label: "Sitede Süre", value: "+%70" },
-      { label: "Talepler", value: "Nitelikli" },
-      { label: "Deneyim", value: "Sinematik" },
-    ],
+      "Monogram tarzı bir işaret, koyu yeşil palet ve zarif tipografi; kartvizit ve marka materyallerine uygulandı.",
+    tags: ["Logo", "Marka Kimliği", "Gayrimenkul"],
   },
   "amazon-listing-design": {
     description:
@@ -161,11 +116,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Fayda odaklı infografikler, temiz yaşam tarzı görselleri ve yapılandırılmış A+ modülleri, gezinenleri alıcıya çeviriyor.",
     tags: ["E-ticaret", "İçerik", "Dönüşüm"],
-    results: [
-      { label: "Dönüşüm", value: "+%35" },
-      { label: "İlan", value: "Çoklu" },
-      { label: "Sunum", value: "Premium" },
-    ],
   },
   "hece-gayrimenkul-branding": {
     description: "Hece Group için güvenilir, premium bir gayrimenkul markası.",
@@ -176,26 +126,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Rafine bir işaret, yapılandırılmış bir sistem ve kendinden emin pazarlama materyalleri, Hece Gayrimenkul'ü premium bir pazar oyuncusu olarak konumluyor.",
     tags: ["Marka", "Gayrimenkul", "Sistem"],
-    results: [
-      { label: "Konumlandırma", value: "Premium" },
-      { label: "Sistem", value: "Tutarlı" },
-      { label: "Materyal", value: "Tam Set" },
-    ],
-  },
-  "business-card-collection": {
-    description: "Premium kartvizit tasarımlarından özenle seçilmiş bir derleme.",
-    overview:
-      "Sektörlere yayılan, özenle seçilmiş bir kartvizit derlemesi — her kart, küçük ve düşünülmüş bir marka işçiliği parçası.",
-    challenge:
-      "Her müşterinin, markasını tek bir dokunsal objede yakalayan akılda kalıcı bir ilk izlenime ihtiyacı vardı.",
-    solution:
-      "Özenli tipografi, baskı sonrası işlemler ve düzenler, her kartı premium bir marka kalitesi beyanına dönüştürüyor.",
-    tags: ["Baskı", "Kimlik", "Koleksiyon"],
-    results: [
-      { label: "Tasarım", value: "20+" },
-      { label: "Sektör", value: "Çeşitli" },
-      { label: "Baskı", value: "Premium" },
-    ],
   },
   "art-movements-poster-collection": {
     description:
@@ -207,11 +137,6 @@ const trBySlug: Record<string, ProjectTr> = {
     solution:
       "Her parça, cesur editöryel düzeni motion çalışmalarıyla birleştirerek akımı kutluyor ve kişisel bir stili öne çıkarıyor.",
     tags: ["Poster", "Motion", "Editöryel"],
-    results: [
-      { label: "Poster", value: "Seri" },
-      { label: "Motion", value: "Çalışmalar" },
-      { label: "Stil", value: "Özgün" },
-    ],
   },
 };
 

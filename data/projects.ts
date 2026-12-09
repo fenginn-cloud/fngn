@@ -46,7 +46,8 @@ export interface Project {
   challenge: string;
   solution: string;
   tools: string[];
-  results: { label: string; value: string }[];
+  /** Only verified, client-approved figures. */
+  results?: { label: string; value: string }[];
   /** hex accent used by the auto-generated placeholders */
   accent: string;
   behanceUrl?: string;
@@ -65,7 +66,7 @@ export const projects: Project[] = [
     title: "CURAPROX | Bosnian Limited Edition",
     category: "Branding",
     tags: ["Packaging", "Limited Edition", "Art Direction"],
-    year: "2025",
+    year: "2024",
     client: "CURAPROX",
     description:
       "A limited-edition packaging concept for CURAPROX, celebrating Bosnian heritage.",
@@ -76,11 +77,6 @@ export const projects: Project[] = [
     solution:
       "A refined system drawing on Bosnian motifs, craft and colour — applied to packaging, surface pattern and launch visuals — that elevates the product into a design object worth keeping.",
     tools: ["Illustrator", "Photoshop", "InDesign", "After Effects"],
-    results: [
-      { label: "Concept", value: "Collectible" },
-      { label: "Heritage", value: "Reimagined" },
-      { label: "Positioning", value: "Premium" },
-    ],
     accent: "#2D6CDF",
     featured: true,
   },
@@ -89,7 +85,7 @@ export const projects: Project[] = [
     title: "Doğa Real Estate & Tourism",
     category: "Real Estate",
     tags: ["Branding", "Marketing", "Print"],
-    year: "2025",
+    year: "2026",
     client: "Doğa",
     description:
       "Brand and marketing system for a real estate & tourism venture rooted in nature.",
@@ -100,11 +96,6 @@ export const projects: Project[] = [
     solution:
       "We built an organic visual language — earthy tones, fluid shapes and confident typography — applied across listings, social campaigns and sales collateral for a cohesive, premium presence.",
     tools: ["Illustrator", "Photoshop", "InDesign", "After Effects"],
-    results: [
-      { label: "Brand Recall", value: "+45%" },
-      { label: "Lead Quality", value: "Higher" },
-      { label: "Touchpoints", value: "20+" },
-    ],
     accent: "#E26205",
     featured: true,
   },
@@ -113,7 +104,7 @@ export const projects: Project[] = [
     title: "Talu Textile Social Media Design",
     category: "Social Media",
     tags: ["Social", "Campaign", "Content System"],
-    year: "2024",
+    year: "2026",
     client: "Talu Textile",
     description:
       "A scalable social content system for a modern textile manufacturer.",
@@ -124,11 +115,6 @@ export const projects: Project[] = [
     solution:
       "A modular template system with a strong colour and type rhythm let the team ship on-brand posts fast, building a cohesive, premium feed.",
     tools: ["Photoshop", "Illustrator", "Figma"],
-    results: [
-      { label: "Engagement", value: "+60%" },
-      { label: "Production Time", value: "-50%" },
-      { label: "Designs", value: "100+" },
-    ],
     accent: "#FF7A1A",
     featured: true,
   },
@@ -137,7 +123,7 @@ export const projects: Project[] = [
     title: "Woodora Brand Design",
     category: "Branding",
     tags: ["Identity", "Logo", "Guidelines"],
-    year: "2024",
+    year: "2025",
     client: "Woodora",
     description:
       "Warm, crafted identity for a premium wood and interior brand.",
@@ -148,11 +134,6 @@ export const projects: Project[] = [
     solution:
       "A bespoke wordmark, warm palette and tactile textures express craft and quality across packaging, signage and digital.",
     tools: ["Illustrator", "Photoshop", "InDesign"],
-    results: [
-      { label: "Identity System", value: "Complete" },
-      { label: "Applications", value: "15+" },
-      { label: "Perception", value: "Premium" },
-    ],
     accent: "#C97A3A",
     featured: true,
   },
@@ -161,8 +142,8 @@ export const projects: Project[] = [
     title: "Natural Skin Care Branding",
     category: "Branding",
     tags: ["Identity", "Packaging", "Beauty"],
-    year: "2024",
-    client: "Confidential",
+    year: "2025",
+    client: "Odessé",
     description:
       "Clean, botanical identity and packaging for a natural skincare line.",
     overview:
@@ -172,11 +153,6 @@ export const projects: Project[] = [
     solution:
       "Soft neutrals, delicate botanical marks and generous space create a trustworthy, premium feel that scales across the product range.",
     tools: ["Illustrator", "Photoshop", "Figma"],
-    results: [
-      { label: "Shelf Appeal", value: "Elevated" },
-      { label: "SKUs", value: "8+" },
-      { label: "Identity", value: "Cohesive" },
-    ],
     accent: "#8FA76B",
   },
   {
@@ -184,8 +160,8 @@ export const projects: Project[] = [
     title: "Real Estate Agent Logo Design",
     category: "Branding",
     tags: ["Logo", "Personal Brand"],
-    year: "2023",
-    client: "Independent Agent",
+    year: "2025",
+    client: "Karapınar Gayrimenkul",
     description:
       "Distinctive personal logo system for an independent real estate agent.",
     overview:
@@ -195,34 +171,24 @@ export const projects: Project[] = [
     solution:
       "A geometric monogram paired with a strong wordmark delivers presence at any scale, anchoring a complete personal identity.",
     tools: ["Illustrator", "Photoshop"],
-    results: [
-      { label: "Recognition", value: "Strong" },
-      { label: "Formats", value: "Responsive" },
-      { label: "Touchpoints", value: "10+" },
-    ],
     accent: "#E26205",
   },
   {
     slug: "eksatent-portable-shelter",
     title: "Eksatent Portable Shelter",
-    category: "Web Design",
-    tags: ["Product", "Web", "Marketing"],
-    year: "2025",
+    category: "Social Media",
+    tags: ["Product Visuals", "Promotion", "Social Media"],
+    year: "2024",
     client: "Eksado",
     description:
-      "Product launch identity and web presence for a portable shelter system.",
+      "Product visuals and promotional designs for a portable, earthquake-resistant shelter.",
     overview:
-      "Launch identity and web presence for Eksatent — a portable shelter engineered for rapid deployment, marketed with clarity and confidence.",
+      "3D product visuals and promotional designs for Eksatent, a portable earthquake-resistant shelter.",
     challenge:
-      "A technical product needed a marketing story and web experience that made its benefits instantly clear to diverse buyers.",
+      "A technical product needed visuals that make its structure and purpose clear at a glance.",
     solution:
-      "A bold product narrative, clean spec presentation and a conversion-focused landing experience translate engineering into desire.",
-    tools: ["Figma", "Photoshop", "After Effects"],
-    results: [
-      { label: "Clarity", value: "High" },
-      { label: "Launch", value: "On-time" },
-      { label: "Conversion", value: "Optimised" },
-    ],
+      "Clean 3D renders of the shelter paired with bold promotional boards that explain the product and its use.",
+    tools: ["Photoshop", "Illustrator"],
     accent: "#FF7A1A",
     featured: true,
   },
@@ -242,34 +208,24 @@ export const projects: Project[] = [
     solution:
       "A distinctive mark, disciplined type scale and a strong colour story create a system that's instantly recognisable and easy to extend.",
     tools: ["Illustrator", "InDesign", "Figma"],
-    results: [
-      { label: "System", value: "Scalable" },
-      { label: "Consistency", value: "100%" },
-      { label: "Applications", value: "12+" },
-    ],
     accent: "#5B6CFF",
   },
   {
     slug: "hiddengarden-villas",
     title: "HiddenGarden Villas",
-    category: "UI/UX",
-    tags: ["Web", "Real Estate", "Product"],
-    year: "2025",
-    client: "HiddenGarden",
+    category: "Branding",
+    tags: ["Logo", "Brand Identity", "Real Estate"],
+    year: "2024",
+    client: "Hidden Garden Villa Sapanca",
     description:
-      "Immersive UI/UX for a luxury villa development experience.",
+      "Logo and brand identity for a boutique villa development in Sapanca.",
     overview:
-      "An immersive digital experience for HiddenGarden Villas — guiding high-intent buyers through a luxury development with cinematic UI.",
+      "Logo and brand identity for Hidden Garden Villa Sapanca — a refined mark and visual system applied across stationery and brand touchpoints.",
     challenge:
-      "Luxury buyers expect an experience that matches the product. The site had to feel as refined as the villas themselves.",
+      "A boutique villa development in Sapanca needed an identity that feels calm, natural and premium.",
     solution:
-      "A cinematic, scroll-driven UI with elegant galleries, interactive plans and a frictionless enquiry flow elevates perceived value.",
-    tools: ["Figma", "Framer", "After Effects"],
-    results: [
-      { label: "Time on Site", value: "+70%" },
-      { label: "Enquiries", value: "Qualified" },
-      { label: "Experience", value: "Cinematic" },
-    ],
+      "A monogram-style mark, a deep green palette and elegant typography, applied to business cards and brand materials.",
+    tools: ["Illustrator", "Photoshop"],
     accent: "#3FA796",
     featured: true,
   },
@@ -279,7 +235,7 @@ export const projects: Project[] = [
     category: "Web Design",
     tags: ["E-commerce", "Content", "Conversion"],
     year: "2024",
-    client: "Multiple Sellers",
+    client: "Ephedora",
     description:
       "Conversion-focused A+ content and listing imagery for Amazon brands.",
     overview:
@@ -289,11 +245,6 @@ export const projects: Project[] = [
     solution:
       "Benefit-led infographics, clean lifestyle imagery and structured A+ modules turn browsers into buyers.",
     tools: ["Photoshop", "Illustrator", "Figma"],
-    results: [
-      { label: "Conversion", value: "+35%" },
-      { label: "Listings", value: "Multiple" },
-      { label: "Presentation", value: "Premium" },
-    ],
     accent: "#E2A305",
   },
   {
@@ -301,7 +252,7 @@ export const projects: Project[] = [
     title: "Hece Gayrimenkul Branding",
     category: "Real Estate",
     tags: ["Branding", "Real Estate", "System"],
-    year: "2025",
+    year: "2024",
     client: "Hece Group",
     description:
       "Trustworthy, premium real estate brand for Hece Group.",
@@ -312,36 +263,8 @@ export const projects: Project[] = [
     solution:
       "A refined mark, structured system and confident marketing collateral position Hece Gayrimenkul as a premium market player.",
     tools: ["Illustrator", "Photoshop", "InDesign"],
-    results: [
-      { label: "Positioning", value: "Premium" },
-      { label: "System", value: "Cohesive" },
-      { label: "Collateral", value: "Full Suite" },
-    ],
     accent: "#E26205",
     featured: true,
-  },
-  {
-    slug: "business-card-collection",
-    title: "Business Card Collection",
-    category: "Branding",
-    tags: ["Print", "Identity", "Collection"],
-    year: "2023",
-    client: "Various",
-    description:
-      "A curated collection of premium business card designs.",
-    overview:
-      "A curated collection of business card designs spanning industries — every card a small, considered piece of brand craft.",
-    challenge:
-      "Each client needed a memorable first impression that captured their brand in a single, tactile object.",
-    solution:
-      "Thoughtful typography, finishes and layouts turn each card into a premium statement of brand quality.",
-    tools: ["Illustrator", "InDesign", "Photoshop"],
-    results: [
-      { label: "Designs", value: "20+" },
-      { label: "Industries", value: "Diverse" },
-      { label: "Finish", value: "Premium" },
-    ],
-    accent: "#A0A0A0",
   },
   {
     slug: "art-movements-poster-collection",
@@ -349,7 +272,7 @@ export const projects: Project[] = [
     category: "Motion",
     tags: ["Poster", "Motion", "Editorial"],
     year: "2024",
-    client: "Personal",
+    client: "FNGN Digital",
     description:
       "An expressive poster & motion series exploring modern art movements.",
     overview:
@@ -359,11 +282,6 @@ export const projects: Project[] = [
     solution:
       "Each piece pairs bold editorial layout with motion studies, celebrating the movement while pushing a personal style.",
     tools: ["Illustrator", "After Effects", "Photoshop"],
-    results: [
-      { label: "Posters", value: "Series" },
-      { label: "Motion", value: "Studies" },
-      { label: "Style", value: "Distinct" },
-    ],
     accent: "#D94F70",
     featured: true,
   },

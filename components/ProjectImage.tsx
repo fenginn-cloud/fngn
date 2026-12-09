@@ -85,6 +85,7 @@ export function ProjectImage({
   className,
   sizes,
   priority,
+  fit = "cover",
 }: {
   src?: string;
   alt: string;
@@ -94,6 +95,8 @@ export function ProjectImage({
   className?: string;
   sizes?: string;
   priority?: boolean;
+  /** "contain" shows the whole artwork (letterboxed on the surface colour). */
+  fit?: "cover" | "contain";
 }) {
   if (!src) {
     return (
@@ -114,7 +117,7 @@ export function ProjectImage({
         alt={alt}
         fill
         sizes={sizes ?? "(max-width: 768px) 100vw, 50vw"}
-        className="object-cover"
+        className={fit === "contain" ? "object-contain" : "object-cover"}
         priority={priority}
       />
     </div>

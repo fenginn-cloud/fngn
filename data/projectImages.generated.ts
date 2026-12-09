@@ -6,4 +6,272 @@ export interface ProjectImageSet {
   gallery: string[];
 }
 
-export const projectImages: Record<string, ProjectImageSet> = {};
+export const projectImages: Record<string, ProjectImageSet> = {
+  "amazon-listing-design": {
+    "cover": "/projects/amazon-listing-design/cover.webp",
+    "gallery": [
+      "/projects/amazon-listing-design/gallery-1.webp"
+    ]
+  },
+  "art-movements-poster-collection": {
+    "cover": "/projects/art-movements-poster-collection/cover.webp",
+    "gallery": [
+      "/projects/art-movements-poster-collection/gallery-1.webp",
+      "/projects/art-movements-poster-collection/gallery-2.webp",
+      "/projects/art-movements-poster-collection/gallery-3.webp",
+      "/projects/art-movements-poster-collection/gallery-4.webp",
+      "/projects/art-movements-poster-collection/gallery-5.webp"
+    ]
+  },
+  "curaprox-bosnian-limited-edition": {
+    "cover": "/projects/curaprox-bosnian-limited-edition/cover.webp",
+    "gallery": [
+      "/projects/curaprox-bosnian-limited-edition/gallery-1.webp",
+      "/projects/curaprox-bosnian-limited-edition/gallery-2.webp",
+      "/projects/curaprox-bosnian-limited-edition/gallery-3.webp",
+      "/projects/curaprox-bosnian-limited-edition/gallery-4.webp"
+    ]
+  },
+  "doga-real-estate-tourism": {
+    "cover": "/projects/doga-real-estate-tourism/cover.webp",
+    "gallery": [
+      "/projects/doga-real-estate-tourism/gallery-1.webp",
+      "/projects/doga-real-estate-tourism/gallery-2.webp"
+    ]
+  },
+  "eksatent-portable-shelter": {
+    "cover": "/projects/eksatent-portable-shelter/cover.webp",
+    "gallery": [
+      "/projects/eksatent-portable-shelter/gallery-1.webp",
+      "/projects/eksatent-portable-shelter/gallery-2.webp",
+      "/projects/eksatent-portable-shelter/gallery-3.webp",
+      "/projects/eksatent-portable-shelter/gallery-4.webp",
+      "/projects/eksatent-portable-shelter/gallery-5.webp"
+    ]
+  },
+  "hece-gayrimenkul-branding": {
+    "cover": "/projects/hece-gayrimenkul-branding/cover.webp",
+    "gallery": [
+      "/projects/hece-gayrimenkul-branding/gallery-1.webp"
+    ]
+  },
+  "hiddengarden-villas": {
+    "cover": "/projects/hiddengarden-villas/cover.webp",
+    "gallery": [
+      "/projects/hiddengarden-villas/gallery-1.webp",
+      "/projects/hiddengarden-villas/gallery-2.webp"
+    ]
+  },
+  "natural-skin-care-branding": {
+    "cover": "/projects/natural-skin-care-branding/cover.webp",
+    "gallery": [
+      "/projects/natural-skin-care-branding/gallery-1.webp",
+      "/projects/natural-skin-care-branding/gallery-2.webp"
+    ]
+  },
+  "pav-visual-identity": {
+    "cover": "/projects/pav-visual-identity/cover.webp",
+    "gallery": [
+      "/projects/pav-visual-identity/gallery-1.webp",
+      "/projects/pav-visual-identity/gallery-2.webp",
+      "/projects/pav-visual-identity/gallery-3.webp"
+    ]
+  },
+  "real-estate-agent-logo": {
+    "cover": "/projects/real-estate-agent-logo/cover.webp",
+    "gallery": [
+      "/projects/real-estate-agent-logo/gallery-1.webp",
+      "/projects/real-estate-agent-logo/gallery-2.webp"
+    ]
+  },
+  "talu-textile-social-media": {
+    "cover": "/projects/talu-textile-social-media/cover.webp",
+    "gallery": [
+      "/projects/talu-textile-social-media/gallery-1.webp",
+      "/projects/talu-textile-social-media/gallery-2.webp"
+    ]
+  },
+  "woodora-brand-design": {
+    "cover": "/projects/woodora-brand-design/cover.webp",
+    "gallery": [
+      "/projects/woodora-brand-design/gallery-1.webp",
+      "/projects/woodora-brand-design/gallery-2.webp"
+    ]
+  }
+};
+
+/** Intrinsic [width, height] per image URL, so galleries can keep each aspect ratio. */
+export const imageSizes: Record<string, [number, number]> = {
+  "/projects/amazon-listing-design/cover.webp": [
+    557,
+    418
+  ],
+  "/projects/amazon-listing-design/gallery-1.webp": [
+    557,
+    1600
+  ],
+  "/projects/art-movements-poster-collection/cover.webp": [
+    842,
+    1188
+  ],
+  "/projects/art-movements-poster-collection/gallery-1.webp": [
+    842,
+    1188
+  ],
+  "/projects/art-movements-poster-collection/gallery-2.webp": [
+    842,
+    1188
+  ],
+  "/projects/art-movements-poster-collection/gallery-3.webp": [
+    842,
+    1188
+  ],
+  "/projects/art-movements-poster-collection/gallery-4.webp": [
+    1400,
+    1973
+  ],
+  "/projects/art-movements-poster-collection/gallery-5.webp": [
+    1400,
+    1973
+  ],
+  "/projects/curaprox-bosnian-limited-edition/cover.webp": [
+    2800,
+    1575
+  ],
+  "/projects/curaprox-bosnian-limited-edition/gallery-1.webp": [
+    2800,
+    1575
+  ],
+  "/projects/curaprox-bosnian-limited-edition/gallery-2.webp": [
+    2800,
+    4422
+  ],
+  "/projects/curaprox-bosnian-limited-edition/gallery-3.webp": [
+    2800,
+    4422
+  ],
+  "/projects/curaprox-bosnian-limited-edition/gallery-4.webp": [
+    1400,
+    901
+  ],
+  "/projects/doga-real-estate-tourism/cover.webp": [
+    1080,
+    1080
+  ],
+  "/projects/doga-real-estate-tourism/gallery-1.webp": [
+    1080,
+    1080
+  ],
+  "/projects/doga-real-estate-tourism/gallery-2.webp": [
+    1080,
+    1080
+  ],
+  "/projects/eksatent-portable-shelter/cover.webp": [
+    2560,
+    1440
+  ],
+  "/projects/eksatent-portable-shelter/gallery-1.webp": [
+    1400,
+    788
+  ],
+  "/projects/eksatent-portable-shelter/gallery-2.webp": [
+    1400,
+    788
+  ],
+  "/projects/eksatent-portable-shelter/gallery-3.webp": [
+    1400,
+    788
+  ],
+  "/projects/eksatent-portable-shelter/gallery-4.webp": [
+    2800,
+    4979
+  ],
+  "/projects/eksatent-portable-shelter/gallery-5.webp": [
+    2800,
+    4979
+  ],
+  "/projects/hece-gayrimenkul-branding/cover.webp": [
+    1400,
+    1050
+  ],
+  "/projects/hece-gayrimenkul-branding/gallery-1.webp": [
+    1400,
+    3938
+  ],
+  "/projects/hiddengarden-villas/cover.webp": [
+    2800,
+    2100
+  ],
+  "/projects/hiddengarden-villas/gallery-1.webp": [
+    500,
+    500
+  ],
+  "/projects/hiddengarden-villas/gallery-2.webp": [
+    1080,
+    1920
+  ],
+  "/projects/natural-skin-care-branding/cover.webp": [
+    1080,
+    1080
+  ],
+  "/projects/natural-skin-care-branding/gallery-1.webp": [
+    1080,
+    1080
+  ],
+  "/projects/natural-skin-care-branding/gallery-2.webp": [
+    1080,
+    1080
+  ],
+  "/projects/pav-visual-identity/cover.webp": [
+    1400,
+    1400
+  ],
+  "/projects/pav-visual-identity/gallery-1.webp": [
+    1400,
+    1400
+  ],
+  "/projects/pav-visual-identity/gallery-2.webp": [
+    1400,
+    1400
+  ],
+  "/projects/pav-visual-identity/gallery-3.webp": [
+    1080,
+    1920
+  ],
+  "/projects/real-estate-agent-logo/cover.webp": [
+    1080,
+    1080
+  ],
+  "/projects/real-estate-agent-logo/gallery-1.webp": [
+    1080,
+    1080
+  ],
+  "/projects/real-estate-agent-logo/gallery-2.webp": [
+    1080,
+    1080
+  ],
+  "/projects/talu-textile-social-media/cover.webp": [
+    1080,
+    1080
+  ],
+  "/projects/talu-textile-social-media/gallery-1.webp": [
+    1080,
+    1080
+  ],
+  "/projects/talu-textile-social-media/gallery-2.webp": [
+    1080,
+    1080
+  ],
+  "/projects/woodora-brand-design/cover.webp": [
+    1080,
+    1080
+  ],
+  "/projects/woodora-brand-design/gallery-1.webp": [
+    1080,
+    1080
+  ],
+  "/projects/woodora-brand-design/gallery-2.webp": [
+    1080,
+    1080
+  ]
+};
