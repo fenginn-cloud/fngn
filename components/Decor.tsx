@@ -1,27 +1,29 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-/** Inline "globe + arrow" glyph used beside headlines (reference motif). */
+/**
+ * Headline accent: a solid brand-orange disc with a white ↗ arrow
+ * (echoes the orange dot in the FNGN Digital mark).
+ */
 export function GlobeArrow({ className }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 66 32"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2.2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      viewBox="0 0 32 32"
       aria-hidden="true"
       className={cn(
-        "inline-block h-[0.62em] w-auto shrink-0 align-[0.02em] text-accent",
+        "inline-block h-[0.7em] w-[0.7em] shrink-0 align-[-0.04em] text-accent",
         className,
       )}
     >
-      <circle cx="16" cy="16" r="13.5" />
-      <ellipse cx="16" cy="16" rx="6.5" ry="13.5" />
-      <ellipse cx="26" cy="16" rx="6.5" ry="13.5" />
-      <path d="M33 16h29" />
-      <path d="M55.5 9.5 62 16l-6.5 6.5" />
+      <circle cx="16" cy="16" r="16" fill="currentColor" />
+      <path
+        d="M11.5 20.5 20.5 11.5M13 11.5h7.5V19"
+        fill="none"
+        stroke="#fff"
+        strokeWidth={2.6}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }

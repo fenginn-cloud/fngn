@@ -103,16 +103,16 @@ export const projectImages: Record<string, ProjectImageSet> = {
 /** Intrinsic [width, height] per image URL, so galleries can keep each aspect ratio. */
 export const imageSizes: Record<string, [number, number]> = {
   "/projects/amazon-listing-design/cover.webp": [
-    557,
-    418
+    1600,
+    1200
   ],
   "/projects/amazon-listing-design/gallery-1.webp": [
     557,
     1600
   ],
   "/projects/art-movements-poster-collection/cover.webp": [
-    842,
-    1188
+    1600,
+    1200
   ],
   "/projects/art-movements-poster-collection/gallery-1.webp": [
     842,
@@ -135,8 +135,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1973
   ],
   "/projects/curaprox-bosnian-limited-edition/cover.webp": [
-    2800,
-    1575
+    1600,
+    1200
   ],
   "/projects/curaprox-bosnian-limited-edition/gallery-1.webp": [
     2800,
@@ -155,8 +155,8 @@ export const imageSizes: Record<string, [number, number]> = {
     901
   ],
   "/projects/doga-real-estate-tourism/cover.webp": [
-    1080,
-    1080
+    1600,
+    1200
   ],
   "/projects/doga-real-estate-tourism/gallery-1.webp": [
     1080,
@@ -167,8 +167,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1080
   ],
   "/projects/eksatent-portable-shelter/cover.webp": [
-    2560,
-    1440
+    1600,
+    1200
   ],
   "/projects/eksatent-portable-shelter/gallery-1.webp": [
     1400,
@@ -191,16 +191,16 @@ export const imageSizes: Record<string, [number, number]> = {
     4979
   ],
   "/projects/hece-gayrimenkul-branding/cover.webp": [
-    1400,
-    1050
+    1600,
+    1200
   ],
   "/projects/hece-gayrimenkul-branding/gallery-1.webp": [
     1400,
     3938
   ],
   "/projects/hiddengarden-villas/cover.webp": [
-    2800,
-    2100
+    1600,
+    1200
   ],
   "/projects/hiddengarden-villas/gallery-1.webp": [
     500,
@@ -211,8 +211,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1920
   ],
   "/projects/natural-skin-care-branding/cover.webp": [
-    1080,
-    1080
+    1600,
+    1200
   ],
   "/projects/natural-skin-care-branding/gallery-1.webp": [
     1080,
@@ -223,8 +223,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1080
   ],
   "/projects/pav-visual-identity/cover.webp": [
-    1400,
-    1400
+    1600,
+    1200
   ],
   "/projects/pav-visual-identity/gallery-1.webp": [
     1400,
@@ -239,8 +239,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1920
   ],
   "/projects/real-estate-agent-logo/cover.webp": [
-    1080,
-    1080
+    1600,
+    1200
   ],
   "/projects/real-estate-agent-logo/gallery-1.webp": [
     1080,
@@ -251,8 +251,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1080
   ],
   "/projects/talu-textile-social-media/cover.webp": [
-    1080,
-    1080
+    1600,
+    1200
   ],
   "/projects/talu-textile-social-media/gallery-1.webp": [
     1080,
@@ -263,8 +263,8 @@ export const imageSizes: Record<string, [number, number]> = {
     1080
   ],
   "/projects/woodora-brand-design/cover.webp": [
-    1080,
-    1080
+    1600,
+    1200
   ],
   "/projects/woodora-brand-design/gallery-1.webp": [
     1080,

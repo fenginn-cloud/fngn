@@ -20,7 +20,7 @@ export function CtaBanner() {
             <span className="block font-light">{c.light}</span>
             <span className="flex flex-wrap items-center gap-x-[0.25em] font-semibold">
               {c.boldA}
-              <GlobeArrow className="h-[0.6em]" />
+              <GlobeArrow className="h-[0.6em] w-[0.6em]" />
               {c.boldB}
             </span>
           </h2>

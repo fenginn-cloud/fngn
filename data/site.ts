@@ -25,8 +25,8 @@ export const site = {
    * Left empty, branded placeholders are shown instead of stock photos.
    */
   heroMedia: {
-    main: "",
-    side: "",
+    main: "/hero/main.webp",
+    side: "/hero/side.webp",
   },
 } as const;
 
