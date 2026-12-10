@@ -56,8 +56,8 @@ export function Footer() {
             <h3 className={headingClass}>{f.companyHeading}</h3>
             <ul className="mt-5 space-y-3">
               <li>
-                <Link href="/isler" className={linkClass}>
-                  {t.agency.works.explore}
+                <Link href="/hakkimizda" className={linkClass}>
+                  {t.nav.links.find((l) => l.href === "/hakkimizda")?.label}
                 </Link>
               </li>
               <li>

@@ -15,11 +15,11 @@ export interface HeadlineToken {
 const en = {
   nav: {
     links: [
-      { label: "Work", href: "/#work" },
-      { label: "Services", href: "/#services" },
-      { label: "About", href: "/#about" },
+      { label: "Work", href: "/isler" },
+      { label: "Services", href: "/hizmetler" },
+      { label: "About", href: "/hakkimizda" },
       { label: "Blog", href: "/blog" },
-      { label: "Contact", href: "/#contact" },
+      { label: "Contact", href: "/iletisim" },
     ],
     letsTalk: "Let's talk",
     home: "home",
@@ -109,10 +109,10 @@ const en = {
     tagline: "We craft work that doesn't just look good — it performs.",
     navHeading: "Quick links",
     navLinks: [
-      { label: "Work", href: "/#work" },
-      { label: "Services", href: "/#services" },
+      { label: "Work", href: "/isler" },
+      { label: "Services", href: "/hizmetler" },
       { label: "Blog", href: "/blog" },
-      { label: "Contact", href: "/#contact" },
+      { label: "Contact", href: "/iletisim" },
     ],
     companyHeading: "Company",
     connectHeading: "Social media",
@@ -345,11 +345,11 @@ export type Dict = typeof en;
 const tr: Dict = {
   nav: {
     links: [
-      { label: "İşler", href: "/#work" },
-      { label: "Hizmetler", href: "/#services" },
-      { label: "Hakkımızda", href: "/#about" },
+      { label: "İşler", href: "/isler" },
+      { label: "Hizmetler", href: "/hizmetler" },
+      { label: "Hakkımızda", href: "/hakkimizda" },
       { label: "Blog", href: "/blog" },
-      { label: "İletişim", href: "/#contact" },
+      { label: "İletişim", href: "/iletisim" },
     ],
     letsTalk: "İletişime Geç",
     home: "ana sayfa",
@@ -441,10 +441,10 @@ const tr: Dict = {
     tagline: "Sadece iyi görünen değil, sonuç getiren işler üretiyoruz.",
     navHeading: "Hızlı Linkler",
     navLinks: [
-      { label: "İşler", href: "/#work" },
-      { label: "Hizmetler", href: "/#services" },
+      { label: "İşler", href: "/isler" },
+      { label: "Hizmetler", href: "/hizmetler" },
       { label: "Blog", href: "/blog" },
-      { label: "İletişim", href: "/#contact" },
+      { label: "İletişim", href: "/iletisim" },
     ],
     companyHeading: "Kurumsal",
     connectHeading: "Sosyal Medya",

@@ -46,7 +46,7 @@ function ServiceArt({ Icon }: { Icon: LucideIcon }) {
         <Icon className="h-7 w-7" />
       </span>
       <a
-        href="/#contact"
+        href="/iletisim"
         aria-label="İletişim / Contact"
         className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-foreground text-white transition-colors hover:bg-accent"
       >

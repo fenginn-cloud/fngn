@@ -59,7 +59,7 @@ export function Hero() {
             {h.subhead}
           </p>
           <ArrowPill
-            href="/#contact"
+            href="/iletisim"
             onClick={() => track("hero_get_in_touch")}
             className="self-start sm:self-auto"
           >

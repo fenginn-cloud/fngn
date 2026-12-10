@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { track } from "@vercel/analytics";
 import { Menu, X } from "lucide-react";
@@ -15,6 +16,9 @@ export function Navbar() {
   const { t } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const isActive = (href: string) =>
+    pathname === href || pathname.startsWith(href + "/");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -40,26 +44,32 @@ export function Navbar() {
       )}
     >
       <nav className="container-x flex h-[72px] items-center justify-between gap-6">
-        <Link href="/#top" aria-label={`${site.brand} ${t.nav.home}`}>
+        <Link href="/" aria-label={`${site.brand} ${t.nav.home}`}>
           <Logo />
         </Link>
 
         <div className="hidden items-center gap-8 lg:flex">
           {t.nav.links.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
-              className="text-[0.85rem] text-foreground/80 transition-colors hover:text-accent"
+              aria-current={isActive(link.href) ? "page" : undefined}
+              className={cn(
+                "text-[0.85rem] transition-colors hover:text-accent",
+                isActive(link.href)
+                  ? "font-medium text-foreground"
+                  : "text-foreground/70",
+              )}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
 
         <div className="hidden items-center gap-4 lg:flex">
           <LanguageSwitcher />
           <a
-            href="/#contact"
+            href="/iletisim"
             onClick={() => track("nav_lets_talk")}
             className="whitespace-nowrap rounded-full bg-foreground px-5 py-2.5 text-[0.82rem] font-medium text-white transition-colors duration-300 hover:bg-accent"
           >
@@ -92,17 +102,21 @@ export function Navbar() {
           >
             <div className="container-x flex flex-col py-3">
               {t.nav.links.map((link) => (
-                <a
+                <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="border-b border-line py-4 text-lg text-foreground last:border-b-0"
+                  aria-current={isActive(link.href) ? "page" : undefined}
+                  className={cn(
+                    "border-b border-line py-4 text-lg last:border-b-0",
+                    isActive(link.href) ? "text-accent" : "text-foreground",
+                  )}
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
               <a
-                href="/#contact"
+                href="/iletisim"
                 onClick={() => {
                   setOpen(false);
                   track("nav_lets_talk");

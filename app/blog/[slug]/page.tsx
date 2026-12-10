@@ -132,7 +132,7 @@ export default function BlogPostPage({
             <p className="mt-2 text-sm text-muted">
               Marka, web veya sosyal medya — fikrini birlikte hayata geçirelim.
             </p>
-            <Link href="/#contact" className="btn-primary mt-6">
+            <Link href="/iletisim" className="btn-primary mt-6">
               İletişime geç →
             </Link>
           </div>
