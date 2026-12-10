@@ -1,22 +1,22 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-/**
- * FNGN Digital wordmark. Text-based until a logo file is provided —
- * swap the contents for an <Image src="/logo.svg" /> when it arrives.
- */
-export function Logo({ className }: { className?: string }) {
+/** FNGN Digital logo (transparent PNG, 1058×385). Height is set via className. */
+export function Logo({
+  className,
+  priority,
+}: {
+  className?: string;
+  priority?: boolean;
+}) {
   return (
-    <span className={cn("inline-flex shrink-0 items-center gap-2 whitespace-nowrap", className)}>
-      <span
-        aria-hidden="true"
-        className="relative flex h-7 w-7 items-center justify-center rounded-full bg-foreground"
-      >
-        <span className="h-2 w-2 rounded-full bg-accent" />
-      </span>
-      <span className="text-[1.05rem] leading-none tracking-tight">
-        <span className="font-semibold">FNGN</span>{" "}
-        <span className="font-light">Digital</span>
-      </span>
-    </span>
+    <Image
+      src="/brand/fngn-digital-logo.png"
+      alt="FNGN Digital"
+      width={1058}
+      height={385}
+      priority={priority}
+      className={cn("h-10 w-auto shrink-0 select-none", className)}
+    />
   );
 }

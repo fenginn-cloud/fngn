@@ -25,7 +25,7 @@ export function Footer() {
           <Starburst className="absolute left-[30%] top-6 hidden h-40 w-40 lg:block" />
 
           <div className="col-span-2 sm:col-span-4 lg:col-span-1">
-            <Logo />
+            <Logo className="h-12" />
             <p className="mt-4 max-w-[16rem] text-xs leading-relaxed text-muted">
               {f.tagline}
             </p>

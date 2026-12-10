@@ -45,7 +45,7 @@ export function Navbar() {
     >
       <nav className="container-x flex h-[72px] items-center justify-between gap-6">
         <Link href="/" aria-label={`${site.brand} ${t.nav.home}`}>
-          <Logo />
+          <Logo priority className="h-9 lg:h-11" />
         </Link>
 
         <div className="hidden items-center gap-8 lg:flex">
