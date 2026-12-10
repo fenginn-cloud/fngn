@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
  */
 export function Logo({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex items-center gap-2", className)}>
+    <span className={cn("inline-flex shrink-0 items-center gap-2 whitespace-nowrap", className)}>
       <span
         aria-hidden="true"
         className="relative flex h-7 w-7 items-center justify-center rounded-full bg-foreground"

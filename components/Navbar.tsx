@@ -44,7 +44,7 @@ export function Navbar() {
           <Logo />
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-8 lg:flex">
           {t.nav.links.map((link) => (
             <a
               key={link.href}
@@ -56,18 +56,18 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="hidden items-center gap-4 md:flex">
+        <div className="hidden items-center gap-4 lg:flex">
           <LanguageSwitcher />
           <a
             href="/#contact"
             onClick={() => track("nav_lets_talk")}
-            className="rounded-full bg-foreground px-5 py-2.5 text-[0.82rem] font-medium text-white transition-colors duration-300 hover:bg-accent"
+            className="whitespace-nowrap rounded-full bg-foreground px-5 py-2.5 text-[0.82rem] font-medium text-white transition-colors duration-300 hover:bg-accent"
           >
             {t.nav.letsTalk}
           </a>
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 lg:hidden">
           <LanguageSwitcher />
           <button
             type="button"
@@ -88,7 +88,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="overflow-hidden border-t border-line bg-white md:hidden"
+            className="overflow-hidden border-t border-line bg-white lg:hidden"
           >
             <div className="container-x flex flex-col py-3">
               {t.nav.links.map((link) => (
