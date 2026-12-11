@@ -1,0 +1,1505 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 1.071,
+   "words": [
+    [
+     "Geçmişin",
+     0.12,
+     0.54
+    ],
+    [
+     "peşini",
+     0.6,
+     0.86
+    ],
+    [
+     "bırakacağını",
+     0.9,
+     1.38
+    ],
+    [
+     "mı",
+     1.42,
+     1.48
+    ],
+    [
+     "sandın,",
+     1.54,
+     1.84
+    ],
+    [
+     "Los",
+     1.9,
+     2.04
+    ],
+    [
+     "Angeles?",
+     2.1,
+     2.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.07,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "errors": 0,
+   "timing_cost": 0.171,
+   "duration_ratio": 1.142,
+   "words": [
+    [
+     "Geçmişin",
+     0.12,
+     0.58
+    ],
+    [
+     "peşini",
+     0.64,
+     0.94
+    ],
+    [
+     "bırakacağını",
+     0.98,
+     1.48
+    ],
+    [
+     "mı",
+     1.52,
+     1.58
+    ],
+    [
+     "sandın,",
+     1.64,
+     1.96
+    ],
+    [
+     "Los",
+     2.02,
+     2.18
+    ],
+    [
+     "Angeles?",
+     2.24,
+     2.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.07,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "errors": 0,
+   "timing_cost": 0.16,
+   "duration_ratio": 1.142,
+   "words": [
+    [
+     "Geçmişin",
+     0.12,
+     0.56
+    ],
+    [
+     "peşini",
+     0.64,
+     0.92
+    ],
+    [
+     "bırakacağını",
+     0.94,
+     1.46
+    ],
+    [
+     "mı",
+     1.48,
+     1.54
+    ],
+    [
+     "sandın,",
+     1.62,
+     1.94
+    ],
+    [
+     "Los",
+     2.02,
+     2.18
+    ],
+    [
+     "Angeles?",
+     2.24,
+     2.7
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Bunca yıl sonra ne istiyorsun?",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 1.068,
+   "words": [
+    [
+     "Bunca",
+     0.16,
+     0.44
+    ],
+    [
+     "yıl",
+     0.48,
+     0.6
+    ],
+    [
+     "sonra",
+     0.64,
+     0.92
+    ],
+    [
+     "ne",
+     0.98,
+     1.08
+    ],
+    [
+     "istiyorsun?",
+     1.12,
+     1.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.07,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Bunca yıl sonra ne istiyorsun?",
+   "errors": 0,
+   "timing_cost": 0.193,
+   "duration_ratio": 1.11,
+   "words": [
+    [
+     "Bunca",
+     0.16,
+     0.48
+    ],
+    [
+     "yıl",
+     0.5,
+     0.62
+    ],
+    [
+     "sonra",
+     0.68,
+     0.94
+    ],
+    [
+     "ne",
+     1.0,
+     1.08
+    ],
+    [
+     "istiyorsun?",
+     1.14,
+     1.78
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.07,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Bunca yıl sonra ne istiyorsun?",
+   "errors": 0,
+   "timing_cost": 0.12,
+   "duration_ratio": 1.11,
+   "words": [
+    [
+     "Bunca",
+     0.16,
+     0.46
+    ],
+    [
+     "yıl",
+     0.5,
+     0.62
+    ],
+    [
+     "sonra",
+     0.66,
+     0.94
+    ],
+    [
+     "ne",
+     1.0,
+     1.1
+    ],
+    [
+     "istiyorsun?",
+     1.14,
+     1.78
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "errors": 0,
+   "timing_cost": 0.197,
+   "duration_ratio": 1.144,
+   "words": [
+    [
+     "Bazı",
+     0.16,
+     0.46
+    ],
+    [
+     "şeylerin",
+     0.52,
+     0.92
+    ],
+    [
+     "geçmişte",
+     0.96,
+     1.44
+    ],
+    [
+     "kalması",
+     1.48,
+     2.0
+    ],
+    [
+     "herkes",
+     2.26,
+     2.64
+    ],
+    [
+     "için",
+     2.7,
+     2.94
+    ],
+    [
+     "daha",
+     3.0,
+     3.26
+    ],
+    [
+     "iyi",
+     3.3,
+     3.46
+    ],
+    [
+     "olur.",
+     3.52,
+     3.82
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.14,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "errors": 0,
+   "timing_cost": 0.159,
+   "duration_ratio": 1.169,
+   "words": [
+    [
+     "Bazı",
+     0.16,
+     0.46
+    ],
+    [
+     "şeylerin",
+     0.54,
+     0.94
+    ],
+    [
+     "geçmişte",
+     1.02,
+     1.52
+    ],
+    [
+     "kalması",
+     1.56,
+     2.08
+    ],
+    [
+     "herkes",
+     2.36,
+     2.72
+    ],
+    [
+     "için",
+     2.78,
+     3.02
+    ],
+    [
+     "daha",
+     3.08,
+     3.34
+    ],
+    [
+     "iyi",
+     3.4,
+     3.52
+    ],
+    [
+     "olur.",
+     3.6,
+     3.9
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.14,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 1.169,
+   "words": [
+    [
+     "Bazı",
+     0.18,
+     0.5
+    ],
+    [
+     "şeylerin",
+     0.56,
+     1.02
+    ],
+    [
+     "geçmişte",
+     1.1,
+     1.6
+    ],
+    [
+     "kalması",
+     1.64,
+     2.16
+    ],
+    [
+     "herkes",
+     2.36,
+     2.72
+    ],
+    [
+     "için",
+     2.78,
+     3.02
+    ],
+    [
+     "daha",
+     3.1,
+     3.36
+    ],
+    [
+     "iyi",
+     3.42,
+     3.56
+    ],
+    [
+     "olur.",
+     3.62,
+     3.92
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Bu sefer işler eskisi gibi olmayacak.",
+   "errors": 0,
+   "timing_cost": 0.22,
+   "duration_ratio": 1.108,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.2
+    ],
+    [
+     "sefer",
+     0.26,
+     0.62
+    ],
+    [
+     "işler",
+     0.7,
+     1.02
+    ],
+    [
+     "eskisi",
+     1.1,
+     1.46
+    ],
+    [
+     "gibi",
+     1.5,
+     1.72
+    ],
+    [
+     "olmayacak.",
+     1.8,
+     2.36
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.11,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Bu sefer işler eskisi gibi olmayacak.",
+   "errors": 0,
+   "timing_cost": 0.261,
+   "duration_ratio": 1.127,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.2
+    ],
+    [
+     "sefer",
+     0.26,
+     0.64
+    ],
+    [
+     "işler",
+     0.72,
+     1.02
+    ],
+    [
+     "eskisi",
+     1.1,
+     1.48
+    ],
+    [
+     "gibi",
+     1.52,
+     1.74
+    ],
+    [
+     "olmayacak.",
+     1.82,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.11,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Bu sefer işler eskisi gibi olmayacak.",
+   "errors": 0,
+   "timing_cost": 0.251,
+   "duration_ratio": 1.127,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.2
+    ],
+    [
+     "sefer",
+     0.28,
+     0.62
+    ],
+    [
+     "işler",
+     0.68,
+     1.04
+    ],
+    [
+     "eskisi",
+     1.1,
+     1.46
+    ],
+    [
+     "gibi",
+     1.5,
+     1.74
+    ],
+    [
+     "olmayacak.",
+     1.84,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "errors": 0,
+   "timing_cost": 0.11,
+   "duration_ratio": 1.009,
+   "words": [
+    [
+     "Los",
+     0.14,
+     0.3
+    ],
+    [
+     "Angeles",
+     0.36,
+     0.7
+    ],
+    [
+     "hakkında",
+     0.74,
+     1.16
+    ],
+    [
+     "ne",
+     1.2,
+     1.3
+    ],
+    [
+     "kadar",
+     1.34,
+     1.58
+    ],
+    [
+     "şey",
+     1.66,
+     1.82
+    ],
+    [
+     "biliyoruz?",
+     1.86,
+     2.36
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.01,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "errors": 0,
+   "timing_cost": 0.092,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Los",
+     0.14,
+     0.3
+    ],
+    [
+     "Angeles",
+     0.38,
+     0.68
+    ],
+    [
+     "hakkında",
+     0.72,
+     1.12
+    ],
+    [
+     "ne",
+     1.18,
+     1.26
+    ],
+    [
+     "kadar",
+     1.3,
+     1.54
+    ],
+    [
+     "şey",
+     1.62,
+     1.78
+    ],
+    [
+     "biliyoruz?",
+     1.82,
+     2.34
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.01,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "errors": 0,
+   "timing_cost": 0.12,
+   "duration_ratio": 1.018,
+   "words": [
+    [
+     "Los",
+     0.18,
+     0.34
+    ],
+    [
+     "Angeles",
+     0.42,
+     0.74
+    ],
+    [
+     "hakkında",
+     0.78,
+     1.2
+    ],
+    [
+     "ne",
+     1.24,
+     1.32
+    ],
+    [
+     "kadar",
+     1.38,
+     1.62
+    ],
+    [
+     "şey",
+     1.7,
+     1.84
+    ],
+    [
+     "biliyoruz?",
+     1.88,
+     2.42
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Neden sordun?",
+   "errors": 0,
+   "timing_cost": 0.281,
+   "duration_ratio": 1.156,
+   "words": [
+    [
+     "Neden",
+     0.1,
+     0.34
+    ],
+    [
+     "sordun?",
+     0.42,
+     0.84
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.16,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Neden sordun?",
+   "errors": 0,
+   "timing_cost": 0.321,
+   "duration_ratio": 1.156,
+   "words": [
+    [
+     "Neden",
+     0.1,
+     0.36
+    ],
+    [
+     "sordun?",
+     0.42,
+     0.84
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.16,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Neden sordun?",
+   "errors": 0,
+   "timing_cost": 0.304,
+   "duration_ratio": 1.156,
+   "words": [
+    [
+     "Neden",
+     0.1,
+     0.34
+    ],
+    [
+     "sordun?",
+     0.4,
+     0.84
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Belki de yanlış yerde cevap arıyoruz.",
+   "errors": 0,
+   "timing_cost": 0.159,
+   "duration_ratio": 1.131,
+   "words": [
+    [
+     "Belki",
+     0.18,
+     0.48
+    ],
+    [
+     "de",
+     0.52,
+     0.66
+    ],
+    [
+     "yanlış",
+     0.84,
+     1.2
+    ],
+    [
+     "yerde",
+     1.24,
+     1.52
+    ],
+    [
+     "cevap",
+     1.56,
+     1.84
+    ],
+    [
+     "arıyoruz.",
+     1.88,
+     2.42
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.13,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Belki de yanlış yerde cevap arıyoruz.",
+   "errors": 0,
+   "timing_cost": 0.072,
+   "duration_ratio": 1.02,
+   "words": [
+    [
+     "Belki",
+     0.18,
+     0.46
+    ],
+    [
+     "de",
+     0.5,
+     0.6
+    ],
+    [
+     "yanlış",
+     0.66,
+     1.0
+    ],
+    [
+     "yerde",
+     1.06,
+     1.32
+    ],
+    [
+     "cevap",
+     1.36,
+     1.64
+    ],
+    [
+     "arıyoruz.",
+     1.68,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.13,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Belki de yanlış yerde cevap arıyoruz.",
+   "errors": 0,
+   "timing_cost": 0.081,
+   "duration_ratio": 1.01,
+   "words": [
+    [
+     "Belki",
+     0.16,
+     0.46
+    ],
+    [
+     "de",
+     0.5,
+     0.6
+    ],
+    [
+     "yanlış",
+     0.66,
+     1.0
+    ],
+    [
+     "yerde",
+     1.04,
+     1.32
+    ],
+    [
+     "cevap",
+     1.36,
+     1.62
+    ],
+    [
+     "arıyoruz.",
+     1.68,
+     2.16
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "Demek yeniden başladık.",
+   "errors": 0,
+   "timing_cost": 0.24,
+   "duration_ratio": 1.118,
+   "words": [
+    [
+     "Demek",
+     0.2,
+     0.56
+    ],
+    [
+     "yeniden",
+     0.62,
+     1.1
+    ],
+    [
+     "başladık.",
+     1.14,
+     1.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.12,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "Demek yeniden başladık.",
+   "errors": 0,
+   "timing_cost": 0.237,
+   "duration_ratio": 1.132,
+   "words": [
+    [
+     "Demek",
+     0.28,
+     0.64
+    ],
+    [
+     "yeniden",
+     0.72,
+     1.2
+    ],
+    [
+     "başladık.",
+     1.22,
+     1.82
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.12,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "Demek yeniden başladık.",
+   "errors": 0,
+   "timing_cost": 0.177,
+   "duration_ratio": 1.088,
+   "words": [
+    [
+     "Demek",
+     0.72,
+     1.08
+    ],
+    [
+     "yeniden",
+     1.16,
+     1.58
+    ],
+    [
+     "başladık.",
+     1.62,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Seninle konuşmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.088,
+   "duration_ratio": 1.013,
+   "words": [
+    [
+     "Seninle",
+     0.16,
+     0.52
+    ],
+    [
+     "konuşmamız",
+     0.58,
+     1.1
+    ],
+    [
+     "gerekiyor.",
+     1.14,
+     1.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.01,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Seninle konuşmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.045,
+   "duration_ratio": 1.013,
+   "words": [
+    [
+     "Seninle",
+     0.18,
+     0.56
+    ],
+    [
+     "konuşmamız",
+     0.6,
+     1.14
+    ],
+    [
+     "gerekiyor.",
+     1.18,
+     1.74
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.01,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Seninle konuşmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.058,
+   "duration_ratio": 1.013,
+   "words": [
+    [
+     "Seninle",
+     0.24,
+     0.62
+    ],
+    [
+     "konuşmamız",
+     0.66,
+     1.18
+    ],
+    [
+     "gerekiyor.",
+     1.24,
+     1.8
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Seni dinliyorum.",
+   "errors": 0,
+   "timing_cost": 0.65,
+   "duration_ratio": 0.795,
+   "words": [
+    [
+     "Seni",
+     0.18,
+     0.4
+    ],
+    [
+     "dinliyorum.",
+     0.42,
+     0.88
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.8,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Seni dinliyorum.",
+   "errors": 0,
+   "timing_cost": 0.603,
+   "duration_ratio": 0.795,
+   "words": [
+    [
+     "Seni",
+     0.26,
+     0.46
+    ],
+    [
+     "dinliyorum.",
+     0.5,
+     0.96
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.8,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Seni dinliyorum.",
+   "errors": 0,
+   "timing_cost": 0.581,
+   "duration_ratio": 0.795,
+   "words": [
+    [
+     "Seni",
+     0.16,
+     0.36
+    ],
+    [
+     "dinliyorum.",
+     0.38,
+     0.86
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L11_t1.mp3",
+   "heard": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "errors": 0,
+   "timing_cost": 0.074,
+   "duration_ratio": 0.988,
+   "words": [
+    [
+     "Çizimlerin",
+     0.12,
+     0.66
+    ],
+    [
+     "çalınması",
+     0.72,
+     1.2
+    ],
+    [
+     "hakkında",
+     1.24,
+     1.66
+    ],
+    [
+     "bize",
+     1.72,
+     1.92
+    ],
+    [
+     "söylemediğin",
+     2.0,
+     2.58
+    ],
+    [
+     "bir",
+     2.62,
+     2.7
+    ],
+    [
+     "şey",
+     2.76,
+     2.9
+    ],
+    [
+     "var",
+     2.96,
+     3.12
+    ],
+    [
+     "mı?",
+     3.2,
+     3.3
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.99,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L11_t2.mp3",
+   "heard": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 1.075,
+   "words": [
+    [
+     "Çizimlerin",
+     0.12,
+     0.66
+    ],
+    [
+     "çalınması",
+     0.72,
+     1.22
+    ],
+    [
+     "hakkında",
+     1.26,
+     1.76
+    ],
+    [
+     "bize",
+     1.96,
+     2.16
+    ],
+    [
+     "söylemediğin",
+     2.22,
+     2.84
+    ],
+    [
+     "bir",
+     2.88,
+     2.96
+    ],
+    [
+     "şey",
+     3.02,
+     3.16
+    ],
+    [
+     "var",
+     3.2,
+     3.38
+    ],
+    [
+     "mı?",
+     3.46,
+     3.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.99,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L11_t3.mp3",
+   "heard": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "errors": 0,
+   "timing_cost": 0.084,
+   "duration_ratio": 0.975,
+   "words": [
+    [
+     "Çizimlerin",
+     0.12,
+     0.64
+    ],
+    [
+     "çalınması",
+     0.7,
+     1.2
+    ],
+    [
+     "hakkında",
+     1.22,
+     1.64
+    ],
+    [
+     "bize",
+     1.7,
+     1.9
+    ],
+    [
+     "söylemediğin",
+     1.96,
+     2.54
+    ],
+    [
+     "bir",
+     2.58,
+     2.66
+    ],
+    [
+     "şey",
+     2.72,
+     2.86
+    ],
+    [
+     "var",
+     2.9,
+     3.08
+    ],
+    [
+     "mı?",
+     3.14,
+     3.26
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L12_t1.mp3",
+   "heard": "Venedik. Bu Exado'da ilk kez yaşanmıyor.",
+   "errors": 1,
+   "timing_cost": 0.202,
+   "duration_ratio": 0.872,
+   "words": [
+    [
+     "Venedik.",
+     0.18,
+     0.68
+    ],
+    [
+     "Bu",
+     1.28,
+     1.48
+    ],
+    [
+     "Exado'da",
+     1.88,
+     2.4
+    ],
+    [
+     "ilk",
+     2.46,
+     2.6
+    ],
+    [
+     "kez",
+     2.64,
+     2.84
+    ],
+    [
+     "yaşanmıyor.",
+     2.88,
+     3.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.87,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L12_t2.mp3",
+   "heard": "Venedik. Bu Exado'da ilk kez yaşanmıyor.",
+   "errors": 1,
+   "timing_cost": 0.141,
+   "duration_ratio": 0.887,
+   "words": [
+    [
+     "Venedik.",
+     0.16,
+     0.68
+    ],
+    [
+     "Bu",
+     1.28,
+     1.48
+    ],
+    [
+     "Exado'da",
+     1.88,
+     2.46
+    ],
+    [
+     "ilk",
+     2.5,
+     2.66
+    ],
+    [
+     "kez",
+     2.72,
+     2.9
+    ],
+    [
+     "yaşanmıyor.",
+     2.96,
+     3.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.87,
+   "file": "episode-04-gecmisin-golgesi/dialogue/tts/takes/L12_t3.mp3",
+   "heard": "Venedik. Bu Exado'da ilk kez yaşanmıyor.",
+   "errors": 1,
+   "timing_cost": 0.217,
+   "duration_ratio": 0.862,
+   "words": [
+    [
+     "Venedik.",
+     0.18,
+     0.66
+    ],
+    [
+     "Bu",
+     1.28,
+     1.46
+    ],
+    [
+     "Exado'da",
+     1.88,
+     2.4
+    ],
+    [
+     "ilk",
+     2.46,
+     2.6
+    ],
+    [
+     "kez",
+     2.64,
+     2.82
+    ],
+    [
+     "yaşanmıyor.",
+     2.86,
+     3.54
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

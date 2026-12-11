@@ -1,0 +1,497 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 1,
+   "prompt": "[calm, menacing] [fast-paced] Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Geçmişin",
+     0.12,
+     0.54
+    ],
+    [
+     "peşini",
+     0.6,
+     0.86
+    ],
+    [
+     "bırakacağını",
+     0.9,
+     1.38
+    ],
+    [
+     "mı",
+     1.42,
+     1.48
+    ],
+    [
+     "sandın,",
+     1.54,
+     1.84
+    ],
+    [
+     "Los",
+     1.9,
+     2.04
+    ],
+    [
+     "Angeles?",
+     2.1,
+     2.54
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[tense, firm] [fast-paced] Bunca yıl sonra ne istiyorsun?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bunca yıl sonra ne istiyorsun?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bunca",
+     0.16,
+     0.44
+    ],
+    [
+     "yıl",
+     0.48,
+     0.6
+    ],
+    [
+     "sonra",
+     0.64,
+     0.92
+    ],
+    [
+     "ne",
+     0.98,
+     1.08
+    ],
+    [
+     "istiyorsun?",
+     1.12,
+     1.72
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 2,
+   "prompt": "[calm, menacing] Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.14,
+   "pronunciation_errors": 0,
+   "heard": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bazı",
+     0.16,
+     0.46
+    ],
+    [
+     "şeylerin",
+     0.54,
+     0.94
+    ],
+    [
+     "geçmişte",
+     1.02,
+     1.52
+    ],
+    [
+     "kalması",
+     1.56,
+     2.08
+    ],
+    [
+     "herkes",
+     2.36,
+     2.72
+    ],
+    [
+     "için",
+     2.78,
+     3.02
+    ],
+    [
+     "daha",
+     3.08,
+     3.34
+    ],
+    [
+     "iyi",
+     3.4,
+     3.52
+    ],
+    [
+     "olur.",
+     3.6,
+     3.9
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[determined, defiant] Bu sefer işler eskisi gibi olmayacak.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bu sefer işler eskisi gibi olmayacak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.2
+    ],
+    [
+     "sefer",
+     0.26,
+     0.62
+    ],
+    [
+     "işler",
+     0.7,
+     1.02
+    ],
+    [
+     "eskisi",
+     1.1,
+     1.46
+    ],
+    [
+     "gibi",
+     1.5,
+     1.72
+    ],
+    [
+     "olmayacak.",
+     1.8,
+     2.36
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 2,
+   "prompt": "[suspicious, curious] [fast-paced] Los Angeles hakkında ne kadar şey biliyoruz?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.01,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.14,
+     0.3
+    ],
+    [
+     "Angeles",
+     0.38,
+     0.68
+    ],
+    [
+     "hakkında",
+     0.72,
+     1.12
+    ],
+    [
+     "ne",
+     1.18,
+     1.26
+    ],
+    [
+     "kadar",
+     1.3,
+     1.54
+    ],
+    [
+     "şey",
+     1.62,
+     1.78
+    ],
+    [
+     "biliyoruz?",
+     1.82,
+     2.34
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[questioning] [quickly] Neden sordun?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Neden sordun?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Neden",
+     0.1,
+     0.34
+    ],
+    [
+     "sordun?",
+     0.42,
+     0.84
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 2,
+   "prompt": "[serious, thoughtful] [fast-paced] Belki de yanlış yerde cevap arıyoruz.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.13,
+   "pronunciation_errors": 0,
+   "heard": "Belki de yanlış yerde cevap arıyoruz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Belki",
+     0.18,
+     0.46
+    ],
+    [
+     "de",
+     0.5,
+     0.6
+    ],
+    [
+     "yanlış",
+     0.66,
+     1.0
+    ],
+    [
+     "yerde",
+     1.06,
+     1.32
+    ],
+    [
+     "cevap",
+     1.36,
+     1.64
+    ],
+    [
+     "arıyoruz.",
+     1.68,
+     2.2
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[serious, to himself] Demek yeniden başladık.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.12,
+   "pronunciation_errors": 0,
+   "heard": "Demek yeniden başladık.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Demek",
+     0.72,
+     1.08
+    ],
+    [
+     "yeniden",
+     1.16,
+     1.58
+    ],
+    [
+     "başladık.",
+     1.62,
+     2.2
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[serious, firm] Seninle konuşmamız gerekiyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.01,
+   "pronunciation_errors": 0,
+   "heard": "Seninle konuşmamız gerekiyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Seninle",
+     0.18,
+     0.56
+    ],
+    [
+     "konuşmamız",
+     0.6,
+     1.14
+    ],
+    [
+     "gerekiyor.",
+     1.18,
+     1.74
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[calm] [quickly] Seni dinliyorum.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.8,
+   "pronunciation_errors": 0,
+   "heard": "Seni dinliyorum.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Seni",
+     0.16,
+     0.36
+    ],
+    [
+     "dinliyorum.",
+     0.38,
+     0.86
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[serious, questioning] Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çizimlerin",
+     0.12,
+     0.66
+    ],
+    [
+     "çalınması",
+     0.72,
+     1.2
+    ],
+    [
+     "hakkında",
+     1.24,
+     1.66
+    ],
+    [
+     "bize",
+     1.72,
+     1.92
+    ],
+    [
+     "söylemediğin",
+     2.0,
+     2.58
+    ],
+    [
+     "bir",
+     2.62,
+     2.7
+    ],
+    [
+     "şey",
+     2.76,
+     2.9
+    ],
+    [
+     "var",
+     2.96,
+     3.12
+    ],
+    [
+     "mı?",
+     3.2,
+     3.3
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[serious, revealing a secret] Venedik. Bu, Eksadoda ilk kez yaşanmıyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.87,
+   "pronunciation_errors": 1,
+   "heard": "Venedik. Bu Exado'da ilk kez yaşanmıyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik.",
+     0.16,
+     0.68
+    ],
+    [
+     "Bu",
+     1.28,
+     1.48
+    ],
+    [
+     "Exado'da",
+     1.88,
+     2.46
+    ],
+    [
+     "ilk",
+     2.5,
+     2.66
+    ],
+    [
+     "kez",
+     2.72,
+     2.9
+    ],
+    [
+     "yaşanmıyor.",
+     2.96,
+     3.62
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,657 @@
+[
+ {
+  "line": "L01",
+  "words": [
+   {
+    "text": "Geçmişin",
+    "hl": true,
+    "start": 2.66,
+    "end": 3.02,
+    "br": false,
+    "heard": "Geçmişin"
+   },
+   {
+    "text": "peşini",
+    "hl": false,
+    "start": 3.06,
+    "end": 3.34,
+    "br": false,
+    "heard": "peşini"
+   },
+   {
+    "text": "bırakacağını",
+    "hl": false,
+    "start": 3.36,
+    "end": 3.82,
+    "br": false,
+    "heard": "bırakacağını"
+   },
+   {
+    "text": "mı",
+    "hl": false,
+    "start": 3.84,
+    "end": 3.92,
+    "br": true,
+    "heard": "mı"
+   },
+   {
+    "text": "sandın,",
+    "hl": false,
+    "start": 3.96,
+    "end": 4.24,
+    "br": false,
+    "heard": "sandın,"
+   },
+   {
+    "text": "Los",
+    "hl": true,
+    "start": 4.3,
+    "end": 4.46,
+    "br": false,
+    "heard": "Los"
+   },
+   {
+    "text": "Angeles?",
+    "hl": true,
+    "start": 4.52,
+    "end": 4.92,
+    "br": false,
+    "heard": "Angeles?"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 2.58,
+  "end": 5.260000000000001
+ },
+ {
+  "line": "L02",
+  "words": [
+   {
+    "text": "Bunca",
+    "hl": true,
+    "start": 5.36,
+    "end": 5.58,
+    "br": false,
+    "heard": "Bunca"
+   },
+   {
+    "text": "yıl",
+    "hl": true,
+    "start": 5.62,
+    "end": 5.74,
+    "br": false,
+    "heard": "yıl"
+   },
+   {
+    "text": "sonra",
+    "hl": true,
+    "start": 5.8,
+    "end": 6.06,
+    "br": false,
+    "heard": "sonra"
+   },
+   {
+    "text": "ne",
+    "hl": false,
+    "start": 6.12,
+    "end": 6.22,
+    "br": true,
+    "heard": "ne"
+   },
+   {
+    "text": "istiyorsun?",
+    "hl": false,
+    "start": 6.26,
+    "end": 6.82,
+    "br": false,
+    "heard": "istiyorsun?"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 5.28,
+  "end": 7.2
+ },
+ {
+  "line": "L03",
+  "words": [
+   {
+    "text": "Bazı",
+    "hl": false,
+    "start": 7.3,
+    "end": 7.58,
+    "br": false,
+    "heard": "Bazı"
+   },
+   {
+    "text": "şeylerin",
+    "hl": false,
+    "start": 7.64,
+    "end": 8.119,
+    "br": false,
+    "heard": "şeylerin"
+   },
+   {
+    "text": "geçmişte",
+    "hl": true,
+    "start": 8.18,
+    "end": 8.68,
+    "br": false,
+    "heard": "geçmişte"
+   },
+   {
+    "text": "kalması",
+    "hl": true,
+    "start": 8.72,
+    "end": 9.16,
+    "br": false,
+    "heard": "kalması"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 7.22,
+  "end": 9.120000000000001
+ },
+ {
+  "line": "L03",
+  "words": [
+   {
+    "text": "herkes",
+    "hl": false,
+    "start": 9.22,
+    "end": 9.52,
+    "br": false,
+    "heard": "herkes"
+   },
+   {
+    "text": "için",
+    "hl": false,
+    "start": 9.56,
+    "end": 9.76,
+    "br": false,
+    "heard": "için"
+   },
+   {
+    "text": "daha",
+    "hl": false,
+    "start": 9.82,
+    "end": 10.04,
+    "br": true,
+    "heard": "daha"
+   },
+   {
+    "text": "iyi",
+    "hl": false,
+    "start": 10.08,
+    "end": 10.22,
+    "br": false,
+    "heard": "iyi"
+   },
+   {
+    "text": "olur.",
+    "hl": false,
+    "start": 10.26,
+    "end": 10.52,
+    "br": false,
+    "heard": "olur."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 9.14,
+  "end": 11.06
+ },
+ {
+  "line": "L04",
+  "words": [
+   {
+    "text": "Bu",
+    "hl": false,
+    "start": 11.16,
+    "end": 11.24,
+    "br": false,
+    "heard": "Bu"
+   },
+   {
+    "text": "sefer",
+    "hl": false,
+    "start": 11.28,
+    "end": 11.62,
+    "br": false,
+    "heard": "sefer"
+   },
+   {
+    "text": "işler",
+    "hl": false,
+    "start": 11.68,
+    "end": 12.0,
+    "br": false,
+    "heard": "işler"
+   },
+   {
+    "text": "eskisi",
+    "hl": false,
+    "start": 12.08,
+    "end": 12.44,
+    "br": true,
+    "heard": "eskisi"
+   },
+   {
+    "text": "gibi",
+    "hl": false,
+    "start": 12.48,
+    "end": 12.64,
+    "br": false,
+    "heard": "gibi"
+   },
+   {
+    "text": "olmayacak.",
+    "hl": true,
+    "start": 12.68,
+    "end": 13.2,
+    "br": false,
+    "heard": "olmayacak."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 11.08,
+  "end": 13.75
+ },
+ {
+  "line": "L05",
+  "words": [
+   {
+    "text": "Los",
+    "hl": true,
+    "start": 15.54,
+    "end": 15.7,
+    "br": false,
+    "heard": "Los"
+   },
+   {
+    "text": "Angeles",
+    "hl": true,
+    "start": 15.78,
+    "end": 16.14,
+    "br": false,
+    "heard": "Angeles"
+   },
+   {
+    "text": "hakkında",
+    "hl": false,
+    "start": 16.18,
+    "end": 16.6,
+    "br": false,
+    "heard": "hakkında"
+   },
+   {
+    "text": "ne",
+    "hl": false,
+    "start": 16.64,
+    "end": 16.72,
+    "br": true,
+    "heard": "ne"
+   },
+   {
+    "text": "kadar",
+    "hl": false,
+    "start": 16.76,
+    "end": 17.0,
+    "br": false,
+    "heard": "kadar"
+   },
+   {
+    "text": "şey",
+    "hl": false,
+    "start": 17.08,
+    "end": 17.24,
+    "br": false,
+    "heard": "şey"
+   },
+   {
+    "text": "biliyoruz?",
+    "hl": false,
+    "start": 17.26,
+    "end": 17.72,
+    "br": false,
+    "heard": "biliyoruz?"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 15.459999999999999,
+  "end": 17.86
+ },
+ {
+  "line": "L06",
+  "words": [
+   {
+    "text": "Neden",
+    "hl": false,
+    "start": 17.96,
+    "end": 18.22,
+    "br": false,
+    "heard": "Neden"
+   },
+   {
+    "text": "sordun?",
+    "hl": false,
+    "start": 18.28,
+    "end": 18.6,
+    "br": false,
+    "heard": "sordun?"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 17.880000000000003,
+  "end": 19.150000000000002
+ },
+ {
+  "line": "L07",
+  "words": [
+   {
+    "text": "Belki",
+    "hl": false,
+    "start": 19.52,
+    "end": 19.8,
+    "br": false,
+    "heard": "Belki"
+   },
+   {
+    "text": "de",
+    "hl": false,
+    "start": 19.82,
+    "end": 19.9,
+    "br": false,
+    "heard": "de"
+   },
+   {
+    "text": "yanlış",
+    "hl": true,
+    "start": 19.94,
+    "end": 20.28,
+    "br": false,
+    "heard": "yanlış"
+   },
+   {
+    "text": "yerde",
+    "hl": true,
+    "start": 20.34,
+    "end": 20.62,
+    "br": false,
+    "heard": "yerde"
+   },
+   {
+    "text": "cevap",
+    "hl": false,
+    "start": 20.68,
+    "end": 20.94,
+    "br": true,
+    "heard": "cevap"
+   },
+   {
+    "text": "arıyoruz.",
+    "hl": false,
+    "start": 20.98,
+    "end": 21.48,
+    "br": false,
+    "heard": "arıyoruz."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 19.44,
+  "end": 22.03
+ },
+ {
+  "line": "L08",
+  "words": [
+   {
+    "text": "Demek",
+    "hl": false,
+    "start": 32.659,
+    "end": 32.94,
+    "br": false,
+    "heard": "Demek"
+   },
+   {
+    "text": "yeniden",
+    "hl": true,
+    "start": 32.98,
+    "end": 33.36,
+    "br": false,
+    "heard": "yeniden"
+   },
+   {
+    "text": "başladık…",
+    "hl": true,
+    "start": 33.38,
+    "end": 34.0,
+    "br": false,
+    "heard": "başladık."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 32.579,
+  "end": 34.55
+ },
+ {
+  "line": "L09",
+  "words": [
+   {
+    "text": "Seninle",
+    "hl": false,
+    "start": 37.98,
+    "end": 38.36,
+    "br": false,
+    "heard": "Seninle"
+   },
+   {
+    "text": "konuşmamız",
+    "hl": false,
+    "start": 38.4,
+    "end": 38.96,
+    "br": false,
+    "heard": "konuşmamız"
+   },
+   {
+    "text": "gerekiyor.",
+    "hl": false,
+    "start": 39.0,
+    "end": 39.52,
+    "br": true,
+    "heard": "gerekiyor."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 37.9,
+  "end": 40.07
+ },
+ {
+  "line": "L10",
+  "words": [
+   {
+    "text": "Seni",
+    "hl": false,
+    "start": 40.78,
+    "end": 40.94,
+    "br": false,
+    "heard": "Seni"
+   },
+   {
+    "text": "dinliyorum.",
+    "hl": false,
+    "start": 40.98,
+    "end": 41.6,
+    "br": false,
+    "heard": "dinliyorum."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 40.7,
+  "end": 42.15
+ },
+ {
+  "line": "L11",
+  "words": [
+   {
+    "text": "Çizimlerin",
+    "hl": true,
+    "start": 42.44,
+    "end": 42.98,
+    "br": false,
+    "heard": "Çizimlerin"
+   },
+   {
+    "text": "çalınması",
+    "hl": true,
+    "start": 43.02,
+    "end": 43.56,
+    "br": false,
+    "heard": "çalınması"
+   },
+   {
+    "text": "hakkında",
+    "hl": false,
+    "start": 43.58,
+    "end": 44.06,
+    "br": false,
+    "heard": "hakkında"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 42.36,
+  "end": 44.019999999999996
+ },
+ {
+  "line": "L11",
+  "words": [
+   {
+    "text": "bize",
+    "hl": false,
+    "start": 44.12,
+    "end": 44.3,
+    "br": false,
+    "heard": "bize"
+   },
+   {
+    "text": "söylemediğin",
+    "hl": true,
+    "start": 44.36,
+    "end": 44.92,
+    "br": false,
+    "heard": "söylemediğin"
+   },
+   {
+    "text": "bir",
+    "hl": false,
+    "start": 44.96,
+    "end": 45.04,
+    "br": true,
+    "heard": "bir"
+   },
+   {
+    "text": "şey",
+    "hl": false,
+    "start": 45.1,
+    "end": 45.24,
+    "br": false,
+    "heard": "şey"
+   },
+   {
+    "text": "var",
+    "hl": false,
+    "start": 45.3,
+    "end": 45.46,
+    "br": false,
+    "heard": "var"
+   },
+   {
+    "text": "mı?",
+    "hl": false,
+    "start": 45.54,
+    "end": 45.66,
+    "br": false,
+    "heard": "mı?"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 44.04,
+  "end": 46.209999999999994
+ },
+ {
+  "line": "L12",
+  "words": [
+   {
+    "text": "Venedik…",
+    "hl": false,
+    "start": 48.44,
+    "end": 49.04,
+    "br": false,
+    "heard": "Venedik."
+   }
+  ],
+  "mv": 630,
+  "drama": true,
+  "start": 48.36,
+  "end": 49.339999999999996
+ },
+ {
+  "line": "L12",
+  "words": [
+   {
+    "text": "Bu,",
+    "hl": false,
+    "start": 49.8,
+    "end": 50.04,
+    "br": false,
+    "heard": "Bu"
+   },
+   {
+    "text": "Eksado'da",
+    "hl": true,
+    "start": 50.42,
+    "end": 51.12,
+    "br": false,
+    "heard": "Exado'da"
+   },
+   {
+    "text": "ilk",
+    "hl": true,
+    "start": 51.16,
+    "end": 51.32,
+    "br": true,
+    "heard": "ilk"
+   },
+   {
+    "text": "kez",
+    "hl": true,
+    "start": 51.38,
+    "end": 51.56,
+    "br": false,
+    "heard": "kez"
+   },
+   {
+    "text": "yaşanmıyor.",
+    "hl": false,
+    "start": 51.62,
+    "end": 52.32,
+    "br": false,
+    "heard": "yaşanmıyor."
+   }
+  ],
+  "mv": 420,
+  "drama": true,
+  "start": 49.72,
+  "end": 52.62
+ }
+]

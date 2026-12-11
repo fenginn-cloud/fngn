@@ -14,14 +14,14 @@ ACC = bgr(st['accent'])
 chunks = []; i = 0
 for l in cfg['lines']:
     if not l.get('subtitle'): continue  # sözsüz replik (nefes/mırıltı): altyazı yok
-    for part in l['subtitle'].split('|'):
+    for pi, part in enumerate(l['subtitle'].split('|')):
         rows = [r.split() for r in part.strip().split('/')]
         words = []
         for r, row in enumerate(rows):
             for k, tok in enumerate(row):
                 w = sw[i]; i += 1
                 words.append({'text': tok.strip('*'), 'hl': tok.startswith('*'), 'start': w['start'], 'end': w['end'], 'br': r > 0 and k == 0, 'heard': w['text']})
-        chunks.append({'line': l['id'], 'words': words, 'mv': l.get('subtitle_layout', {}).get('margin_v', st['margin_v']), 'drama': l['id'] in st['drama_lines']})
+        chunks.append({'line': l['id'], 'words': words, 'mv': (lambda m: m[pi] if isinstance(m, list) else m)(l.get('subtitle_layout', {}).get('margin_v', st['margin_v'])), 'drama': l['id'] in st['drama_lines']})
 assert i == len(sw), f'kelime sayısı tutmuyor: {i} / {len(sw)}'
 for k, c in enumerate(chunks):
     c['start'] = c['words'][0]['start'] - .08
@@ -39,6 +39,7 @@ YCbCr Matrix: TV.709
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Dialog,{st['font']},{st['size']},&H00FFFFFF,&H00FFFFFF,&H28101010,&H96000000,0,0,0,0,100,100,0.5,0,1,3.2,2.2,2,{st['margin_lr']},{st['margin_lr']},{st['margin_v']},1
+Style: End,{st['font'].split()[0]},100,&H00FFFFFF,&H00FFFFFF,&H00201010,&H78000000,-1,0,0,0,100,100,2,0,1,7,4,5,60,60,0,1
 Style: Drama,{st['font']},{st['drama_size']},&H00FFFFFF,&H00FFFFFF,&H20101010,&H80000000,0,0,0,0,100,100,1,0,1,3.6,2.8,2,{st['margin_lr']},{st['margin_lr']},{st['margin_v']},1
 
 [Events]
@@ -59,6 +60,11 @@ for n, c in enumerate(chunks, 1):
     ev.append(f"Dialogue: 0,{ts_ass(c['start'])},{ts_ass(c['end'])},{style},{c['line']},0,0,{c['mv']},,{head}{''.join(body)}")
     txt = ''.join(('\n' if w['br'] else (' ' if j else '')) + w['text'] for j, w in enumerate(c['words']))
     srt.append(f"{n}\n{ts_srt(c['start'])} --> {ts_srt(c['end'])}\n{txt}\n")
+# Kapanış kartı (episode.json 'end_card'): DEVAM EDECEK… / EKSADO TV, fragmandaki pop animasyonu (yalnız ASS/FINAL)
+POP = r'{\fscx55\fscy55\t(0,130,\fscx112\fscy112)\t(130,230,\fscx100\fscy100)\fad(60,0)}'
+for t in cfg.get('end_card', []):
+    col = f'{{\\1c{ACC}}}' if t.get('color') == 'Y' else ''
+    ev.append(f"Dialogue: 1,{ts_ass(t['t0'])},{ts_ass(DUR)},End,end_card,0,0,0,,{{\\pos(540,{t['y']})\\fs{t['size']}}}{POP}{col}{t['text']}")
 out = f'{EP}/subtitles/EKSADO_EP{E:02d}_SUBTITLES'
 open(out + '.ass', 'w', encoding='utf-8').write(hdr + '\n'.join(ev) + '\n')
 open(out + '.srt', 'w', encoding='utf-8').write('\n'.join(srt))

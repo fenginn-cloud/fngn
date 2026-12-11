@@ -1,0 +1,188 @@
+{
+ "episode": 4,
+ "title": "Geçmişin Gölgesi",
+ "source": "input/ep04gg_source.mp4",
+ "duration": 53.733,
+ "fps": 30,
+ "source_note": "Kaynak: 4.bölüm_film_1_1.mp4 (güncel video), 1080×1920, 30 fps, 1612 kare, 53,733 sn.",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Gizemli telefon",
+   "start": 0,
+   "end": 14.833
+  },
+  {
+   "id": 2,
+   "name": "Şüpheler",
+   "start": 14.833,
+   "end": 22.3
+  },
+  {
+   "id": 3,
+   "name": "Eski dosya",
+   "start": 22.3,
+   "end": 35.0
+  },
+  {
+   "id": 4,
+   "name": "Beklenmedik ziyaret",
+   "start": 35.0,
+   "end": 47.5
+  },
+  {
+   "id": 5,
+   "name": "Final",
+   "start": 47.5,
+   "end": 53.733
+  }
+ ],
+ "no_subtitles": false,
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe yalnızca zamanlama için. Sahne 2'de ekranda konuşan karakter PARIS isim etiketli karakter (EP04'te tanıtılan Paris); senaryoda 'Havana' yazıyor, dudak/görüntü uyumu için Paris'in kilitli sesi kullanıldı. Gizemli Ses = EP04 telefondaki gizemli ses (Kerem). TTS metninde '…' yerine nokta, özel isim + ek kesme işaretsiz (Eksadoda); altyazıda doğru yazım.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L12"
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "gizemli_arayan",
+   "script": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "emotion": "Sakin, tehditkâr",
+   "tts_prompt": "[calm, menacing] [fast-paced] Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "subtitle": "*Geçmişin* peşini bırakacağını / mı sandın, *Los* *Angeles?*",
+   "fx": "phone_light"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bunca yıl sonra ne istiyorsun?",
+   "emotion": "Gergin, sert",
+   "tts_prompt": "[tense, firm] [fast-paced] Bunca yıl sonra ne istiyorsun?",
+   "subtitle": "*Bunca* *yıl* *sonra* / ne istiyorsun?"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "gizemli_arayan",
+   "script": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "emotion": "Sakin, imalı tehdit",
+   "tts_prompt": "[calm, menacing] Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "subtitle": "Bazı şeylerin *geçmişte* *kalması* | herkes için / daha iyi olur.",
+   "fx": "phone_light"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bu sefer işler eskisi gibi olmayacak.",
+   "emotion": "Kararlı, meydan okuyan",
+   "tts_prompt": "[determined, defiant] Bu sefer işler eskisi gibi olmayacak.",
+   "subtitle": "Bu sefer işler / eskisi gibi *olmayacak.*"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "paris",
+   "script": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "emotion": "Düşünceli, şüpheli",
+   "tts_prompt": "[suspicious, curious] [fast-paced] Los Angeles hakkında ne kadar şey biliyoruz?",
+   "subtitle": "*Los* *Angeles* hakkında / ne kadar şey biliyoruz?"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "venedik",
+   "script": "Neden sordun?",
+   "emotion": "Şaşkın, sorgulayan",
+   "tts_prompt": "[questioning] [quickly] Neden sordun?",
+   "subtitle": "Neden sordun?"
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "paris",
+   "script": "Belki de yanlış yerde cevap arıyoruz.",
+   "emotion": "Ciddi, imalı",
+   "tts_prompt": "[serious, thoughtful] [fast-paced] Belki de yanlış yerde cevap arıyoruz.",
+   "subtitle": "Belki de *yanlış* *yerde* / cevap arıyoruz."
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Demek yeniden başladık…",
+   "emotion": "Kendi kendine, ağır",
+   "tts_prompt": "[serious, to himself] Demek yeniden başladık.",
+   "subtitle": "Demek *yeniden* *başladık…*"
+  },
+  {
+   "id": "L09",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Seninle konuşmamız gerekiyor.",
+   "emotion": "Kararlı, ciddi",
+   "tts_prompt": "[serious, firm] Seninle konuşmamız gerekiyor.",
+   "subtitle": "Seninle konuşmamız / gerekiyor."
+  },
+  {
+   "id": "L10",
+   "scene": 4,
+   "character": "los_angeles",
+   "script": "Seni dinliyorum.",
+   "emotion": "Sakin, temkinli",
+   "tts_prompt": "[calm] [quickly] Seni dinliyorum.",
+   "subtitle": "Seni dinliyorum."
+  },
+  {
+   "id": "L11",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "emotion": "Sorgulayan, baskılı",
+   "tts_prompt": "[serious, questioning] Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "subtitle": "*Çizimlerin* *çalınması* hakkında | bize *söylemediğin* / bir şey var mı?"
+  },
+  {
+   "id": "L12",
+   "scene": 5,
+   "character": "los_angeles",
+   "script": "Venedik… Bu, Eksado'da ilk kez yaşanmıyor.",
+   "emotion": "Ağır, sır veren",
+   "tts_prompt": "[serious, revealing a secret] Venedik. Bu, Eksadoda ilk kez yaşanmıyor.",
+   "subtitle": "Venedik… | Bu, *Eksado'da* / *ilk* *kez* yaşanmıyor.",
+   "subtitle_layout": {
+    "margin_v": [
+     630,
+     420
+    ],
+    "note": "1. öbek geniş planda Los Angeles isim levhasının üstünde"
+   }
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 52.62,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 52.86,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

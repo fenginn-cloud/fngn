@@ -1,0 +1,1306 @@
+{
+ "episode": 4,
+ "title": "Geçmişin Gölgesi",
+ "fps": 30,
+ "frames": 1612,
+ "duration": 53.733,
+ "source": "input/ep04gg_source.mp4",
+ "cuts": [
+  2.3,
+  15.0667,
+  17.7333,
+  18.8333,
+  21.8333,
+  26.1333,
+  28.8667,
+  34.5,
+  37.5333,
+  39.5,
+  41.7,
+  45.8333,
+  52.0667
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Gizemli telefon",
+   "start": 0,
+   "end": 14.833
+  },
+  {
+   "id": 2,
+   "name": "Şüpheler",
+   "start": 14.833,
+   "end": 22.3
+  },
+  {
+   "id": 3,
+   "name": "Eski dosya",
+   "start": 22.3,
+   "end": 35.0
+  },
+  {
+   "id": 4,
+   "name": "Beklenmedik ziyaret",
+   "start": 35.0,
+   "end": 47.5
+  },
+  {
+   "id": 5,
+   "name": "Final",
+   "start": 47.5,
+   "end": 53.733
+  }
+ ],
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe yalnızca zamanlama için. Sahne 2'de ekranda konuşan karakter PARIS isim etiketli karakter (EP04'te tanıtılan Paris); senaryoda 'Havana' yazıyor, dudak/görüntü uyumu için Paris'in kilitli sesi kullanıldı. Gizemli Ses = EP04 telefondaki gizemli ses (Kerem). TTS metninde '…' yerine nokta, özel isim + ek kesme işaretsiz (Eksadoda); altyazıda doğru yazım.",
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "gizemli_arayan",
+   "script": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "emotion": "Sakin, tehditkâr",
+   "tts_prompt": "[calm, menacing] [fast-paced] Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "subtitle": "*Geçmişin* peşini bırakacağını / mı sandın, *Los* *Angeles?*",
+   "fx": "phone_light",
+   "spoken_text": "Geçmişin peşini bırakacağını mı sandın, Los Angeles?",
+   "orig_start": 2.66,
+   "orig_end": 4.92,
+   "start_frame": 80,
+   "end_frame": 148,
+   "orig_words": [
+    {
+     "text": "Geçmişin",
+     "start": 2.66,
+     "end": 3.04
+    },
+    {
+     "text": "peşini",
+     "start": 3.08,
+     "end": 3.34
+    },
+    {
+     "text": "bırakacağını",
+     "start": 3.38,
+     "end": 3.84
+    },
+    {
+     "text": "mı",
+     "start": 3.88,
+     "end": 3.94
+    },
+    {
+     "text": "sandın,",
+     "start": 4.0,
+     "end": 4.28
+    },
+    {
+     "text": "Los",
+     "start": 4.34,
+     "end": 4.48
+    },
+    {
+     "text": "Angeles?",
+     "start": 4.56,
+     "end": 4.92
+    }
+   ],
+   "min_ratio": 0.85,
+   "max_ratio": 1.15,
+   "final_words": [
+    {
+     "text": "Geçmişin",
+     "heard": "Geçmişin",
+     "start": 2.66,
+     "end": 3.02
+    },
+    {
+     "text": "peşini",
+     "heard": "peşini",
+     "start": 3.06,
+     "end": 3.34
+    },
+    {
+     "text": "bırakacağını",
+     "heard": "bırakacağını",
+     "start": 3.36,
+     "end": 3.82
+    },
+    {
+     "text": "mı",
+     "heard": "mı",
+     "start": 3.84,
+     "end": 3.92
+    },
+    {
+     "text": "sandın,",
+     "heard": "sandın,",
+     "start": 3.96,
+     "end": 4.24
+    },
+    {
+     "text": "Los",
+     "heard": "Los",
+     "start": 4.3,
+     "end": 4.46
+    },
+    {
+     "text": "Angeles?",
+     "heard": "Angeles?",
+     "start": 4.52,
+     "end": 4.92
+    }
+   ],
+   "final_start": 2.66,
+   "final_end": 4.92,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     -20,
+     -20,
+     -40,
+     -40,
+     -40,
+     -40
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 40,
+    "mean_ms": -28.6,
+    "max_abs_frames": 1.2,
+    "voice": "Kerem",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L01_gizemli_arayan.wav"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bunca yıl sonra ne istiyorsun?",
+   "emotion": "Gergin, sert",
+   "tts_prompt": "[tense, firm] [fast-paced] Bunca yıl sonra ne istiyorsun?",
+   "subtitle": "*Bunca* *yıl* *sonra* / ne istiyorsun?",
+   "spoken_text": "Bunca yıl sonra ne istiyorsun?",
+   "orig_start": 5.36,
+   "orig_end": 6.82,
+   "start_frame": 161,
+   "end_frame": 205,
+   "orig_words": [
+    {
+     "text": "Bunca",
+     "start": 5.36,
+     "end": 5.6
+    },
+    {
+     "text": "yıl",
+     "start": 5.64,
+     "end": 5.76
+    },
+    {
+     "text": "sonra",
+     "start": 5.82,
+     "end": 6.1
+    },
+    {
+     "text": "ne",
+     "start": 6.14,
+     "end": 6.24
+    },
+    {
+     "text": "istiyorsun?",
+     "start": 6.28,
+     "end": 6.82
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Bunca",
+     "heard": "Bunca",
+     "start": 5.36,
+     "end": 5.58
+    },
+    {
+     "text": "yıl",
+     "heard": "yıl",
+     "start": 5.62,
+     "end": 5.74
+    },
+    {
+     "text": "sonra",
+     "heard": "sonra",
+     "start": 5.8,
+     "end": 6.06
+    },
+    {
+     "text": "ne",
+     "heard": "ne",
+     "start": 6.12,
+     "end": 6.22
+    },
+    {
+     "text": "istiyorsun?",
+     "heard": "istiyorsun?",
+     "start": 6.26,
+     "end": 6.82
+    }
+   ],
+   "final_start": 5.36,
+   "final_end": 6.82,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     -20,
+     -20,
+     -20,
+     -20
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -16.0,
+    "max_abs_frames": 0.6,
+    "voice": "Recep Sağlık",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L02_los_angeles.wav"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "gizemli_arayan",
+   "script": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "emotion": "Sakin, imalı tehdit",
+   "tts_prompt": "[calm, menacing] Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "subtitle": "Bazı şeylerin *geçmişte* *kalması* | herkes için / daha iyi olur.",
+   "fx": "phone_light",
+   "spoken_text": "Bazı şeylerin geçmişte kalması herkes için daha iyi olur.",
+   "orig_start": 7.28,
+   "orig_end": 10.48,
+   "start_frame": 218,
+   "end_frame": 314,
+   "orig_words": [
+    {
+     "text": "Bazı",
+     "start": 7.28,
+     "end": 7.58
+    },
+    {
+     "text": "şeylerin",
+     "start": 7.64,
+     "end": 8.1
+    },
+    {
+     "text": "geçmişte",
+     "start": 8.18,
+     "end": 8.68
+    },
+    {
+     "text": "kalması",
+     "start": 8.72,
+     "end": 9.16
+    },
+    {
+     "text": "herkes",
+     "start": 9.22,
+     "end": 9.56
+    },
+    {
+     "text": "için",
+     "start": 9.6,
+     "end": 9.82
+    },
+    {
+     "text": "daha",
+     "start": 9.86,
+     "end": 10.06
+    },
+    {
+     "text": "iyi",
+     "start": 10.1,
+     "end": 10.2
+    },
+    {
+     "text": "olur.",
+     "start": 10.24,
+     "end": 10.48
+    }
+   ],
+   "min_ratio": 0.85,
+   "max_ratio": 1.15,
+   "final_words": [
+    {
+     "text": "Bazı",
+     "heard": "Bazı",
+     "start": 7.3,
+     "end": 7.58
+    },
+    {
+     "text": "şeylerin",
+     "heard": "şeylerin",
+     "start": 7.64,
+     "end": 8.119
+    },
+    {
+     "text": "geçmişte",
+     "heard": "geçmişte",
+     "start": 8.18,
+     "end": 8.68
+    },
+    {
+     "text": "kalması",
+     "heard": "kalması",
+     "start": 8.72,
+     "end": 9.16
+    },
+    {
+     "text": "herkes",
+     "heard": "herkes",
+     "start": 9.22,
+     "end": 9.52
+    },
+    {
+     "text": "için",
+     "heard": "için",
+     "start": 9.56,
+     "end": 9.76
+    },
+    {
+     "text": "daha",
+     "heard": "daha",
+     "start": 9.82,
+     "end": 10.04
+    },
+    {
+     "text": "iyi",
+     "heard": "iyi",
+     "start": 10.08,
+     "end": 10.22
+    },
+    {
+     "text": "olur.",
+     "heard": "olur.",
+     "start": 10.26,
+     "end": 10.52
+    }
+   ],
+   "final_start": 7.3,
+   "final_end": 10.52,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     0,
+     0,
+     0,
+     -40,
+     -40,
+     -20,
+     20
+    ],
+    "end_offset_ms": 40,
+    "max_abs_ms": 40,
+    "mean_ms": -6.7,
+    "max_abs_frames": 1.2,
+    "voice": "Kerem",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L03_gizemli_arayan.wav"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bu sefer işler eskisi gibi olmayacak.",
+   "emotion": "Kararlı, meydan okuyan",
+   "tts_prompt": "[determined, defiant] Bu sefer işler eskisi gibi olmayacak.",
+   "subtitle": "Bu sefer işler / eskisi gibi *olmayacak.*",
+   "spoken_text": "Bu sefer işler eskisi gibi olmayacak.",
+   "orig_start": 11.16,
+   "orig_end": 13.2,
+   "start_frame": 335,
+   "end_frame": 396,
+   "orig_words": [
+    {
+     "text": "Bu",
+     "start": 11.16,
+     "end": 11.22
+    },
+    {
+     "text": "sefer",
+     "start": 11.3,
+     "end": 11.62
+    },
+    {
+     "text": "işler",
+     "start": 11.7,
+     "end": 12.02
+    },
+    {
+     "text": "eskisi",
+     "start": 12.1,
+     "end": 12.44
+    },
+    {
+     "text": "gibi",
+     "start": 12.48,
+     "end": 12.64
+    },
+    {
+     "text": "olmayacak.",
+     "start": 12.7,
+     "end": 13.2
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Bu",
+     "heard": "Bu",
+     "start": 11.16,
+     "end": 11.24
+    },
+    {
+     "text": "sefer",
+     "heard": "sefer",
+     "start": 11.28,
+     "end": 11.62
+    },
+    {
+     "text": "işler",
+     "heard": "işler",
+     "start": 11.68,
+     "end": 12.0
+    },
+    {
+     "text": "eskisi",
+     "heard": "eskisi",
+     "start": 12.08,
+     "end": 12.44
+    },
+    {
+     "text": "gibi",
+     "heard": "gibi",
+     "start": 12.48,
+     "end": 12.64
+    },
+    {
+     "text": "olmayacak.",
+     "heard": "olmayacak.",
+     "start": 12.68,
+     "end": 13.2
+    }
+   ],
+   "final_start": 11.16,
+   "final_end": 13.2,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     -20,
+     -20,
+     -20,
+     0,
+     -20
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -13.3,
+    "max_abs_frames": 0.6,
+    "voice": "Recep Sağlık",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L04_los_angeles.wav"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "paris",
+   "script": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "emotion": "Düşünceli, şüpheli",
+   "tts_prompt": "[suspicious, curious] [fast-paced] Los Angeles hakkında ne kadar şey biliyoruz?",
+   "subtitle": "*Los* *Angeles* hakkında / ne kadar şey biliyoruz?",
+   "spoken_text": "Los Angeles hakkında ne kadar şey biliyoruz?",
+   "orig_start": 15.52,
+   "orig_end": 17.72,
+   "start_frame": 466,
+   "end_frame": 532,
+   "orig_words": [
+    {
+     "text": "Los",
+     "start": 15.52,
+     "end": 15.68
+    },
+    {
+     "text": "Angeles",
+     "start": 15.78,
+     "end": 16.16
+    },
+    {
+     "text": "hakkında",
+     "start": 16.18,
+     "end": 16.58
+    },
+    {
+     "text": "ne",
+     "start": 16.64,
+     "end": 16.7
+    },
+    {
+     "text": "kadar",
+     "start": 16.76,
+     "end": 17.0
+    },
+    {
+     "text": "şey",
+     "start": 17.08,
+     "end": 17.24
+    },
+    {
+     "text": "biliyoruz?",
+     "start": 17.26,
+     "end": 17.72
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Los",
+     "heard": "Los",
+     "start": 15.54,
+     "end": 15.7
+    },
+    {
+     "text": "Angeles",
+     "heard": "Angeles",
+     "start": 15.78,
+     "end": 16.14
+    },
+    {
+     "text": "hakkında",
+     "heard": "hakkında",
+     "start": 16.18,
+     "end": 16.6
+    },
+    {
+     "text": "ne",
+     "heard": "ne",
+     "start": 16.64,
+     "end": 16.72
+    },
+    {
+     "text": "kadar",
+     "heard": "kadar",
+     "start": 16.76,
+     "end": 17.0
+    },
+    {
+     "text": "şey",
+     "heard": "şey",
+     "start": 17.08,
+     "end": 17.24
+    },
+    {
+     "text": "biliyoruz?",
+     "heard": "biliyoruz?",
+     "start": 17.26,
+     "end": 17.72
+    }
+   ],
+   "final_start": 15.54,
+   "final_end": 17.72,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 2.9,
+    "max_abs_frames": 0.6,
+    "voice": "Kardelen",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L05_paris.wav"
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "venedik",
+   "script": "Neden sordun?",
+   "emotion": "Şaşkın, sorgulayan",
+   "tts_prompt": "[questioning] [quickly] Neden sordun?",
+   "subtitle": "Neden sordun?",
+   "spoken_text": "Neden sordun?",
+   "orig_start": 17.96,
+   "orig_end": 18.6,
+   "start_frame": 539,
+   "end_frame": 558,
+   "orig_words": [
+    {
+     "text": "Neden",
+     "start": 17.96,
+     "end": 18.2
+    },
+    {
+     "text": "sordun?",
+     "start": 18.28,
+     "end": 18.6
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Neden",
+     "heard": "Neden",
+     "start": 17.96,
+     "end": 18.22
+    },
+    {
+     "text": "sordun?",
+     "heard": "sordun?",
+     "start": 18.28,
+     "end": 18.6
+    }
+   ],
+   "final_start": 17.96,
+   "final_end": 18.6,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "İrem",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L06_venedik.wav"
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "paris",
+   "script": "Belki de yanlış yerde cevap arıyoruz.",
+   "emotion": "Ciddi, imalı",
+   "tts_prompt": "[serious, thoughtful] [fast-paced] Belki de yanlış yerde cevap arıyoruz.",
+   "subtitle": "Belki de *yanlış* *yerde* / cevap arıyoruz.",
+   "spoken_text": "Belki de yanlış yerde cevap arıyoruz.",
+   "orig_start": 19.5,
+   "orig_end": 21.48,
+   "start_frame": 585,
+   "end_frame": 644,
+   "orig_words": [
+    {
+     "text": "Belki",
+     "start": 19.5,
+     "end": 19.78
+    },
+    {
+     "text": "de",
+     "start": 19.82,
+     "end": 19.9
+    },
+    {
+     "text": "yanlış",
+     "start": 19.94,
+     "end": 20.3
+    },
+    {
+     "text": "yerde",
+     "start": 20.34,
+     "end": 20.62
+    },
+    {
+     "text": "cevap",
+     "start": 20.66,
+     "end": 20.94
+    },
+    {
+     "text": "arıyoruz.",
+     "start": 20.98,
+     "end": 21.48
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Belki",
+     "heard": "Belki",
+     "start": 19.52,
+     "end": 19.8
+    },
+    {
+     "text": "de",
+     "heard": "de",
+     "start": 19.82,
+     "end": 19.9
+    },
+    {
+     "text": "yanlış",
+     "heard": "yanlış",
+     "start": 19.94,
+     "end": 20.28
+    },
+    {
+     "text": "yerde",
+     "heard": "yerde",
+     "start": 20.34,
+     "end": 20.62
+    },
+    {
+     "text": "cevap",
+     "heard": "cevap",
+     "start": 20.68,
+     "end": 20.94
+    },
+    {
+     "text": "arıyoruz.",
+     "heard": "arıyoruz.",
+     "start": 20.98,
+     "end": 21.48
+    }
+   ],
+   "final_start": 19.52,
+   "final_end": 21.48,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     0,
+     0,
+     20,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 6.7,
+    "max_abs_frames": 0.6,
+    "voice": "Kardelen",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L07_paris.wav"
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Demek yeniden başladık…",
+   "emotion": "Kendi kendine, ağır",
+   "tts_prompt": "[serious, to himself] Demek yeniden başladık.",
+   "subtitle": "Demek *yeniden* *başladık…*",
+   "spoken_text": "Demek yeniden başladık.",
+   "orig_start": 32.64,
+   "orig_end": 34.0,
+   "start_frame": 979,
+   "end_frame": 1020,
+   "orig_words": [
+    {
+     "text": "Demek",
+     "start": 32.64,
+     "end": 32.96
+    },
+    {
+     "text": "yeniden",
+     "start": 33.02,
+     "end": 33.36
+    },
+    {
+     "text": "başladık.",
+     "start": 33.4,
+     "end": 34.0
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Demek",
+     "heard": "Demek",
+     "start": 32.659,
+     "end": 32.94
+    },
+    {
+     "text": "yeniden",
+     "heard": "yeniden",
+     "start": 32.98,
+     "end": 33.36
+    },
+    {
+     "text": "başladık.",
+     "heard": "başladık.",
+     "start": 33.38,
+     "end": 34.0
+    }
+   ],
+   "final_start": 32.659,
+   "final_end": 34.0,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     19,
+     -40,
+     -20
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 40,
+    "mean_ms": -13.7,
+    "max_abs_frames": 1.2,
+    "voice": "Recep Sağlık",
+    "tts_take": 3,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L08_los_angeles.wav"
+  },
+  {
+   "id": "L09",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Seninle konuşmamız gerekiyor.",
+   "emotion": "Kararlı, ciddi",
+   "tts_prompt": "[serious, firm] Seninle konuşmamız gerekiyor.",
+   "subtitle": "Seninle konuşmamız / gerekiyor.",
+   "spoken_text": "Seninle konuşmamız gerekiyor.",
+   "orig_start": 37.98,
+   "orig_end": 39.52,
+   "start_frame": 1139,
+   "end_frame": 1186,
+   "orig_words": [
+    {
+     "text": "Seninle",
+     "start": 37.98,
+     "end": 38.36
+    },
+    {
+     "text": "konuşmamız",
+     "start": 38.4,
+     "end": 38.96
+    },
+    {
+     "text": "gerekiyor.",
+     "start": 39.0,
+     "end": 39.52
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Seninle",
+     "heard": "Seninle",
+     "start": 37.98,
+     "end": 38.36
+    },
+    {
+     "text": "konuşmamız",
+     "heard": "konuşmamız",
+     "start": 38.4,
+     "end": 38.96
+    },
+    {
+     "text": "gerekiyor.",
+     "heard": "gerekiyor.",
+     "start": 39.0,
+     "end": 39.52
+    }
+   ],
+   "final_start": 37.98,
+   "final_end": 39.52,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "İrem",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L09_venedik.wav"
+  },
+  {
+   "id": "L10",
+   "scene": 4,
+   "character": "los_angeles",
+   "script": "Seni dinliyorum.",
+   "emotion": "Sakin, temkinli",
+   "tts_prompt": "[calm] [quickly] Seni dinliyorum.",
+   "subtitle": "Seni dinliyorum.",
+   "spoken_text": "Seni dinliyorum.",
+   "orig_start": 40.76,
+   "orig_end": 41.64,
+   "start_frame": 1223,
+   "end_frame": 1249,
+   "orig_words": [
+    {
+     "text": "Seni",
+     "start": 40.76,
+     "end": 40.9
+    },
+    {
+     "text": "dinliyorum.",
+     "start": 40.96,
+     "end": 41.64
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Seni",
+     "heard": "Seni",
+     "start": 40.78,
+     "end": 40.94
+    },
+    {
+     "text": "dinliyorum.",
+     "heard": "dinliyorum.",
+     "start": 40.98,
+     "end": 41.6
+    }
+   ],
+   "final_start": 40.78,
+   "final_end": 41.6,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     20
+    ],
+    "end_offset_ms": -40,
+    "max_abs_ms": 40,
+    "mean_ms": 20.0,
+    "max_abs_frames": 1.2,
+    "voice": "Recep Sağlık",
+    "tts_take": 3,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L10_los_angeles.wav",
+   "max_ratio": 1.5
+  },
+  {
+   "id": "L11",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "emotion": "Sorgulayan, baskılı",
+   "tts_prompt": "[serious, questioning] Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "subtitle": "*Çizimlerin* *çalınması* hakkında | bize *söylemediğin* / bir şey var mı?",
+   "spoken_text": "Çizimlerin çalınması hakkında bize söylemediğin bir şey var mı?",
+   "orig_start": 42.44,
+   "orig_end": 45.66,
+   "start_frame": 1273,
+   "end_frame": 1370,
+   "orig_words": [
+    {
+     "text": "Çizimlerin",
+     "start": 42.44,
+     "end": 43.0
+    },
+    {
+     "text": "çalınması",
+     "start": 43.04,
+     "end": 43.54
+    },
+    {
+     "text": "hakkında",
+     "start": 43.6,
+     "end": 44.1
+    },
+    {
+     "text": "bize",
+     "start": 44.14,
+     "end": 44.32
+    },
+    {
+     "text": "söylemediğin",
+     "start": 44.38,
+     "end": 44.94
+    },
+    {
+     "text": "bir",
+     "start": 44.98,
+     "end": 45.06
+    },
+    {
+     "text": "şey",
+     "start": 45.12,
+     "end": 45.28
+    },
+    {
+     "text": "var",
+     "start": 45.32,
+     "end": 45.5
+    },
+    {
+     "text": "mı?",
+     "start": 45.56,
+     "end": 45.66
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Çizimlerin",
+     "heard": "Çizimlerin",
+     "start": 42.44,
+     "end": 42.98
+    },
+    {
+     "text": "çalınması",
+     "heard": "çalınması",
+     "start": 43.02,
+     "end": 43.56
+    },
+    {
+     "text": "hakkında",
+     "heard": "hakkında",
+     "start": 43.58,
+     "end": 44.06
+    },
+    {
+     "text": "bize",
+     "heard": "bize",
+     "start": 44.12,
+     "end": 44.3
+    },
+    {
+     "text": "söylemediğin",
+     "heard": "söylemediğin",
+     "start": 44.36,
+     "end": 44.92
+    },
+    {
+     "text": "bir",
+     "heard": "bir",
+     "start": 44.96,
+     "end": 45.04
+    },
+    {
+     "text": "şey",
+     "heard": "şey",
+     "start": 45.1,
+     "end": 45.24
+    },
+    {
+     "text": "var",
+     "heard": "var",
+     "start": 45.3,
+     "end": 45.46
+    },
+    {
+     "text": "mı?",
+     "heard": "mı?",
+     "start": 45.54,
+     "end": 45.66
+    }
+   ],
+   "final_start": 42.44,
+   "final_end": 45.66,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     -20,
+     -20,
+     -20,
+     -20,
+     -20,
+     -20,
+     -20,
+     -20
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -17.8,
+    "max_abs_frames": 0.6,
+    "voice": "İrem",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L11_venedik.wav"
+  },
+  {
+   "id": "L12",
+   "scene": 5,
+   "character": "los_angeles",
+   "script": "Venedik… Bu, Eksado'da ilk kez yaşanmıyor.",
+   "emotion": "Ağır, sır veren",
+   "tts_prompt": "[serious, revealing a secret] Venedik. Bu, Eksadoda ilk kez yaşanmıyor.",
+   "subtitle": "Venedik… | Bu, *Eksado'da* / *ilk* *kez* yaşanmıyor.",
+   "spoken_text": "Venedik Bu Eksado'da ilk kez yaşanmıyor.",
+   "orig_start": 48.42,
+   "orig_end": 52.32,
+   "start_frame": 1453,
+   "end_frame": 1570,
+   "orig_words": [
+    {
+     "text": "Venedik",
+     "start": 48.42,
+     "end": 49.06
+    },
+    {
+     "text": "Bu",
+     "start": 49.8,
+     "end": 50.04
+    },
+    {
+     "text": "Eksado'da",
+     "start": 50.42,
+     "end": 51.1
+    },
+    {
+     "text": "ilk",
+     "start": 51.16,
+     "end": 51.32
+    },
+    {
+     "text": "kez",
+     "start": 51.38,
+     "end": 51.56
+    },
+    {
+     "text": "yaşanmıyor.",
+     "start": 51.62,
+     "end": 52.32
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Venedik",
+     "heard": "Venedik.",
+     "start": 48.44,
+     "end": 49.04
+    },
+    {
+     "text": "Bu",
+     "heard": "Bu",
+     "start": 49.8,
+     "end": 50.04
+    },
+    {
+     "text": "Eksado'da",
+     "heard": "Exado'da",
+     "start": 50.42,
+     "end": 51.12
+    },
+    {
+     "text": "ilk",
+     "heard": "ilk",
+     "start": 51.16,
+     "end": 51.32
+    },
+    {
+     "text": "kez",
+     "heard": "kez",
+     "start": 51.38,
+     "end": 51.56
+    },
+    {
+     "text": "yaşanmıyor.",
+     "heard": "yaşanmıyor.",
+     "start": 51.62,
+     "end": 52.32
+    }
+   ],
+   "final_start": 48.44,
+   "final_end": 52.32,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 3.3,
+    "max_abs_frames": 0.6,
+    "voice": "Recep Sağlık",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L12_los_angeles.wav"
+  }
+ ],
+ "pauses": [
+  {
+   "after": "L01",
+   "before": "L02",
+   "dur": 0.44
+  },
+  {
+   "after": "L02",
+   "before": "L03",
+   "dur": 0.46
+  },
+  {
+   "after": "L03",
+   "before": "L04",
+   "dur": 0.68
+  },
+  {
+   "after": "L04",
+   "before": "L05",
+   "dur": 2.32
+  },
+  {
+   "after": "L05",
+   "before": "L06",
+   "dur": 0.24
+  },
+  {
+   "after": "L06",
+   "before": "L07",
+   "dur": 0.9
+  },
+  {
+   "after": "L07",
+   "before": "L08",
+   "dur": 11.16
+  },
+  {
+   "after": "L08",
+   "before": "L09",
+   "dur": 3.98
+  },
+  {
+   "after": "L09",
+   "before": "L10",
+   "dur": 1.24
+  },
+  {
+   "after": "L10",
+   "before": "L11",
+   "dur": 0.8
+  },
+  {
+   "after": "L11",
+   "before": "L12",
+   "dur": 2.76
+  }
+ ],
+ "sync_summary": {
+  "max_abs_ms": 40,
+  "mean_ms": -6.5,
+  "mean_abs_ms": 12.2,
+  "within_1_frame": 68,
+  "within_2_frames": 77,
+  "anchors": 77
+ }
+}

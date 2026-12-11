@@ -1,0 +1,24 @@
+{
+ "_note": "EP04 Geçmişin Gölgesi: orijinal müzik/ortam/efektler korunur. Yatak = MDX arka plan kökü + konuşma kökünün yalnızca konuşmasız anları (telefon zili artığı, iç çekme). Replik anlarında orijinal konuşma tamamen kapalı. Gerilim müziği konuşma altında orijinal dengede.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -29,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    53.733,
+    0
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}
