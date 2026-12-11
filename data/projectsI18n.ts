@@ -127,17 +127,6 @@ const trBySlug: Record<string, ProjectTr> = {
       "Rafine bir işaret, yapılandırılmış bir sistem ve kendinden emin pazarlama materyalleri, Hece Gayrimenkul'ü premium bir pazar oyuncusu olarak konumluyor.",
     tags: ["Marka", "Gayrimenkul", "Sistem"],
   },
-  "art-movements-poster-collection": {
-    description:
-      "Modern sanat akımlarını keşfeden anlatımcı bir poster & motion serisi.",
-    overview:
-      "Tarihi sanat akımlarını çağdaş ve kinetik bir bakışla yorumlayan kişisel bir poster ve motion serisi.",
-    challenge:
-      "Farklı sanat akımlarının ruhunu, tutarlı ama anlatımcı modern bir görsel seriye çevirmek.",
-    solution:
-      "Her parça, cesur editöryel düzeni motion çalışmalarıyla birleştirerek akımı kutluyor ve kişisel bir stili öne çıkarıyor.",
-    tags: ["Poster", "Motion", "Editöryel"],
-  },
 };
 
 /** Returns a project with locale-appropriate text fields. */

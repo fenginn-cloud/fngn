@@ -266,25 +266,6 @@ export const projects: Project[] = [
     accent: "#E26205",
     featured: true,
   },
-  {
-    slug: "art-movements-poster-collection",
-    title: "Art Movements Poster Collection",
-    category: "Motion",
-    tags: ["Poster", "Motion", "Editorial"],
-    year: "2024",
-    client: "FNGN Digital",
-    description:
-      "An expressive poster & motion series exploring modern art movements.",
-    overview:
-      "A personal poster and motion series interpreting historic art movements through a contemporary, kinetic lens.",
-    challenge:
-      "Translating the spirit of distinct art movements into a cohesive yet expressive modern visual series.",
-    solution:
-      "Each piece pairs bold editorial layout with motion studies, celebrating the movement while pushing a personal style.",
-    tools: ["Illustrator", "After Effects", "Photoshop"],
-    accent: "#D94F70",
-    featured: true,
-  },
 ];
 
 /**

@@ -11,7 +11,10 @@ import { cn } from "@/lib/utils";
 
 type Filter = "All" | Category;
 
-const filters: Filter[] = ["All", ...categories];
+const filters: Filter[] = [
+  "All",
+  ...categories.filter((c) => projects.some((p) => p.category === c)),
+];
 
 export function SelectedWorks() {
   const { t, lang } = useLanguage();

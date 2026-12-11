@@ -13,16 +13,6 @@ export const projectImages: Record<string, ProjectImageSet> = {
       "/projects/amazon-listing-design/gallery-1.webp"
     ]
   },
-  "art-movements-poster-collection": {
-    "cover": "/projects/art-movements-poster-collection/cover.webp",
-    "gallery": [
-      "/projects/art-movements-poster-collection/gallery-1.webp",
-      "/projects/art-movements-poster-collection/gallery-2.webp",
-      "/projects/art-movements-poster-collection/gallery-3.webp",
-      "/projects/art-movements-poster-collection/gallery-4.webp",
-      "/projects/art-movements-poster-collection/gallery-5.webp"
-    ]
-  },
   "curaprox-bosnian-limited-edition": {
     "cover": "/projects/curaprox-bosnian-limited-edition/cover.webp",
     "gallery": [
@@ -109,30 +99,6 @@ export const imageSizes: Record<string, [number, number]> = {
   "/projects/amazon-listing-design/gallery-1.webp": [
     557,
     1600
-  ],
-  "/projects/art-movements-poster-collection/cover.webp": [
-    1600,
-    1200
-  ],
-  "/projects/art-movements-poster-collection/gallery-1.webp": [
-    842,
-    1188
-  ],
-  "/projects/art-movements-poster-collection/gallery-2.webp": [
-    842,
-    1188
-  ],
-  "/projects/art-movements-poster-collection/gallery-3.webp": [
-    842,
-    1188
-  ],
-  "/projects/art-movements-poster-collection/gallery-4.webp": [
-    1400,
-    1973
-  ],
-  "/projects/art-movements-poster-collection/gallery-5.webp": [
-    1400,
-    1973
   ],
   "/projects/curaprox-bosnian-limited-edition/cover.webp": [
     1600,
