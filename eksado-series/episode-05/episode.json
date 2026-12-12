@@ -1,0 +1,189 @@
+{
+ "episode": 5,
+ "title": "Gerçeğin İzinde",
+ "source": "input/ep05_source.mp4",
+ "duration": 58.333,
+ "fps": 30,
+ "source_note": "Kaynak 480×854, 30 fps, 1750 kare, 58,333 sn; önceki bölümlerle aynı 1080×1920 çıkış (Lanczos).",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Geçmişin gerçeği",
+   "start": 0,
+   "end": 13.467
+  },
+  {
+   "id": 2,
+   "name": "Gerçek kanıt",
+   "start": 13.467,
+   "end": 26.933
+  },
+  {
+   "id": 3,
+   "name": "Yüzleşme",
+   "start": 26.933,
+   "end": 40.367
+  },
+  {
+   "id": 4,
+   "name": "Açık verme",
+   "start": 40.367,
+   "end": 49.367
+  },
+  {
+   "id": 5,
+   "name": "Beklenmedik mesaj",
+   "start": 49.367,
+   "end": 58.333
+  }
+ ],
+ "no_subtitles": false,
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi; Hanım/Bey hitapları korundu). Scribe yalnızca zamanlama için (Vinazil/Benedict→Venedik, izledim→inceledim, şüphe ettiğim→şüphelendiğim, kasasının→hesabının, kasaptan→hesaptan). Sahne 5'te orijinal videodaki mesaj okuma sesi kaldırıldı; seslendirme ve konuşma altyazısı yok. TTS: '…' yerine nokta, özel isim + ek kesme işaretsiz (Beyin).",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L12"
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Ne demek istiyorsunuz, Los Angeles Bey?",
+   "emotion": "Şaşkın, sorgulayan",
+   "tts_prompt": "[confused, questioning] [fast-paced] Ne demek istiyorsunuz, Los Angeles Bey?",
+   "subtitle": "Ne demek istiyorsunuz, / *Los* *Angeles* *Bey?*",
+   "tts_prompt_v1": "[confused, questioning] Ne demek istiyorsunuz, Los Angeles Bey?"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "emotion": "Buruk, sır açan",
+   "tts_prompt": "[bitter, confessing] Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "subtitle": "Yıllar önce benim de / *çizimlerim* *çalındı,* | Venedik Hanım. | Üstelik *suç* / benim üzerime kaldı."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Peki neden bugüne kadar sustunuz?",
+   "emotion": "Şaşkın, merak eden",
+   "tts_prompt": "[surprised, curious] [fast-paced] [quickly] Peki neden bugüne kadar sustunuz?",
+   "subtitle": "Peki neden bugüne kadar / *sustunuz?*",
+   "tts_prompt_v1": "[surprised, curious] Peki neden bugüne kadar sustunuz?"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Çünkü elimde yeterli kanıt yoktu.",
+   "emotion": "Yorgun, kabullenmiş",
+   "tts_prompt": "[tired, resigned] [fast-paced] Çünkü elimde yeterli kanıt yoktu.",
+   "subtitle": "Çünkü elimde / yeterli *kanıt* yoktu.",
+   "tts_prompt_v1": "[tired, resigned] Çünkü elimde yeterli kanıt yoktu."
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "venedik",
+   "script": "Çizimleri alan başka biri… Los Angeles Bey suçsuz.",
+   "emotion": "Şaşkın, fark eden, kararlı",
+   "tts_prompt": "[shocked, realizing] Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "subtitle": "Çizimleri alan / *başka* *biri…* | Los Angeles Bey / *suçsuz.*"
+  },
+  {
+   "id": "L06",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "emotion": "Resmi, samimi",
+   "tts_prompt": "[sincere, formal] [fast-paced] Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "subtitle": "Los Angeles Bey, / kayıtları inceledim. | Çizimlerin çalınmasıyla / hiçbir ilginizin | olmadığı *kesinleşti.*",
+   "tts_prompt_v1": "[sincere, formal] Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti."
+  },
+  {
+   "id": "L07",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "emotion": "Rahatlamış, onurlu",
+   "tts_prompt": "[relieved] [fast-paced] [quickly] Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "subtitle": "Sonunda *gerçek* *ortaya* *çıktı,* / Venedik Hanım.",
+   "tts_prompt_v1": "[relieved, dignified] Sonunda gerçek ortaya çıktı, Venedik Hanım."
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Sizden şüphelendiğim için özür dilerim.",
+   "emotion": "Mahcup, içten",
+   "tts_prompt": "[apologetic, sincere] [fast-paced] Sizden şüphelendiğim için özür dilerim.",
+   "subtitle": "Sizden şüphelendiğim için / *özür* *dilerim.*",
+   "tts_prompt_v1": "[apologetic, sincere] Sizden şüphelendiğim için özür dilerim."
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "emotion": "Kararlı",
+   "tts_prompt": "[determined] [fast-paced] Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "subtitle": "Şimdi *asıl* *suçluyu* / bulmamız gerekiyor.",
+   "tts_prompt_v1": "[determined] Şimdi asıl suçluyu bulmamız gerekiyor."
+  },
+  {
+   "id": "L10",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Los Angeles Bey'in suçsuz olduğu kesinleşti.",
+   "emotion": "Duyuran, kendinden emin",
+   "tts_prompt": "[confident, announcing] [fast-paced] Los Angeles Beyin suçsuz olduğu kesinleşti.",
+   "subtitle": "Los Angeles Bey'in / *suçsuz* olduğu kesinleşti.",
+   "tts_prompt_v1": "[confident, announcing] Los Angeles Beyin suçsuz olduğu kesinleşti."
+  },
+  {
+   "id": "L11",
+   "scene": 4,
+   "character": "havana",
+   "script": "Peki, diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "emotion": "Meraklı, fazla hevesli",
+   "tts_prompt": "[excited] [fast-paced] Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "subtitle": "Peki, diğer kullanıcı *hesabının* / sahibini bulabildiniz mi?",
+   "tts_prompt_v1": "[curious, eager] Peki, diğer kullanıcı hesabının sahibini bulabildiniz mi?"
+  },
+  {
+   "id": "L12",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Havana Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "emotion": "Şüpheli, keskin, yakalayan",
+   "tts_prompt": "[suspicious, sharp] [fast-paced] Havana Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "subtitle": "Havana Hanım, | size *başka* *bir* *hesaptan* / *bahsetmemiştim.*",
+   "tts_prompt_v1": "[suspicious, sharp] Havana Hanım, size başka bir hesaptan bahsetmemiştim."
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 56.4,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 56.64,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

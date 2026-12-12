@@ -95,7 +95,8 @@ for l in tl['lines']:
     # öbeklere böl
     groups, cur = [], [0]
     for j in range(1, len(w)):
-        if o[j]['start'] - o[j - 1]['end'] > GAP or w[j][1] - w[j - 1][2] > GAP: groups.append(cur); cur = [j]
+        gp = l.get('group_gap', GAP)  # replik bazında: virgül duraksamasında bölmeyi engelle (kelime başı/sonu kırpılmasın)
+        if o[j]['start'] - o[j - 1]['end'] > gp or w[j][1] - w[j - 1][2] > gp: groups.append(cur); cur = [j]
         else: cur.append(j)
     groups.append(cur)
     line_t0 = o[0]['start'] - PRE; out = np.zeros(int((o[-1]['end'] - line_t0 + 1.0) * SR)); mapped = []

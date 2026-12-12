@@ -1,0 +1,24 @@
+{
+ "_note": "EP05: orijinal müzik/ortam/efektler korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları (bildirim/zil sesi). Replik anlarında ve sahne 5'te mesajı okuyan orijinal ses (52,3–57,35 sn) tamamen kapalı.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -24,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    58.333,
+    0
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

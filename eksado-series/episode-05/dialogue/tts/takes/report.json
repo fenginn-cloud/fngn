@@ -1,0 +1,1790 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Ne demek istiyorsunuz Los Angeles Bey?",
+   "errors": 0,
+   "timing_cost": 0.125,
+   "duration_ratio": 1.065,
+   "words": [
+    [
+     "Ne",
+     0.28,
+     0.36
+    ],
+    [
+     "demek",
+     0.4,
+     0.64
+    ],
+    [
+     "istiyorsunuz",
+     0.68,
+     1.34
+    ],
+    [
+     "Los",
+     1.4,
+     1.54
+    ],
+    [
+     "Angeles",
+     1.62,
+     1.96
+    ],
+    [
+     "Bey?",
+     2.02,
+     2.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-05/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Ne demek istiyorsunuz, Los Angeles Bey?",
+   "errors": 0,
+   "timing_cost": 0.133,
+   "duration_ratio": 1.076,
+   "words": [
+    [
+     "Ne",
+     0.28,
+     0.36
+    ],
+    [
+     "demek",
+     0.4,
+     0.64
+    ],
+    [
+     "istiyorsunuz,",
+     0.68,
+     1.3
+    ],
+    [
+     "Los",
+     1.42,
+     1.56
+    ],
+    [
+     "Angeles",
+     1.62,
+     1.96
+    ],
+    [
+     "Bey?",
+     2.02,
+     2.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-05/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Ne demek istiyorsunuz, Los Angeles Bey?",
+   "errors": 0,
+   "timing_cost": 0.116,
+   "duration_ratio": 1.043,
+   "words": [
+    [
+     "Ne",
+     0.26,
+     0.36
+    ],
+    [
+     "demek",
+     0.4,
+     0.64
+    ],
+    [
+     "istiyorsunuz,",
+     0.68,
+     1.28
+    ],
+    [
+     "Los",
+     1.38,
+     1.52
+    ],
+    [
+     "Angeles",
+     1.58,
+     1.94
+    ],
+    [
+     "Bey?",
+     2.0,
+     2.18
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "errors": 0,
+   "timing_cost": 0.092,
+   "duration_ratio": 1.035,
+   "words": [
+    [
+     "Yıllar",
+     0.18,
+     0.5
+    ],
+    [
+     "önce",
+     0.58,
+     0.82
+    ],
+    [
+     "benim",
+     0.88,
+     1.12
+    ],
+    [
+     "de",
+     1.16,
+     1.24
+    ],
+    [
+     "çizimlerim",
+     1.3,
+     1.78
+    ],
+    [
+     "çalındı,",
+     1.86,
+     2.26
+    ],
+    [
+     "Venedik",
+     2.48,
+     2.82
+    ],
+    [
+     "Hanım.",
+     2.84,
+     3.06
+    ],
+    [
+     "Üstelik",
+     3.66,
+     4.0
+    ],
+    [
+     "suç",
+     4.1,
+     4.3
+    ],
+    [
+     "benim",
+     4.42,
+     4.64
+    ],
+    [
+     "üzerime",
+     4.7,
+     5.08
+    ],
+    [
+     "kaldı.",
+     5.14,
+     5.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.03,
+   "file": "episode-05/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "errors": 0,
+   "timing_cost": 0.058,
+   "duration_ratio": 1.035,
+   "words": [
+    [
+     "Yıllar",
+     0.18,
+     0.5
+    ],
+    [
+     "önce",
+     0.56,
+     0.78
+    ],
+    [
+     "benim",
+     0.86,
+     1.1
+    ],
+    [
+     "de",
+     1.12,
+     1.22
+    ],
+    [
+     "çizimlerim",
+     1.26,
+     1.76
+    ],
+    [
+     "çalındı,",
+     1.84,
+     2.26
+    ],
+    [
+     "Venedik",
+     2.48,
+     2.8
+    ],
+    [
+     "Hanım.",
+     2.82,
+     3.04
+    ],
+    [
+     "Üstelik",
+     3.66,
+     4.0
+    ],
+    [
+     "suç",
+     4.14,
+     4.34
+    ],
+    [
+     "benim",
+     4.42,
+     4.66
+    ],
+    [
+     "üzerime",
+     4.7,
+     5.08
+    ],
+    [
+     "kaldı.",
+     5.14,
+     5.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.03,
+   "file": "episode-05/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "errors": 0,
+   "timing_cost": 0.065,
+   "duration_ratio": 1.02,
+   "words": [
+    [
+     "Yıllar",
+     0.18,
+     0.48
+    ],
+    [
+     "önce",
+     0.54,
+     0.78
+    ],
+    [
+     "benim",
+     0.84,
+     1.08
+    ],
+    [
+     "de",
+     1.1,
+     1.2
+    ],
+    [
+     "çizimlerim",
+     1.26,
+     1.74
+    ],
+    [
+     "çalındı,",
+     1.82,
+     2.2
+    ],
+    [
+     "Venedik",
+     2.4,
+     2.72
+    ],
+    [
+     "Hanım.",
+     2.76,
+     2.98
+    ],
+    [
+     "Üstelik",
+     3.6,
+     3.98
+    ],
+    [
+     "suç",
+     4.059,
+     4.26
+    ],
+    [
+     "benim",
+     4.34,
+     4.56
+    ],
+    [
+     "üzerime",
+     4.62,
+     5.0
+    ],
+    [
+     "kaldı.",
+     5.04,
+     5.38
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Peki neden bugüne kadar sustunuz?",
+   "errors": 0,
+   "timing_cost": 0.269,
+   "duration_ratio": 1.213,
+   "words": [
+    [
+     "Peki",
+     0.06,
+     0.3
+    ],
+    [
+     "neden",
+     0.38,
+     0.68
+    ],
+    [
+     "bugüne",
+     0.72,
+     0.98
+    ],
+    [
+     "kadar",
+     1.02,
+     1.26
+    ],
+    [
+     "sustunuz?",
+     1.32,
+     1.88
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Peki neden bugüne kadar sustunuz?",
+   "errors": 0,
+   "timing_cost": 0.26,
+   "duration_ratio": 1.187,
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.34
+    ],
+    [
+     "neden",
+     0.38,
+     0.68
+    ],
+    [
+     "bugüne",
+     0.72,
+     0.98
+    ],
+    [
+     "kadar",
+     1.02,
+     1.26
+    ],
+    [
+     "sustunuz?",
+     1.32,
+     1.88
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Peki neden bugüne kadar sustunuz?",
+   "errors": 0,
+   "timing_cost": 0.271,
+   "duration_ratio": 1.213,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.36
+    ],
+    [
+     "neden",
+     0.42,
+     0.7
+    ],
+    [
+     "bugüne",
+     0.74,
+     1.0
+    ],
+    [
+     "kadar",
+     1.04,
+     1.3
+    ],
+    [
+     "sustunuz?",
+     1.38,
+     1.94
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Çünkü elimde yeterli kanıt yoktu.",
+   "errors": 0,
+   "timing_cost": 0.236,
+   "duration_ratio": 1.169,
+   "words": [
+    [
+     "Çünkü",
+     0.14,
+     0.46
+    ],
+    [
+     "elimde",
+     0.52,
+     0.86
+    ],
+    [
+     "yeterli",
+     0.9,
+     1.3
+    ],
+    [
+     "kanıt",
+     1.36,
+     1.64
+    ],
+    [
+     "yoktu.",
+     1.68,
+     2.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.17,
+   "file": "episode-05/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Çünkü elimde yeterli kanıt yoktu.",
+   "errors": 0,
+   "timing_cost": 0.28,
+   "duration_ratio": 1.181,
+   "words": [
+    [
+     "Çünkü",
+     0.12,
+     0.48
+    ],
+    [
+     "elimde",
+     0.54,
+     0.9
+    ],
+    [
+     "yeterli",
+     0.94,
+     1.32
+    ],
+    [
+     "kanıt",
+     1.36,
+     1.62
+    ],
+    [
+     "yoktu.",
+     1.68,
+     2.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.17,
+   "file": "episode-05/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Çünkü elimde yeterli kanıt yoktu.",
+   "errors": 0,
+   "timing_cost": 0.246,
+   "duration_ratio": 1.181,
+   "words": [
+    [
+     "Çünkü",
+     0.14,
+     0.46
+    ],
+    [
+     "elimde",
+     0.54,
+     0.9
+    ],
+    [
+     "yeterli",
+     0.94,
+     1.32
+    ],
+    [
+     "kanıt",
+     1.4,
+     1.66
+    ],
+    [
+     "yoktu.",
+     1.72,
+     2.1
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "errors": 0,
+   "timing_cost": 0.124,
+   "duration_ratio": 0.977,
+   "words": [
+    [
+     "Çizimleri",
+     0.12,
+     0.64
+    ],
+    [
+     "alan",
+     0.68,
+     0.9
+    ],
+    [
+     "başka",
+     0.96,
+     1.32
+    ],
+    [
+     "biri.",
+     1.36,
+     1.66
+    ],
+    [
+     "Los",
+     2.12,
+     2.3
+    ],
+    [
+     "Angeles",
+     2.36,
+     2.7
+    ],
+    [
+     "Bey",
+     2.76,
+     2.9
+    ],
+    [
+     "suçsuz.",
+     2.98,
+     3.56
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-05/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "errors": 0,
+   "timing_cost": 0.102,
+   "duration_ratio": 0.989,
+   "words": [
+    [
+     "Çizimleri",
+     0.16,
+     0.7
+    ],
+    [
+     "alan",
+     0.74,
+     0.96
+    ],
+    [
+     "başka",
+     1.02,
+     1.38
+    ],
+    [
+     "biri.",
+     1.42,
+     1.7
+    ],
+    [
+     "Los",
+     2.18,
+     2.34
+    ],
+    [
+     "Angeles",
+     2.42,
+     2.76
+    ],
+    [
+     "Bey",
+     2.82,
+     2.96
+    ],
+    [
+     "suçsuz.",
+     3.06,
+     3.64
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-05/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "errors": 0,
+   "timing_cost": 0.106,
+   "duration_ratio": 1.006,
+   "words": [
+    [
+     "Çizimleri",
+     0.16,
+     0.7
+    ],
+    [
+     "alan",
+     0.74,
+     0.96
+    ],
+    [
+     "başka",
+     1.04,
+     1.4
+    ],
+    [
+     "biri.",
+     1.44,
+     1.76
+    ],
+    [
+     "Los",
+     2.26,
+     2.42
+    ],
+    [
+     "Angeles",
+     2.5,
+     2.86
+    ],
+    [
+     "Bey",
+     2.92,
+     3.06
+    ],
+    [
+     "suçsuz.",
+     3.14,
+     3.7
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "errors": 0,
+   "timing_cost": 0.2,
+   "duration_ratio": 1.196,
+   "words": [
+    [
+     "Los",
+     0.14,
+     0.28
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.7
+    ],
+    [
+     "Bey,",
+     0.76,
+     0.92
+    ],
+    [
+     "kayıtları",
+     1.22,
+     1.62
+    ],
+    [
+     "inceledim.",
+     1.66,
+     2.14
+    ],
+    [
+     "Çizimlerin",
+     2.5,
+     2.94
+    ],
+    [
+     "çalınmasıyla",
+     3.0,
+     3.66
+    ],
+    [
+     "hiçbir",
+     3.72,
+     4.08
+    ],
+    [
+     "ilginizin",
+     4.14,
+     4.58
+    ],
+    [
+     "olmadığı",
+     4.66,
+     5.04
+    ],
+    [
+     "kesinleşti.",
+     5.1,
+     5.76
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "errors": 0,
+   "timing_cost": 0.208,
+   "duration_ratio": 1.217,
+   "words": [
+    [
+     "Los",
+     0.08,
+     0.22
+    ],
+    [
+     "Angeles",
+     0.3,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.74,
+     0.9
+    ],
+    [
+     "kayıtları",
+     1.14,
+     1.54
+    ],
+    [
+     "inceledim.",
+     1.58,
+     2.06
+    ],
+    [
+     "Çizimlerin",
+     2.48,
+     2.94
+    ],
+    [
+     "çalınmasıyla",
+     3.0,
+     3.68
+    ],
+    [
+     "hiçbir",
+     3.76,
+     4.12
+    ],
+    [
+     "ilginizin",
+     4.18,
+     4.62
+    ],
+    [
+     "olmadığı",
+     4.7,
+     5.06
+    ],
+    [
+     "kesinleşti.",
+     5.12,
+     5.8
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "errors": 0,
+   "timing_cost": 0.191,
+   "duration_ratio": 1.238,
+   "words": [
+    [
+     "Los",
+     0.08,
+     0.24
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.68
+    ],
+    [
+     "Bey,",
+     0.74,
+     0.9
+    ],
+    [
+     "kayıtları",
+     1.22,
+     1.64
+    ],
+    [
+     "inceledim.",
+     1.68,
+     2.14
+    ],
+    [
+     "Çizimlerin",
+     2.6,
+     3.06
+    ],
+    [
+     "çalınmasıyla",
+     3.12,
+     3.82
+    ],
+    [
+     "hiçbir",
+     3.88,
+     4.24
+    ],
+    [
+     "ilginizin",
+     4.3,
+     4.72
+    ],
+    [
+     "olmadığı",
+     4.8,
+     5.18
+    ],
+    [
+     "kesinleşti.",
+     5.24,
+     5.9
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "errors": 0,
+   "timing_cost": 0.144,
+   "duration_ratio": 1.158,
+   "words": [
+    [
+     "Sonunda",
+     0.2,
+     0.54
+    ],
+    [
+     "gerçek",
+     0.58,
+     0.92
+    ],
+    [
+     "ortaya",
+     0.98,
+     1.24
+    ],
+    [
+     "çıktı,",
+     1.3,
+     1.56
+    ],
+    [
+     "Venedik",
+     1.78,
+     2.12
+    ],
+    [
+     "Hanım.",
+     2.14,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.16,
+   "file": "episode-05/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "errors": 0,
+   "timing_cost": 0.147,
+   "duration_ratio": 1.137,
+   "words": [
+    [
+     "Sonunda",
+     0.18,
+     0.54
+    ],
+    [
+     "gerçek",
+     0.58,
+     0.9
+    ],
+    [
+     "ortaya",
+     0.96,
+     1.22
+    ],
+    [
+     "çıktı,",
+     1.28,
+     1.54
+    ],
+    [
+     "Venedik",
+     1.74,
+     2.06
+    ],
+    [
+     "Hanım.",
+     2.08,
+     2.34
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.16,
+   "file": "episode-05/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "errors": 0,
+   "timing_cost": 0.13,
+   "duration_ratio": 1.126,
+   "words": [
+    [
+     "Sonunda",
+     0.26,
+     0.62
+    ],
+    [
+     "gerçek",
+     0.66,
+     0.98
+    ],
+    [
+     "ortaya",
+     1.04,
+     1.32
+    ],
+    [
+     "çıktı,",
+     1.38,
+     1.62
+    ],
+    [
+     "Venedik",
+     1.8,
+     2.12
+    ],
+    [
+     "Hanım.",
+     2.16,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "Sizden şüphelendiğim için özür dilerim.",
+   "errors": 0,
+   "timing_cost": 0.189,
+   "duration_ratio": 1.157,
+   "words": [
+    [
+     "Sizden",
+     0.22,
+     0.56
+    ],
+    [
+     "şüphelendiğim",
+     0.62,
+     1.22
+    ],
+    [
+     "için",
+     1.28,
+     1.48
+    ],
+    [
+     "özür",
+     1.56,
+     1.78
+    ],
+    [
+     "dilerim.",
+     1.82,
+     2.28
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.16,
+   "file": "episode-05/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "Sizden şüphelendiğim için özür dilerim.",
+   "errors": 0,
+   "timing_cost": 0.169,
+   "duration_ratio": 1.112,
+   "words": [
+    [
+     "Sizden",
+     0.32,
+     0.66
+    ],
+    [
+     "şüphelendiğim",
+     0.7,
+     1.26
+    ],
+    [
+     "için",
+     1.32,
+     1.54
+    ],
+    [
+     "özür",
+     1.6,
+     1.82
+    ],
+    [
+     "dilerim.",
+     1.86,
+     2.3
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.16,
+   "file": "episode-05/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "Sizden şüphelendiğim için özür dilerim.",
+   "errors": 0,
+   "timing_cost": 0.194,
+   "duration_ratio": 1.146,
+   "words": [
+    [
+     "Sizden",
+     0.16,
+     0.5
+    ],
+    [
+     "şüphelendiğim",
+     0.56,
+     1.16
+    ],
+    [
+     "için",
+     1.2,
+     1.44
+    ],
+    [
+     "özür",
+     1.52,
+     1.72
+    ],
+    [
+     "dilerim.",
+     1.76,
+     2.2
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.147,
+   "duration_ratio": 1.133,
+   "words": [
+    [
+     "Şimdi",
+     0.2,
+     0.48
+    ],
+    [
+     "asıl",
+     0.62,
+     0.86
+    ],
+    [
+     "suçluyu",
+     0.9,
+     1.28
+    ],
+    [
+     "bulmamız",
+     1.3,
+     1.68
+    ],
+    [
+     "gerekiyor.",
+     1.72,
+     2.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.13,
+   "file": "episode-05/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.139,
+   "duration_ratio": 1.144,
+   "words": [
+    [
+     "Şimdi",
+     0.22,
+     0.52
+    ],
+    [
+     "asıl",
+     0.64,
+     0.86
+    ],
+    [
+     "suçluyu",
+     0.92,
+     1.32
+    ],
+    [
+     "bulmamız",
+     1.36,
+     1.72
+    ],
+    [
+     "gerekiyor.",
+     1.78,
+     2.28
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.13,
+   "file": "episode-05/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.177,
+   "duration_ratio": 1.178,
+   "words": [
+    [
+     "Şimdi",
+     0.2,
+     0.5
+    ],
+    [
+     "asıl",
+     0.62,
+     0.84
+    ],
+    [
+     "suçluyu",
+     0.9,
+     1.3
+    ],
+    [
+     "bulmamız",
+     1.34,
+     1.72
+    ],
+    [
+     "gerekiyor.",
+     1.78,
+     2.32
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Los Angeles Bey'in suçsuz olduğu kesinleşti.",
+   "errors": 0,
+   "timing_cost": 0.193,
+   "duration_ratio": 1.181,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.28
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.7
+    ],
+    [
+     "Bey'in",
+     0.76,
+     1.02
+    ],
+    [
+     "suçsuz",
+     1.14,
+     1.5
+    ],
+    [
+     "olduğu",
+     1.58,
+     1.84
+    ],
+    [
+     "kesinleşti.",
+     1.92,
+     2.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.18,
+   "file": "episode-05/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Los Angeles Bey'in suçsuz olduğu kesinleşti.",
+   "errors": 0,
+   "timing_cost": 0.217,
+   "duration_ratio": 1.2,
+   "words": [
+    [
+     "Los",
+     0.08,
+     0.24
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.7
+    ],
+    [
+     "Bey'in",
+     0.76,
+     1.02
+    ],
+    [
+     "suçsuz",
+     1.12,
+     1.5
+    ],
+    [
+     "olduğu",
+     1.58,
+     1.84
+    ],
+    [
+     "kesinleşti.",
+     1.92,
+     2.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.18,
+   "file": "episode-05/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Los Angeles Bay'in suçsuz olduğu kesinleşti.",
+   "errors": 1,
+   "timing_cost": 0.198,
+   "duration_ratio": 1.181,
+   "words": [
+    [
+     "Los",
+     0.1,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.7
+    ],
+    [
+     "Bay'in",
+     0.76,
+     1.0
+    ],
+    [
+     "suçsuz",
+     1.12,
+     1.5
+    ],
+    [
+     "olduğu",
+     1.56,
+     1.82
+    ],
+    [
+     "kesinleşti.",
+     1.9,
+     2.58
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L11_t1.mp3",
+   "heard": "Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "errors": 0,
+   "timing_cost": 0.337,
+   "duration_ratio": 1.321,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.42
+    ],
+    [
+     "diğer",
+     0.68,
+     0.88
+    ],
+    [
+     "kullanıcı",
+     0.96,
+     1.36
+    ],
+    [
+     "hesabının",
+     1.4,
+     1.86
+    ],
+    [
+     "sahibini",
+     1.94,
+     2.34
+    ],
+    [
+     "bulabildiniz",
+     2.36,
+     2.94
+    ],
+    [
+     "mi?",
+     2.98,
+     3.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L11_t2.mp3",
+   "heard": "Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "errors": 0,
+   "timing_cost": 0.354,
+   "duration_ratio": 1.33,
+   "words": [
+    [
+     "Peki",
+     0.06,
+     0.34
+    ],
+    [
+     "diğer",
+     0.6,
+     0.82
+    ],
+    [
+     "kullanıcı",
+     0.88,
+     1.28
+    ],
+    [
+     "hesabının",
+     1.3,
+     1.8
+    ],
+    [
+     "sahibini",
+     1.86,
+     2.26
+    ],
+    [
+     "bulabildiniz",
+     2.3,
+     2.88
+    ],
+    [
+     "mi?",
+     2.94,
+     3.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L11_t3.mp3",
+   "heard": "Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "errors": 0,
+   "timing_cost": 0.296,
+   "duration_ratio": 1.304,
+   "words": [
+    [
+     "Peki",
+     0.06,
+     0.34
+    ],
+    [
+     "diğer",
+     0.66,
+     0.86
+    ],
+    [
+     "kullanıcı",
+     0.94,
+     1.3
+    ],
+    [
+     "hesabının",
+     1.34,
+     1.8
+    ],
+    [
+     "sahibini",
+     1.86,
+     2.24
+    ],
+    [
+     "bulabildiniz",
+     2.26,
+     2.82
+    ],
+    [
+     "mi?",
+     2.88,
+     2.98
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05/dialogue/tts/takes/L12_t1.mp3",
+   "heard": "Havva Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "errors": 1,
+   "timing_cost": 0.28,
+   "duration_ratio": 1.279,
+   "words": [
+    [
+     "Havva",
+     0.08,
+     0.28
+    ],
+    [
+     "Hanım,",
+     0.42,
+     0.68
+    ],
+    [
+     "size",
+     1.04,
+     1.22
+    ],
+    [
+     "başka",
+     1.26,
+     1.5
+    ],
+    [
+     "bir",
+     1.52,
+     1.6
+    ],
+    [
+     "hesaptan",
+     1.64,
+     2.06
+    ],
+    [
+     "bahsetmemiştim.",
+     2.1,
+     2.92
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L12_t2.mp3",
+   "heard": "Havva Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "errors": 1,
+   "timing_cost": 0.319,
+   "duration_ratio": 1.279,
+   "words": [
+    [
+     "Havva",
+     0.12,
+     0.32
+    ],
+    [
+     "Hanım,",
+     0.46,
+     0.68
+    ],
+    [
+     "size",
+     1.06,
+     1.28
+    ],
+    [
+     "başka",
+     1.32,
+     1.56
+    ],
+    [
+     "bir",
+     1.6,
+     1.66
+    ],
+    [
+     "hesaptan",
+     1.7,
+     2.1
+    ],
+    [
+     "bahsetmemiştim.",
+     2.14,
+     2.96
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-05/dialogue/tts/takes/L12_t3.mp3",
+   "heard": "Havva Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "errors": 1,
+   "timing_cost": 0.295,
+   "duration_ratio": 1.252,
+   "words": [
+    [
+     "Havva",
+     0.12,
+     0.32
+    ],
+    [
+     "Hanım,",
+     0.46,
+     0.72
+    ],
+    [
+     "size",
+     1.04,
+     1.26
+    ],
+    [
+     "başka",
+     1.3,
+     1.54
+    ],
+    [
+     "bir",
+     1.56,
+     1.64
+    ],
+    [
+     "hesaptan",
+     1.66,
+     2.08
+    ],
+    [
+     "bahsetmemiştim.",
+     2.12,
+     2.9
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[confused, questioning] [fast-paced] Ne demek istiyorsunuz, Los Angeles Bey?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.06,
+   "pronunciation_errors": 0,
+   "heard": "Ne demek istiyorsunuz, Los Angeles Bey?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ne",
+     0.26,
+     0.36
+    ],
+    [
+     "demek",
+     0.4,
+     0.64
+    ],
+    [
+     "istiyorsunuz,",
+     0.68,
+     1.28
+    ],
+    [
+     "Los",
+     1.38,
+     1.52
+    ],
+    [
+     "Angeles",
+     1.58,
+     1.94
+    ],
+    [
+     "Bey?",
+     2.0,
+     2.18
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[bitter, confessing] Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.03,
+   "pronunciation_errors": 0,
+   "heard": "Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Yıllar",
+     0.18,
+     0.5
+    ],
+    [
+     "önce",
+     0.56,
+     0.78
+    ],
+    [
+     "benim",
+     0.86,
+     1.1
+    ],
+    [
+     "de",
+     1.12,
+     1.22
+    ],
+    [
+     "çizimlerim",
+     1.26,
+     1.76
+    ],
+    [
+     "çalındı,",
+     1.84,
+     2.26
+    ],
+    [
+     "Venedik",
+     2.48,
+     2.8
+    ],
+    [
+     "Hanım.",
+     2.82,
+     3.04
+    ],
+    [
+     "Üstelik",
+     3.66,
+     4.0
+    ],
+    [
+     "suç",
+     4.14,
+     4.34
+    ],
+    [
+     "benim",
+     4.42,
+     4.66
+    ],
+    [
+     "üzerime",
+     4.7,
+     5.08
+    ],
+    [
+     "kaldı.",
+     5.14,
+     5.46
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[surprised, curious] [fast-paced] [quickly] Peki neden bugüne kadar sustunuz?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Peki neden bugüne kadar sustunuz?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.34
+    ],
+    [
+     "neden",
+     0.38,
+     0.68
+    ],
+    [
+     "bugüne",
+     0.72,
+     0.98
+    ],
+    [
+     "kadar",
+     1.02,
+     1.26
+    ],
+    [
+     "sustunuz?",
+     1.32,
+     1.88
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[tired, resigned] [fast-paced] Çünkü elimde yeterli kanıt yoktu.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Çünkü elimde yeterli kanıt yoktu.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çünkü",
+     0.14,
+     0.46
+    ],
+    [
+     "elimde",
+     0.52,
+     0.86
+    ],
+    [
+     "yeterli",
+     0.9,
+     1.3
+    ],
+    [
+     "kanıt",
+     1.36,
+     1.64
+    ],
+    [
+     "yoktu.",
+     1.68,
+     2.08
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[shocked, realizing] Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.98,
+   "pronunciation_errors": 0,
+   "heard": "Çizimleri alan başka biri. Los Angeles Bey suçsuz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çizimleri",
+     0.16,
+     0.7
+    ],
+    [
+     "alan",
+     0.74,
+     0.96
+    ],
+    [
+     "başka",
+     1.02,
+     1.38
+    ],
+    [
+     "biri.",
+     1.42,
+     1.7
+    ],
+    [
+     "Los",
+     2.18,
+     2.34
+    ],
+    [
+     "Angeles",
+     2.42,
+     2.76
+    ],
+    [
+     "Bey",
+     2.82,
+     2.96
+    ],
+    [
+     "suçsuz.",
+     3.06,
+     3.64
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[sincere, formal] [fast-paced] Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.08,
+     0.24
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.68
+    ],
+    [
+     "Bey,",
+     0.74,
+     0.9
+    ],
+    [
+     "kayıtları",
+     1.22,
+     1.64
+    ],
+    [
+     "inceledim.",
+     1.68,
+     2.14
+    ],
+    [
+     "Çizimlerin",
+     2.6,
+     3.06
+    ],
+    [
+     "çalınmasıyla",
+     3.12,
+     3.82
+    ],
+    [
+     "hiçbir",
+     3.88,
+     4.24
+    ],
+    [
+     "ilginizin",
+     4.3,
+     4.72
+    ],
+    [
+     "olmadığı",
+     4.8,
+     5.18
+    ],
+    [
+     "kesinleşti.",
+     5.24,
+     5.9
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[relieved] [fast-paced] [quickly] Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.16,
+   "pronunciation_errors": 0,
+   "heard": "Sonunda gerçek ortaya çıktı, Venedik Hanım.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sonunda",
+     0.26,
+     0.62
+    ],
+    [
+     "gerçek",
+     0.66,
+     0.98
+    ],
+    [
+     "ortaya",
+     1.04,
+     1.32
+    ],
+    [
+     "çıktı,",
+     1.38,
+     1.62
+    ],
+    [
+     "Venedik",
+     1.8,
+     2.12
+    ],
+    [
+     "Hanım.",
+     2.16,
+     2.4
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[apologetic, sincere] [fast-paced] Sizden şüphelendiğim için özür dilerim.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.16,
+   "pronunciation_errors": 0,
+   "heard": "Sizden şüphelendiğim için özür dilerim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sizden",
+     0.32,
+     0.66
+    ],
+    [
+     "şüphelendiğim",
+     0.7,
+     1.26
+    ],
+    [
+     "için",
+     1.32,
+     1.54
+    ],
+    [
+     "özür",
+     1.6,
+     1.82
+    ],
+    [
+     "dilerim.",
+     1.86,
+     2.3
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[determined] [fast-paced] Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.13,
+   "pronunciation_errors": 0,
+   "heard": "Şimdi asıl suçluyu bulmamız gerekiyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Şimdi",
+     0.22,
+     0.52
+    ],
+    [
+     "asıl",
+     0.64,
+     0.86
+    ],
+    [
+     "suçluyu",
+     0.92,
+     1.32
+    ],
+    [
+     "bulmamız",
+     1.36,
+     1.72
+    ],
+    [
+     "gerekiyor.",
+     1.78,
+     2.28
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[confident, announcing] [fast-paced] Los Angeles Beyin suçsuz olduğu kesinleşti.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles Bey'in suçsuz olduğu kesinleşti.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.28
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.7
+    ],
+    [
+     "Bey'in",
+     0.76,
+     1.02
+    ],
+    [
+     "suçsuz",
+     1.14,
+     1.5
+    ],
+    [
+     "olduğu",
+     1.58,
+     1.84
+    ],
+    [
+     "kesinleşti.",
+     1.92,
+     2.6
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Ecem",
+   "voice_id": "PVbzZmwmdI99VcmuRK7G",
+   "take": "b3",
+   "prompt": "[excited] [fast-paced] Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Peki diğer kullanıcı hesabının sahibini bulabildiniz mi?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.08,
+     0.28
+    ],
+    [
+     "diğer",
+     0.34,
+     0.58
+    ],
+    [
+     "kullanıcı",
+     0.64,
+     1.02
+    ],
+    [
+     "hesabının",
+     1.06,
+     1.54
+    ],
+    [
+     "sahibini",
+     1.6,
+     2.02
+    ],
+    [
+     "bulabildiniz",
+     2.06,
+     2.68
+    ],
+    [
+     "mi?",
+     2.72,
+     2.86
+    ]
+   ],
+   "note": "Ağız süresine daha yakın (2,78 sn / 2,24 sn) ek take."
+  },
+  "L12": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": "e1",
+   "prompt": "[suspicious, sharp] [fast-paced] Havana Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "stability": 0.65,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Havva Hanım, size başka bir hesaptan bahsetmemiştim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Havva",
+     0.12,
+     0.34
+    ],
+    [
+     "Hanım,",
+     0.5,
+     0.76
+    ],
+    [
+     "size",
+     1.1,
+     1.3
+    ],
+    [
+     "başka",
+     1.34,
+     1.58
+    ],
+    [
+     "bir",
+     1.6,
+     1.68
+    ],
+    [
+     "hesaptan",
+     1.72,
+     2.14
+    ],
+    [
+     "bahsetmemiştim.",
+     2.18,
+     2.98
+    ]
+   ],
+   "note": "Bağlam testinde (L10+L11 ardından) Scribe 2/2 \"Havana Hanım\" duydu. Tek başına dinletildiğinde Scribe orijinal videodaki \"Havana Hanım\"ı da \"Havva/Hava\" yazıyor."
+  }
+ }
+}

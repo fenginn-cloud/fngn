@@ -1,0 +1,236 @@
+{
+ "L01": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 3,
+  "groups": 1,
+  "tts_speech_s": 2.015,
+  "orig_speech_s": 1.86,
+  "planned_anchor_offsets_ms": [
+   -2,
+   55,
+   42,
+   14,
+   4,
+   -11,
+   4
+  ],
+  "planned_max_abs_ms": 55
+ },
+ "L02": {
+  "character": "los_angeles",
+  "voice": "Recep Sağlık",
+  "take": 2,
+  "groups": 2,
+  "tts_speech_s": 5.33,
+  "orig_speech_s": 5.16,
+  "planned_anchor_offsets_ms": [
+   -1,
+   -17,
+   -25,
+   -33,
+   -39,
+   -58,
+   22,
+   11,
+   3,
+   0,
+   -3,
+   7,
+   5,
+   2,
+   1
+  ],
+  "planned_max_abs_ms": 58
+ },
+ "L03": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 2,
+  "groups": 1,
+  "tts_speech_s": 1.8,
+  "orig_speech_s": 1.52,
+  "planned_anchor_offsets_ms": [
+   -1,
+   44,
+   34,
+   26,
+   18,
+   3
+  ],
+  "planned_max_abs_ms": 44
+ },
+ "L04": {
+  "character": "los_angeles",
+  "voice": "Recep Sağlık",
+  "take": 1,
+  "groups": 1,
+  "tts_speech_s": 2.035,
+  "orig_speech_s": 1.68,
+  "planned_anchor_offsets_ms": [
+   -1,
+   35,
+   25,
+   13,
+   3,
+   3
+  ],
+  "planned_max_abs_ms": 35
+ },
+ "L05": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 2,
+  "groups": 2,
+  "tts_speech_s": 3.54,
+  "orig_speech_s": 3.54,
+  "planned_anchor_offsets_ms": [
+   -1,
+   -13,
+   -19,
+   -28,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "planned_max_abs_ms": 28
+ },
+ "L06": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 3,
+  "groups": 3,
+  "tts_speech_s": 5.845,
+  "orig_speech_s": 4.7,
+  "planned_anchor_offsets_ms": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2,
+   -27,
+   -55,
+   -20,
+   -39,
+   31,
+   5
+  ],
+  "planned_max_abs_ms": 55
+ },
+ "L07": {
+  "character": "los_angeles",
+  "voice": "Recep Sağlık",
+  "take": 3,
+  "groups": 1,
+  "tts_speech_s": 2.225,
+  "orig_speech_s": 1.92,
+  "planned_anchor_offsets_ms": [
+   -3,
+   -39,
+   -69,
+   -93,
+   22,
+   -5,
+   8
+  ],
+  "planned_max_abs_ms": 93
+ },
+ "L08": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 2,
+  "groups": 1,
+  "tts_speech_s": 2.075,
+  "orig_speech_s": 1.86,
+  "planned_anchor_offsets_ms": [
+   0,
+   -3,
+   -6,
+   -8,
+   -9,
+   1
+  ],
+  "planned_max_abs_ms": 9
+ },
+ "L09": {
+  "character": "los_angeles",
+  "voice": "Recep Sağlık",
+  "take": 2,
+  "groups": 1,
+  "tts_speech_s": 2.155,
+  "orig_speech_s": 1.86,
+  "planned_anchor_offsets_ms": [
+   -1,
+   45,
+   37,
+   25,
+   14,
+   3
+  ],
+  "planned_max_abs_ms": 45
+ },
+ "L10": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": 1,
+  "groups": 1,
+  "tts_speech_s": 2.525,
+  "orig_speech_s": 2.14,
+  "planned_anchor_offsets_ms": [
+   -2,
+   -14,
+   -31,
+   -26,
+   -44,
+   31,
+   4
+  ],
+  "planned_max_abs_ms": 44
+ },
+ "L11": {
+  "character": "havana",
+  "voice": "Ecem",
+  "take": "b3",
+  "groups": 2,
+  "tts_speech_s": 2.805,
+  "orig_speech_s": 2.22,
+  "planned_anchor_offsets_ms": [
+   0,
+   0,
+   -10,
+   -25,
+   -50,
+   15,
+   60,
+   55,
+   100
+  ],
+  "planned_max_abs_ms": 100
+ },
+ "L12": {
+  "character": "venedik",
+  "voice": "İrem",
+  "take": "e1",
+  "groups": 2,
+  "tts_speech_s": 2.87,
+  "orig_speech_s": 2.22,
+  "planned_anchor_offsets_ms": [
+   -1,
+   -12,
+   3,
+   0,
+   -2,
+   13,
+   12,
+   8,
+   1
+  ],
+  "planned_max_abs_ms": 13
+ }
+}
