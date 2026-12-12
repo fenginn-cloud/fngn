@@ -125,3 +125,9 @@ platforms adapted for Turkey (Apple Business Connect, Bing Places, Yandex Busine
 drawn in code. VO `vo19.mp3` (word times in `words19.ts`), read from phonetic Turkish spellings of the brand names
 (Epıl Biznıs Konekt, Ayfon, Çet-Ci-Pi-Ti…) while captions show the real spelling; music `music19.mp3`. No spoken
 "FNGN Dijital" at the end of reels — the end card shows the logo only.
+
+### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
+16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
+Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream
+quote → process → contact (fngn.com.tr, @fngndijital, hello@fngn.com.tr, WhatsApp +90 533 460 61 54).
+Assets in `public/sunum/` (FNGN's own villa/drone footage, white client logos, VO, music); VO timings in `wordsSunum.ts`.
