@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { visibleProducts } from "@/data/services";
 import { useLanguage } from "./LanguageProvider";
@@ -22,14 +23,23 @@ export function Products() {
           {visibleProducts.map((p) => (
             <article key={p.name} className="rounded-3xl border border-line bg-white p-8">
               <div className="flex flex-wrap items-center gap-3">
-                <h3 className="text-2xl font-semibold">{p.name}</h3>
+                <h3>
+                  <Image
+                    src={p.logo.src}
+                    alt={p.name}
+                    width={p.logo.width}
+                    height={p.logo.height}
+                    sizes="240px"
+                    className="h-12 w-auto"
+                  />
+                </h3>
                 {p.status === "soon" ? (
                   <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
                     {s.soon}
                   </span>
                 ) : null}
               </div>
-              <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
+              <p className="mt-5 text-[0.95rem] leading-relaxed text-muted">
                 {p.description[lang]}
               </p>
               {p.url ? (

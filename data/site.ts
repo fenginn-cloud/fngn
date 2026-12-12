@@ -30,16 +30,22 @@ export const site = {
   },
 } as const;
 
-/** Client & partner brands shown in the logo strip (names as they write them). */
+/**
+ * Client logos for the reference strip: 480x240 transparent files in
+ * /public/clients, all drawn at the same visual size.
+ */
 export const clients = [
-  "RE/MAX Dream",
-  "Dream Residence",
-  "Eksado",
-  "Sapanca Kurtköyspor",
-  "Hece Group",
-  "Kartvizit.up",
-  "Sapanca Realty",
-  "Kent Emlak",
+  { name: "RE/MAX Dream", logo: "/clients/remax-dream.webp" },
+  { name: "Dream Residence", logo: "/clients/dream-residence.webp" },
+  { name: "Eksado", logo: "/clients/eksado.webp" },
+  { name: "Sapanca Kurtköy Spor Kulübü", logo: "/clients/sapanca-kurtkoy.webp" },
+  { name: "Hece Group", logo: "/clients/hece-group.webp" },
+  { name: "Sapanca Realty", logo: "/clients/sapanca-realty.webp" },
+  { name: "Kent Emlak", logo: "/clients/kent-emlak.webp" },
+  { name: "Hidden Garden Villa Sapanca", logo: "/clients/hidden-garden.webp" },
+  { name: "Stone House Sapanca", logo: "/clients/stone-house.webp" },
+  { name: "Enjoy Life Sapanca", logo: "/clients/enjoy-life.webp" },
+  { name: "Ertemel Investment", logo: "/clients/ertemel-investment.webp" },
 ] as const;
 
 export type Social = keyof typeof site.socials;

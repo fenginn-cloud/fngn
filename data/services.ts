@@ -131,6 +131,7 @@ export interface Product {
   description: Text;
   /** "hidden" is never rendered; "soon" gets a "coming soon" badge. */
   status: "live" | "soon" | "hidden";
+  logo: { src: string; width: number; height: number };
   /** Product's own website. Without it the card links to the contact page. */
   url?: string;
 }
@@ -138,6 +139,7 @@ export interface Product {
 export const products: Product[] = [
   {
     name: "Ofis Ekibi",
+    logo: { src: "/products/ofis-ekibi.webp", width: 598, height: 160 },
     description: {
       tr: "NFC tabanlı personel, mesai, görev ve ofis yönetim sistemi.",
       en: "NFC-based staff, working hours, task and office management system.",
@@ -146,6 +148,7 @@ export const products: Product[] = [
   },
   {
     name: "Kira Asistan",
+    logo: { src: "/products/kira-asistan.webp", width: 667, height: 160 },
     description: {
       tr: "Gayrimenkul, kiracı, sözleşme ve kira takip sistemi.",
       en: "Property, tenant, contract and rent tracking system.",
