@@ -14,14 +14,14 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Hizmetler",
   description:
-    "Marka kimliği, grafik ve ambalaj tasarımı, web sitesi, sosyal medya ve animasyon hizmetleri — FNGN Digital, Sakarya.",
+    "Marka ve grafik tasarım, dijital pazarlama, fotoğraf ve video prodüksiyon, web, mobil ve özel yazılım hizmetleri — FNGN Digital, Sakarya.",
   alternates: { canonical: "/hizmetler" },
   openGraph: {
     type: "website",
     url: `${site.url}/hizmetler`,
     title: `Hizmetler — ${site.brand}`,
     description:
-      "Marka kimliği, grafik ve ambalaj tasarımı, web sitesi, sosyal medya ve animasyon hizmetleri.",
+      "Marka ve grafik tasarım, dijital pazarlama, fotoğraf ve video prodüksiyon, web, mobil ve özel yazılım hizmetleri.",
   },
 };
 

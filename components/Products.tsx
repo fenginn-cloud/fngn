@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { visibleProducts } from "@/data/services";
 import { useLanguage } from "./LanguageProvider";
 import { SectionHeading } from "./SectionHeading";
+import { ArrowUpRight } from "./icons";
 
 /** In-house software. Renders nothing until a product is "live" or "soon". */
 export function Products() {
@@ -27,6 +29,14 @@ export function Products() {
               <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
                 {p.description[lang]}
               </p>
+              <Link
+                href="/iletisim"
+                aria-label={`${p.name}: ${s.productCta}`}
+                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
+              >
+                {s.productCta}
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
             </article>
           ))}
         </div>

@@ -4,7 +4,7 @@ type Text = Record<Lang, string>;
 
 export interface Service {
   name: Text;
-  /** Only services that are on sale today are shown on the site. */
+  /** Only services on sale today are shown: set to false to hide one. */
   active: boolean;
 }
 
@@ -23,8 +23,6 @@ export interface ServiceGroup {
 }
 
 const on = (tr: string, en: string): Service => ({ name: { tr, en }, active: true });
-/** Planned or not yet confirmed: switch to `on(...)` to publish. */
-const off = (tr: string, en: string): Service => ({ name: { tr, en }, active: false });
 
 export const serviceGroups: ServiceGroup[] = [
   {
@@ -39,7 +37,7 @@ export const serviceGroups: ServiceGroup[] = [
       on("Kurumsal kimlik tasarımı", "Corporate identity"),
       on("Logo tasarımı", "Logo design"),
       on("Marka oluşturma", "Brand creation"),
-      off("Marka danışmanlığı", "Brand consulting"),
+      on("Marka danışmanlığı", "Brand consulting"),
       on("Reklam ve kampanya tasarımı", "Ad & campaign design"),
       on("Basılı materyal tasarımı", "Print design"),
       on("Ambalaj tasarımı", "Packaging design"),
@@ -49,61 +47,61 @@ export const serviceGroups: ServiceGroup[] = [
     id: "marketing",
     title: { tr: "Dijital Pazarlama", en: "Digital Marketing" },
     description: {
-      tr: "Sosyal medyada düzenli ve planlı bir görünüm için içerik ve yönetim desteği.",
-      en: "Content and management support for a consistent, planned social media presence.",
+      tr: "Sosyal medya, reklam ve içeriği tek plan içinde yönetiyoruz.",
+      en: "Social media, ads and content managed under one plan.",
     },
     services: [
       on("Sosyal medya yönetimi", "Social media management"),
-      off("Meta reklam yönetimi", "Meta ads management"),
-      off("Google reklam yönetimi", "Google ads management"),
-      off("Dijital pazarlama danışmanlığı", "Digital marketing consulting"),
-      off("Sosyal medya hesap analizi", "Social media account audit"),
+      on("Meta reklam yönetimi", "Meta ads management"),
+      on("Google reklam yönetimi", "Google ads management"),
+      on("Dijital pazarlama danışmanlığı", "Digital marketing consulting"),
+      on("Sosyal medya hesap analizi", "Social media account audit"),
       on("İçerik stratejisi ve planlaması", "Content strategy & planning"),
-      off("Rakip ve sektör analizi", "Competitor & industry analysis"),
+      on("Rakip ve sektör analizi", "Competitor & industry analysis"),
     ],
   },
   {
     id: "software",
     title: { tr: "Yazılım ve Teknoloji", en: "Software & Technology" },
     description: {
-      tr: "İşinize uygun, hızlı ve kullanımı kolay dijital çözümler.",
-      en: "Fast, easy-to-use digital solutions that fit the way you work.",
+      tr: "Web sitesinden mobil uygulamaya ve otomasyona, işinize uygun yazılımlar.",
+      en: "From websites to mobile apps and automation: software that fits the way you work.",
     },
     services: [
       on("Web sitesi tasarımı", "Website design"),
       on("Web yazılım geliştirme", "Web development"),
-      off("Mobil uygulama geliştirme", "Mobile app development"),
-      off("Kuruma özel yazılım geliştirme", "Custom software development"),
-      off("E-ticaret sistemleri", "E-commerce systems"),
-      off("CRM sistemleri", "CRM systems"),
-      off("İş süreçleri otomasyonu", "Business process automation"),
-      off("Yapay zekâ entegrasyonları", "AI integrations"),
-      off("WhatsApp otomasyonları", "WhatsApp automation"),
-      off("Chatbot geliştirme", "Chatbot development"),
-      off("NFC tabanlı sistemler", "NFC-based systems"),
-      off("3D modelleme ve baskı", "3D modelling & printing"),
-      off("Teknik destek ve bakım", "Technical support & maintenance"),
+      on("Mobil uygulama geliştirme", "Mobile app development"),
+      on("Kuruma özel yazılım geliştirme", "Custom software development"),
+      on("E-ticaret sistemleri", "E-commerce systems"),
+      on("CRM sistemleri", "CRM systems"),
+      on("İş süreçleri otomasyonu", "Business process automation"),
+      on("Yapay zekâ entegrasyonları", "AI integrations"),
+      on("WhatsApp otomasyonları", "WhatsApp automation"),
+      on("Chatbot geliştirme", "Chatbot development"),
+      on("NFC tabanlı sistemler", "NFC-based systems"),
+      on("3D modelleme ve baskı", "3D modelling & printing"),
+      on("Teknik destek ve bakım", "Technical support & maintenance"),
     ],
   },
   {
     id: "production",
     title: { tr: "Prodüksiyon", en: "Production" },
     description: {
-      tr: "Markanızı hareketle ve görüntüyle anlatan içerikler.",
-      en: "Content that tells your brand's story through image and motion.",
+      tr: "Fotoğraf, video, drone ve animasyonla markanızı anlatan içerikler.",
+      en: "Photo, video, drone and animation content that tells your brand's story.",
     },
     services: [
-      off("Profesyonel fotoğraf çekimi", "Professional photography"),
-      off("Profesyonel video çekimi", "Professional videography"),
-      off("Drone çekimi", "Drone footage"),
-      off("Gayrimenkul çekimi", "Real estate shoots"),
-      off("Ürün çekimi", "Product shoots"),
-      off("Tanıtım filmi prodüksiyonu", "Promotional film production"),
-      off("Reels ve kısa video üretimi", "Reels & short-form video"),
-      off("Video kurgu ve post prodüksiyon", "Video editing & post-production"),
+      on("Profesyonel fotoğraf çekimi", "Professional photography"),
+      on("Profesyonel video çekimi", "Professional videography"),
+      on("Drone çekimi", "Drone footage"),
+      on("Gayrimenkul çekimi", "Real estate shoots"),
+      on("Ürün çekimi", "Product shoots"),
+      on("Tanıtım filmi prodüksiyonu", "Promotional film production"),
+      on("Reels ve kısa video üretimi", "Reels & short-form video"),
+      on("Video kurgu ve post prodüksiyon", "Video editing & post-production"),
       on("Animasyon ve motion graphics", "Animation & motion graphics"),
-      off("Yapay zekâ destekli içerik üretimi", "AI-assisted content production"),
-      off("Yapay zekâ destekli seslendirme", "AI-assisted voice-over"),
+      on("Yapay zekâ destekli içerik üretimi", "AI-assisted content production"),
+      on("Yapay zekâ destekli seslendirme", "AI-assisted voice-over"),
     ],
   },
   {
@@ -114,11 +112,11 @@ export const serviceGroups: ServiceGroup[] = [
       en: "We set up and manage the essentials of your business online.",
     },
     services: [
-      off("Google İşletme Profili yönetimi", "Google Business Profile management"),
-      off("Arama motoru optimizasyonu (SEO)", "Search engine optimisation (SEO)"),
-      off("Dijital itibar yönetimi", "Online reputation management"),
-      off("Alan adı ve hosting yönetimi", "Domain & hosting management"),
-      off("Kurumsal e-posta kurulumu", "Business email setup"),
+      on("Google İşletme Profili yönetimi", "Google Business Profile management"),
+      on("Arama motoru optimizasyonu (SEO)", "Search engine optimisation (SEO)"),
+      on("Dijital itibar yönetimi", "Online reputation management"),
+      on("Alan adı ve hosting yönetimi", "Domain & hosting management"),
+      on("Kurumsal e-posta kurulumu", "Business email setup"),
     ],
   },
 ];
@@ -142,7 +140,7 @@ export const products: Product[] = [
       tr: "NFC tabanlı personel, mesai, görev ve ofis yönetim sistemi.",
       en: "NFC-based staff, working hours, task and office management system.",
     },
-    status: "hidden",
+    status: "live",
   },
   {
     name: "Kira Asistan",
@@ -150,7 +148,7 @@ export const products: Product[] = [
       tr: "Gayrimenkul, kiracı, sözleşme ve kira takip sistemi.",
       en: "Property, tenant, contract and rent tracking system.",
     },
-    status: "hidden",
+    status: "live",
   },
 ];
 

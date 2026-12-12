@@ -6,9 +6,9 @@ export const site = {
   url: "https://fngn.com.tr",
   domain: "fngn.com.tr",
   description:
-    "FNGN Digital is a digital advertising and design agency in Sakarya, Türkiye — creating websites, brand identities, social media and digital marketing for brands, real estate projects and modern businesses.",
+    "FNGN Digital is a digital advertising and design agency in Sakarya, Türkiye — delivering design, digital marketing, production and software for brands, real estate projects and modern businesses.",
   descriptionTr:
-    "FNGN Digital; markalar, gayrimenkul projeleri ve modern işletmeler için web sitesi, marka kimliği, sosyal medya ve dijital pazarlama çözümleri üreten dijital reklam ve tasarım ajansı. Sakarya, Türkiye.",
+    "FNGN Digital; markalar, gayrimenkul projeleri ve modern işletmeler için tasarım, dijital pazarlama, prodüksiyon ve yazılım çözümleri üreten dijital reklam ve tasarım ajansı. Sakarya, Türkiye.",
   email: "hello@fngn.com.tr",
   // Formspree endpoint for the contact form. Empty = fall back to mailto.
   formEndpoint: "https://formspree.io/f/maeqalzk",

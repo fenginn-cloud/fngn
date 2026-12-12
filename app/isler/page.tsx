@@ -8,14 +8,14 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "İşlerimiz",
   description:
-    "FNGN Digital'in marka kimliği, web tasarım, UI/UX, sosyal medya ve gayrimenkul pazarlama çalışmaları.",
+    "FNGN Digital'in marka kimliği, web tasarım, sosyal medya ve gayrimenkul pazarlama çalışmaları.",
   alternates: { canonical: "/isler" },
   openGraph: {
     type: "website",
     url: `${site.url}/isler`,
     title: `İşlerimiz — ${site.brand}`,
     description:
-      "Marka kimliği, web tasarım, UI/UX, sosyal medya ve gayrimenkul pazarlama çalışmaları.",
+      "Marka kimliği, web tasarım, sosyal medya ve gayrimenkul pazarlama çalışmaları.",
   },
 };
 

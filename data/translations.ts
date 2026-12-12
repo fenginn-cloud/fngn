@@ -28,7 +28,7 @@ const en = {
     titleLight: "We turn your ideas into",
     titleBold: "Digital Experiences",
     subhead:
-      "FNGN Digital creates websites, brand identities, social media and digital marketing for brands, real estate projects and modern businesses.",
+      "FNGN Digital delivers design, digital marketing, production and software for brands, real estate projects and modern businesses.",
     getInTouch: "Let's talk",
     imageAlt: "FNGN Digital work",
   },
@@ -62,6 +62,7 @@ const en = {
       sectorsTitle: "Sectors we serve",
       productsTitle: "Our own software",
       soon: "Coming soon",
+      productCta: "Get information",
     },
     works: {
       title: "Our featured work",
@@ -264,7 +265,7 @@ const en = {
     items: [
       {
         q: "Which services do you offer?",
-        a: "Brand identity, web design & development, UI/UX, social media design and real estate marketing — handled end to end, from strategy to delivery.",
+        a: "We work in five areas: design and branding, digital marketing, software and technology, production (photo, video, drone) and digital business services. See the Services page for the full list.",
       },
       {
         q: "How does a project work?",
@@ -329,7 +330,7 @@ const tr: Dict = {
     titleLight: "Fikirlerinizi dijital deneyimlere",
     titleBold: "dönüştürüyoruz",
     subhead:
-      "FNGN Digital olarak markalar, gayrimenkul projeleri ve modern işletmeler için web sitesi, marka kimliği, sosyal medya ve dijital pazarlama çözümleri üretiyoruz.",
+      "FNGN Digital olarak markalar, gayrimenkul projeleri ve modern işletmeler için tasarım, dijital pazarlama, prodüksiyon ve yazılım çözümleri üretiyoruz.",
     getInTouch: "İletişime Geç",
     imageAlt: "FNGN Digital çalışmaları",
   },
@@ -365,6 +366,7 @@ const tr: Dict = {
       sectorsTitle: "Hizmet verdiğimiz sektörler",
       productsTitle: "Kendi yazılım ürünlerimiz",
       soon: "Yakında",
+      productCta: "Bilgi al",
     },
     works: {
       title: "Öne çıkan işlerimiz",
@@ -567,7 +569,7 @@ const tr: Dict = {
     items: [
       {
         q: "Hangi hizmetleri sunuyorsunuz?",
-        a: "Marka kimliği, web tasarımı & geliştirme, UI/UX, sosyal medya tasarımı ve gayrimenkul pazarlama — stratejiden teslime kadar uçtan uca.",
+        a: "Beş alanda çalışıyoruz: tasarım ve marka, dijital pazarlama, yazılım ve teknoloji, prodüksiyon (fotoğraf, video, drone) ve dijital kurumsal hizmetler. Tam liste Hizmetler sayfasında.",
       },
       {
         q: "Bir proje nasıl ilerliyor?",
