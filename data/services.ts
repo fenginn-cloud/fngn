@@ -131,6 +131,8 @@ export interface Product {
   description: Text;
   /** "hidden" is never rendered; "soon" gets a "coming soon" badge. */
   status: "live" | "soon" | "hidden";
+  /** Product's own website. Without it the card links to the contact page. */
+  url?: string;
 }
 
 export const products: Product[] = [
@@ -149,6 +151,7 @@ export const products: Product[] = [
       en: "Property, tenant, contract and rent tracking system.",
     },
     status: "live",
+    url: "https://kiraasist.fngn.com.tr",
   },
 ];
 

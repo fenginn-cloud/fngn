@@ -63,6 +63,7 @@ const en = {
       productsTitle: "Our own software",
       soon: "Coming soon",
       productCta: "Get information",
+      productVisit: "Visit product site",
     },
     works: {
       title: "Our featured work",
@@ -367,6 +368,7 @@ const tr: Dict = {
       productsTitle: "Kendi yazılım ürünlerimiz",
       soon: "Yakında",
       productCta: "Bilgi al",
+      productVisit: "Ürün sayfasına git",
     },
     works: {
       title: "Öne çıkan işlerimiz",

@@ -6,6 +6,9 @@ import { useLanguage } from "./LanguageProvider";
 import { SectionHeading } from "./SectionHeading";
 import { ArrowUpRight } from "./icons";
 
+const linkClass =
+  "mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent";
+
 /** In-house software. Renders nothing until a product is "live" or "soon". */
 export function Products() {
   const { t, lang } = useLanguage();
@@ -29,14 +32,27 @@ export function Products() {
               <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
                 {p.description[lang]}
               </p>
-              <Link
-                href="/iletisim"
-                aria-label={`${p.name}: ${s.productCta}`}
-                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
-              >
-                {s.productCta}
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
+              {p.url ? (
+                <a
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label={`${p.name}: ${s.productVisit}`}
+                  className={linkClass}
+                >
+                  {s.productVisit}
+                  <ArrowUpRight className="h-4 w-4" />
+                </a>
+              ) : (
+                <Link
+                  href="/iletisim"
+                  aria-label={`${p.name}: ${s.productCta}`}
+                  className={linkClass}
+                >
+                  {s.productCta}
+                  <ArrowUpRight className="h-4 w-4" />
+                </Link>
+              )}
             </article>
           ))}
         </div>
