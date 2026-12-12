@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ServicesAccordion } from "@/components/ServicesAccordion";
+import { Sectors } from "@/components/Sectors";
+import { Products } from "@/components/Products";
 import { Process } from "@/components/Process";
 import { FAQ } from "@/components/FAQ";
 import { CtaBanner } from "@/components/CtaBanner";
@@ -12,14 +14,14 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Hizmetler",
   description:
-    "Web tasarım, marka kimliği, sosyal medya, UI/UX ve dijital pazarlama hizmetleri — FNGN Digital, Sakarya.",
+    "Marka kimliği, grafik ve ambalaj tasarımı, web sitesi, sosyal medya ve animasyon hizmetleri — FNGN Digital, Sakarya.",
   alternates: { canonical: "/hizmetler" },
   openGraph: {
     type: "website",
     url: `${site.url}/hizmetler`,
     title: `Hizmetler — ${site.brand}`,
     description:
-      "Web tasarım, marka kimliği, sosyal medya, UI/UX ve dijital pazarlama hizmetleri.",
+      "Marka kimliği, grafik ve ambalaj tasarımı, web sitesi, sosyal medya ve animasyon hizmetleri.",
   },
 };
 
@@ -30,6 +32,8 @@ export default function ServicesPage() {
       <Navbar />
       <main id="main" className="pt-[72px]">
         <ServicesAccordion />
+        <Sectors />
+        <Products />
         <Process />
         <FAQ />
         <CtaBanner />

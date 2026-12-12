@@ -3,24 +3,29 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
-  Building2,
+  BriefcaseBusiness,
   Clapperboard,
-  Globe,
-  LayoutGrid,
+  CodeXml,
   Megaphone,
   Minus,
+  Palette,
   Plus,
-  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 import { useLanguage } from "./LanguageProvider";
 import { SectionHeading } from "./SectionHeading";
 import { Starburst } from "./Decor";
 import { ArrowUpRight } from "./icons";
+import { activeServiceGroups, type ServiceGroupId } from "@/data/services";
 import { cn } from "@/lib/utils";
 
-// Matched by position so they stay correct in both languages.
-const icons: LucideIcon[] = [Globe, Megaphone, Sparkles, LayoutGrid, Building2, Clapperboard];
+const icons: Record<ServiceGroupId, LucideIcon> = {
+  marketing: Megaphone,
+  design: Palette,
+  production: Clapperboard,
+  software: CodeXml,
+  corporate: BriefcaseBusiness,
+};
 
 const reveal = {
   initial: { height: 0, opacity: 0 },
@@ -56,8 +61,21 @@ function ServiceArt({ Icon }: { Icon: LucideIcon }) {
   );
 }
 
+function ServiceList({ names }: { names: string[] }) {
+  return (
+    <ul className="mt-4 space-y-2">
+      {names.map((name) => (
+        <li key={name} className="flex gap-2.5 text-[0.9rem] leading-snug text-foreground">
+          <span aria-hidden="true" className="mt-[0.45em] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+          {name}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function ServicesAccordion() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const s = t.agency.services;
   const [open, setOpen] = useState<number | null>(0);
 
@@ -71,14 +89,17 @@ export function ServicesAccordion() {
         <SectionHeading title={s.title} description={s.description} />
 
         <ul className="mt-14 border-t border-line">
-          {s.items.map((item, i) => {
+          {activeServiceGroups.map((group, i) => {
             const isOpen = open === i;
-            const Icon = icons[i] ?? Sparkles;
+            const Icon = icons[group.id];
+            const title = group.title[lang];
+            const description = group.description[lang];
+            const names = group.services.map((x) => x.name[lang]);
             const num = String(i + 1).padStart(2, "0");
             const toggle = () => setOpen(isOpen ? null : i);
             return (
               <li
-                key={item.title}
+                key={group.id}
                 className="grid grid-cols-[2.5rem_1fr_2rem] items-start gap-x-4 border-b border-line py-7 md:grid-cols-[3.5rem_1.25fr_1.5fr_1.5fr_2rem] md:gap-x-8"
               >
                 <span className="pt-0.5 text-sm italic text-muted">{num}</span>
@@ -88,7 +109,7 @@ export function ServicesAccordion() {
                   onClick={toggle}
                   className="text-left text-[1.05rem] font-medium text-foreground transition-colors hover:text-accent"
                 >
-                  {item.title}
+                  {title}
                 </button>
 
                 {/* Desktop: col 3 = art when open, description when closed */}
@@ -106,7 +127,7 @@ export function ServicesAccordion() {
                         exit={{ opacity: 0 }}
                         className="text-[0.8rem] leading-relaxed text-muted"
                       >
-                        {item.description}
+                        {description}
                       </motion.p>
                     )}
                   </AnimatePresence>
@@ -116,14 +137,16 @@ export function ServicesAccordion() {
                 <div className="hidden md:block">
                   <AnimatePresence initial={false}>
                     {isOpen && (
-                      <motion.p
+                      <motion.div
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className="text-[0.85rem] leading-relaxed text-muted"
                       >
-                        {item.description}
-                      </motion.p>
+                        <p className="text-[0.85rem] leading-relaxed text-muted">
+                          {description}
+                        </p>
+                        <ServiceList names={names} />
+                      </motion.div>
                     )}
                   </AnimatePresence>
                 </div>
@@ -132,7 +155,7 @@ export function ServicesAccordion() {
                   type="button"
                   onClick={toggle}
                   aria-expanded={isOpen}
-                  aria-label={item.title}
+                  aria-label={title}
                   className={cn(
                     "flex h-7 w-7 items-center justify-center justify-self-end rounded-full text-white transition-colors duration-300",
                     isOpen ? "bg-accent" : "bg-foreground hover:bg-accent",
@@ -148,8 +171,9 @@ export function ServicesAccordion() {
                       <motion.div {...reveal} className="overflow-hidden">
                         <div className="space-y-4 pt-5">
                           <p className="text-sm leading-relaxed text-muted">
-                            {item.description}
+                            {description}
                           </p>
+                          <ServiceList names={names} />
                           <ServiceArt Icon={Icon} />
                         </div>
                       </motion.div>

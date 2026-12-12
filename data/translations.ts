@@ -59,38 +59,9 @@ const en = {
       title: "Our creative expertise",
       description:
         "Strategy, design and technology under one roof — built to bring your brand measurable results.",
-      items: [
-        {
-          title: "Web Design & Development",
-          description:
-            "Fast, user-friendly websites that capture your brand's essence and turn visitors into customers.",
-        },
-        {
-          title: "Social Media & Digital Marketing",
-          description:
-            "Content systems, campaigns and ad creatives that grow your reach and engagement.",
-        },
-        {
-          title: "Branding & Identity",
-          description:
-            "Logo, colour, typography and guidelines that give your brand a distinct, lasting identity.",
-        },
-        {
-          title: "UI/UX Design",
-          description:
-            "Clear, intuitive interfaces and product flows built around real user behaviour.",
-        },
-        {
-          title: "Real Estate Marketing",
-          description:
-            "Project, residence and listing campaigns that sell the experience, not just the property.",
-        },
-        {
-          title: "Motion Graphics & Video",
-          description:
-            "Kinetic typography and animation that tell your brand's story in motion.",
-        },
-      ],
+      sectorsTitle: "Sectors we serve",
+      productsTitle: "Our own software",
+      soon: "Coming soon",
     },
     works: {
       title: "Our featured work",
@@ -391,38 +362,9 @@ const tr: Dict = {
       title: "Yaratıcı uzmanlıklarımız",
       description:
         "Strateji, tasarım ve teknolojiyi tek çatı altında birleştirerek markanıza ölçülebilir sonuçlar sağlıyoruz.",
-      items: [
-        {
-          title: "Web Tasarım & Geliştirme",
-          description:
-            "Markanızın özünü yansıtan, ziyaretçiyi müşteriye dönüştüren hızlı ve kullanıcı dostu web siteleri.",
-        },
-        {
-          title: "Sosyal Medya & Dijital Pazarlama",
-          description:
-            "İçerik sistemleri, kampanyalar ve reklam görselleriyle erişiminizi ve etkileşiminizi büyütüyoruz.",
-        },
-        {
-          title: "Marka Kimliği",
-          description:
-            "Logo, renk, tipografi ve kılavuzlarla markanıza ayırt edici ve kalıcı bir kimlik kazandırıyoruz.",
-        },
-        {
-          title: "UI/UX Tasarımı",
-          description:
-            "Gerçek kullanıcı davranışına dayanan sade, sezgisel arayüzler ve ürün akışları kurguluyoruz.",
-        },
-        {
-          title: "Gayrimenkul Pazarlama",
-          description:
-            "Proje, rezidans ve ilan kampanyalarıyla mülkü değil, deneyimi satan pazarlama üretiyoruz.",
-        },
-        {
-          title: "Hareketli Grafik & Video",
-          description:
-            "Kinetik tipografi ve animasyonla markanızın hikâyesini hareketle anlatıyoruz.",
-        },
-      ],
+      sectorsTitle: "Hizmet verdiğimiz sektörler",
+      productsTitle: "Kendi yazılım ürünlerimiz",
+      soon: "Yakında",
     },
     works: {
       title: "Öne çıkan işlerimiz",
