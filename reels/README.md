@@ -108,3 +108,8 @@ Typewriter questions + orange highlighter, handwritten card, black cards, two or
 "Siten yayında. Harika. Peki sen çevrimiçi değilken ne oluyor?" Editorial collage (paper, blurred shapes, B&W
 cutouts `public/ref/sil16_*.png`, original generations). VO `vo16.mp3` at 0.4s; music `music16.mp3` from 1.26s
 so its lift lands on "İşte biz bunu kuruyoruz".
+
+### Reel 17 — İmparatorluk (`Reel17-Imparatorluk`, `Reel17-Imparatorluk-Sessiz`)
+Agency promo, Turkish text on the beat, cut 1:1 to the reference's track (`music17.mp3`, from the reference file).
+Yellow look → FNGN orange; growth card, pills, site mockup (our own site capture), data rows and FNGN logo reveal.
+No VO: ElevenLabs refused generation (subscription payment issue) when this was made.
