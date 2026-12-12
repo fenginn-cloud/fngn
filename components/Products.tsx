@@ -6,17 +6,24 @@ import { visibleProducts } from "@/data/services";
 import { useLanguage } from "./LanguageProvider";
 import { SectionHeading } from "./SectionHeading";
 import { ArrowUpRight } from "./icons";
+import { cn } from "@/lib/utils";
 
 const linkClass =
   "mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent";
 
-/** In-house software. Renders nothing until a product is "live" or "soon". */
-export function Products() {
+/**
+ * In-house software. Renders nothing until a product is "live" or "soon".
+ * `joined` drops the top padding when it follows another grey section.
+ */
+export function Products({ joined = false }: { joined?: boolean }) {
   const { t, lang } = useLanguage();
   if (visibleProducts.length === 0) return null;
   const s = t.agency.services;
   return (
-    <section id="products" className="bg-surface py-20 sm:py-28">
+    <section
+      id="products"
+      className={cn("scroll-mt-20 bg-surface pb-20 sm:pb-28", !joined && "pt-20 sm:pt-28")}
+    >
       <div className="container-x">
         <SectionHeading title={s.productsTitle} />
         <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">

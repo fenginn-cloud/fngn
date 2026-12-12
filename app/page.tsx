@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { ClientStrip } from "@/components/ClientStrip";
 import { Manifesto } from "@/components/Manifesto";
 import { ServicesAccordion } from "@/components/ServicesAccordion";
+import { Products } from "@/components/Products";
 import { WorksCarousel } from "@/components/WorksCarousel";
 import { Testimonials } from "@/components/Testimonials";
 import { Process } from "@/components/Process";
@@ -24,6 +25,7 @@ export default function Home() {
         <ClientStrip />
         <Manifesto />
         <ServicesAccordion />
+        <Products joined />
         <WorksCarousel />
         <Testimonials />
         <Process />
