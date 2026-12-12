@@ -121,7 +121,7 @@ const S3: React.FC = () => {
   const t = useT();
   const items: { label: string; a: number; b: number; light?: boolean; search?: boolean }[] = [
     { label: "Reklam", a: 4.4, b: 5.35 },
-    { label: "Satış hunisi", a: 5.35, b: 6.0 },
+    { label: "Satış sayfası", a: 5.35, b: 6.0 },
     { label: "Web sitesi", a: 6.0, b: 6.85, light: true, search: true },
     { label: "Takip", a: 6.9, b: 7.75 },
   ];
