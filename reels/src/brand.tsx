@@ -16,7 +16,7 @@ import { loadFont as loadSerif } from "@remotion/google-fonts/InstrumentSerif";
 const subsets: ("latin" | "latin-ext")[] = ["latin", "latin-ext"];
 export const fonts = {
   display: loadDisplay("normal", { weights: ["500", "600", "700", "800"], subsets }).fontFamily,
-  sans: loadSans("normal", { weights: ["400", "500", "600"], subsets }).fontFamily,
+  sans: loadSans("normal", { weights: ["300", "400", "500", "600"], subsets }).fontFamily,
   serif: loadSerif("italic", { weights: ["400"], subsets }).fontFamily,
 };
 
@@ -297,16 +297,17 @@ export const Outro: React.FC<{ cta?: string }> = ({ cta = "Kaydet · Paylaş · 
 
 /* ---------- Official FNGN DIGITAL wordmark (traced from the brand's profile logo) ----------
    Parts can be animated: f1 = F top bar, f2 = F second bar, stem = F stem, ngn = "NGN", sub = "DIGITAL".
-   viewBox 0 0 1762 545 (wordmark height 368, DIGITAL baseline ≈ 543). */
-export const LOGO_ORANGE = "#FF5F0F";
+   viewBox 0 0 1762 620 (wordmark height 368, DIGITAL spans the full width, orange underline under "DI"). */
+export const LOGO_ORANGE = "#EA6C2D";
+export const LOGO_NAVY = "#202332"; // wordmark colour on light backgrounds
 type LogoParts = { f1?: number; f2?: number; stem?: number; ngn?: number; sub?: number };
 const N_PATH = (dx: number) => `M${440 + dx} 0 H${552 + dx} L${755 + dx} 268 V0 H${850 + dx} V368 H${738 + dx} L${537 + dx} 100 V368 H${440 + dx} Z`;
-const G_PATH = "M987 0 H1307 V96 H1037 Q982 96 982 151 V218 Q982 273 1037 273 H1102 V234 H1307 V368 H987 Q887 368 887 268 V100 Q887 0 987 0 Z";
+const G_PATH = "M977 0 H1307 V89 H999 Q975 89 975 113 V247 Q975 271 999 271 H1223 V229 H1109 V165 H1307 V368 H977 Q887 368 887 278 V90 Q887 0 977 0 Z";
 export const Logo: React.FC<{ width: number; color?: string; accent?: string; sub?: boolean; parts?: LogoParts; style?: React.CSSProperties }> = ({
   width, color = "#FFFFFF", accent = LOGO_ORANGE, sub = true, parts = {}, style,
 }) => {
   const { f1 = 1, f2 = 1, stem = 1, ngn = 1, sub: subO = 1 } = parts;
-  const h = sub ? 545 : 368;
+  const h = sub ? 620 : 368;
   return (
     <svg width={width} height={(width * h) / 1762} viewBox={`0 0 1762 ${h}`} style={{ overflow: "visible", ...style }}>
       <rect x={0} y={0} width={402 * f1} height={96} fill={color} />
@@ -318,8 +319,11 @@ export const Logo: React.FC<{ width: number; color?: string; accent?: string; su
         <path d={N_PATH(910)} fill={accent} />
       </g>
       {sub && (
-        <text x={362} y={543} textLength={1040} lengthAdjust="spacing" opacity={subO}
-          style={{ fontFamily: fonts.sans, fontWeight: 400, fontSize: 92, fill: color }}>DIGITAL</text>
+        <g opacity={subO}>
+          <text x={8} y={543} textLength={1748} lengthAdjust="spacing"
+            style={{ fontFamily: fonts.sans, fontWeight: 300, fontSize: 98, fill: color }}>DIGITAL</text>
+          <rect x={0} y={600} width={422 * subO} height={15} fill={accent} />
+        </g>
       )}
     </svg>
   );

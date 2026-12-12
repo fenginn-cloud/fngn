@@ -96,7 +96,7 @@ words of the song are set; FNGN colours/fonts, the face section builds the real 
 `Reel14-Tipo-Sessiz` is the same video without music (to add the song from Instagram's own music library).
 
 ## Logo
-`Logo` / `LogoBadge` in `src/brand.tsx` are the official FNGN DIGITAL wordmark (traced from the profile logo).
+`Logo` / `LogoBadge` in `src/brand.tsx` are the official FNGN DIGITAL wordmark (matched to the brand's logo file: navy `LOGO_NAVY` on light, white on dark, orange `LOGO_ORANGE` N, full-width DIGITAL with the orange underline).
 Use them in every new reel; the shared `Outro` and `Chrome` already do. `FMark` is the old placeholder mark.
 
 ### Reel 15 — Disiplin (`Reel15-Disiplin`, `Reel15-Disiplin-Sessiz`)
@@ -112,4 +112,4 @@ so its lift lands on "İşte biz bunu kuruyoruz".
 ### Reel 17 — İmparatorluk (`Reel17-Imparatorluk`, `Reel17-Imparatorluk-Sessiz`)
 Agency promo, Turkish text on the beat, cut 1:1 to the reference's track (`music17.mp3`, from the reference file).
 Yellow look → FNGN orange; growth card, pills, site mockup (our own site capture), data rows and FNGN logo reveal.
-`Reel17-Imparatorluk-TR` is the version to post: the reference's instrumental with its English voice removed (`music17inst.mp3`, ElevenLabs stem separation) and a Turkish VO (`vo17b.mp3`, shared voice "Atakan - Rich, Charismatic & Deep"; each line placed at the English line's timing). Ending line is "Büyüme sistemini kuruyoruz." The reference-music versions contain the English voice — don't post those.
+`Reel17-Imparatorluk-TR` is the version to post: the reference's instrumental with its English voice removed (`music17inst.mp3`, ElevenLabs stem separation) and a Turkish VO (`vo17c.mp3`, shared voice "Atakan - Rich, Charismatic & Deep", rewritten in natural Turkish; scenes are time-warped to the lines; `music17c.mp3` repeats 8.5–17.2s of the instrumental to cover 33s). The reference-music versions contain the English voice — don't post those.

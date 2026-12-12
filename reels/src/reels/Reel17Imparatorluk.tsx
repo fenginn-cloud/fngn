@@ -1,9 +1,9 @@
-// Reel 17 — "Çoğu ajans sana reklam satar. Biz sistemi kurarız." (agency promo, text on the beat)
+// Reel 17 — "Çoğu ajans sana sadece reklam yapar. Biz bütün sistemi kurarız." (agency promo, text on the beat)
 // Timed 1:1 to the reference's cuts (seconds = song time; music17.mp3 is the reference's own track).
 // Yellow look → FNGN orange; every visual is drawn here or reuses our own earlier reel assets.
 import React, { createContext, useContext } from "react";
 import { AbsoluteFill, Audio, Img, interpolate, random, staticFile, useCurrentFrame, Easing } from "remotion";
-import { HANDLE, LOGO_ORANGE, Logo, SITE, fonts, s } from "../brand";
+import { HANDLE, LOGO_NAVY, LOGO_ORANGE, Logo, SITE, fonts, s } from "../brand";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const pr = (t: number, a: number, d = 0.2) => interpolate(t, [a, a + d], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
@@ -12,7 +12,7 @@ const pio = (t: number, a: number, d = 0.3) => interpolate(t, [a, a + d], [0, 1]
 // Turkish-VO version: the scenes keep their design times; WARP maps real time → design time so each scene
 // stretches to its spoken line (knots: [real, design]).
 const WarpCtx = createContext(false);
-const KNOTS: [number, number][] = [[0, 0], [6.4, 6.0], [7.4, 6.88], [8.25, 7.8], [8.85, 8.85], [23.42, 23.4], [25.4, 24.2], [25.9, 24.85]];
+const KNOTS: [number, number][] = [[0.00, 0.00], [0.15, 0.15], [2.93, 1.90], [6.16, 3.90], [6.51, 4.45], [7.30, 5.40], [8.54, 6.05], [9.63, 6.95], [10.96, 7.75], [11.51, 8.85], [11.71, 9.05], [13.06, 9.85], [14.79, 11.20], [15.14, 11.65], [17.31, 13.70], [17.61, 13.85], [20.17, 15.40], [20.57, 15.75], [21.82, 17.30], [24.11, 18.25], [24.41, 18.45], [24.91, 19.00], [25.97, 19.95], [27.27, 21.85], [29.25, 22.90], [29.55, 23.40], [31.69, 24.25], [32.99, 24.85]];
 const warp = (r: number) => interpolate(r, KNOTS.map((k) => k[0]), KNOTS.map((k) => k[1]), clamp);
 const useT = () => {
   const f = useCurrentFrame() / 30;
@@ -20,7 +20,7 @@ const useT = () => {
 };
 const END = 24.85;
 export const REEL17_FRAMES = s(END);
-const END_TR = 25.9;
+const END_TR = 32.99;
 export const REEL17TR_FRAMES = s(END_TR);
 
 const OR = LOGO_ORANGE, INK = "#111", CREAM = "#FFF7EF";
@@ -58,18 +58,18 @@ const S1: React.FC = () => {
   const shift = interpolate(t, [0.75, 0.95], [0, 1], clamp);
   return (
     <Light>
-      <div style={{ position: "absolute", top: 880, left: 0, right: 0, textAlign: "center", fontFamily: fonts.sans, fontWeight: 500, fontSize: 100, color: INK, letterSpacing: "-0.03em" }}>
+      <div style={{ position: "absolute", top: 880, left: 0, right: 0, textAlign: "center", fontFamily: fonts.sans, fontWeight: 500, fontSize: 84, color: INK, letterSpacing: "-0.03em" }}>
         {shift < 1 ? (
           <span style={{ opacity: 1 - shift, filter: `blur(${shift * 12}px)` }}>
             <span style={blurIn(t, 0.15)}>Çoğu </span><span style={blurIn(t, 0.33)}>ajans</span>
           </span>
         ) : (
-          <span style={{ display: "inline-flex", alignItems: "center", gap: 22 }}>
-            <span style={blurIn(t, 0.85)}>Sana</span>
+          <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", flexWrap: "wrap", gap: "10px 22px", maxWidth: 900 }}>
+            <span style={blurIn(t, 0.85)}>sana sadece</span>
             <span style={{ width: 110, height: 110, borderRadius: 28, background: INK, display: "inline-flex", alignItems: "center", justifyContent: "center", transform: `scale(${pop(t, 1.1)}) rotate(${(1 - pop(t, 1.1)) * -30}deg)` }}>
               <svg width={60} height={60} viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6L7 10H3z" fill={OR} /><path d="M16 8.5c1.2 1 1.2 6 0 7M18.5 6c2.4 2.2 2.4 9.8 0 12" stroke={OR} strokeWidth={1.8} fill="none" strokeLinecap="round" /></svg>
             </span>
-            <span style={blurIn(t, 1.25)}>reklam satar.</span>
+            <span style={blurIn(t, 1.25)}>reklam yapar.</span>
           </span>
         )}
       </div>
@@ -86,7 +86,7 @@ const S2: React.FC = () => {
   const line = interpolate(t, [2.8, 3.9], [0, 1], clamp);
   return (
     <Light>
-      {t < 2.8 && <div style={{ position: "absolute", top: 860, left: slide, whiteSpace: "nowrap", fontFamily: fonts.display, fontWeight: 700, fontSize: 150, color: INK, letterSpacing: "-0.04em", filter: `blur(${Math.abs(interpolate(t, [1.85, 2.3, 2.75], [10, 0, 10], clamp))}px)` }}>Biz sistemi kurarız</div>}
+      {t < 2.8 && <div style={{ position: "absolute", top: 860, left: slide, whiteSpace: "nowrap", fontFamily: fonts.display, fontWeight: 700, fontSize: 150, color: INK, letterSpacing: "-0.04em", filter: `blur(${Math.abs(interpolate(t, [1.85, 2.3, 2.75], [10, 0, 10], clamp))}px)` }}>Biz bütün sistemi kurarız</div>}
       <div style={{ position: "absolute", left: 540, top: 960, width: 760, height: 520, transform: `translate(-50%,-50%) scale(${0.6 + card * 0.4}) translateX(${(1 - card) * 500}px)`, opacity: card, borderRadius: 44, background: "#0b0b0b", padding: "50px 54px", boxShadow: "0 50px 120px -30px rgba(0,0,0,0.6)" }}>
         <div style={{ fontFamily: fonts.sans, fontSize: 30, color: "#a5a5a5" }}>Dönüşüm oranı</div>
         <div style={{ display: "flex", alignItems: "baseline", gap: 22, marginTop: 6 }}>
@@ -121,7 +121,7 @@ const S3: React.FC = () => {
     { label: "Reklam", a: 4.4, b: 5.35 },
     { label: "Satış sayfası", a: 5.35, b: 6.0 },
     { label: "Web sitesi", a: 6.0, b: 6.85, light: true, search: true },
-    { label: "Takip", a: 6.9, b: 7.75 },
+    { label: "Müşteri takibi", a: 6.9, b: 7.75 },
   ];
   const row = t >= 7.8;
   return (
@@ -140,7 +140,7 @@ const S3: React.FC = () => {
       })}
       {row && (
         <div style={{ position: "absolute", left: 0, right: 0, top: 880, display: "flex", justifyContent: "center", gap: 18, transform: `scale(${interpolate(t, [7.8, 8.7], [1.25, 1], clamp)})` }}>
-          {items.map((it, i) => <Pill key={i} label={it.label} on={pr(t, 7.8 + i * 0.06)} light={it.light} search={it.search} size={46} />)}
+          {items.map((it, i) => <Pill key={i} label={it.label} on={pr(t, 7.8 + i * 0.06)} light={it.light} search={it.search} size={36} />)}
         </div>
       )}
       {row && <Img src={staticFile(THUMBS[1])} style={{ position: "absolute", left: 30, top: 700, width: 190, height: 250, objectFit: "cover", borderRadius: 10, opacity: pr(t, 7.85) }} />}
@@ -152,11 +152,11 @@ const S3: React.FC = () => {
 const S4: React.FC = () => {
   const t = useT();
   const flash = interpolate(t, [8.8, 8.9, 9.05], [0, 1, 0], clamp);
-  const words = ["Tek", "parça", "gibi", "çalışmak", "için", "kuruldu."];
-  const wa = [9.85, 10.05, 10.2, 10.35, 10.5, 10.62];
+  const words = ["Tek", "bir", "sistem", "gibi", "çalışır."];
+  const wa = [9.85, 10.1, 10.3, 10.5, 10.7];
   return (
     <Light>
-      {t < 9.75 && <div style={{ position: "absolute", left: 0, right: 0, top: 860, display: "flex", justifyContent: "center", transform: `scale(${pop(t, 9.05, 0.35)})` }}><Pill label="Bağlantılı" on={1} light size={110} /></div>}
+      {t < 9.75 && <div style={{ position: "absolute", left: 0, right: 0, top: 860, display: "flex", justifyContent: "center", transform: `scale(${pop(t, 9.05, 0.35)})` }}><Pill label="Birbirine bağlı" on={1} light size={96} /></div>}
       {t >= 9.8 && <div style={{ position: "absolute", left: 90, right: 90, top: 880, textAlign: "center", fontFamily: fonts.sans, fontWeight: 500, fontSize: 88, color: INK, letterSpacing: "-0.03em" }}>
         {words.map((x, i) => <span key={i} style={blurIn(t, wa[i], 0.14)}>{x} </span>)}
       </div>}
@@ -172,7 +172,7 @@ const S5: React.FC = () => {
   const scroll = interpolate(t, [11.8, 13.7], [0, -420], clamp);
   return (
     <Light>
-      <div style={{ position: "absolute", left: 120, top: 640, fontFamily: fonts.display, fontWeight: 700, fontSize: 84, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 11.65) }}>Hiçbir şey <span style={{ fontWeight: 500 }}>{t > 12.0 ? "tek başına" : ""}</span></div>
+      <div style={{ position: "absolute", left: 100, top: 470, fontFamily: fonts.display, fontWeight: 700, fontSize: 84, color: INK, transform: "skewX(-8deg)", lineHeight: 1.1, ...blurIn(t, 11.65) }}>Hiçbir parça<br /><span style={{ fontWeight: 500 }}>{t > 12.0 ? "kendi başına" : ""}</span></div>
       <div style={{ position: "absolute", left: 540, top: 1060, width: 840, height: 560, transform: `translate(-50%,-50%) translateX(${inn * 900}px) rotate(${inn * 8}deg)`, borderRadius: 26, overflow: "hidden", background: "#0b0b0b", boxShadow: "0 40px 100px -20px rgba(0,0,0,0.5)", border: "2px solid rgba(0,0,0,0.6)" }}>
         <div style={{ height: 44, background: "#1a1a1a", display: "flex", alignItems: "center", gap: 10, padding: "0 18px" }}>
           {["#ff5f57", "#febc2e", "#28c840"].map((c) => <span key={c} style={{ width: 14, height: 14, borderRadius: 7, background: c }} />)}
@@ -181,7 +181,7 @@ const S5: React.FC = () => {
         <Img src={staticFile("site/fngn-mobile-tr.jpg")} style={{ width: 840, transform: `translateY(${scroll}px)` }} />
       </div>
       <svg width={180} height={180} viewBox="0 0 24 24" style={{ position: "absolute", left: 120, top: 1240, transform: `scale(${pop(t, 11.9)}) rotate(${Math.sin(t * 3) * 8}deg)` }}><circle cx="10" cy="10" r="6.5" stroke={OR} strokeWidth="2.4" fill="none" /><path d="M15 15l5.5 5.5" stroke={OR} strokeWidth="2.6" strokeLinecap="round" /></svg>
-      <div style={{ position: "absolute", right: 110, top: 1400, fontFamily: fonts.display, fontWeight: 500, fontSize: 80, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 12.5) }}>çalışmaz.</div>
+      <div style={{ position: "absolute", right: 110, top: 1400, fontFamily: fonts.display, fontWeight: 500, fontSize: 80, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 12.5) }}>bırakılmaz.</div>
     </Light>
   );
 };
@@ -193,7 +193,7 @@ const S6: React.FC = () => {
   const x = interpolate(t, [13.8, 15.45], [800, -1700], { ...clamp, easing: Easing.inOut(Easing.quad) });
   return (
     <Light>
-      <div style={{ position: "absolute", left: 80, top: 700, fontFamily: fonts.display, fontWeight: 700, fontSize: 84, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 13.85) }}>Hiçbir şey</div>
+      <div style={{ position: "absolute", left: 80, top: 700, fontFamily: fonts.display, fontWeight: 700, fontSize: 84, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 13.85) }}>Her adım planlı.</div>
       <div style={{ position: "absolute", top: 860, left: x, display: "flex", gap: 40 }}>
         {pics.map((p, i) => (
           <div key={i} style={{ width: 460, height: 380, borderRadius: 14, overflow: "hidden", border: "8px solid #111", background: "#111", transform: `rotate(${(i % 2 ? 1 : -1) * 2}deg)` }}>
@@ -202,7 +202,7 @@ const S6: React.FC = () => {
           </div>
         ))}
       </div>
-      <div style={{ position: "absolute", right: 90, top: 1330, fontFamily: fonts.display, fontWeight: 700, fontSize: 96, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 14.6) }}>tahmine kalmaz.</div>
+      <div style={{ position: "absolute", right: 90, top: 1330, fontFamily: fonts.display, fontWeight: 700, fontSize: 96, color: INK, transform: "skewX(-8deg)", ...blurIn(t, 14.6) }}>Tahmine yer yok.</div>
     </Light>
   );
 };
@@ -229,7 +229,7 @@ const S7: React.FC = () => {
           );
         })}
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1460, textAlign: "center", fontFamily: fonts.sans, fontSize: 34, color: "#bbb", ...blurIn(t, 17.3) }}>Her kuruş ölçülür.</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1460, textAlign: "center", fontFamily: fonts.sans, fontSize: 44, color: "#eee", ...blurIn(t, 17.3) }}>Her liranın karşılığını görürsün.</div>
     </Dark>
   );
 };
@@ -241,7 +241,7 @@ const S8: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 70% 10%, rgba(255,120,20,0.25), transparent 40%), #050505" }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 900, textAlign: "center", fontFamily: fonts.sans, fontWeight: 500, fontSize: 150 * shrink, color: "#fff", letterSpacing: "-0.03em", whiteSpace: "nowrap" }}>
-        {t < 19.0 ? <Typing text="Büyüme" a={18.45} b={18.9} /> : <Typing text="Büyüme şansa bırakılmaz." a={19.0} b={19.9} />}
+        {t < 19.0 ? <Typing text="Büyümen" a={18.45} b={18.9} /> : <Typing text="Büyümen şansa kalmaz." a={19.0} b={19.9} />}
       </div>
     </AbsoluteFill>
   );
@@ -255,16 +255,16 @@ const S9: React.FC = () => {
   return (
     <Light>
       <div style={{ position: "absolute", left: 540, top: 960, transform: `translate(-50%,-50%) scale(${0.9 + logo * 0.1})`, opacity: logo, WebkitMaskImage: `linear-gradient(100deg, #000 ${sweep - 40}%, rgba(0,0,0,0.35) ${sweep}%, #000 ${sweep + 40}%)` }}>
-        <Logo width={640} color={INK} />
+        <Logo width={640} color={LOGO_NAVY} />
       </div>
       {t >= 21.8 && t < 23.3 && (
         <div style={{ position: "absolute", left: 60, right: 60, top: 900, textAlign: "center", fontFamily: fonts.sans, fontWeight: 500, fontSize: 80, color: INK, letterSpacing: "-0.02em" }}>
-          <Typing text="Pazarlamanı yönetmiyoruz." a={21.85} b={22.75} />
+          <Typing text="Sadece reklamını yönetmiyoruz." a={21.85} b={22.75} />
         </div>
       )}
       {t >= 23.3 && (
         <div style={{ position: "absolute", left: 40, right: 40, top: 840, textAlign: "center", fontFamily: fonts.sans, fontWeight: 600, fontSize: 92, color: INK, letterSpacing: "-0.03em", lineHeight: 1.15 }}>
-          <Typing text="Büyüme sistemini kuruyoruz." a={23.4} b={24.2} />
+          <Typing text="Markanı büyütecek sistemi kuruyoruz." a={23.4} b={24.2} />
           <div style={{ marginTop: 40, fontFamily: fonts.sans, fontWeight: 500, fontSize: 32, color: "#6a4a30", opacity: pr(t, 24.25, 0.3) }}>{HANDLE}</div>
         </div>
       )}
@@ -304,8 +304,8 @@ export const Reel17ImparatorlukTR: React.FC = () => (
   <WarpCtx.Provider value>
     <AbsoluteFill style={{ background: "#000" }}>
       <Scenes />
-      <Audio src={staticFile("music17inst.mp3")} volume={(f) => 0.85 * interpolate(f / 30, [0, 24.3, 24.85], [1, 1, 0.6], clamp)} />
-      <Audio src={staticFile("vo17b.mp3")} volume={1.25} />
+      <Audio src={staticFile("music17c.mp3")} volume={(f) => 0.8 * interpolate(f / 30, [0, END_TR - 0.8, END_TR], [1, 1, 0], clamp)} />
+      <Audio src={staticFile("vo17c.mp3")} volume={1.25} />
     </AbsoluteFill>
   </WarpCtx.Provider>
 );
