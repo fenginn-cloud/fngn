@@ -118,3 +118,8 @@ Yellow look → FNGN orange; growth card, pills, site mockup (our own site captu
 "İşte biz buyuz." Agency intro timed to the reference's cuts. Music = the reference song with its English vocals
 removed (`music18.mp3`, ElevenLabs stem separation); Turkish VO `vo18.mp3` (voice "Atakan - Rich, Charismatic & Deep")
 placed on the timeline. Reference claims (clients on 3 continents, partner logos) replaced with general statements.
+
+### Reel 19 — Konum (`Reel19-Konum`)
+"Google İşletme Profilin hazır. Harika! Ama bu sadece ilk adımdı." Same structure as the reference, no presenter;
+platforms adapted for Turkey (Apple Business Connect, Bing Places, Yandex Business, Şikayetvar). All illustrations
+drawn in code. VO `vo19.mp3` (word times in `words19.ts`), music `music19.mp3` (generated instrumental).
