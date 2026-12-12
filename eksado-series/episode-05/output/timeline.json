@@ -55,7 +55,7 @@
    "end": 58.333
   }
  ],
- "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi; Hanım/Bey hitapları korundu). Scribe yalnızca zamanlama için (Vinazil/Benedict→Venedik, izledim→inceledim, şüphe ettiğim→şüphelendiğim, kasasının→hesabının, kasaptan→hesaptan). Sahne 5'te orijinal videodaki mesaj okuma sesi kaldırıldı; seslendirme ve konuşma altyazısı yok. TTS: '…' yerine nokta, özel isim + ek kesme işaretsiz (Beyin).",
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi; Hanım/Bey hitapları korundu). Scribe yalnızca zamanlama için (Vinazil/Benedict→Venedik, izledim→inceledim, şüphe ettiğim→şüphelendiğim, kasasının→hesabının, kasaptan→hesaptan). Sahne 5: telefon mesajı kullanıcı isteğiyle gizemli sesle (EP04 telefondaki gizemli ses, Kerem) seslendirildi, hafif telefon efekti; orijinal mesaj okuma sesi kaldırıldı. TTS: '…' yerine nokta, özel isim + ek kesme işaretsiz (Beyin).",
  "lines": [
   {
    "id": "L01",
@@ -106,7 +106,7 @@
     {
      "text": "Ne",
      "heard": "Ne",
-     "start": 0.34,
+     "start": 0.32,
      "end": 0.4
     },
     {
@@ -140,12 +140,12 @@
      "end": 2.16
     }
    ],
-   "final_start": 0.34,
+   "final_start": 0.32,
    "final_end": 2.16,
    "sync": {
     "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
+     0,
      0,
      0,
      -20,
@@ -154,7 +154,7 @@
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 20,
-    "mean_ms": -6.7,
+    "mean_ms": -10.0,
     "max_abs_frames": 0.6,
     "voice": "İrem",
     "tts_take": 3,
@@ -597,7 +597,7 @@
     {
      "text": "Çizimleri",
      "heard": "Çizimleri",
-     "start": 23.34,
+     "start": 23.32,
      "end": 23.78
     },
     {
@@ -643,12 +643,12 @@
      "end": 26.84
     }
    ],
-   "final_start": 23.34,
+   "final_start": 23.32,
    "final_end": 26.84,
    "sync": {
     "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
+     0,
      0,
      -20,
      -20,
@@ -659,7 +659,7 @@
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 20,
-    "mean_ms": -5.0,
+    "mean_ms": -7.5,
     "max_abs_frames": 0.6,
     "voice": "İrem",
     "tts_take": 2,
@@ -747,7 +747,7 @@
     {
      "text": "Angeles",
      "heard": "Angeles",
-     "start": 28.06,
+     "start": 28.04,
      "end": 28.38
     },
     {
@@ -765,7 +765,7 @@
     {
      "text": "inceledim.",
      "heard": "inceledim.",
-     "start": 29.2,
+     "start": 29.18,
      "end": 29.62
     },
     {
@@ -777,7 +777,7 @@
     {
      "text": "çalınmasıyla",
      "heard": "çalınmasıyla",
-     "start": 30.4,
+     "start": 30.38,
      "end": 30.9
     },
     {
@@ -811,12 +811,12 @@
     "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
      0,
+     -20,
      0,
      0,
+     -20,
      0,
-     0,
-     0,
-     0,
+     -20,
      -20,
      0,
      -20,
@@ -824,7 +824,7 @@
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 20,
-    "mean_ms": -1.8,
+    "mean_ms": -7.3,
     "max_abs_frames": 0.6,
     "voice": "İrem",
     "tts_take": 3,
@@ -881,7 +881,7 @@
     {
      "text": "Sonunda",
      "heard": "Sonunda",
-     "start": 33.24,
+     "start": 33.22,
      "end": 33.54
     },
     {
@@ -915,12 +915,12 @@
      "end": 35.12
     }
    ],
-   "final_start": 33.24,
+   "final_start": 33.22,
    "final_end": 35.12,
    "sync": {
     "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
     "word_start_offsets_ms": [
-     20,
+     0,
      -40,
      -60,
      -60,
@@ -929,7 +929,7 @@
     ],
     "end_offset_ms": 0,
     "max_abs_ms": 60,
-    "mean_ms": -26.7,
+    "mean_ms": -30.0,
     "max_abs_frames": 1.8,
     "voice": "Recep Sağlık",
     "tts_take": 3,
@@ -1076,7 +1076,7 @@
      "text": "Şimdi",
      "heard": "Şimdi",
      "start": 38.52,
-     "end": 38.76
+     "end": 38.74
     },
     {
      "text": "asıl",
@@ -1290,7 +1290,7 @@
      "text": "diğer",
      "heard": "diğer",
      "start": 43.42,
-     "end": 43.62
+     "end": 43.6
     },
     {
      "text": "kullanıcı",
@@ -1463,6 +1463,175 @@
    },
    "dialogue_file": "dialogue/lines/L12_venedik.wav",
    "group_gap": 0.3
+  },
+  {
+   "id": "L13",
+   "scene": 5,
+   "character": "gizemli_arayan",
+   "script": "Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "emotion": "Sakin, gizemli, tehditkâr (telefon mesajı)",
+   "tts_prompt": "[calm, mysterious, menacing] Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "subtitle": "Suçsuz olduğunu / *kanıtladın.* | Peki *gerçek* *suçlunun* / *kim* olduğunu | öğrenmeye / hazır mısın?",
+   "fx": "phone_light",
+   "spoken_text": "Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "orig_start": 52.42,
+   "orig_end": 57.1,
+   "start_frame": 1573,
+   "end_frame": 1713,
+   "orig_words": [
+    {
+     "text": "Suçsuz",
+     "start": 52.42,
+     "end": 52.76
+    },
+    {
+     "text": "olduğunu",
+     "start": 52.84,
+     "end": 53.06
+    },
+    {
+     "text": "kanıtladın.",
+     "start": 53.1,
+     "end": 53.72
+    },
+    {
+     "text": "Peki",
+     "start": 54.34,
+     "end": 54.56
+    },
+    {
+     "text": "gerçek",
+     "start": 54.62,
+     "end": 55.0
+    },
+    {
+     "text": "suçlunun",
+     "start": 55.06,
+     "end": 55.52
+    },
+    {
+     "text": "kim",
+     "start": 55.6,
+     "end": 55.76
+    },
+    {
+     "text": "olduğunu",
+     "start": 55.84,
+     "end": 56.1
+    },
+    {
+     "text": "öğrenmeye",
+     "start": 56.14,
+     "end": 56.54
+    },
+    {
+     "text": "hazır",
+     "start": 56.56,
+     "end": 56.8
+    },
+    {
+     "text": "mısın?",
+     "start": 56.86,
+     "end": 57.1
+    }
+   ],
+   "min_ratio": 0.78,
+   "max_ratio": 1.15,
+   "group_gap": 0.3,
+   "final_words": [
+    {
+     "text": "Suçsuz",
+     "heard": "Suçsuz",
+     "start": 52.48,
+     "end": 52.82
+    },
+    {
+     "text": "olduğunu",
+     "heard": "olduğunu",
+     "start": 52.86,
+     "end": 53.14
+    },
+    {
+     "text": "kanıtladın.",
+     "heard": "kanıtladın.",
+     "start": 53.18,
+     "end": 53.74
+    },
+    {
+     "text": "Peki",
+     "heard": "Peki",
+     "start": 54.32,
+     "end": 54.62
+    },
+    {
+     "text": "gerçek",
+     "heard": "gerçek",
+     "start": 54.82,
+     "end": 55.16
+    },
+    {
+     "text": "suçlunun",
+     "heard": "suçlunun",
+     "start": 55.2,
+     "end": 55.62
+    },
+    {
+     "text": "kim",
+     "heard": "kim",
+     "start": 55.68,
+     "end": 55.82
+    },
+    {
+     "text": "olduğunu",
+     "heard": "olduğunu",
+     "start": 55.88,
+     "end": 56.16
+    },
+    {
+     "text": "öğrenmeye",
+     "heard": "öğrenmeye",
+     "start": 56.22,
+     "end": 56.6
+    },
+    {
+     "text": "hazır",
+     "heard": "hazır",
+     "start": 56.64,
+     "end": 56.84
+    },
+    {
+     "text": "mısın?",
+     "heard": "mısın?",
+     "start": 56.88,
+     "end": 57.14
+    }
+   ],
+   "final_start": 52.48,
+   "final_end": 57.14,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     60,
+     20,
+     80,
+     -20,
+     200,
+     140,
+     80,
+     40,
+     80,
+     80,
+     20
+    ],
+    "end_offset_ms": 40,
+    "max_abs_ms": 200,
+    "mean_ms": 70.9,
+    "max_abs_frames": 6.0,
+    "voice": "Kerem",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L13_gizemli_arayan.wav"
   }
  ],
  "pauses": [
@@ -1522,19 +1691,12 @@
    "dur": 1.14
   }
  ],
- "removed_original_speech": [
-  {
-   "start": 52.42,
-   "end": 57.1,
-   "text": "Telefon mesajını okuyan orijinal ses (sahne 5) – kullanıcı isteğiyle seslendirme yok"
-  }
- ],
  "sync_summary": {
-  "max_abs_ms": 60,
-  "mean_ms": -2.3,
-  "mean_abs_ms": 11.0,
-  "within_1_frame": 89,
-  "within_2_frames": 96,
-  "anchors": 96
+  "max_abs_ms": 200,
+  "mean_ms": 4.4,
+  "mean_abs_ms": 17.8,
+  "within_1_frame": 92,
+  "within_2_frames": 102,
+  "anchors": 108
  }
 }

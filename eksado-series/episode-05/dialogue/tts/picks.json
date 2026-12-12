@@ -589,6 +589,75 @@
     ]
    ],
    "note": "Bağlam testinde (L10+L11 ardından) Scribe 2/2 \"Havana Hanım\" duydu. Tek başına dinletildiğinde Scribe orijinal videodaki \"Havana Hanım\"ı da \"Havva/Hava\" yazıyor."
+  },
+  "L13": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 2,
+   "prompt": "[calm, mysterious, menacing] Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Suçsuz",
+     0.2,
+     0.6
+    ],
+    [
+     "olduğunu",
+     0.68,
+     1.02
+    ],
+    [
+     "kanıtladın.",
+     1.08,
+     1.66
+    ],
+    [
+     "Peki",
+     2.18,
+     2.56
+    ],
+    [
+     "gerçek",
+     2.82,
+     3.2
+    ],
+    [
+     "suçlunun",
+     3.26,
+     3.74
+    ],
+    [
+     "kim",
+     3.86,
+     4.019
+    ],
+    [
+     "olduğunu",
+     4.08,
+     4.44
+    ],
+    [
+     "öğrenmeye",
+     4.5,
+     5.0
+    ],
+    [
+     "hazır",
+     5.04,
+     5.28
+    ],
+    [
+     "mısın?",
+     5.36,
+     5.66
+    ]
+   ]
   }
  }
 }

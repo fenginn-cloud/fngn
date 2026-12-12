@@ -1,18 +1,18 @@
 {
  "summary": {
-  "max_abs_ms": 60,
-  "mean_ms": -2.3,
-  "mean_abs_ms": 11.0,
-  "within_1_frame": 89,
-  "within_2_frames": 96,
-  "anchors": 96
+  "max_abs_ms": 200,
+  "mean_ms": 4.4,
+  "mean_abs_ms": 17.8,
+  "within_1_frame": 92,
+  "within_2_frames": 102,
+  "anchors": 108
  },
- "scribe_text": "Ne demek istiyorsunuz Los Angeles Bey? Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı. Peki neden bugüne kadar sustunuz? Çünkü elimde yeterli kanıt yoktu. Çizimleri alan başka biri. Los Angeles Bey suçsuz. Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti. Sonunda gerçek ortaya çıktı, Venedik Hanım. Sizden şüphelendiğim için özür dilerim. Şimdi asıl suçluyu bulmamız gerekiyor. Los Angeles Bey'in suçsuz olduğu kesinleşti. Peki diğer kullanıcı hesabının sahibini bulabildiniz mi? Havana Hanım, size başka bir hesaptan bahsetmemiştim.",
+ "scribe_text": "Ne demek istiyorsunuz Los Angeles Bey? Yıllar önce benim de çizimlerim çalındı, Venedik Hanım. Üstelik suç benim üzerime kaldı. Peki neden bugüne kadar sustunuz? Çünkü elimde yeterli kanıt yoktu. Çizimleri alan başka biri. Los Angeles Bey suçsuz. Los Angeles Bey, kayıtları inceledim. Çizimlerin çalınmasıyla hiçbir ilginizin olmadığı kesinleşti. Sonunda gerçek ortaya çıktı, Venedik Hanım. Sizden şüphelendiğim için özür dilerim. Şimdi asıl suçluyu bulmamız gerekiyor. Los Angeles Bey'in suçsuz olduğu kesinleşti. Peki diğer kullanıcı hesabının sahibini bulabildiniz mi? Havana Hanım, size başka bir hesaptan bahsetmemiştim. Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
  "lines": {
   "L01": {
    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
    "word_start_offsets_ms": [
-    20,
+    0,
     0,
     0,
     -20,
@@ -21,7 +21,7 @@
    ],
    "end_offset_ms": 0,
    "max_abs_ms": 20,
-   "mean_ms": -6.7,
+   "mean_ms": -10.0,
    "max_abs_frames": 0.6,
    "voice": "İrem",
    "tts_take": 3,
@@ -89,7 +89,7 @@
   "L05": {
    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
    "word_start_offsets_ms": [
-    20,
+    0,
     0,
     -20,
     -20,
@@ -100,7 +100,7 @@
    ],
    "end_offset_ms": 0,
    "max_abs_ms": 20,
-   "mean_ms": -5.0,
+   "mean_ms": -7.5,
    "max_abs_frames": 0.6,
    "voice": "İrem",
    "tts_take": 2,
@@ -110,12 +110,12 @@
    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
    "word_start_offsets_ms": [
     0,
+    -20,
     0,
     0,
+    -20,
     0,
-    0,
-    0,
-    0,
+    -20,
     -20,
     0,
     -20,
@@ -123,7 +123,7 @@
    ],
    "end_offset_ms": 0,
    "max_abs_ms": 20,
-   "mean_ms": -1.8,
+   "mean_ms": -7.3,
    "max_abs_frames": 0.6,
    "voice": "İrem",
    "tts_take": 3,
@@ -132,7 +132,7 @@
   "L07": {
    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
    "word_start_offsets_ms": [
-    20,
+    0,
     -40,
     -60,
     -60,
@@ -141,7 +141,7 @@
    ],
    "end_offset_ms": 0,
    "max_abs_ms": 60,
-   "mean_ms": -26.7,
+   "mean_ms": -30.0,
    "max_abs_frames": 1.8,
    "voice": "Recep Sağlık",
    "tts_take": 3,
@@ -235,6 +235,29 @@
    "max_abs_frames": 0.6,
    "voice": "İrem",
    "tts_take": "e1",
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L13": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    60,
+    20,
+    80,
+    -20,
+    200,
+    140,
+    80,
+    40,
+    80,
+    80,
+    20
+   ],
+   "end_offset_ms": 40,
+   "max_abs_ms": 200,
+   "mean_ms": 70.9,
+   "max_abs_frames": 6.0,
+   "voice": "Kerem",
+   "tts_take": 2,
    "measurement": "Scribe v1 API (20 ms), geçiş 2"
   }
  }

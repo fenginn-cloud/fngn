@@ -27,13 +27,14 @@ Metinler kullanıcının senaryosuyla birebir aynı. Hanım ve Bey hitapları ek
 | L10 | Venedik | İrem | 1 | Los Angeles Bey'in suçsuz olduğu kesinleşti. | 40.64–42.74 | 20 ms |
 | L11 | Havana | Ecem | b3 | Peki, diğer kullanıcı hesabının sahibini bulabildiniz mi? | 43.02–45.26 | 60 ms |
 | L12 | Venedik | İrem | e1 | Havana Hanım, size başka bir hesaptan bahsetmemiştim. | 46.40–48.62 | 20 ms |
+| L13 | Gizemli Ses (telefon mesajı) | Kerem | 2 | Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın? | 52.42–57.10 | 200 ms (ekranda konuşan yok) |
 
 - **Sahne 2:** Güvenlik kamerası ve erişim kaydı görüntüleri sırasında (13,3–23,2 sn) seslendirme yok.
 - **Sahne 4:** Havana'nın şaşkınlık tepkisinde konuşma yok.
-- **Sahne 5:**
-  - Orijinal videoda mesajı okuyan yapay zekâ sesi (52,4–57,1 sn) tamamen çıkarıldı.
-  - Seslendirme ve konuşma altyazısı yok.
-  - Zil/bildirim sesi ve gerilim atmosferi korundu.
+- **Sahne 5 (güncelleme, kullanıcı isteği):**
+  - Telefon mesajı "Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?" EP04'teki gizemli telefon sesiyle (Kerem, `JxVRMGmWEfJgf2BnzIup`) seslendirildi (L13).
+  - Hafif telefon efekti (`phone_light`) var. Orijinal mesaj okuma sesi çıkarıldı; zil/bildirim sesi ve gerilim atmosferi korundu.
+  - Altyazı, dizideki tüm seslendirilmiş repliklerde olduğu gibi eklendi. Ekrandaki mesaj metni bozuk yazımlı olduğu için altyazı doğru metni gösteriyor.
 - **TTS yazımı:** "…" yerine nokta kullanıldı. "Bey'in" TTS'e "Beyin" olarak verildi. Altyazıda doğru yazım ve noktalama var.
 
 ## Seslendirme ve telaffuz
@@ -48,9 +49,10 @@ Metinler kullanıcının senaryosuyla birebir aynı. Hanım ve Bey hitapları ek
 ## Senkron
 - Rubber Band ile perde korunarak, kelime başları orijinal ağız hareketlerine çapalandı.
 - Kapalı döngüyle bir düzeltme geçişi yapıldı.
-- Sonuç (96 çapa):
-  - En büyük fark 60 ms, ortalama mutlak fark 11.0 ms.
-  - 89/96 çapa ≤1 kare, 96/96 çapa ≤2 kare.
+- Sonuç (108 çapa):
+  - En büyük fark 200 ms (L13 telefon mesajında, ekranda konuşan ağız yok), ortalama mutlak fark 17.8 ms.
+  - 92/108 çapa ≤1 kare, 102/108 çapa ≤2 kare.
+  - Dudak senkronu gereken L01–L12'de en büyük fark 60 ms, tüm çapalar ≤2 kare.
 
 ## Miks
 - **Orijinal konuşma:** MDX ile çıkarıldı.
@@ -59,9 +61,9 @@ Metinler kullanıcının senaryosuyla birebir aynı. Hanım ve Bey hitapları ek
 - **Master:** −14,0 LUFS, −1,5 dBTP, 48 kHz stereo.
 
 ## Altyazı ve kapanış
-- **Stil:** Önceki bölümlerle aynı. Montserrat SemiBold 70, beyaz, #FFC94A vurgu, kelime kelime animasyon. L12 dram stili.
+- **Stil:** Önceki bölümlerle aynı. Montserrat SemiBold 70, beyaz, #FFC94A vurgu, kelime kelime animasyon. L12 ve L13 dram stili.
 - **Zamanlama:** Final diyaloğun Scribe kelime zamanları.
 - **Kapanış kartı:**
-  - 56,40 sn'de "DEVAM EDECEK…", 56,64 sn'de sarı "EKSADO TV".
+  - 57,30 sn'de "DEVAM EDECEK…", 57,50 sn'de sarı "EKSADO TV". Mesaj sesi bittikten sonra, finaldeki karartmanın üzerinde çıkıyor.
   - Pop animasyonlu. Yalnızca FINAL sürümde var.
 - **Kontrol:** 20 karede yüzlerin ve isim levhalarının kapanmadığı görüldü.

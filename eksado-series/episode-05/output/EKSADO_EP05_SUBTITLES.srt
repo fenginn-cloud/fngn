@@ -1,5 +1,5 @@
 1
-00:00:00,260 --> 00:00:02,700
+00:00:00,240 --> 00:00:02,700
 Ne demek istiyorsunuz,
 Los Angeles Bey?
 
@@ -28,7 +28,7 @@ sustunuz?
 yeterli kanıt yoktu.
 
 7
-00:00:23,260 --> 00:00:25,270
+00:00:23,240 --> 00:00:25,270
 Çizimleri alan
 başka biri…
 
@@ -52,7 +52,7 @@ hiçbir ilginizin
 olmadığı kesinleşti.
 
 12
-00:00:33,160 --> 00:00:35,670
+00:00:33,140 --> 00:00:35,670
 Sonunda gerçek ortaya çıktı,
 Venedik Hanım.
 
@@ -84,3 +84,18 @@ Havana Hanım,
 00:00:46,960 --> 00:00:48,940
 size başka bir hesaptan
 bahsetmemiştim.
+
+19
+00:00:52,400 --> 00:00:54,040
+Suçsuz olduğunu
+kanıtladın.
+
+20
+00:00:54,240 --> 00:00:56,120
+Peki gerçek suçlunun
+kim olduğunu
+
+21
+00:00:56,140 --> 00:00:57,440
+öğrenmeye
+hazır mısın?

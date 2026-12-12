@@ -232,5 +232,29 @@
    1
   ],
   "planned_max_abs_ms": 13
+ },
+ "L13": {
+  "character": "gizemli_arayan",
+  "voice": "Kerem",
+  "take": 2,
+  "groups": 2,
+  "tts_speech_s": 5.53,
+  "orig_speech_s": 4.68,
+  "planned_anchor_offsets_ms": [
+   -4,
+   24,
+   76,
+   11,
+   -5,
+   214,
+   155,
+   83,
+   50,
+   78,
+   79,
+   39,
+   13
+  ],
+  "planned_max_abs_ms": 214
  }
 }

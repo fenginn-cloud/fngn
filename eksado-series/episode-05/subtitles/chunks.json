@@ -5,7 +5,7 @@
    {
     "text": "Ne",
     "hl": false,
-    "start": 0.34,
+    "start": 0.32,
     "end": 0.4,
     "br": false,
     "heard": "Ne"
@@ -53,7 +53,7 @@
   ],
   "mv": 420,
   "drama": false,
-  "start": 0.26,
+  "start": 0.24,
   "end": 2.6999999999999997
  },
  {
@@ -291,7 +291,7 @@
    {
     "text": "Çizimleri",
     "hl": false,
-    "start": 23.34,
+    "start": 23.32,
     "end": 23.78,
     "br": false,
     "heard": "Çizimleri"
@@ -323,7 +323,7 @@
   ],
   "mv": 420,
   "drama": false,
-  "start": 23.26,
+  "start": 23.240000000000002,
   "end": 25.27
  },
  {
@@ -381,7 +381,7 @@
    {
     "text": "Angeles",
     "hl": false,
-    "start": 28.06,
+    "start": 28.04,
     "end": 28.38,
     "br": false,
     "heard": "Angeles"
@@ -405,7 +405,7 @@
    {
     "text": "inceledim.",
     "hl": false,
-    "start": 29.2,
+    "start": 29.18,
     "end": 29.62,
     "br": false,
     "heard": "inceledim."
@@ -430,7 +430,7 @@
    {
     "text": "çalınmasıyla",
     "hl": false,
-    "start": 30.4,
+    "start": 30.38,
     "end": 30.9,
     "br": false,
     "heard": "çalınmasıyla"
@@ -488,7 +488,7 @@
    {
     "text": "Sonunda",
     "hl": false,
-    "start": 33.24,
+    "start": 33.22,
     "end": 33.54,
     "br": false,
     "heard": "Sonunda"
@@ -536,7 +536,7 @@
   ],
   "mv": 420,
   "drama": false,
-  "start": 33.160000000000004,
+  "start": 33.14,
   "end": 35.669999999999995
  },
  {
@@ -595,7 +595,7 @@
     "text": "Şimdi",
     "hl": false,
     "start": 38.52,
-    "end": 38.76,
+    "end": 38.74,
     "br": false,
     "heard": "Şimdi"
    },
@@ -709,7 +709,7 @@
     "text": "diğer",
     "hl": false,
     "start": 43.42,
-    "end": 43.62,
+    "end": 43.6,
     "br": false,
     "heard": "diğer"
    },
@@ -832,5 +832,120 @@
   "drama": true,
   "start": 46.96,
   "end": 48.94
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "Suçsuz",
+    "hl": false,
+    "start": 52.48,
+    "end": 52.82,
+    "br": false,
+    "heard": "Suçsuz"
+   },
+   {
+    "text": "olduğunu",
+    "hl": false,
+    "start": 52.86,
+    "end": 53.14,
+    "br": false,
+    "heard": "olduğunu"
+   },
+   {
+    "text": "kanıtladın.",
+    "hl": true,
+    "start": 53.18,
+    "end": 53.74,
+    "br": true,
+    "heard": "kanıtladın."
+   }
+  ],
+  "mv": 420,
+  "drama": true,
+  "start": 52.4,
+  "end": 54.04
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "Peki",
+    "hl": false,
+    "start": 54.32,
+    "end": 54.62,
+    "br": false,
+    "heard": "Peki"
+   },
+   {
+    "text": "gerçek",
+    "hl": true,
+    "start": 54.82,
+    "end": 55.16,
+    "br": false,
+    "heard": "gerçek"
+   },
+   {
+    "text": "suçlunun",
+    "hl": true,
+    "start": 55.2,
+    "end": 55.62,
+    "br": false,
+    "heard": "suçlunun"
+   },
+   {
+    "text": "kim",
+    "hl": true,
+    "start": 55.68,
+    "end": 55.82,
+    "br": true,
+    "heard": "kim"
+   },
+   {
+    "text": "olduğunu",
+    "hl": false,
+    "start": 55.88,
+    "end": 56.16,
+    "br": false,
+    "heard": "olduğunu"
+   }
+  ],
+  "mv": 420,
+  "drama": true,
+  "start": 54.24,
+  "end": 56.12
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "öğrenmeye",
+    "hl": false,
+    "start": 56.22,
+    "end": 56.6,
+    "br": false,
+    "heard": "öğrenmeye"
+   },
+   {
+    "text": "hazır",
+    "hl": false,
+    "start": 56.64,
+    "end": 56.84,
+    "br": true,
+    "heard": "hazır"
+   },
+   {
+    "text": "mısın?",
+    "hl": false,
+    "start": 56.88,
+    "end": 57.14,
+    "br": false,
+    "heard": "mısın?"
+   }
+  ],
+  "mv": 420,
+  "drama": true,
+  "start": 56.14,
+  "end": 57.44
  }
 ]

@@ -38,7 +38,7 @@
   }
  ],
  "no_subtitles": false,
- "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi; Hanım/Bey hitapları korundu). Scribe yalnızca zamanlama için (Vinazil/Benedict→Venedik, izledim→inceledim, şüphe ettiğim→şüphelendiğim, kasasının→hesabının, kasaptan→hesaptan). Sahne 5'te orijinal videodaki mesaj okuma sesi kaldırıldı; seslendirme ve konuşma altyazısı yok. TTS: '…' yerine nokta, özel isim + ek kesme işaretsiz (Beyin).",
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi; Hanım/Bey hitapları korundu). Scribe yalnızca zamanlama için (Vinazil/Benedict→Venedik, izledim→inceledim, şüphe ettiğim→şüphelendiğim, kasasının→hesabının, kasaptan→hesaptan). Sahne 5: telefon mesajı kullanıcı isteğiyle gizemli sesle (EP04 telefondaki gizemli ses, Kerem) seslendirildi, hafif telefon efekti; orijinal mesaj okuma sesi kaldırıldı. TTS: '…' yerine nokta, özel isim + ek kesme işaretsiz (Beyin).",
  "subtitle_style": {
   "font": "Montserrat SemiBold",
   "size": 70,
@@ -47,7 +47,8 @@
   "margin_lr": 110,
   "accent": "#FFC94A",
   "drama_lines": [
-   "L12"
+   "L12",
+   "L13"
   ]
  },
  "lines": [
@@ -168,19 +169,29 @@
    "tts_prompt": "[suspicious, sharp] [fast-paced] Havana Hanım, size başka bir hesaptan bahsetmemiştim.",
    "subtitle": "Havana Hanım, | size *başka* *bir* *hesaptan* / *bahsetmemiştim.*",
    "tts_prompt_v1": "[suspicious, sharp] Havana Hanım, size başka bir hesaptan bahsetmemiştim."
+  },
+  {
+   "id": "L13",
+   "scene": 5,
+   "character": "gizemli_arayan",
+   "script": "Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "emotion": "Sakin, gizemli, tehditkâr (telefon mesajı)",
+   "tts_prompt": "[calm, mysterious, menacing] Suçsuz olduğunu kanıtladın. Peki gerçek suçlunun kim olduğunu öğrenmeye hazır mısın?",
+   "subtitle": "Suçsuz olduğunu / *kanıtladın.* | Peki *gerçek* *suçlunun* / *kim* olduğunu | öğrenmeye / hazır mısın?",
+   "fx": "phone_light"
   }
  ],
  "end_card": [
   {
    "text": "DEVAM EDECEK…",
-   "t0": 56.4,
+   "t0": 57.3,
    "y": 1590,
    "size": 78,
    "color": "W"
   },
   {
    "text": "EKSADO TV",
-   "t0": 56.64,
+   "t0": 57.5,
    "y": 1700,
    "size": 106,
    "color": "Y"
