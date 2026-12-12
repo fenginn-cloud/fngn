@@ -2,43 +2,43 @@
  "episode": 4,
  "title": "Geçmişin Gölgesi",
  "source": "input/ep04gg_source.mp4",
- "duration": 53.733,
+ "duration": 52.467,
  "fps": 30,
- "source_note": "Kaynak: 4.bölüm_film_1_1.mp4 (güncel video), 1080×1920, 30 fps, 1612 kare, 53,733 sn.",
+ "source_note": "Kaynak: 1211_1.mp4 (4. bölümün doğru montajı), 1080×1920, 30 fps, 1574 kare, 52,467 sn.",
  "scenes": [
   {
    "id": 1,
    "name": "Gizemli telefon",
    "start": 0,
-   "end": 14.833
+   "end": 15.067
   },
   {
    "id": 2,
    "name": "Şüpheler",
-   "start": 14.833,
-   "end": 22.3
+   "start": 15.067,
+   "end": 22.733
   },
   {
    "id": 3,
    "name": "Eski dosya",
-   "start": 22.3,
-   "end": 35.0
+   "start": 22.733,
+   "end": 33.233
   },
   {
    "id": 4,
    "name": "Beklenmedik ziyaret",
-   "start": 35.0,
-   "end": 47.5
+   "start": 33.233,
+   "end": 44.567
   },
   {
    "id": 5,
    "name": "Final",
-   "start": 47.5,
-   "end": 53.733
+   "start": 44.567,
+   "end": 52.467
   }
  ],
  "no_subtitles": false,
- "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe yalnızca zamanlama için. Sahne 2'de ekranda konuşan karakter PARIS isim etiketli karakter (EP04'te tanıtılan Paris); senaryoda 'Havana' yazıyor, dudak/görüntü uyumu için Paris'in kilitli sesi kullanıldı. Gizemli Ses = EP04 telefondaki gizemli ses (Kerem). TTS metninde '…' yerine nokta, özel isim + ek kesme işaretsiz (Eksadoda); altyazıda doğru yazım.",
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe yalnızca zamanlama için. Sahne 2'de Havana (Ecem) ve Venedik. Gizemli Ses = EP04 telefondaki gizemli ses (Kerem). TTS metninde '…' yerine nokta, özel isim + ek kesme işaretsiz (Eksadoda); altyazıda doğru yazım.",
  "subtitle_style": {
   "font": "Montserrat SemiBold",
   "size": 70,
@@ -92,7 +92,7 @@
   {
    "id": "L05",
    "scene": 2,
-   "character": "paris",
+   "character": "havana",
    "script": "Los Angeles hakkında ne kadar şey biliyoruz?",
    "emotion": "Düşünceli, şüpheli",
    "tts_prompt": "[suspicious, curious] [fast-paced] Los Angeles hakkında ne kadar şey biliyoruz?",
@@ -110,7 +110,7 @@
   {
    "id": "L07",
    "scene": 2,
-   "character": "paris",
+   "character": "havana",
    "script": "Belki de yanlış yerde cevap arıyoruz.",
    "emotion": "Ciddi, imalı",
    "tts_prompt": "[serious, thoughtful] [fast-paced] Belki de yanlış yerde cevap arıyoruz.",
@@ -172,14 +172,14 @@
  "end_card": [
   {
    "text": "DEVAM EDECEK…",
-   "t0": 52.62,
+   "t0": 51.34,
    "y": 1590,
    "size": 78,
    "color": "W"
   },
   {
    "text": "EKSADO TV",
-   "t0": 52.86,
+   "t0": 51.58,
    "y": 1700,
    "size": 106,
    "color": "Y"

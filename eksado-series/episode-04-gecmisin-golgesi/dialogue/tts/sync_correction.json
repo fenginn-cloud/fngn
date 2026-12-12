@@ -26,7 +26,7 @@
   "starts": [
    40,
    0,
-   -20,
+   0,
    0,
    0,
    -40,
@@ -49,20 +49,20 @@
  },
  "L05": {
   "starts": [
-   60,
-   20,
+   40,
+   0,
    0,
    0,
    0,
    0,
    0
   ],
-  "end": 0
+  "end": 20
  },
  "L06": {
   "starts": [
-   40,
-   -20
+   60,
+   0
   ],
   "end": 0
  },
@@ -73,17 +73,17 @@
    0,
    -20,
    0,
-   0
+   -20
   ],
-  "end": 0
+  "end": 20
  },
  "L08": {
   "starts": [
    80,
    0,
-   20
+   19
   ],
-  "end": -40
+  "end": 0
  },
  "L09": {
   "starts": [
@@ -91,14 +91,14 @@
    0,
    0
   ],
-  "end": 0
+  "end": 20
  },
  "L10": {
   "starts": [
-   30,
-   20
+   40,
+   40
   ],
-  "end": 0
+  "end": -20
  },
  "L11": {
   "starts": [
@@ -125,5 +125,5 @@
   ],
   "end": 20
  },
- "_note": "Scribe \u00f6l\u00e7\u00fcmlerinin birikimli toplam\u0131 (ms); align_tts.py \u00e7apalar\u0131 bu kadar erkene al\u0131r"
+ "_note": "Scribe ölçümlerinin birikimli toplamı (ms); align_tts.py çapaları bu kadar erkene alır"
 }
