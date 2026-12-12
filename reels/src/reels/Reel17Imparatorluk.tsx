@@ -1,17 +1,29 @@
 // Reel 17 — "Çoğu ajans sana reklam satar. Biz sistemi kurarız." (agency promo, text on the beat)
 // Timed 1:1 to the reference's cuts (seconds = song time; music17.mp3 is the reference's own track).
 // Yellow look → FNGN orange; every visual is drawn here or reuses our own earlier reel assets.
-import React from "react";
-import { AbsoluteFill, Audio, Img, interpolate, random, staticFile, useCurrentFrame, Easing } from "remotion";
+import React, { createContext, useContext } from "react";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, random, staticFile, useCurrentFrame, Easing } from "remotion";
 import { HANDLE, LOGO_ORANGE, Logo, SITE, fonts, s } from "../brand";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const pr = (t: number, a: number, d = 0.2) => interpolate(t, [a, a + d], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
 const pop = (t: number, a: number, d = 0.3) => interpolate(t, [a, a + d], [0, 1], { ...clamp, easing: Easing.out(Easing.back(1.8)) });
 const pio = (t: number, a: number, d = 0.3) => interpolate(t, [a, a + d], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-const useT = () => useCurrentFrame() / 30;
+// Turkish-VO version: the scenes keep their design times; WARP maps real time → design time so each scene
+// stretches to its spoken line (knots: [real, design]).
+const WarpCtx = createContext(false);
+const KNOTS: [number, number][] = [[0, 0], [4.3, 4.3], [5.3, 5.35], [6.55, 6.0], [7.7, 6.88], [8.5, 7.8], [8.85, 8.85], [10.1, 9.8], [12.25, 11.4], [14.2, 13.8], [15.95, 15.5], [18.5, 18.3], [20.15, 20.15], [23.35, 23.33], [26.0, 24.85]];
+const warp = (r: number) => interpolate(r, KNOTS.map((k) => k[0]), KNOTS.map((k) => k[1]), clamp);
+const useT = () => {
+  const f = useCurrentFrame() / 30;
+  return useContext(WarpCtx) ? warp(f) : f;
+};
 const END = 24.85;
 export const REEL17_FRAMES = s(END);
+const END_TR = 26.0;
+export const REEL17TR_FRAMES = s(END_TR);
+// VO sentences in vo17.mp3: [src start, src end, placed at (real s)]
+const VO_SEGS: [number, number, number][] = [[0.0, 1.695, 0.15], [1.718, 2.995, 1.9], [3.506, 4.354, 4.45], [4.737, 5.956, 5.35], [6.235, 7.372, 6.6], [7.581, 8.382, 7.75], [8.824, 9.892, 9.05], [9.915, 11.935, 10.15], [12.063, 13.827, 12.35], [13.944, 15.511, 14.3], [15.72, 16.556, 16.1], [16.579, 17.949, 17.0], [18.46, 19.772, 18.6], [19.818, 21.072, 21.85], [21.107, 22.756, 23.35]];
 
 const OR = LOGO_ORANGE, INK = "#111", CREAM = "#FFF7EF";
 
@@ -272,6 +284,46 @@ const Glitch: React.FC = () => {
   const on = (t > 8.75 && t < 8.9) || (t > 15.4 && t < 15.55) || (t > 20.05 && t < 20.2);
   if (!on) return null;
   return <AbsoluteFill style={{ background: random(`g${Math.floor(t * 30)}`) > 0.5 ? "#fff" : "#000", opacity: 0.5, mixBlendMode: "difference" }} />;
+};
+
+const Scenes: React.FC = () => (
+  <>
+    <Scene from={0} to={1.85}><S1 /></Scene>
+    <Scene from={1.85} to={4.3}><S2 /></Scene>
+    <Scene from={4.3} to={8.85}><S3 /></Scene>
+    <Scene from={8.85} to={11.4}><S4 /></Scene>
+    <Scene from={11.4} to={13.8}><S5 /></Scene>
+    <Scene from={13.8} to={15.5}><S6 /></Scene>
+    <Scene from={15.5} to={18.3}><S7 /></Scene>
+    <Scene from={18.3} to={20.15}><S8 /></Scene>
+    <Scene from={20.15} to={END}><S9 /></Scene>
+    <Glitch />
+  </>
+);
+/* Turkish voiceover version with its own instrumental (music17tr.mp3 ends at ~19s, so a second pass covers the end) */
+export const Reel17ImparatorlukTR: React.FC = () => {
+  const duck = (r: number) => {
+    const on = VO_SEGS.some(([a, b, at]) => r >= at - 0.1 && r <= at + (b - a) + 0.15);
+    return on ? 0.2 : 0.42;
+  };
+  return (
+    <WarpCtx.Provider value>
+      <AbsoluteFill style={{ background: "#000" }}>
+        <Scenes />
+        <Sequence durationInFrames={s(18.8)}>
+          <Audio src={staticFile("music17tr.mp3")} volume={(f) => duck(f / 30) * interpolate(f / 30, [0, 0.2, 18.3, 18.8], [0, 1, 1, 0], clamp)} />
+        </Sequence>
+        <Sequence from={s(18.3)}>
+          <Audio src={staticFile("music17tr.mp3")} startFrom={s(3)} volume={(f) => duck(f / 30 + 18.3) * interpolate(f / 30 + 18.3, [18.3, 18.8, END_TR - 0.8, END_TR], [0, 1, 1, 0], clamp)} />
+        </Sequence>
+        {VO_SEGS.map(([a, b, at], i) => (
+          <Sequence key={i} from={s(at)} durationInFrames={s(b - a + 0.15)}>
+            <Audio src={staticFile("vo17.mp3")} startFrom={s(Math.max(0, a - 0.03))} />
+          </Sequence>
+        ))}
+      </AbsoluteFill>
+    </WarpCtx.Provider>
+  );
 };
 
 export const Reel17Imparatorluk: React.FC<{ music?: boolean }> = ({ music = true }) => (

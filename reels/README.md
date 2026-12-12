@@ -112,4 +112,4 @@ so its lift lands on "İşte biz bunu kuruyoruz".
 ### Reel 17 — İmparatorluk (`Reel17-Imparatorluk`, `Reel17-Imparatorluk-Sessiz`)
 Agency promo, Turkish text on the beat, cut 1:1 to the reference's track (`music17.mp3`, from the reference file).
 Yellow look → FNGN orange; growth card, pills, site mockup (our own site capture), data rows and FNGN logo reveal.
-No VO: ElevenLabs refused generation (subscription payment issue) when this was made.
+`Reel17-Imparatorluk-TR` is the version to post: Turkish VO (`vo17.mp3`, voice "Atakan - Deep, Rich, Sophisticated", made via the ElevenLabs API with the key in the git-ignored `.env`) and an instrumental made for it (`music17tr.mp3`); a real→design time warp stretches each scene to its spoken line. The reference-music versions contain the reference's English voice — don't post those.

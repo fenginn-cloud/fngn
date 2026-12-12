@@ -8,7 +8,7 @@ import { Reel05Tavuk, REEL05_FRAMES } from "./reels/Reel05Tavuk";
 import { Reel06Secim, REEL06_FRAMES } from "./reels/Reel06Secim";
 import { Reel07Kimlik, REEL07_FRAMES } from "./reels/Reel07Kimlik";
 import { Reel08YapayZeka, REEL08_FRAMES } from "./reels/Reel08YapayZeka";
-import { Reel17Imparatorluk, Reel17ImparatorlukSessiz, REEL17_FRAMES } from "./reels/Reel17Imparatorluk";
+import { Reel17Imparatorluk, Reel17ImparatorlukSessiz, Reel17ImparatorlukTR, REEL17_FRAMES, REEL17TR_FRAMES } from "./reels/Reel17Imparatorluk";
 import { Reel16Sistem, REEL16_FRAMES } from "./reels/Reel16Sistem";
 import { Reel15Disiplin, Reel15DisiplinSessiz, REEL15_FRAMES } from "./reels/Reel15Disiplin";
 import { Reel14Tipo, Reel14TipoSessiz, REEL14_FRAMES } from "./reels/Reel14Tipo";
@@ -23,6 +23,7 @@ const common = { fps: 30, width: 1080, height: 1920 } as const;
 export const Root: React.FC = () => (
   <>
     <Composition id="Reel01-Dikkat" component={Reel01Dikkat} durationInFrames={REEL01_FRAMES} {...common} />
+    <Composition id="Reel17-Imparatorluk-TR" component={Reel17ImparatorlukTR} durationInFrames={REEL17TR_FRAMES} {...common} />
     <Composition id="Reel17-Imparatorluk" component={Reel17Imparatorluk} durationInFrames={REEL17_FRAMES} {...common} />
     <Composition id="Reel17-Imparatorluk-Sessiz" component={Reel17ImparatorlukSessiz} durationInFrames={REEL17_FRAMES} {...common} />
     <Composition id="Reel16-Sistem" component={Reel16Sistem} durationInFrames={REEL16_FRAMES} {...common} />
