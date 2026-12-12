@@ -28,7 +28,7 @@ const SENTS: number[][] = (() => {
   if (cur.length) out.push(cur);
   return out;
 })();
-const KEY = new Set(["Google", "Harika!", "ilk", "burada", "yapay", "zekâ,", "güveniyor.", "dört", "Apple", "Siri'ye", "milyardan", "Bing", "Places.", "ChatGPT", "Bing'i", "atlama.", "Yandex", "milyonlarca", "Şikayetvar.", "önce", "güven", "isim,", "adres,", "telefon.", "yol.", "takip"]);
+const KEY = new Set(["Google", "harika!", "ilk", "burada", "yapay", "zekâ", "güvenir.", "dört", "Apple", "iPhone", "Siri'de", "Bing", "Places.", "ChatGPT", "Bing'den", "atlama.", "Yandex", "Business.", "Connect.", "Şikayetvar.", "yorumlara", "güven", "isim,", "adres,", "telefon.", "yol.", "takip"]);
 const Caption: React.FC = () => {
   const t = useT();
   const si = SENTS.findIndex((g, n) => t >= w(g[0]) - 0.1 && (n + 1 >= SENTS.length || t < w(SENTS[n + 1][0]) - 0.1));
@@ -92,7 +92,7 @@ const SceneProfile: React.FC = () => {
   const t = useT();
   const toStairs = pio(t, w(5), 0.6);
   const people = pr(t, w(10), 0.4);
-  const stop = pop(t, w(14), 0.35);
+  const stop = pop(t, w(13), 0.35);
   const bars = [0.25, 0.42, 0.6, 0.78, 1];
   const progress = interpolate(t, [w(0), we(3)], [0.1, 1], clamp);
   return (
@@ -114,7 +114,7 @@ const SceneProfile: React.FC = () => {
           <svg width={110} height={110} viewBox="0 0 100 100"><path d="M30 2h40l28 28v40L70 98H30L2 70V30z" fill="#e0262b" stroke="#fff" strokeWidth="5" /><text x="50" y="62" textAnchor="middle" fontFamily="Arial" fontWeight="bold" fontSize="28" fill="#fff">DUR</text></svg>
         </div>
       </div>
-      <Stamp text="BURADA DURDU" t={t} at={w(16)} x={540} y={1080} rot={-8} color="#e0262b" size={74} />
+      <Stamp text="BURADA DURDU" t={t} at={w(15)} x={540} y={1080} rot={-8} color="#e0262b" size={74} />
       {/* profile card shrinking onto step one */}
       <div style={{ position: "absolute", left: 540, top: 1000, width: 760, transform: `translate(-50%,-50%) translate(${toStairs * -250}px, ${toStairs * 300}px) scale(${1 - toStairs * 0.78})`, ...card, padding: 34 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: fonts.sans, fontWeight: 600, fontSize: 30, color: "#666" }}><GIcon s={44} /> Google İşletme Profili</div>
@@ -133,10 +133,10 @@ const SceneProfile: React.FC = () => {
 
 /* ---------- B. desk with shop + Google pin; hub of platforms ---------- */
 const SLOTS: [P, number, number, number][] = [ // platform, x, y, connected at
-  ["apple", 250, 1270, w(36)],
+  ["apple", 250, 1270, w(39)],
   ["bing", 830, 1270, w(51)],
   ["yandex", 230, 860, w(62)],
-  ["sv", 850, 860, w(73)],
+  ["sv", 850, 860, w(74)],
 ];
 const Hub: React.FC<{ showSlots: boolean }> = ({ showSlots }) => {
   const t = useT();
@@ -162,7 +162,7 @@ const Hub: React.FC<{ showSlots: boolean }> = ({ showSlots }) => {
       <div style={{ position: "absolute", left: 540, top: 1100, transform: "translate(-50%,-50%)" }}><GIcon s={110} /></div>
       {/* search bubbles (trust from other places) */}
       {!showSlots && searches.map(([x, y], i) => {
-        const k = pop(t, w(21) + i * 0.18, 0.3);
+        const k = pop(t, w(22) + i * 0.18, 0.3);
         const ok = t >= w(29);
         return (
           <div key={i} style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${k})`, width: 96, height: 96, borderRadius: 48, background: ok ? GREEN : "#fff", border: `3px solid ${ok ? GREEN : LINE}`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 24px -12px rgba(0,0,0,0.4)" }}>
@@ -182,7 +182,7 @@ const Hub: React.FC<{ showSlots: boolean }> = ({ showSlots }) => {
           <span style={{ color: n ? OR : "#fff" }}>{n}</span>/4
         </div>
       )}
-      <Stamp text="BAĞLANDI" t={t} at={w(102)} x={540} y={1060} rot={-10} />
+      <Stamp text="BAĞLANDI" t={t} at={w(108)} x={540} y={1060} rot={-10} />
     </AbsoluteFill>
   );
 };
@@ -190,9 +190,9 @@ const Hub: React.FC<{ showSlots: boolean }> = ({ showSlots }) => {
 /* ---------- C. Apple: phone with map + Siri, then a sea of iPhones ---------- */
 const ScenePhone: React.FC = () => {
   const t = useT();
-  const grid = pio(t, w(46) - 0.1, 0.5);
-  const pin = pop(t, w(41), 0.4);
-  const siri = pop(t, w(44), 0.4);
+  const grid = pio(t, 999 - 0.1, 0.5);
+  const pin = pop(t, w(46), 0.4);
+  const siri = pop(t, w(49), 0.4);
   return (
     <AbsoluteFill>
       {grid < 1 && (
@@ -225,12 +225,11 @@ const ScenePhone: React.FC = () => {
         <div style={{ position: "absolute", left: 540, top: 1080, transform: `translate(-50%,-50%) scale(${0.5 + grid * 0.3})`, opacity: grid, display: "grid", gridTemplateColumns: "repeat(8, 90px)", gap: 22 }}>
           {Array.from({ length: 48 }).map((_, i) => {
             const d = Math.hypot((i % 8) - 3.5, Math.floor(i / 8) - 2.5);
-            const lit = pr(t, w(46) + d * 0.12, 0.25);
+            const lit = pr(t, 999 + d * 0.12, 0.25);
             return <div key={i} style={{ width: 90, height: 170, borderRadius: 18, background: "#fff", border: `4px solid ${lit > 0.5 ? OR : "#cfc8bd"}`, boxShadow: lit > 0.5 ? `0 0 26px rgba(234,108,45,0.6)` : "none" }} />;
           })}
         </div>
       )}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1600, display: "flex", justifyContent: "center", opacity: pr(t, w(48), 0.3) }}><span style={{ padding: "14px 34px", borderRadius: 999, background: INK, fontFamily: fonts.display, fontWeight: 800, fontSize: 60, color: "#fff" }}>1 milyar+ <span style={{ color: OR }}>iPhone</span></span></div>
     </AbsoluteFill>
   );
 };
@@ -273,7 +272,7 @@ const SceneChat: React.FC = () => {
 /* ---------- E. Yandex map route ---------- */
 const SceneRoute: React.FC = () => {
   const t = useT();
-  const draw = interpolate(t, [w(68), we(72)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const draw = interpolate(t, [w(69), we(73)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const people = pr(t, w(66), 0.4);
   const len = 1200;
   return (
@@ -285,7 +284,7 @@ const SceneRoute: React.FC = () => {
           <path d="M160 880 L190 560 L500 600 L520 330 L800 360 L820 160" stroke="#fc3f1d" strokeWidth="14" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - draw)} />
           <circle cx="160" cy="880" r="22" fill="#2a7fff" stroke="#fff" strokeWidth="6" />
         </svg>
-        <div style={{ position: "absolute", left: 790, top: 70, transform: `scale(${pop(t, we(72) - 0.2, 0.35)})`, transformOrigin: "50% 100%" }}>
+        <div style={{ position: "absolute", left: 790, top: 70, transform: `scale(${pop(t, we(73) - 0.2, 0.35)})`, transformOrigin: "50% 100%" }}>
           <svg width={64} height={86} viewBox="0 0 24 32"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 32 12 32s12-11.5 12-20.3C24 5.2 18.6 0 12 0z" fill="#fc3f1d" /><circle cx="12" cy="11.5" r="4.5" fill="#fff" /></svg>
         </div>
         <div style={{ position: "absolute", left: 24, top: 24, display: "flex", alignItems: "center", gap: 14, ...card, padding: "14px 22px" }}><PlatIcon p="yandex" s={56} /><span style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: 30, color: INK }}>Yol tarifi · İşletmen</span></div>
@@ -300,8 +299,8 @@ const SceneRoute: React.FC = () => {
 /* ---------- F. Şikayetvar: complaint → reply → solved ---------- */
 const SceneComplaint: React.FC = () => {
   const t = useT();
-  const c = pr(t, w(75), 0.4);
-  const reply = pr(t, w(83), 0.4);
+  const c = pr(t, w(76), 0.4);
+  const reply = pr(t, w(84), 0.4);
   return (
     <AbsoluteFill>
       <div style={{ position: "absolute", left: 70, right: 70, top: 620, ...card, padding: 34, opacity: c, transform: `translateY(${(1 - c) * 40}px)` }}>
@@ -313,7 +312,7 @@ const SceneComplaint: React.FC = () => {
         <div style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: 28, color: GREEN }}>İşletmen yanıtladı</div>
         <div style={{ marginTop: 8, fontFamily: fonts.sans, fontSize: 32, color: INK, lineHeight: 1.35 }}>"Özür dileriz, siparişiniz yenisiyle değiştirildi."</div>
       </div>
-      <Stamp text="ÇÖZÜLDÜ ✓" t={t} at={w(86)} x={560} y={1420} rot={-10} color={GREEN} />
+      <Stamp text="ÇÖZÜLDÜ ✓" t={t} at={w(88)} x={560} y={1420} rot={-10} color={GREEN} />
     </AbsoluteFill>
   );
 };
@@ -322,12 +321,12 @@ const SceneComplaint: React.FC = () => {
 const LISTS: [string, React.ReactNode][] = [["Google", <GIcon s={44} />], ["Apple", <PlatIcon p="apple" s={44} />], ["Bing", <PlatIcon p="bing" s={44} />], ["Yandex", <PlatIcon p="yandex" s={44} />]];
 const SceneNap: React.FC = () => {
   const t = useT();
-  const rows = [["isim", "İşletmen", w(91)], ["adres", "Atatürk Cd. No:12", w(93)], ["telefon", "0212 000 00 00", w(95)]] as const;
+  const rows = [["isim", "İşletmen", w(96)], ["adres", "Atatürk Cd. No:12", w(98)], ["telefon", "0212 000 00 00", w(100)]] as const;
   return (
     <AbsoluteFill>
       <div style={{ position: "absolute", left: 60, right: 60, top: 600, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 26 }}>
         {LISTS.map(([name, icon], i) => {
-          const k = pop(t, w(88) + i * 0.1, 0.3);
+          const k = pop(t, w(90) + i * 0.1, 0.3);
           return (
             <div key={name} style={{ ...card, padding: 24, transform: `scale(${k})` }}>
               <div style={{ display: "flex", alignItems: "center", gap: 12, fontFamily: fonts.sans, fontWeight: 600, fontSize: 28, color: "#555" }}>{icon}{name}</div>
@@ -343,7 +342,7 @@ const SceneNap: React.FC = () => {
           );
         })}
       </div>
-      <Stamp text="EŞLEŞTİ" t={t} at={we(95) + 0.15} x={540} y={1100} rot={-10} color={GREEN} />
+      <Stamp text="EŞLEŞTİ" t={t} at={we(100) + 0.15} x={540} y={1100} rot={-10} color={GREEN} />
     </AbsoluteFill>
   );
 };
@@ -351,16 +350,16 @@ const SceneNap: React.FC = () => {
 /* ---------- H. follow ---------- */
 const SceneFollow: React.FC = () => {
   const t = useT();
-  const k = pop(t, w(103), 0.4);
-  const done = t >= w(111) + 0.1;
-  const press = interpolate(t, [w(111), w(111) + 0.08, w(111) + 0.2], [1, 0.92, 1], clamp);
+  const k = pop(t, w(109), 0.4);
+  const done = t >= w(113) + 0.1;
+  const press = interpolate(t, [w(113), w(113) + 0.08, w(113) + 0.2], [1, 0.92, 1], clamp);
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 60, paddingTop: 200 }}>
       <div style={{ transform: `scale(${0.85 + k * 0.15})`, opacity: Math.min(1, k) }}><Logo width={720} color={INK} /></div>
-      <div style={{ transform: `scale(${press})`, padding: "28px 70px", borderRadius: 999, background: done ? "#fff" : OR, border: `4px solid ${OR}`, color: done ? OR : "#fff", fontFamily: fonts.sans, fontWeight: 700, fontSize: 48, opacity: pr(t, w(104), 0.3) }}>
+      <div style={{ transform: `scale(${press})`, padding: "28px 70px", borderRadius: 999, background: done ? "#fff" : OR, border: `4px solid ${OR}`, color: done ? OR : "#fff", fontFamily: fonts.sans, fontWeight: 700, fontSize: 48, opacity: pr(t, w(110), 0.3) }}>
         {done ? "Takip ediliyor ✓" : "Takip et"}
       </div>
-      <div style={{ fontFamily: fonts.sans, fontWeight: 500, fontSize: 38, color: "#7a756e", opacity: pr(t, w(105), 0.3) }}>{HANDLE}</div>
+      <div style={{ fontFamily: fonts.sans, fontWeight: 500, fontSize: 38, color: "#7a756e", opacity: pr(t, w(111), 0.3) }}>{HANDLE}</div>
     </AbsoluteFill>
   );
 };
@@ -387,27 +386,27 @@ const Scene: React.FC<{ from: number; to: number; children: React.ReactNode }> =
 
 export const Reel19Konum: React.FC = () => {
   const t = useT();
-  const shake = t > w(16) && t < w(16) + 0.25 ? (random(`sh${Math.floor(t * 30)}`) - 0.5) * 16 : 0;
+  const shake = t > w(15) && t < w(15) + 0.25 ? (random(`sh${Math.floor(t * 30)}`) - 0.5) * 16 : 0;
   return (
     <AbsoluteFill style={{ background: PAPER }}>
       <AbsoluteFill style={{ transform: `translateX(${shake}px)` }}>
-        <Scene from={0} to={w(17) - 0.05}><SceneProfile /></Scene>
-        <Scene from={w(17) - 0.05} to={w(36) - 0.1}><Hub showSlots={t >= w(30) - 0.1} /></Scene>
-        <Scene from={w(36) - 0.1} to={w(40) - 0.1}><Hub showSlots /></Scene>
-        <Scene from={w(40) - 0.1} to={w(51) - 0.1}><ScenePhone /></Scene>
+        <Scene from={0} to={w(16) - 0.05}><SceneProfile /></Scene>
+        <Scene from={w(16) - 0.05} to={w(39) - 0.1}><Hub showSlots={t >= w(30) - 0.1} /></Scene>
+        <Scene from={w(39) - 0.1} to={w(43) - 0.1}><Hub showSlots /></Scene>
+        <Scene from={w(43) - 0.1} to={w(51) - 0.1}><ScenePhone /></Scene>
         <Scene from={w(51) - 0.1} to={w(54) - 0.1}><Hub showSlots /></Scene>
         <Scene from={w(54) - 0.1} to={w(62) - 0.1}><SceneChat /></Scene>
         <Scene from={w(62) - 0.1} to={w(65) - 0.1}><Hub showSlots /></Scene>
-        <Scene from={w(65) - 0.1} to={w(73) - 0.1}><SceneRoute /></Scene>
-        <Scene from={w(73) - 0.1} to={w(75) - 0.1}><Hub showSlots /></Scene>
-        <Scene from={w(75) - 0.1} to={w(88) - 0.1}><SceneComplaint /></Scene>
-        <Scene from={w(88) - 0.1} to={w(96) - 0.1}><SceneNap /></Scene>
-        <Scene from={w(96) - 0.1} to={w(103) - 0.1}><Hub showSlots /></Scene>
-        <Scene from={w(103) - 0.1} to={END}><SceneFollow /></Scene>
+        <Scene from={w(65) - 0.1} to={w(74) - 0.1}><SceneRoute /></Scene>
+        <Scene from={w(74) - 0.1} to={w(76) - 0.1}><Hub showSlots /></Scene>
+        <Scene from={w(76) - 0.1} to={w(90) - 0.1}><SceneComplaint /></Scene>
+        <Scene from={w(90) - 0.1} to={w(101) - 0.1}><SceneNap /></Scene>
+        <Scene from={w(101) - 0.1} to={w(109) - 0.1}><Hub showSlots /></Scene>
+        <Scene from={w(109) - 0.1} to={END}><SceneFollow /></Scene>
       </AbsoluteFill>
       <Caption />
-      <Halftone at={w(17) - 0.05} />
-      <Halftone at={w(103) - 0.1} />
+      <Halftone at={w(16) - 0.05} />
+      <Halftone at={w(109) - 0.1} />
       <Audio src={staticFile("music19.mp3")} volume={(f) => interpolate(f / 30, [0, 0.4, END - 1, END], [0, 0.16, 0.16, 0], clamp)} />
       <Audio src={staticFile("vo19.mp3")} volume={1.2} />
     </AbsoluteFill>

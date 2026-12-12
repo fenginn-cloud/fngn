@@ -122,4 +122,6 @@ placed on the timeline. Reference claims (clients on 3 continents, partner logos
 ### Reel 19 — Konum (`Reel19-Konum`)
 "Google İşletme Profilin hazır. Harika! Ama bu sadece ilk adımdı." Same structure as the reference, no presenter;
 platforms adapted for Turkey (Apple Business Connect, Bing Places, Yandex Business, Şikayetvar). All illustrations
-drawn in code. VO `vo19.mp3` (word times in `words19.ts`), music `music19.mp3` (generated instrumental).
+drawn in code. VO `vo19.mp3` (word times in `words19.ts`), read from phonetic Turkish spellings of the brand names
+(Epıl Biznıs Konekt, Ayfon, Çet-Ci-Pi-Ti…) while captions show the real spelling; music `music19.mp3`. No spoken
+"FNGN Dijital" at the end of reels — the end card shows the logo only.
