@@ -132,6 +132,12 @@ drawn in code. VO `vo19.mp3` (word times in `words19.ts`), read from phonetic Tu
 using a "Kombi Servisi" example site. Same light paper style as Reel 19, no presenter. VO `vo20.mp3` (word times in
 `words20.ts`), music `music20.mp3`. Ends with a DM CTA and the logo only.
 
+### Reel 21 — Kamera (`Reel21-Kamera`)
+"Sitende bir güvenlik kamerası var, sadece hiç açmadın." Microsoft Clarity explained on an auto repair shop in
+Sakarya: session recording player with an event list, rage click on a broken "Randevu Al" button, dashboard (sessions,
+cities, time), heatmap + scroll depth, AI platform channel (ChatGPT/Gemini/Perplexity), free and works on any site.
+Same light paper style, no presenter. CTA: comment "KAMERA". VO `vo21.mp3` (`words21.ts`), music `music21.mp3`.
+
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
 16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
 Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream
