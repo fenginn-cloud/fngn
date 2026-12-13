@@ -143,7 +143,7 @@ Same light paper style, no presenter. CTA: comment "KAMERA". VO `vo21.mp3` (`wor
 the site / robots.txt, business profile = site NAP, one page per service × district, reviews + replies + same details
 on every directory, mentions) + the secret (AI audit scored out of 100) + comment "ARAMA" CTA. Orange grid background,
 short caption chunks, and a talking sticker head: 6 still expressions in `public/avatar/` (closed, half, open, o,
-blink, wow; chroma-keyed with a white outline) switched by the VO character timeline `VIS22` in `words22.ts`.
+blink, wow; chroma-keyed with a white outline) switched per frame by the VO loudness (`MOUTH22` in `words22.ts`).
 VO `vo22.mp3`, music `music22.mp3`.
 
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
