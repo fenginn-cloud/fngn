@@ -138,6 +138,14 @@ Sakarya: session recording player with an event list, rage click on a broken "Ra
 cities, time), heatmap + scroll depth, AI platform channel (ChatGPT/Gemini/Perplexity), free and works on any site.
 Same light paper style, no presenter. CTA: comment "KAMERA". VO `vo21.mp3` (`words21.ts`), music `music21.mp3`.
 
+### Reel 22 — Arama (`Reel22-Arama`)
+"Google'da yeni birinci sıra bu." Getting a local service business named in Google's AI answer: 5 steps (AI can read
+the site / robots.txt, business profile = site NAP, one page per service × district, reviews + replies + same details
+on every directory, mentions) + the secret (AI audit scored out of 100) + comment "ARAMA" CTA. Orange grid background,
+short caption chunks, and a talking sticker head: 6 still expressions in `public/avatar/` (closed, half, open, o,
+blink, wow; chroma-keyed with a white outline) switched by the VO character timeline `VIS22` in `words22.ts`.
+VO `vo22.mp3`, music `music22.mp3`.
+
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
 16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
 Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream
