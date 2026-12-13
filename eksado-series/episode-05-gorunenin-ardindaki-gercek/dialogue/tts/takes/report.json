@@ -1,0 +1,3015 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Los Angeles Bey, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar?",
+   "errors": 0,
+   "timing_cost": 0.134,
+   "duration_ratio": 1.025,
+   "words": [
+    [
+     "Los",
+     0.26,
+     0.42
+    ],
+    [
+     "Angeles",
+     0.5,
+     0.86
+    ],
+    [
+     "Bey,",
+     0.92,
+     1.1
+    ],
+    [
+     "tasarımlarımızı",
+     1.34,
+     2.06
+    ],
+    [
+     "bizden",
+     2.1,
+     2.38
+    ],
+    [
+     "önce",
+     2.44,
+     2.62
+    ],
+    [
+     "tanıttılar.",
+     2.68,
+     3.28
+    ],
+    [
+     "Peki",
+     3.68,
+     3.9
+    ],
+    [
+     "bunu",
+     3.94,
+     4.14
+    ],
+    [
+     "nasıl",
+     4.18,
+     4.44
+    ],
+    [
+     "başardılar?",
+     4.46,
+     5.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.02,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Los Angeles Bey, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar?",
+   "errors": 0,
+   "timing_cost": 0.111,
+   "duration_ratio": 0.988,
+   "words": [
+    [
+     "Los",
+     0.28,
+     0.42
+    ],
+    [
+     "Angeles",
+     0.52,
+     0.88
+    ],
+    [
+     "Bey,",
+     0.96,
+     1.14
+    ],
+    [
+     "tasarımlarımızı",
+     1.38,
+     2.08
+    ],
+    [
+     "bizden",
+     2.12,
+     2.4
+    ],
+    [
+     "önce",
+     2.48,
+     2.64
+    ],
+    [
+     "tanıttılar.",
+     2.7,
+     3.24
+    ],
+    [
+     "Peki",
+     3.62,
+     3.8
+    ],
+    [
+     "bunu",
+     3.84,
+     4.0
+    ],
+    [
+     "nasıl",
+     4.059,
+     4.3
+    ],
+    [
+     "başardılar?",
+     4.34,
+     5.04
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.02,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Los Angeles Bay, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar?",
+   "errors": 1,
+   "timing_cost": 0.149,
+   "duration_ratio": 0.988,
+   "words": [
+    [
+     "Los",
+     0.28,
+     0.42
+    ],
+    [
+     "Angeles",
+     0.5,
+     0.86
+    ],
+    [
+     "Bay,",
+     0.92,
+     1.12
+    ],
+    [
+     "tasarımlarımızı",
+     1.28,
+     2.0
+    ],
+    [
+     "bizden",
+     2.04,
+     2.32
+    ],
+    [
+     "önce",
+     2.4,
+     2.56
+    ],
+    [
+     "tanıttılar.",
+     2.62,
+     3.18
+    ],
+    [
+     "Peki",
+     3.56,
+     3.76
+    ],
+    [
+     "bunu",
+     3.8,
+     4.0
+    ],
+    [
+     "nasıl",
+     4.059,
+     4.32
+    ],
+    [
+     "başardılar?",
+     4.36,
+     5.04
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 1.088,
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.18
+    ],
+    [
+     "tasarımı",
+     0.24,
+     0.64
+    ],
+    [
+     "kopyalamak",
+     0.68,
+     1.18
+    ],
+    [
+     "kolaydır,",
+     1.22,
+     1.62
+    ],
+    [
+     "Venedik",
+     1.7,
+     2.0
+    ],
+    [
+     "Hanım.",
+     2.04,
+     2.24
+    ],
+    [
+     "Ama",
+     2.64,
+     2.82
+    ],
+    [
+     "o",
+     2.86,
+     2.9
+    ],
+    [
+     "tasarımın",
+     2.98,
+     3.42
+    ],
+    [
+     "arkasındaki",
+     3.48,
+     4.08
+    ],
+    [
+     "emeği",
+     4.12,
+     4.36
+    ],
+    [
+     "kopyalamak",
+     4.42,
+     4.98
+    ],
+    [
+     "o",
+     5.1,
+     5.12
+    ],
+    [
+     "kadar",
+     5.2,
+     5.44
+    ],
+    [
+     "kolay",
+     5.52,
+     5.78
+    ],
+    [
+     "değildir.",
+     5.84,
+     6.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.09,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir.",
+   "errors": 0,
+   "timing_cost": 0.179,
+   "duration_ratio": 1.124,
+   "words": [
+    [
+     "Bir",
+     0.12,
+     0.2
+    ],
+    [
+     "tasarımı",
+     0.26,
+     0.66
+    ],
+    [
+     "kopyalamak",
+     0.7,
+     1.2
+    ],
+    [
+     "kolaydır,",
+     1.26,
+     1.7
+    ],
+    [
+     "Venedik",
+     1.78,
+     2.1
+    ],
+    [
+     "Hanım.",
+     2.14,
+     2.36
+    ],
+    [
+     "Ama",
+     2.72,
+     2.96
+    ],
+    [
+     "o",
+     3.02,
+     3.06
+    ],
+    [
+     "tasarımın",
+     3.12,
+     3.58
+    ],
+    [
+     "arkasındaki",
+     3.64,
+     4.24
+    ],
+    [
+     "emeği",
+     4.32,
+     4.56
+    ],
+    [
+     "kopyalamak",
+     4.62,
+     5.2
+    ],
+    [
+     "o",
+     5.34,
+     5.36
+    ],
+    [
+     "kadar",
+     5.44,
+     5.68
+    ],
+    [
+     "kolay",
+     5.76,
+     6.02
+    ],
+    [
+     "değildir.",
+     6.08,
+     6.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.09,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir.",
+   "errors": 0,
+   "timing_cost": 0.166,
+   "duration_ratio": 1.074,
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.18
+    ],
+    [
+     "tasarımı",
+     0.24,
+     0.64
+    ],
+    [
+     "kopyalamak",
+     0.68,
+     1.18
+    ],
+    [
+     "kolaydır,",
+     1.22,
+     1.62
+    ],
+    [
+     "Venedik",
+     1.7,
+     2.02
+    ],
+    [
+     "Hanım.",
+     2.06,
+     2.24
+    ],
+    [
+     "Ama",
+     2.64,
+     2.8
+    ],
+    [
+     "o",
+     2.84,
+     2.88
+    ],
+    [
+     "tasarımın",
+     2.96,
+     3.38
+    ],
+    [
+     "arkasındaki",
+     3.46,
+     4.0
+    ],
+    [
+     "emeği",
+     4.059,
+     4.28
+    ],
+    [
+     "kopyalamak",
+     4.34,
+     4.88
+    ],
+    [
+     "o",
+     5.02,
+     5.04
+    ],
+    [
+     "kadar",
+     5.12,
+     5.34
+    ],
+    [
+     "kolay",
+     5.42,
+     5.68
+    ],
+    [
+     "değildir.",
+     5.74,
+     6.18
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları.",
+   "errors": 0,
+   "timing_cost": 0.191,
+   "duration_ratio": 1.155,
+   "words": [
+    [
+     "Bence",
+     0.26,
+     0.62
+    ],
+    [
+     "asıl",
+     0.68,
+     0.9
+    ],
+    [
+     "araştırmamız",
+     0.96,
+     1.58
+    ],
+    [
+     "gereken",
+     1.62,
+     2.0
+    ],
+    [
+     "şey,",
+     2.08,
+     2.28
+    ],
+    [
+     "üretim",
+     2.54,
+     2.84
+    ],
+    [
+     "detaylarına",
+     2.88,
+     3.44
+    ],
+    [
+     "nasıl",
+     3.5,
+     3.76
+    ],
+    [
+     "ulaştıkları.",
+     3.8,
+     4.44
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.16,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 1.155,
+   "words": [
+    [
+     "Bence",
+     0.18,
+     0.5
+    ],
+    [
+     "asıl",
+     0.62,
+     0.82
+    ],
+    [
+     "araştırmamız",
+     0.88,
+     1.48
+    ],
+    [
+     "gereken",
+     1.52,
+     1.9
+    ],
+    [
+     "şey,",
+     1.98,
+     2.16
+    ],
+    [
+     "üretim",
+     2.42,
+     2.72
+    ],
+    [
+     "detaylarına",
+     2.78,
+     3.36
+    ],
+    [
+     "nasıl",
+     3.42,
+     3.66
+    ],
+    [
+     "ulaştıkları.",
+     3.72,
+     4.36
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.16,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları.",
+   "errors": 0,
+   "timing_cost": 0.188,
+   "duration_ratio": 1.133,
+   "words": [
+    [
+     "Bence",
+     0.16,
+     0.44
+    ],
+    [
+     "asıl",
+     0.54,
+     0.74
+    ],
+    [
+     "araştırmamız",
+     0.8,
+     1.4
+    ],
+    [
+     "gereken",
+     1.44,
+     1.82
+    ],
+    [
+     "şey,",
+     1.9,
+     2.14
+    ],
+    [
+     "üretim",
+     2.38,
+     2.66
+    ],
+    [
+     "detaylarına",
+     2.72,
+     3.3
+    ],
+    [
+     "nasıl",
+     3.34,
+     3.58
+    ],
+    [
+     "ulaştıkları.",
+     3.62,
+     4.26
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.14,
+   "duration_ratio": 1.148,
+   "words": [
+    [
+     "Dış",
+     0.12,
+     0.26
+    ],
+    [
+     "görünüşümüzü",
+     0.32,
+     0.86
+    ],
+    [
+     "taklit",
+     0.9,
+     1.14
+    ],
+    [
+     "etmiş",
+     1.18,
+     1.4
+    ],
+    [
+     "olabilirler.",
+     1.46,
+     2.04
+    ],
+    [
+     "Peki",
+     2.5,
+     2.8
+    ],
+    [
+     "kullandığımız",
+     3.02,
+     3.62
+    ],
+    [
+     "malzemeleri",
+     3.68,
+     4.26
+    ],
+    [
+     "ve",
+     4.3,
+     4.38
+    ],
+    [
+     "üretim",
+     4.5,
+     4.76
+    ],
+    [
+     "standartlarımızı",
+     4.86,
+     5.56
+    ],
+    [
+     "da",
+     5.6,
+     5.66
+    ],
+    [
+     "biliyorlar",
+     5.7,
+     6.14
+    ],
+    [
+     "mı?",
+     6.22,
+     6.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.15,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.131,
+   "duration_ratio": 1.122,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşümüzü",
+     0.28,
+     0.84
+    ],
+    [
+     "taklit",
+     0.88,
+     1.14
+    ],
+    [
+     "etmiş",
+     1.18,
+     1.4
+    ],
+    [
+     "olabilirler.",
+     1.44,
+     2.02
+    ],
+    [
+     "Peki",
+     2.48,
+     2.82
+    ],
+    [
+     "kullandığımız",
+     2.88,
+     3.46
+    ],
+    [
+     "malzemeleri",
+     3.52,
+     4.059
+    ],
+    [
+     "ve",
+     4.1,
+     4.2
+    ],
+    [
+     "üretim",
+     4.32,
+     4.58
+    ],
+    [
+     "standartlarımızı",
+     4.68,
+     5.38
+    ],
+    [
+     "da",
+     5.42,
+     5.5
+    ],
+    [
+     "biliyorlar",
+     5.54,
+     5.98
+    ],
+    [
+     "mı?",
+     6.06,
+     6.16
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.15,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı?",
+   "errors": 0,
+   "timing_cost": 0.137,
+   "duration_ratio": 1.111,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşümüzü",
+     0.3,
+     0.82
+    ],
+    [
+     "taklit",
+     0.86,
+     1.12
+    ],
+    [
+     "etmiş",
+     1.18,
+     1.38
+    ],
+    [
+     "olabilirler.",
+     1.44,
+     2.0
+    ],
+    [
+     "Peki",
+     2.46,
+     2.82
+    ],
+    [
+     "kullandığımız",
+     2.88,
+     3.44
+    ],
+    [
+     "malzemeleri",
+     3.5,
+     4.059
+    ],
+    [
+     "ve",
+     4.1,
+     4.2
+    ],
+    [
+     "üretim",
+     4.32,
+     4.58
+    ],
+    [
+     "standartlarımızı",
+     4.68,
+     5.34
+    ],
+    [
+     "da",
+     5.38,
+     5.46
+    ],
+    [
+     "biliyorlar",
+     5.48,
+     5.94
+    ],
+    [
+     "mı?",
+     6.0,
+     6.1
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Rakip model dışarıdan tamamen bizimle aynı görünüyor.",
+   "errors": 0,
+   "timing_cost": 0.115,
+   "duration_ratio": 1.044,
+   "words": [
+    [
+     "Rakip",
+     0.18,
+     0.44
+    ],
+    [
+     "model",
+     0.5,
+     0.76
+    ],
+    [
+     "dışarıdan",
+     0.8,
+     1.24
+    ],
+    [
+     "tamamen",
+     1.34,
+     1.78
+    ],
+    [
+     "bizimle",
+     1.8,
+     2.16
+    ],
+    [
+     "aynı",
+     2.22,
+     2.44
+    ],
+    [
+     "görünüyor.",
+     2.48,
+     3.02
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.04,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Rakip model dışarıdan tamamen bizimle aynı görünüyor.",
+   "errors": 0,
+   "timing_cost": 0.08,
+   "duration_ratio": 1.022,
+   "words": [
+    [
+     "Rakip",
+     0.18,
+     0.44
+    ],
+    [
+     "model",
+     0.5,
+     0.76
+    ],
+    [
+     "dışarıdan",
+     0.8,
+     1.24
+    ],
+    [
+     "tamamen",
+     1.32,
+     1.74
+    ],
+    [
+     "bizimle",
+     1.78,
+     2.12
+    ],
+    [
+     "aynı",
+     2.18,
+     2.38
+    ],
+    [
+     "görünüyor.",
+     2.42,
+     2.96
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.04,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Rakip model dışarıdan tamamen bizimle aynı görünüyor.",
+   "errors": 0,
+   "timing_cost": 0.091,
+   "duration_ratio": 1.051,
+   "words": [
+    [
+     "Rakip",
+     0.16,
+     0.46
+    ],
+    [
+     "model",
+     0.5,
+     0.76
+    ],
+    [
+     "dışarıdan",
+     0.8,
+     1.24
+    ],
+    [
+     "tamamen",
+     1.34,
+     1.78
+    ],
+    [
+     "bizimle",
+     1.82,
+     2.14
+    ],
+    [
+     "aynı",
+     2.22,
+     2.42
+    ],
+    [
+     "görünüyor.",
+     2.46,
+     3.02
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Bir tiny house'un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür.",
+   "errors": 0,
+   "timing_cost": 0.18,
+   "duration_ratio": 1.146,
+   "words": [
+    [
+     "Bir",
+     0.08,
+     0.22
+    ],
+    [
+     "tiny",
+     0.32,
+     0.6
+    ],
+    [
+     "house'un",
+     0.64,
+     0.98
+    ],
+    [
+     "kalitesi",
+     1.04,
+     1.58
+    ],
+    [
+     "yalnızca",
+     1.64,
+     2.08
+    ],
+    [
+     "dış",
+     2.12,
+     2.28
+    ],
+    [
+     "görünüşünden",
+     2.32,
+     2.84
+    ],
+    [
+     "ibaret",
+     2.9,
+     3.26
+    ],
+    [
+     "değildir.",
+     3.3,
+     3.72
+    ],
+    [
+     "Malzeme,",
+     4.18,
+     4.7
+    ],
+    [
+     "yalıtım",
+     4.88,
+     5.32
+    ],
+    [
+     "ve",
+     5.36,
+     5.52
+    ],
+    [
+     "işçilik",
+     5.58,
+     6.04
+    ],
+    [
+     "bir",
+     6.08,
+     6.2
+    ],
+    [
+     "bütündür.",
+     6.3,
+     6.84
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.15,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Bir tiny house'un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 1.125,
+   "words": [
+    [
+     "Bir",
+     0.08,
+     0.22
+    ],
+    [
+     "tiny",
+     0.32,
+     0.6
+    ],
+    [
+     "house'un",
+     0.64,
+     0.98
+    ],
+    [
+     "kalitesi",
+     1.04,
+     1.58
+    ],
+    [
+     "yalnızca",
+     1.68,
+     2.14
+    ],
+    [
+     "dış",
+     2.18,
+     2.34
+    ],
+    [
+     "görünüşünden",
+     2.38,
+     2.9
+    ],
+    [
+     "ibaret",
+     2.94,
+     3.28
+    ],
+    [
+     "değildir.",
+     3.34,
+     3.74
+    ],
+    [
+     "Malzeme,",
+     4.14,
+     4.66
+    ],
+    [
+     "yalıtım",
+     4.82,
+     5.26
+    ],
+    [
+     "ve",
+     5.3,
+     5.46
+    ],
+    [
+     "işçilik",
+     5.52,
+     5.94
+    ],
+    [
+     "bir",
+     5.98,
+     6.1
+    ],
+    [
+     "bütündür.",
+     6.18,
+     6.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.15,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Bir tiny house'un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür.",
+   "errors": 0,
+   "timing_cost": 0.159,
+   "duration_ratio": 1.129,
+   "words": [
+    [
+     "Bir",
+     0.08,
+     0.22
+    ],
+    [
+     "tiny",
+     0.32,
+     0.6
+    ],
+    [
+     "house'un",
+     0.64,
+     0.98
+    ],
+    [
+     "kalitesi",
+     1.04,
+     1.6
+    ],
+    [
+     "yalnızca",
+     1.66,
+     2.1
+    ],
+    [
+     "dış",
+     2.16,
+     2.32
+    ],
+    [
+     "görünüşünden",
+     2.36,
+     2.9
+    ],
+    [
+     "ibaret",
+     2.96,
+     3.32
+    ],
+    [
+     "değildir.",
+     3.36,
+     3.76
+    ],
+    [
+     "Malzeme,",
+     4.22,
+     4.72
+    ],
+    [
+     "yalıtım",
+     4.86,
+     5.28
+    ],
+    [
+     "ve",
+     5.32,
+     5.46
+    ],
+    [
+     "işçilik",
+     5.54,
+     5.96
+    ],
+    [
+     "bir",
+     6.0,
+     6.12
+    ],
+    [
+     "bütündür.",
+     6.2,
+     6.74
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Bir dakika, burada önemli bir farklılık var.",
+   "errors": 0,
+   "timing_cost": 0.246,
+   "duration_ratio": 1.11,
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.16
+    ],
+    [
+     "dakika,",
+     0.2,
+     0.6
+    ],
+    [
+     "burada",
+     1.06,
+     1.32
+    ],
+    [
+     "önemli",
+     1.38,
+     1.64
+    ],
+    [
+     "bir",
+     1.66,
+     1.76
+    ],
+    [
+     "farklılık",
+     1.8,
+     2.22
+    ],
+    [
+     "var.",
+     2.26,
+     2.52
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.11,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Bir dakika, burada önemli bir farklılık var.",
+   "errors": 0,
+   "timing_cost": 0.225,
+   "duration_ratio": 1.119,
+   "words": [
+    [
+     "Bir",
+     0.16,
+     0.22
+    ],
+    [
+     "dakika,",
+     0.26,
+     0.66
+    ],
+    [
+     "burada",
+     1.14,
+     1.38
+    ],
+    [
+     "önemli",
+     1.46,
+     1.72
+    ],
+    [
+     "bir",
+     1.74,
+     1.84
+    ],
+    [
+     "farklılık",
+     1.88,
+     2.3
+    ],
+    [
+     "var.",
+     2.36,
+     2.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.11,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Bir dakika, burada önemli bir farklılık var.",
+   "errors": 0,
+   "timing_cost": 0.171,
+   "duration_ratio": 1.119,
+   "words": [
+    [
+     "Bir",
+     0.08,
+     0.16
+    ],
+    [
+     "dakika,",
+     0.2,
+     0.6
+    ],
+    [
+     "burada",
+     1.06,
+     1.32
+    ],
+    [
+     "önemli",
+     1.38,
+     1.66
+    ],
+    [
+     "bir",
+     1.68,
+     1.76
+    ],
+    [
+     "farklılık",
+     1.82,
+     2.22
+    ],
+    [
+     "var.",
+     2.28,
+     2.52
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "Ne buldunuz Oslo Bey?",
+   "errors": 0,
+   "timing_cost": 0.092,
+   "duration_ratio": 0.962,
+   "words": [
+    [
+     "Ne",
+     0.16,
+     0.26
+    ],
+    [
+     "buldunuz",
+     0.3,
+     0.66
+    ],
+    [
+     "Oslo",
+     0.7,
+     0.94
+    ],
+    [
+     "Bey?",
+     0.98,
+     1.16
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.96,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "Ne buldunuz Oslo Bey?",
+   "errors": 0,
+   "timing_cost": 0.085,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Ne",
+     0.16,
+     0.26
+    ],
+    [
+     "buldunuz",
+     0.3,
+     0.68
+    ],
+    [
+     "Oslo",
+     0.74,
+     0.98
+    ],
+    [
+     "Bey?",
+     1.02,
+     1.2
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.96,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "Ne buldunuz Oslo Bey?",
+   "errors": 0,
+   "timing_cost": 0.07,
+   "duration_ratio": 0.962,
+   "words": [
+    [
+     "Ne",
+     0.14,
+     0.24
+    ],
+    [
+     "buldunuz",
+     0.28,
+     0.64
+    ],
+    [
+     "Oslo",
+     0.7,
+     0.92
+    ],
+    [
+     "Bey?",
+     0.96,
+     1.14
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler.",
+   "errors": 0,
+   "timing_cost": 0.139,
+   "duration_ratio": 0.97,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "tasarımı",
+     0.3,
+     0.68
+    ],
+    [
+     "kopyalamışlar",
+     0.72,
+     1.52
+    ],
+    [
+     "ama",
+     1.72,
+     1.96
+    ],
+    [
+     "üretim",
+     2.02,
+     2.3
+    ],
+    [
+     "detaylarında",
+     2.34,
+     2.96
+    ],
+    [
+     "aynı",
+     3.06,
+     3.24
+    ],
+    [
+     "başarıyı",
+     3.28,
+     3.64
+    ],
+    [
+     "gösterememişler.",
+     3.68,
+     4.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.97,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler.",
+   "errors": 0,
+   "timing_cost": 0.111,
+   "duration_ratio": 0.948,
+   "words": [
+    [
+     "Dış",
+     0.08,
+     0.22
+    ],
+    [
+     "tasarımı",
+     0.28,
+     0.66
+    ],
+    [
+     "kopyalamışlar",
+     0.7,
+     1.42
+    ],
+    [
+     "ama",
+     1.64,
+     1.86
+    ],
+    [
+     "üretim",
+     1.9,
+     2.18
+    ],
+    [
+     "detaylarında",
+     2.22,
+     2.88
+    ],
+    [
+     "aynı",
+     2.98,
+     3.16
+    ],
+    [
+     "başarıyı",
+     3.2,
+     3.56
+    ],
+    [
+     "gösterememişler.",
+     3.6,
+     4.5
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.97,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler.",
+   "errors": 0,
+   "timing_cost": 0.102,
+   "duration_ratio": 0.97,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "tasarımı",
+     0.3,
+     0.68
+    ],
+    [
+     "kopyalamışlar",
+     0.72,
+     1.44
+    ],
+    [
+     "ama",
+     1.72,
+     1.94
+    ],
+    [
+     "üretim",
+     2.0,
+     2.28
+    ],
+    [
+     "detaylarında",
+     2.32,
+     3.0
+    ],
+    [
+     "aynı",
+     3.08,
+     3.26
+    ],
+    [
+     "başarıyı",
+     3.3,
+     3.66
+    ],
+    [
+     "gösterememişler.",
+     3.72,
+     4.62
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Yani, görüntü aynı, kalite aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.156,
+   "duration_ratio": 1.063,
+   "words": [
+    [
+     "Yani,",
+     0.1,
+     0.34
+    ],
+    [
+     "görüntü",
+     0.48,
+     0.86
+    ],
+    [
+     "aynı,",
+     0.98,
+     1.28
+    ],
+    [
+     "kalite",
+     1.54,
+     1.88
+    ],
+    [
+     "aynı",
+     1.94,
+     2.14
+    ],
+    [
+     "değil.",
+     2.18,
+     2.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Yani, görüntü aynı, kalite aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.187,
+   "duration_ratio": 1.063,
+   "words": [
+    [
+     "Yani,",
+     0.14,
+     0.38
+    ],
+    [
+     "görüntü",
+     0.5,
+     0.86
+    ],
+    [
+     "aynı,",
+     0.96,
+     1.28
+    ],
+    [
+     "kalite",
+     1.52,
+     1.86
+    ],
+    [
+     "aynı",
+     1.94,
+     2.14
+    ],
+    [
+     "değil.",
+     2.2,
+     2.5
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Yani, görüntü aynı, kalite aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.149,
+   "duration_ratio": 1.072,
+   "words": [
+    [
+     "Yani,",
+     0.12,
+     0.36
+    ],
+    [
+     "görüntü",
+     0.52,
+     0.9
+    ],
+    [
+     "aynı,",
+     1.0,
+     1.28
+    ],
+    [
+     "kalite",
+     1.58,
+     1.9
+    ],
+    [
+     "aynı",
+     1.96,
+     2.16
+    ],
+    [
+     "değil.",
+     2.2,
+     2.5
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L11_t1.mp3",
+   "heard": "İşte bunu kanıtlamamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.26,
+   "duration_ratio": 0.842,
+   "words": [
+    [
+     "İşte",
+     0.08,
+     0.32
+    ],
+    [
+     "bunu",
+     0.38,
+     0.56
+    ],
+    [
+     "kanıtlamamız",
+     0.62,
+     1.22
+    ],
+    [
+     "gerekiyor.",
+     1.26,
+     1.78
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.84,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L11_t2.mp3",
+   "heard": "İşte bunu kanıtlamamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.24,
+   "duration_ratio": 0.842,
+   "words": [
+    [
+     "İşte",
+     0.08,
+     0.34
+    ],
+    [
+     "bunu",
+     0.38,
+     0.56
+    ],
+    [
+     "kanıtlamamız",
+     0.62,
+     1.22
+    ],
+    [
+     "gerekiyor.",
+     1.26,
+     1.78
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.84,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L11_t3.mp3",
+   "heard": "İşte bunu kanıtlamamız gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.288,
+   "duration_ratio": 0.832,
+   "words": [
+    [
+     "İşte",
+     0.1,
+     0.32
+    ],
+    [
+     "bunu",
+     0.38,
+     0.56
+    ],
+    [
+     "kanıtlamamız",
+     0.62,
+     1.22
+    ],
+    [
+     "gerekiyor.",
+     1.26,
+     1.78
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L12_t1.mp3",
+   "heard": "Havvan Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor.",
+   "errors": 1,
+   "timing_cost": 0.251,
+   "duration_ratio": 1.172,
+   "words": [
+    [
+     "Havvan",
+     0.14,
+     0.42
+    ],
+    [
+     "Hanım,",
+     0.52,
+     0.76
+    ],
+    [
+     "üretim",
+     1.06,
+     1.36
+    ],
+    [
+     "dosyalarımızın",
+     1.4,
+     2.12
+    ],
+    [
+     "güvenliğini",
+     2.16,
+     2.7
+    ],
+    [
+     "yeniden",
+     2.76,
+     3.12
+    ],
+    [
+     "kontrol",
+     3.18,
+     3.52
+    ],
+    [
+     "etmemiz",
+     3.58,
+     3.94
+    ],
+    [
+     "gerekiyor.",
+     3.98,
+     4.5
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.17,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L12_t2.mp3",
+   "heard": "Havvan Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor.",
+   "errors": 1,
+   "timing_cost": 0.238,
+   "duration_ratio": 1.188,
+   "words": [
+    [
+     "Havvan",
+     0.12,
+     0.42
+    ],
+    [
+     "Hanım,",
+     0.5,
+     0.74
+    ],
+    [
+     "üretim",
+     1.08,
+     1.36
+    ],
+    [
+     "dosyalarımızın",
+     1.4,
+     2.1
+    ],
+    [
+     "güvenliğini",
+     2.16,
+     2.7
+    ],
+    [
+     "yeniden",
+     2.78,
+     3.12
+    ],
+    [
+     "kontrol",
+     3.18,
+     3.52
+    ],
+    [
+     "etmemiz",
+     3.58,
+     3.94
+    ],
+    [
+     "gerekiyor.",
+     3.98,
+     4.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.17,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L12_t3.mp3",
+   "heard": "Havva Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor.",
+   "errors": 1,
+   "timing_cost": 0.267,
+   "duration_ratio": 1.177,
+   "words": [
+    [
+     "Havva",
+     0.1,
+     0.3
+    ],
+    [
+     "Hanım,",
+     0.46,
+     0.68
+    ],
+    [
+     "üretim",
+     1.06,
+     1.34
+    ],
+    [
+     "dosyalarımızın",
+     1.4,
+     2.1
+    ],
+    [
+     "güvenliğini",
+     2.14,
+     2.66
+    ],
+    [
+     "yeniden",
+     2.72,
+     3.08
+    ],
+    [
+     "kontrol",
+     3.14,
+     3.48
+    ],
+    [
+     "etmemiz",
+     3.54,
+     3.88
+    ],
+    [
+     "gerekiyor.",
+     3.92,
+     4.48
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L13_t1.mp3",
+   "heard": "Bir sorun mu var, Venedik Hanım?",
+   "errors": 0,
+   "timing_cost": 0.262,
+   "duration_ratio": 1.207,
+   "words": [
+    [
+     "Bir",
+     0.2,
+     0.3
+    ],
+    [
+     "sorun",
+     0.38,
+     0.64
+    ],
+    [
+     "mu",
+     0.68,
+     0.76
+    ],
+    [
+     "var,",
+     0.8,
+     0.96
+    ],
+    [
+     "Venedik",
+     1.02,
+     1.32
+    ],
+    [
+     "Hanım?",
+     1.36,
+     1.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L13_t2.mp3",
+   "heard": "Bir sorun mu var, Venedik Hanım?",
+   "errors": 0,
+   "timing_cost": 0.235,
+   "duration_ratio": 1.19,
+   "words": [
+    [
+     "Bir",
+     0.2,
+     0.3
+    ],
+    [
+     "sorun",
+     0.38,
+     0.62
+    ],
+    [
+     "mu",
+     0.66,
+     0.74
+    ],
+    [
+     "var,",
+     0.78,
+     0.92
+    ],
+    [
+     "Venedik",
+     0.98,
+     1.28
+    ],
+    [
+     "Hanım?",
+     1.32,
+     1.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L13_t3.mp3",
+   "heard": "Bir sorun mu var, Venedik Hanım?",
+   "errors": 0,
+   "timing_cost": 0.26,
+   "duration_ratio": 1.19,
+   "words": [
+    [
+     "Bir",
+     0.2,
+     0.3
+    ],
+    [
+     "sorun",
+     0.38,
+     0.64
+    ],
+    [
+     "mu",
+     0.66,
+     0.74
+    ],
+    [
+     "var,",
+     0.8,
+     0.94
+    ],
+    [
+     "Venedik",
+     0.98,
+     1.28
+    ],
+    [
+     "Hanım?",
+     1.3,
+     1.58
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L14": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L14_t1.mp3",
+   "heard": "Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz.",
+   "errors": 0,
+   "timing_cost": 0.137,
+   "duration_ratio": 1.128,
+   "words": [
+    [
+     "Üretim",
+     0.08,
+     0.38
+    ],
+    [
+     "sırlarımızın",
+     0.46,
+     1.02
+    ],
+    [
+     "da",
+     1.06,
+     1.14
+    ],
+    [
+     "tehlikede",
+     1.22,
+     1.66
+    ],
+    [
+     "olduğunu",
+     1.72,
+     2.02
+    ],
+    [
+     "düşünüyoruz.",
+     2.08,
+     2.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.13,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L14_t2.mp3",
+   "heard": "Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz.",
+   "errors": 0,
+   "timing_cost": 0.218,
+   "duration_ratio": 1.128,
+   "words": [
+    [
+     "Üretim",
+     0.06,
+     0.34
+    ],
+    [
+     "sırlarımızın",
+     0.42,
+     1.0
+    ],
+    [
+     "da",
+     1.04,
+     1.1
+    ],
+    [
+     "tehlikede",
+     1.18,
+     1.62
+    ],
+    [
+     "olduğunu",
+     1.68,
+     2.0
+    ],
+    [
+     "düşünüyoruz.",
+     2.04,
+     2.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.13,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L14_t3.mp3",
+   "heard": "Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz.",
+   "errors": 0,
+   "timing_cost": 0.178,
+   "duration_ratio": 1.128,
+   "words": [
+    [
+     "Üretim",
+     0.08,
+     0.36
+    ],
+    [
+     "sırlarımızın",
+     0.44,
+     1.04
+    ],
+    [
+     "da",
+     1.08,
+     1.16
+    ],
+    [
+     "tehlikede",
+     1.22,
+     1.68
+    ],
+    [
+     "olduğunu",
+     1.72,
+     2.04
+    ],
+    [
+     "düşünüyoruz.",
+     2.08,
+     2.72
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L15": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L15_t1.mp3",
+   "heard": "Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir.",
+   "errors": 0,
+   "timing_cost": 0.105,
+   "duration_ratio": 1.079,
+   "words": [
+    [
+     "Umarım",
+     0.08,
+     0.36
+    ],
+    [
+     "düşündüğünüzden",
+     0.44,
+     1.12
+    ],
+    [
+     "daha",
+     1.18,
+     1.34
+    ],
+    [
+     "büyük",
+     1.4,
+     1.58
+    ],
+    [
+     "bir",
+     1.62,
+     1.68
+    ],
+    [
+     "sorunla",
+     1.74,
+     2.04
+    ],
+    [
+     "karşı",
+     2.08,
+     2.34
+    ],
+    [
+     "karşıya",
+     2.38,
+     2.74
+    ],
+    [
+     "değilizdir.",
+     2.78,
+     3.34
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.08,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L15_t2.mp3",
+   "heard": "Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir.",
+   "errors": 0,
+   "timing_cost": 0.175,
+   "duration_ratio": 1.113,
+   "words": [
+    [
+     "Umarım",
+     0.08,
+     0.36
+    ],
+    [
+     "düşündüğünüzden",
+     0.42,
+     1.16
+    ],
+    [
+     "daha",
+     1.22,
+     1.4
+    ],
+    [
+     "büyük",
+     1.44,
+     1.62
+    ],
+    [
+     "bir",
+     1.64,
+     1.72
+    ],
+    [
+     "sorunla",
+     1.78,
+     2.1
+    ],
+    [
+     "karşı",
+     2.14,
+     2.42
+    ],
+    [
+     "karşıya",
+     2.46,
+     2.84
+    ],
+    [
+     "değilizdir.",
+     2.88,
+     3.44
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.08,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L15_t3.mp3",
+   "heard": "Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir.",
+   "errors": 0,
+   "timing_cost": 0.165,
+   "duration_ratio": 1.119,
+   "words": [
+    [
+     "Umarım",
+     0.1,
+     0.4
+    ],
+    [
+     "düşündüğünüzden",
+     0.48,
+     1.2
+    ],
+    [
+     "daha",
+     1.26,
+     1.42
+    ],
+    [
+     "büyük",
+     1.46,
+     1.66
+    ],
+    [
+     "bir",
+     1.7,
+     1.78
+    ],
+    [
+     "sorunla",
+     1.82,
+     2.14
+    ],
+    [
+     "karşı",
+     2.2,
+     2.46
+    ],
+    [
+     "karşıya",
+     2.5,
+     2.86
+    ],
+    [
+     "değilizdir.",
+     2.92,
+     3.48
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L16": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L16_t1.mp3",
+   "heard": "Bir modeli taklit edebilirler ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar.",
+   "errors": 0,
+   "timing_cost": 0.102,
+   "duration_ratio": 0.968,
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.22
+    ],
+    [
+     "modeli",
+     0.26,
+     0.58
+    ],
+    [
+     "taklit",
+     0.62,
+     0.94
+    ],
+    [
+     "edebilirler",
+     0.98,
+     1.6
+    ],
+    [
+     "ama",
+     1.94,
+     2.12
+    ],
+    [
+     "yılların",
+     2.18,
+     2.6
+    ],
+    [
+     "tecrübesini,",
+     2.64,
+     3.3
+    ],
+    [
+     "emeğini",
+     3.48,
+     3.9
+    ],
+    [
+     "ve",
+     3.94,
+     4.019
+    ],
+    [
+     "kalitesini",
+     4.12,
+     4.8
+    ],
+    [
+     "asla",
+     4.9,
+     5.16
+    ],
+    [
+     "kopyalayamazlar.",
+     5.32,
+     6.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.97,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L16_t2.mp3",
+   "heard": "Bir modeli taklit edebilirler ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar.",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Bir",
+     0.08,
+     0.22
+    ],
+    [
+     "modeli",
+     0.28,
+     0.58
+    ],
+    [
+     "taklit",
+     0.64,
+     0.96
+    ],
+    [
+     "edebilirler",
+     1.02,
+     1.68
+    ],
+    [
+     "ama",
+     2.08,
+     2.24
+    ],
+    [
+     "yılların",
+     2.3,
+     2.7
+    ],
+    [
+     "tecrübesini,",
+     2.76,
+     3.46
+    ],
+    [
+     "emeğini",
+     3.7,
+     4.1
+    ],
+    [
+     "ve",
+     4.14,
+     4.22
+    ],
+    [
+     "kalitesini",
+     4.32,
+     4.88
+    ],
+    [
+     "asla",
+     5.1,
+     5.42
+    ],
+    [
+     "kopyalayamazlar.",
+     5.5,
+     6.42
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.97,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L16_t3.mp3",
+   "heard": "Bir modeli taklit edebilirler ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar.",
+   "errors": 0,
+   "timing_cost": 0.057,
+   "duration_ratio": 0.965,
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.22
+    ],
+    [
+     "modeli",
+     0.28,
+     0.58
+    ],
+    [
+     "taklit",
+     0.62,
+     0.94
+    ],
+    [
+     "edebilirler",
+     1.0,
+     1.62
+    ],
+    [
+     "ama",
+     2.08,
+     2.24
+    ],
+    [
+     "yılların",
+     2.3,
+     2.68
+    ],
+    [
+     "tecrübesini,",
+     2.74,
+     3.38
+    ],
+    [
+     "emeğini",
+     3.56,
+     3.96
+    ],
+    [
+     "ve",
+     4.0,
+     4.08
+    ],
+    [
+     "kalitesini",
+     4.18,
+     4.8
+    ],
+    [
+     "asla",
+     4.9,
+     5.22
+    ],
+    [
+     "kopyalayamazlar.",
+     5.3,
+     6.22
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L17": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L17_t1.mp3",
+   "heard": "Los Angeles Bey, sanırım bir şey buldum.",
+   "errors": 0,
+   "timing_cost": 0.204,
+   "duration_ratio": 1.141,
+   "words": [
+    [
+     "Los",
+     0.16,
+     0.32
+    ],
+    [
+     "Angeles",
+     0.38,
+     0.74
+    ],
+    [
+     "Bey,",
+     0.8,
+     1.0
+    ],
+    [
+     "sanırım",
+     1.4,
+     1.72
+    ],
+    [
+     "bir",
+     1.76,
+     1.82
+    ],
+    [
+     "şey",
+     1.86,
+     2.0
+    ],
+    [
+     "buldum.",
+     2.06,
+     2.42
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.14,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L17_t2.mp3",
+   "heard": "Los Angeles Bey, sanırım bir şey buldum.",
+   "errors": 0,
+   "timing_cost": 0.16,
+   "duration_ratio": 1.162,
+   "words": [
+    [
+     "Los",
+     0.18,
+     0.34
+    ],
+    [
+     "Angeles",
+     0.42,
+     0.76
+    ],
+    [
+     "Bey,",
+     0.82,
+     1.02
+    ],
+    [
+     "sanırım",
+     1.46,
+     1.78
+    ],
+    [
+     "bir",
+     1.8,
+     1.88
+    ],
+    [
+     "şey",
+     1.92,
+     2.06
+    ],
+    [
+     "buldum.",
+     2.12,
+     2.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.14,
+   "file": "episode-05-gorunenin-ardindaki-gercek/dialogue/tts/takes/L17_t3.mp3",
+   "heard": "Los Angeles Bey, sanırım bir şey buldum.",
+   "errors": 0,
+   "timing_cost": 0.177,
+   "duration_ratio": 1.162,
+   "words": [
+    [
+     "Los",
+     0.18,
+     0.36
+    ],
+    [
+     "Angeles",
+     0.42,
+     0.78
+    ],
+    [
+     "Bey,",
+     0.84,
+     1.02
+    ],
+    [
+     "sanırım",
+     1.46,
+     1.78
+    ],
+    [
+     "bir",
+     1.8,
+     1.88
+    ],
+    [
+     "şey",
+     1.92,
+     2.06
+    ],
+    [
+     "buldum.",
+     2.1,
+     2.48
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

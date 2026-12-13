@@ -1,0 +1,56 @@
+{
+ "_note": "EP05 (Görünenin Ardındaki Gerçek): orijinal müzik/ortam/efektler korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları. Replik anlarında orijinal AI sesleri tamamen kapalı. Gerilim: Havana'nın duraksaması (55,0–56,8 sn) +3 dB, Oslo'nun final keşfi (68,0 sn → son) +2/+3 dB; konuşma altında müzik −19 dB + ducking. Oslo'nun orijinal AI sesindeki 'Hıh?' tepkisi (72,4–73,05 sn) da kapatıldı.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -19,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    54.9,
+    0
+   ],
+   [
+    55.4,
+    3
+   ],
+   [
+    56.55,
+    3
+   ],
+   [
+    56.95,
+    0
+   ],
+   [
+    67.95,
+    0
+   ],
+   [
+    68.7,
+    2
+   ],
+   [
+    72.0,
+    2
+   ],
+   [
+    72.4,
+    3
+   ],
+   [
+    75.267,
+    3
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

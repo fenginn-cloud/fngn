@@ -1,0 +1,368 @@
+{
+ "summary": {
+  "max_abs_ms": 320,
+  "mean_ms": -5.8,
+  "mean_abs_ms": 11.1,
+  "within_1_frame": 151,
+  "within_2_frames": 165,
+  "anchors": 168
+ },
+ "scribe_text": "Los Angeles Bey, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar? Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir. Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları. Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı? Rakip model dışarıdan tamamen bizimle aynı görünüyor. Bir tiny house'un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür. Bir dakika, burada önemli bir farklılık var. Ne buldunuz, Oslo Bey? Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler. Yani görüntü aynı, kalite aynı değil. İşte bunu kanıtlamamız gerekiyor. Havana Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor. Bir sorun mu var, Venedik Hanım? Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz. Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir. Bir modeli taklit edebilirler ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar. Los Angeles Bey, sanırım bir şey buldum.",
+ "lines": {
+  "L01": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 1.8,
+   "max_abs_frames": 0.6,
+   "voice": "İrem",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L02": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    -40,
+    -40,
+    -40,
+    -60,
+    -60,
+    -19,
+    -20,
+    -20,
+    -20,
+    -40,
+    -40,
+    -20,
+    0,
+    20,
+    20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 60,
+   "mean_ms": -23.7,
+   "max_abs_frames": 1.8,
+   "voice": "Recep Sağlık",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L03": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    -20,
+    -20,
+    0,
+    0,
+    0,
+    -40,
+    -80,
+    -80
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 80,
+   "mean_ms": -26.7,
+   "max_abs_frames": 2.4,
+   "voice": "Mert",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L04": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60,
+    40,
+    40,
+    40,
+    20,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 60,
+   "mean_ms": 14.3,
+   "max_abs_frames": 1.8,
+   "voice": "Atakan",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L05": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 2.9,
+   "max_abs_frames": 0.6,
+   "voice": "İrem",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L06": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    -20,
+    -20,
+    -20,
+    -20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -20,
+    0,
+    -20,
+    -20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": -9.3,
+   "max_abs_frames": 0.6,
+   "voice": "Recep Sağlık",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L07": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    -20,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": -2.9,
+   "max_abs_frames": 0.6,
+   "voice": "Mert",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L08": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 5.0,
+   "max_abs_frames": 0.6,
+   "voice": "İrem",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L09": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 2.2,
+   "max_abs_frames": 0.6,
+   "voice": "Mert",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L10": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 3.3,
+   "max_abs_frames": 0.6,
+   "voice": "Atakan",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L11": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 0,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.0,
+   "voice": "Recep Sağlık",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L12": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    -20,
+    -20,
+    -20,
+    -20,
+    -20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": -8.9,
+   "max_abs_frames": 0.6,
+   "voice": "İrem",
+   "tts_take": "lead1",
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L13": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    -40,
+    -40,
+    -20,
+    -20,
+    -20
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 40,
+   "mean_ms": -20.0,
+   "max_abs_frames": 1.2,
+   "voice": "Ecem",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L14": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 0,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.0,
+   "voice": "İrem",
+   "tts_take": 1,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L15": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 2.2,
+   "max_abs_frames": 0.6,
+   "voice": "Ecem",
+   "tts_take": 1,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L16": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -19,
+    0,
+    0,
+    0,
+    -320,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 320,
+   "mean_ms": -26.6,
+   "max_abs_frames": 9.6,
+   "voice": "Recep Sağlık",
+   "tts_take": 3,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  },
+  "L17": {
+   "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+   "word_start_offsets_ms": [
+    20,
+    0,
+    0,
+    0,
+    0,
+    -20,
+    0
+   ],
+   "end_offset_ms": 0,
+   "max_abs_ms": 20,
+   "mean_ms": 0.0,
+   "max_abs_frames": 0.6,
+   "voice": "Mert",
+   "tts_take": 2,
+   "measurement": "Scribe v1 API (20 ms), geçiş 2"
+  }
+ }
+}

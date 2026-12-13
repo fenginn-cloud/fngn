@@ -1,0 +1,256 @@
+{
+ "episode": 5,
+ "title": "Görünenin Ardındaki Gerçek",
+ "source": "input/ep05b_source.mp4",
+ "duration": 75.267,
+ "fps": 30,
+ "source_note": "Kaynak 720×1280, 30 fps, 2258 kare, 75,267 sn; önceki bölümlerle aynı 1080×1920 çıkış (Lanczos).",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Büyük soru",
+   "start": 0,
+   "end": 15.067
+  },
+  {
+   "id": 2,
+   "name": "Kalitenin sırrı",
+   "start": 15.067,
+   "end": 30.1
+  },
+  {
+   "id": 3,
+   "name": "Oslo'nun şüphesi",
+   "start": 30.1,
+   "end": 45.133
+  },
+  {
+   "id": 4,
+   "name": "Havana'nın tepkisi",
+   "start": 45.133,
+   "end": 60.2
+  },
+  {
+   "id": 5,
+   "name": "Final",
+   "start": 60.2,
+   "end": 75.267
+  }
+ ],
+ "no_subtitles": false,
+ "text_decisions": "Metinler kullanıcının verdiği diyaloglar (değiştirilmedi). Scribe yalnızca zamanlama için (tanıktırlar→tanıttılar, arkadaki→arkasındaki, aslı yaştırmamız→asıl araştırmamız, vurgun detaylara→üretim detaylarına, ulandılar→ulaştıkları). TTS: '…' yerine nokta; tempo etiketi orijinal konuşma hızına göre (≥5,5 hece/sn [fast-paced], ≥6,5 [fast-paced] [quickly]).",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L15",
+   "L17"
+  ]
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Los Angeles Bey, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar?",
+   "emotion": "Endişeli, sorgulayan",
+   "tts_prompt": "[worried, questioning] [fast-paced] Los Angeles Bey, tasarımlarımızı bizden önce tanıttılar. Peki bunu nasıl başardılar?",
+   "subtitle": "Los Angeles Bey, | *tasarımlarımızı* / bizden önce tanıttılar. | Peki bunu nasıl / *başardılar?*"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir.",
+   "emotion": "Sakin, bilge",
+   "tts_prompt": "[calm, wise] [fast-paced] [quickly] Bir tasarımı kopyalamak kolaydır, Venedik Hanım. Ama o tasarımın arkasındaki emeği kopyalamak o kadar kolay değildir.",
+   "subtitle": "Bir tasarımı kopyalamak / *kolaydır,* Venedik Hanım. | Ama o tasarımın / arkasındaki *emeği* | kopyalamak o kadar / kolay değildir."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları.",
+   "emotion": "Düşünceli, analitik",
+   "tts_prompt": "[thoughtful, analytical] [fast-paced] [quickly] Bence asıl araştırmamız gereken şey, üretim detaylarına nasıl ulaştıkları.",
+   "subtitle": "Bence asıl araştırmamız / gereken şey, | *üretim* *detaylarına* / nasıl ulaştıkları."
+  },
+  {
+   "id": "L04",
+   "scene": 2,
+   "character": "abu_dabi",
+   "script": "Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı?",
+   "emotion": "Ciddi, sorgulayan",
+   "tts_prompt": "[serious, questioning] [fast-paced] [quickly] Dış görünüşümüzü taklit etmiş olabilirler. Peki kullandığımız malzemeleri ve üretim standartlarımızı da biliyorlar mı?",
+   "subtitle": "Dış görünüşümüzü / *taklit* etmiş olabilirler. | Peki kullandığımız *malzemeleri* / ve üretim standartlarımızı | da biliyorlar mı?"
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "venedik",
+   "script": "Rakip model dışarıdan tamamen bizimle aynı görünüyor.",
+   "emotion": "Endişeli, şaşkın",
+   "tts_prompt": "[worried] [fast-paced] [quickly] Rakip model dışarıdan tamamen bizimle aynı görünüyor.",
+   "subtitle": "Rakip model dışarıdan / tamamen bizimle *aynı* *görünüyor.*",
+   "subtitle_layout": {
+    "margin_v": 380,
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "Bir Tiny House’un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür.",
+   "emotion": "Kendinden emin, öğretici",
+   "tts_prompt": "[confident, explaining] [fast-paced] [quickly] Bir Tiny House'un kalitesi yalnızca dış görünüşünden ibaret değildir. Malzeme, yalıtım ve işçilik bir bütündür.",
+   "subtitle": "Bir Tiny House’un kalitesi / yalnızca dış görünüşünden | ibaret değildir. | *Malzeme,* *yalıtım* ve *işçilik* / bir bütündür.",
+   "subtitle_layout": {
+    "margin_v": 380,
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L07",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Bir dakika! Burada önemli bir farklılık var.",
+   "emotion": "Heyecanlı, dikkat çeken",
+   "tts_prompt": "[excited, alert] [fast-paced] [quickly] Bir dakika! Burada önemli bir farklılık var.",
+   "subtitle": "Bir dakika! | Burada önemli bir / *farklılık* var."
+  },
+  {
+   "id": "L08",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Ne buldunuz Oslo Bey?",
+   "emotion": "Meraklı",
+   "tts_prompt": "[curious] [fast-paced] [quickly] Ne buldunuz Oslo Bey?",
+   "subtitle": "Ne buldunuz Oslo Bey?",
+   "subtitle_layout": {
+    "margin_v": 620,
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler.",
+   "emotion": "Açıklayan, kendinden emin",
+   "tts_prompt": "[explaining, confident] [fast-paced] [quickly] Dış tasarımı kopyalamışlar ama üretim detaylarında aynı başarıyı gösterememişler.",
+   "subtitle": "Dış tasarımı kopyalamışlar | ama üretim detaylarında / aynı başarıyı *gösterememişler.*"
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "abu_dabi",
+   "script": "Yani görüntü aynı, kalite aynı değil.",
+   "emotion": "Kavrayan, kararlı",
+   "tts_prompt": "[realizing, firm] [fast-paced] [quickly] Yani görüntü aynı, kalite aynı değil.",
+   "subtitle": "Yani görüntü aynı, / *kalite* *aynı* *değil.*"
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "İşte bunu kanıtlamamız gerekiyor.",
+   "emotion": "Kararlı",
+   "tts_prompt": "[determined] [fast-paced] İşte bunu kanıtlamamız gerekiyor.",
+   "subtitle": "İşte bunu *kanıtlamamız* / gerekiyor."
+  },
+  {
+   "id": "L12",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Havana Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor.",
+   "emotion": "Ciddi, resmi",
+   "tts_prompt": "[serious, formal] [fast-paced] Havana Hanım, üretim dosyalarımızın güvenliğini yeniden kontrol etmemiz gerekiyor.",
+   "subtitle": "Havana Hanım, | üretim dosyalarımızın / *güvenliğini* yeniden | kontrol etmemiz gerekiyor."
+  },
+  {
+   "id": "L13",
+   "scene": 4,
+   "character": "havana",
+   "script": "Bir sorun mu var Venedik Hanım?",
+   "emotion": "Tedirgin, saklayan",
+   "tts_prompt": "[nervous] [fast-paced] [quickly] Bir sorun mu var Venedik Hanım?",
+   "subtitle": "Bir sorun mu var / Venedik Hanım?"
+  },
+  {
+   "id": "L14",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz.",
+   "emotion": "Ciddi, imalı",
+   "tts_prompt": "[serious] [fast-paced] [quickly] Üretim sırlarımızın da tehlikede olduğunu düşünüyoruz.",
+   "subtitle": "Üretim *sırlarımızın* da / *tehlikede* olduğunu düşünüyoruz.",
+   "subtitle_layout": {
+    "margin_v": 680,
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L15",
+   "scene": 4,
+   "character": "havana",
+   "script": "Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir.",
+   "emotion": "Gergin, imalı",
+   "tts_prompt": "[tense, uneasy] [fast-paced] [quickly] Umarım düşündüğünüzden daha büyük bir sorunla karşı karşıya değilizdir.",
+   "subtitle": "Umarım düşündüğünüzden / daha *büyük* bir sorunla | karşı karşıya değilizdir.",
+   "subtitle_layout": {
+    "margin_v": [
+     560,
+     420
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L16",
+   "scene": 5,
+   "character": "los_angeles",
+   "script": "Bir modeli taklit edebilirler. Ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar.",
+   "emotion": "Gururlu, kararlı",
+   "tts_prompt": "[proud, determined] [fast-paced] Bir modeli taklit edebilirler. Ama yılların tecrübesini, emeğini ve kalitesini asla kopyalayamazlar.",
+   "subtitle": "Bir modeli taklit edebilirler. | Ama yılların *tecrübesini,* / *emeğini* ve *kalitesini* | asla kopyalayamazlar.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     760,
+     760
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L17",
+   "scene": 5,
+   "character": "oslo",
+   "script": "Los Angeles Bey… Sanırım bir şey buldum.",
+   "emotion": "Heyecanlı, fısıltıya yakın keşif",
+   "tts_prompt": "[excited, discovering] [fast-paced] Los Angeles Bey. Sanırım bir şey buldum.",
+   "subtitle": "Los Angeles Bey… | Sanırım bir şey *buldum.*"
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 73.95,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 74.15,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}
