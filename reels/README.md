@@ -126,6 +126,12 @@ drawn in code. VO `vo19.mp3` (word times in `words19.ts`), read from phonetic Tu
 (Epıl Biznıs Konekt, Ayfon, Çet-Ci-Pi-Ti…) while captions show the real spelling; music `music19.mp3`. No spoken
 "FNGN Dijital" at the end of reels — the end card shows the logo only.
 
+### Reel 20 — Soru (`Reel20-Soru`)
+"Bu basit SEO taktiği, sayfanı Google'ın ikinci sayfasından çıkarabilir." Search Console question filter
+(regex `^(\S+\s+){7,}\S+$` for 8+ word queries) shown step by step on a Turkish Search Console UI drawn in code,
+using a "Kombi Servisi" example site. Same light paper style as Reel 19, no presenter. VO `vo20.mp3` (word times in
+`words20.ts`), music `music20.mp3`. Ends with a DM CTA and the logo only.
+
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
 16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
 Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream

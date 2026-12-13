@@ -8,6 +8,7 @@ import { Reel05Tavuk, REEL05_FRAMES } from "./reels/Reel05Tavuk";
 import { Reel06Secim, REEL06_FRAMES } from "./reels/Reel06Secim";
 import { Reel07Kimlik, REEL07_FRAMES } from "./reels/Reel07Kimlik";
 import { Reel08YapayZeka, REEL08_FRAMES } from "./reels/Reel08YapayZeka";
+import { Reel20Soru, REEL20_FRAMES } from "./reels/Reel20Soru";
 import { SunumFNGN, SUNUM_FRAMES } from "./reels/SunumFNGN";
 import { Reel19Konum, REEL19_FRAMES } from "./reels/Reel19Konum";
 import { Reel18Biz, REEL18_FRAMES } from "./reels/Reel18Biz";
@@ -26,6 +27,7 @@ const common = { fps: 30, width: 1080, height: 1920 } as const;
 export const Root: React.FC = () => (
   <>
     <Composition id="Reel01-Dikkat" component={Reel01Dikkat} durationInFrames={REEL01_FRAMES} {...common} />
+    <Composition id="Reel20-Soru" component={Reel20Soru} durationInFrames={REEL20_FRAMES} {...common} />
     <Composition id="Sunum-FNGN" component={SunumFNGN} durationInFrames={SUNUM_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Reel19-Konum" component={Reel19Konum} durationInFrames={REEL19_FRAMES} {...common} />
     <Composition id="Reel18-Biz" component={Reel18Biz} durationInFrames={REEL18_FRAMES} {...common} />
