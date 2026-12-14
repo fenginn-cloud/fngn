@@ -153,6 +153,9 @@ natural keywords, menu links, clear next step. Background tints green on "Yap" a
 avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
 `music23.mp3`.
 
+### Reel 24 — İletişim formunu sil (Reel24-Form)
+"Sitendeki iletişim formunu sil": uzun formlar sürtünme yaratıp talep kaybettiriyor; yerine pencere/açılış/ölçü seçip fiyatı anında gösteren hesaplayıcı. Açık ızgaralı arka plan, sahneler arasında yer değiştiren yuvarlak avatar (MOUTH24). CTA: yorumlara DEMO. Dosyalar: `words24.ts`, `public/vo24.mp3`, `public/music24.mp3`. Çıktı: `fngn-reel-24-form.mp4`.
+
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
 16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
 Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream
