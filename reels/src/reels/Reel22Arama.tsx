@@ -63,8 +63,10 @@ const Caption: React.FC<{ y: number }> = ({ y }) => {
 
 /* ---------- talking sticker head ---------- */
 const FACES = ["closed", "half", "open", "o", "blink", "wow"];
-const WOWS = () => [S22[4], at("engelliyor.", 7), S22[19], at("100", 20)];
-const mouthAt = (t: number) => MOUTH22[Math.floor(t * 30)] ?? 0;
+// no surprised face: it read as random when switched in mid-sentence
+const WOWS = (): number[] => [];
+// round "o" mouth also reads as surprise, so it is shown as half-open
+const mouthAt = (t: number) => { const m = MOUTH22[Math.floor(t * 30)] ?? 0; return m === 3 ? 1 : m; };
 const Head: React.FC<{ big: number }> = ({ big }) => {
   const t = useT();
   const wow = WOWS().some((a) => t >= a - 0.05 && t < a + 0.55);
