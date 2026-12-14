@@ -146,6 +146,13 @@ short caption chunks, and a talking sticker head: 6 still expressions in `public
 blink, wow; chroma-keyed with a white outline) switched per frame by the VO loudness (`MOUTH22` in `words22.ts`).
 VO `vo22.mp3`, music `music22.mp3`.
 
+### Reel 23 — Liste (`Reel23-Liste`)
+"Bir hizmet sitesinin müşteri getirmesi için ne gerekir?" Service page checklist on a roofing example in Adapazarı:
+separate pages, H1 with service + area, explain the service, real photos/reviews (no stock), FAQ, URL/title/meta,
+natural keywords, menu links, clear next step. Background tints green on "Yap" and red on "Yapma"; presenter is the
+avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
+`music23.mp3`.
+
 ### Sunum — FNGN tanıtım filmi (`Sunum-FNGN`, 1920×1080, 86 s)
 16:9 presentation film for client meetings: problem → "tek çatı altında" → 7 services (Marka, Web & Yazılım,
 Sosyal Medya, Reklam, Fotoğraf & Video, Drone, Gayrimenkul) → numbers from the site → 13 client logos + RE/MAX Dream
