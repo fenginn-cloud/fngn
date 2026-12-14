@@ -91,8 +91,8 @@ const Presenter: React.FC = () => {
   const files = ["closed", "half", "open", "blink"];
   const bob = Math.sin(t * 2.2) * 5;
   return (
-    <div style={{ position: "absolute", left: 790, top: 1570 + bob, width: 200, height: 200, borderRadius: 100, overflow: "hidden", background: "#f4e7dc", border: `7px solid ${OR}`, boxShadow: "0 20px 40px -14px rgba(0,0,0,0.6)", transform: `scale(${pop(t, 0, 0.5)})` }}>
-      {files.map((f, i) => <Img key={f} src={staticFile(`avatar/${f}.png`)} style={{ position: "absolute", left: -27, top: 2, width: 254, height: 254, opacity: i === face ? 1 : 0 }} />)}
+    <div style={{ position: "absolute", left: 770, top: 1545 + bob, width: 240, height: 240, borderRadius: 120, overflow: "hidden", background: "#f4e7dc", border: `7px solid ${OR}`, boxShadow: "0 20px 40px -14px rgba(0,0,0,0.6)", transform: `scale(${pop(t, 0, 0.5)})` }}>
+      {files.map((f, i) => <Img key={f} src={staticFile(`avatar/${f}.png`)} style={{ position: "absolute", left: -4, top: 10, width: 232, height: 232, opacity: i === face ? 1 : 0 }} />)}
     </div>
   );
 };
