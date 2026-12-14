@@ -1,0 +1,635 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[excited, urgent] [fast-paced] [quickly] Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.9
+    ],
+    [
+     "bir",
+     1.14,
+     1.22
+    ],
+    [
+     "şey",
+     1.24,
+     1.36
+    ],
+    [
+     "daha",
+     1.4,
+     1.56
+    ],
+    [
+     "buldum.",
+     1.62,
+     1.92
+    ],
+    [
+     "İstanbul",
+     2.26,
+     2.68
+    ],
+    [
+     "modelinin",
+     2.74,
+     3.22
+    ],
+    [
+     "üretim",
+     3.26,
+     3.54
+    ],
+    [
+     "dosyalarına",
+     3.6,
+     4.12
+    ],
+    [
+     "erişilen",
+     4.16,
+     4.56
+    ],
+    [
+     "tarihi",
+     4.62,
+     4.94
+    ],
+    [
+     "tespit",
+     5.0,
+     5.34
+    ],
+    [
+     "ettim.",
+     5.4,
+     5.66
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[serious, curious] [fast-paced] Peki kim erişmiş?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.04,
+   "pronunciation_errors": 0,
+   "heard": "Peki kim erişmiş?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.38
+    ],
+    [
+     "kim",
+     0.5,
+     0.66
+    ],
+    [
+     "erişmiş?",
+     0.72,
+     1.2
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 3,
+   "prompt": "[serious, concerned] [fast-paced] [quickly] Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.18,
+   "pronunciation_errors": 0,
+   "heard": "Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Dosyalara",
+     0.12,
+     0.62
+    ],
+    [
+     "yetkili",
+     0.68,
+     1.0
+    ],
+    [
+     "bir",
+     1.02,
+     1.12
+    ],
+    [
+     "kullanıcı",
+     1.18,
+     1.54
+    ],
+    [
+     "hesabından",
+     1.58,
+     2.1
+    ],
+    [
+     "giriş",
+     2.16,
+     2.36
+    ],
+    [
+     "yapılmış.",
+     2.42,
+     2.84
+    ],
+    [
+     "Üstelik",
+     3.2,
+     3.52
+    ],
+    [
+     "bu",
+     3.56,
+     3.64
+    ],
+    [
+     "erişim",
+     3.7,
+     4.04
+    ],
+    [
+     "rakip",
+     4.18,
+     4.42
+    ],
+    [
+     "firmanın",
+     4.48,
+     4.82
+    ],
+    [
+     "tanıtımından",
+     4.86,
+     5.44
+    ],
+    [
+     "hemen",
+     5.54,
+     5.76
+    ],
+    [
+     "önce",
+     5.8,
+     5.98
+    ],
+    [
+     "gerçekleşmiş.",
+     6.02,
+     6.74
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Alp",
+   "voice_id": "HV5rAif1q1ITHdvxqyMw",
+   "take": 3,
+   "prompt": "[thoughtful, serious] [fast-paced] [quickly] Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.1,
+   "pronunciation_errors": 0,
+   "heard": "Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.12,
+     0.18
+    ],
+    [
+     "durumda",
+     0.22,
+     0.54
+    ],
+    [
+     "mali",
+     0.6,
+     0.88
+    ],
+    [
+     "kayıtlarımızı",
+     0.92,
+     1.46
+    ],
+    [
+     "da",
+     1.48,
+     1.56
+    ],
+    [
+     "kontrol",
+     1.6,
+     1.92
+    ],
+    [
+     "etmemiz",
+     1.96,
+     2.28
+    ],
+    [
+     "gerekiyor.",
+     2.32,
+     2.78
+    ],
+    [
+     "Belki",
+     3.14,
+     3.4
+    ],
+    [
+     "başka",
+     3.44,
+     3.7
+    ],
+    [
+     "bilgiler",
+     3.72,
+     4.08
+    ],
+    [
+     "de",
+     4.12,
+     4.2
+    ],
+    [
+     "dışarı",
+     4.24,
+     4.48
+    ],
+    [
+     "aktarılmıştır.",
+     4.54,
+     5.2
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 3,
+   "prompt": "[determined] [fast-paced] [quickly] Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.07,
+   "pronunciation_errors": 0,
+   "heard": "Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Üretim",
+     0.06,
+     0.32
+    ],
+    [
+     "bölümündeki",
+     0.38,
+     0.8
+    ],
+    [
+     "dosyaları",
+     0.84,
+     1.28
+    ],
+    [
+     "yeniden",
+     1.34,
+     1.66
+    ],
+    [
+     "kontrol",
+     1.7,
+     2.04
+    ],
+    [
+     "edeceğim.",
+     2.1,
+     2.38
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[determined, focused] [fast-paced] [quickly] Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ben",
+     0.1,
+     0.24
+    ],
+    [
+     "de",
+     0.28,
+     0.34
+    ],
+    [
+     "müşteri",
+     0.38,
+     0.68
+    ],
+    [
+     "tarafındaki",
+     0.72,
+     1.2
+    ],
+    [
+     "gelişmeleri",
+     1.24,
+     1.74
+    ],
+    [
+     "takip",
+     1.8,
+     2.06
+    ],
+    [
+     "edeceğim.",
+     2.12,
+     2.5
+    ],
+    [
+     "Rakip",
+     2.82,
+     3.06
+    ],
+    [
+     "firmanın",
+     3.12,
+     3.46
+    ],
+    [
+     "tanıtımından",
+     3.5,
+     4.04
+    ],
+    [
+     "sonra",
+     4.12,
+     4.32
+    ],
+    [
+     "gelen",
+     4.38,
+     4.6
+    ],
+    [
+     "tepkileri",
+     4.64,
+     5.06
+    ],
+    [
+     "öğrenmemiz",
+     5.12,
+     5.6
+    ],
+    [
+     "gerekiyor.",
+     5.64,
+     6.1
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[resolute, serious] [fast-paced] Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.9,
+   "pronunciation_errors": 0,
+   "heard": "Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Demek",
+     0.1,
+     0.36
+    ],
+    [
+     "ki",
+     0.4,
+     0.5
+    ],
+    [
+     "artık",
+     0.56,
+     0.86
+    ],
+    [
+     "yalnızca",
+     0.92,
+     1.34
+    ],
+    [
+     "tasarımlarımız",
+     1.38,
+     2.1
+    ],
+    [
+     "değil,",
+     2.16,
+     2.42
+    ],
+    [
+     "bütün",
+     2.74,
+     3.04
+    ],
+    [
+     "sistemimizi",
+     3.12,
+     3.7
+    ],
+    [
+     "korumalıyız.",
+     3.74,
+     4.4
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Kerem",
+   "voice_id": "JxVRMGmWEfJgf2BnzIup",
+   "take": 3,
+   "prompt": "[calm, mysterious, menacing] Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.07,
+   "pronunciation_errors": 0,
+   "heard": "Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Dosyalarla",
+     0.14,
+     0.76
+    ],
+    [
+     "ilgili",
+     0.82,
+     1.12
+    ],
+    [
+     "araştırma",
+     1.18,
+     1.74
+    ],
+    [
+     "ilerliyor.",
+     1.78,
+     2.46
+    ],
+    [
+     "Artık",
+     2.94,
+     3.24
+    ],
+    [
+     "daha",
+     3.36,
+     3.56
+    ],
+    [
+     "dikkatli",
+     3.62,
+     4.08
+    ],
+    [
+     "olmalısın.",
+     4.12,
+     4.68
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": "lead6",
+   "prompt": "[calm, serious] Evet. Havana Hanım, sizinle konuşmamız gerekiyor.",
+   "stability": 0.7,
+   "model": "eleven_v4",
+   "speed": 1.08,
+   "pronunciation_errors": 0,
+   "heard": "Havana Hanım, sizinle konuşmamız gerekiyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Havana",
+     0.2,
+     0.56
+    ],
+    [
+     "Hanım,",
+     0.58,
+     0.82
+    ],
+    [
+     "sizinle",
+     1.26,
+     1.6
+    ],
+    [
+     "konuşmamız",
+     1.64,
+     2.2
+    ],
+    [
+     "gerekiyor.",
+     2.24,
+     2.82
+    ]
+   ],
+   "note": "Cümle başındaki 'Havana' İrem'de 'Havva/Havanna' çıkıyor. 'Evet.' giriş kelimesiyle üretildi, giriş kelimesi sessizlikten kırpıldı (metin değişmedi). Kırpılmış dosyada Scribe 3/3 'Havana Hanım'."
+  },
+  "L10": {
+   "voice": "Ecem",
+   "voice_id": "PVbzZmwmdI99VcmuRK7G",
+   "take": 3,
+   "prompt": "[calm, slightly nervous] [fast-paced] Elbette Venedik Hanım. Bir sorun mu var?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.04,
+   "pronunciation_errors": 0,
+   "heard": "Elbette, Venedik Hanım. Bir sorun mu var?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Elbette,",
+     0.1,
+     0.5
+    ],
+    [
+     "Venedik",
+     0.56,
+     0.88
+    ],
+    [
+     "Hanım.",
+     0.9,
+     1.14
+    ],
+    [
+     "Bir",
+     1.54,
+     1.64
+    ],
+    [
+     "sorun",
+     1.7,
+     1.96
+    ],
+    [
+     "mu",
+     2.0,
+     2.08
+    ],
+    [
+     "var?",
+     2.14,
+     2.38
+    ]
+   ]
+  }
+ }
+}

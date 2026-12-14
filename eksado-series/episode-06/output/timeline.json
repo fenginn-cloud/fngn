@@ -1,0 +1,2112 @@
+{
+ "episode": 6,
+ "title": "Bölüm 6",
+ "fps": 30,
+ "frames": 1803,
+ "duration": 60.1,
+ "source": "input/source.mp4",
+ "cuts": [
+  7.7327,
+  11.8657,
+  20.065,
+  20.365,
+  20.4316,
+  21.2982,
+  25.0979,
+  28.9309,
+  31.2974,
+  34.7304,
+  38.4968,
+  40.0967,
+  40.3633,
+  40.3966,
+  40.7633,
+  40.7966,
+  40.8299,
+  46.0295,
+  47.996,
+  51.829,
+  55.8287,
+  57.7952,
+  59.3951
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Karşılaştırma (EKSADO ofisi)",
+   "start": 0,
+   "end": 40.1
+  },
+  {
+   "id": 2,
+   "name": "Rakip firmanın deposu",
+   "start": 40.1,
+   "end": 60.13
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (değiştirilmedi, ekleme yok). Konuşmacılar görüntüden belirlendi. TTS: tempo etiketi orijinal konuşma hızına göre (≥5,5 hece/sn [fast-paced], ≥6,5 [fast-paced] [quickly]).",
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "emotion": "Ciddi, analitik",
+   "subtitle": "Los Angeles Bey, / karşılaştırmayı *tamamladım.* | Rakip firmanın / tanıttığı model, | *İstanbul'un* tasarımının / *birebir kopyası.*",
+   "tts_prompt": "[serious, analytical] [fast-paced] Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbulun tasarımının birebir kopyası.",
+   "spoken_text": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "orig_start": 0.7,
+   "orig_end": 7.72,
+   "start_frame": 21,
+   "end_frame": 231,
+   "orig_words": [
+    {
+     "text": "Los",
+     "start": 0.7,
+     "end": 0.86
+    },
+    {
+     "text": "Angeles",
+     "start": 0.94,
+     "end": 1.28
+    },
+    {
+     "text": "Bey,",
+     "start": 1.36,
+     "end": 1.54
+    },
+    {
+     "text": "karşılaştırmayı",
+     "start": 1.86,
+     "end": 2.62
+    },
+    {
+     "text": "tamamladım.",
+     "start": 2.66,
+     "end": 3.18
+    },
+    {
+     "text": "Rakip",
+     "start": 3.7,
+     "end": 3.98
+    },
+    {
+     "text": "firmanın",
+     "start": 4.019,
+     "end": 4.4
+    },
+    {
+     "text": "tanıttığı",
+     "start": 4.46,
+     "end": 4.86
+    },
+    {
+     "text": "model,",
+     "start": 4.92,
+     "end": 5.24
+    },
+    {
+     "text": "İstanbul'un",
+     "start": 5.62,
+     "end": 6.16
+    },
+    {
+     "text": "tasarımının",
+     "start": 6.22,
+     "end": 6.76
+    },
+    {
+     "text": "birebir",
+     "start": 6.82,
+     "end": 7.18
+    },
+    {
+     "text": "kopyası.",
+     "start": 7.26,
+     "end": 7.72
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Los",
+     "heard": "Los",
+     "start": 0.7,
+     "end": 0.86
+    },
+    {
+     "text": "Angeles",
+     "heard": "Angeles",
+     "start": 0.94,
+     "end": 1.3
+    },
+    {
+     "text": "Bey,",
+     "heard": "Bey,",
+     "start": 1.36,
+     "end": 1.54
+    },
+    {
+     "text": "karşılaştırmayı",
+     "heard": "karşılaştırmayı",
+     "start": 1.86,
+     "end": 2.62
+    },
+    {
+     "text": "tamamladım.",
+     "heard": "tamamladım.",
+     "start": 2.66,
+     "end": 3.18
+    },
+    {
+     "text": "Rakip",
+     "heard": "Rakip",
+     "start": 3.7,
+     "end": 3.98
+    },
+    {
+     "text": "firmanın",
+     "heard": "firmanın",
+     "start": 4.019,
+     "end": 4.42
+    },
+    {
+     "text": "tanıttığı",
+     "heard": "tanıttığı",
+     "start": 4.46,
+     "end": 4.86
+    },
+    {
+     "text": "model,",
+     "heard": "model,",
+     "start": 4.92,
+     "end": 5.24
+    },
+    {
+     "text": "İstanbul'un",
+     "heard": "İstanbul'un",
+     "start": 5.62,
+     "end": 6.18
+    },
+    {
+     "text": "tasarımının",
+     "heard": "tasarımının",
+     "start": 6.22,
+     "end": 6.74
+    },
+    {
+     "text": "birebir",
+     "heard": "birebir",
+     "start": 6.82,
+     "end": 7.16
+    },
+    {
+     "text": "kopyası.",
+     "heard": "kopyası.",
+     "start": 7.26,
+     "end": 7.72
+    }
+   ],
+   "final_start": 0.7,
+   "final_end": 7.72,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "Mert",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L01_oslo.wav"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "emotion": "Öfkeli, hayal kırıklığı",
+   "subtitle": "Yani bizim *modelimizi* alıp | kendi *ürünleriymiş* gibi / *tanıttılar.*",
+   "tts_prompt": "[frustrated, upset] [fast-paced] [quickly] Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "spoken_text": "Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "orig_start": 8.32,
+   "orig_end": 11.88,
+   "start_frame": 249,
+   "end_frame": 356,
+   "orig_words": [
+    {
+     "text": "Yani",
+     "start": 8.32,
+     "end": 8.62
+    },
+    {
+     "text": "bizim",
+     "start": 8.7,
+     "end": 8.98
+    },
+    {
+     "text": "modelimizi",
+     "start": 9.02,
+     "end": 9.58
+    },
+    {
+     "text": "alıp",
+     "start": 9.64,
+     "end": 9.86
+    },
+    {
+     "text": "kendi",
+     "start": 10.08,
+     "end": 10.34
+    },
+    {
+     "text": "ürünleriymiş",
+     "start": 10.42,
+     "end": 11.02
+    },
+    {
+     "text": "gibi",
+     "start": 11.06,
+     "end": 11.2
+    },
+    {
+     "text": "tanıttılar.",
+     "start": 11.28,
+     "end": 11.88
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Yani",
+     "heard": "Yani",
+     "start": 8.34,
+     "end": 8.62
+    },
+    {
+     "text": "bizim",
+     "heard": "bizim",
+     "start": 8.68,
+     "end": 8.96
+    },
+    {
+     "text": "modelimizi",
+     "heard": "modelimizi",
+     "start": 9.0,
+     "end": 9.6
+    },
+    {
+     "text": "alıp",
+     "heard": "alıp",
+     "start": 9.64,
+     "end": 9.82
+    },
+    {
+     "text": "kendi",
+     "heard": "kendi",
+     "start": 10.08,
+     "end": 10.38
+    },
+    {
+     "text": "ürünleriymiş",
+     "heard": "ürünleriymiş",
+     "start": 10.42,
+     "end": 11.0
+    },
+    {
+     "text": "gibi",
+     "heard": "gibi",
+     "start": 11.06,
+     "end": 11.24
+    },
+    {
+     "text": "tanıttılar.",
+     "heard": "tanıttılar.",
+     "start": 11.28,
+     "end": 11.88
+    }
+   ],
+   "final_start": 8.34,
+   "final_end": 11.88,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     -20,
+     -20,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -2.5,
+    "max_abs_frames": 0.6,
+    "voice": "İrem",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L02_venedik.wav"
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "paris",
+   "script": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "emotion": "Endişeli",
+   "subtitle": "Bu durum *müşterilerimizin* / gözünde de | bizi *zor durumda* / bırakabilir. | İnsanlar hangisinin / *orijinal* olduğunu | *sorgulamaya* başlayacak.",
+   "tts_prompt": "[worried] [fast-paced] Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "spoken_text": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "orig_start": 12.36,
+   "orig_end": 19.96,
+   "start_frame": 370,
+   "end_frame": 598,
+   "orig_words": [
+    {
+     "text": "Bu",
+     "start": 12.36,
+     "end": 12.44
+    },
+    {
+     "text": "durum",
+     "start": 12.5,
+     "end": 12.76
+    },
+    {
+     "text": "müşterilerimizin",
+     "start": 12.82,
+     "end": 13.72
+    },
+    {
+     "text": "gözünde",
+     "start": 13.8,
+     "end": 14.22
+    },
+    {
+     "text": "de",
+     "start": 14.28,
+     "end": 14.38
+    },
+    {
+     "text": "bizi",
+     "start": 14.44,
+     "end": 14.68
+    },
+    {
+     "text": "zor",
+     "start": 14.78,
+     "end": 14.96
+    },
+    {
+     "text": "durumda",
+     "start": 15.04,
+     "end": 15.38
+    },
+    {
+     "text": "bırakabilir.",
+     "start": 15.42,
+     "end": 16.059
+    },
+    {
+     "text": "İnsanlar",
+     "start": 16.58,
+     "end": 17.08
+    },
+    {
+     "text": "hangisinin",
+     "start": 17.18,
+     "end": 17.76
+    },
+    {
+     "text": "orijinal",
+     "start": 17.82,
+     "end": 18.22
+    },
+    {
+     "text": "olduğunu",
+     "start": 18.26,
+     "end": 18.58
+    },
+    {
+     "text": "sorgulamaya",
+     "start": 18.68,
+     "end": 19.26
+    },
+    {
+     "text": "başlayacak.",
+     "start": 19.3,
+     "end": 19.96
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Bu",
+     "heard": "Bu",
+     "start": 12.38,
+     "end": 12.42
+    },
+    {
+     "text": "durum",
+     "heard": "durum",
+     "start": 12.48,
+     "end": 12.72
+    },
+    {
+     "text": "müşterilerimizin",
+     "heard": "müşterilerimizin",
+     "start": 12.8,
+     "end": 13.74
+    },
+    {
+     "text": "gözünde",
+     "heard": "gözünde",
+     "start": 13.8,
+     "end": 14.24
+    },
+    {
+     "text": "de",
+     "heard": "de",
+     "start": 14.28,
+     "end": 14.38
+    },
+    {
+     "text": "bizi",
+     "heard": "bizi",
+     "start": 14.42,
+     "end": 14.68
+    },
+    {
+     "text": "zor",
+     "heard": "zor",
+     "start": 14.76,
+     "end": 14.98
+    },
+    {
+     "text": "durumda",
+     "heard": "durumda",
+     "start": 15.04,
+     "end": 15.38
+    },
+    {
+     "text": "bırakabilir.",
+     "heard": "bırakabilir.",
+     "start": 15.42,
+     "end": 16.04
+    },
+    {
+     "text": "İnsanlar",
+     "heard": "İnsanlar",
+     "start": 16.58,
+     "end": 17.08
+    },
+    {
+     "text": "hangisinin",
+     "heard": "hangisinin",
+     "start": 17.18,
+     "end": 17.76
+    },
+    {
+     "text": "orijinal",
+     "heard": "orijinal",
+     "start": 17.82,
+     "end": 18.18
+    },
+    {
+     "text": "olduğunu",
+     "heard": "olduğunu",
+     "start": 18.26,
+     "end": 18.58
+    },
+    {
+     "text": "sorgulamaya",
+     "heard": "sorgulamaya",
+     "start": 18.66,
+     "end": 19.26
+    },
+    {
+     "text": "başlayacak.",
+     "heard": "başlayacak.",
+     "start": 19.3,
+     "end": 19.96
+    }
+   ],
+   "final_start": 12.38,
+   "final_end": 19.96,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     -20,
+     -20,
+     0,
+     0,
+     -20,
+     -20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -20,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -5.3,
+    "max_abs_frames": 0.6,
+    "voice": "Kardelen",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L03_paris.wav"
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "emotion": "Dikkatli, tespit eden",
+   "subtitle": "Dış görünüşü *kopyalamışlar* | ama kullandıkları / malzemeler *aynı değil.* | *Yalıtım* ve bağlantı noktaları | üretim standartlarımızın / *gerisinde.*",
+   "tts_prompt": "[focused, analytical] [fast-paced] [quickly] Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "spoken_text": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "orig_start": 20.66,
+   "orig_end": 25.2,
+   "start_frame": 619,
+   "end_frame": 756,
+   "orig_words": [
+    {
+     "text": "Dış",
+     "start": 20.66,
+     "end": 20.76
+    },
+    {
+     "text": "görünüşü",
+     "start": 20.8,
+     "end": 21.08
+    },
+    {
+     "text": "kopyalamışlar",
+     "start": 21.14,
+     "end": 21.6
+    },
+    {
+     "text": "ama",
+     "start": 21.64,
+     "end": 21.74
+    },
+    {
+     "text": "kullandıkları",
+     "start": 21.78,
+     "end": 22.16
+    },
+    {
+     "text": "malzemeler",
+     "start": 22.2,
+     "end": 22.56
+    },
+    {
+     "text": "aynı",
+     "start": 22.6,
+     "end": 22.74
+    },
+    {
+     "text": "değil.",
+     "start": 22.78,
+     "end": 22.94
+    },
+    {
+     "text": "Yalıtım",
+     "start": 23.08,
+     "end": 23.32
+    },
+    {
+     "text": "ve",
+     "start": 23.34,
+     "end": 23.4
+    },
+    {
+     "text": "bağlantı",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "text": "noktaları",
+     "start": 23.76,
+     "end": 24.02
+    },
+    {
+     "text": "üretim",
+     "start": 24.08,
+     "end": 24.26
+    },
+    {
+     "text": "standartlarımızın",
+     "start": 24.32,
+     "end": 24.82
+    },
+    {
+     "text": "gerisinde.",
+     "start": 24.86,
+     "end": 25.2
+    }
+   ],
+   "min_ratio": 0.6,
+   "final_words": [
+    {
+     "text": "Dış",
+     "heard": "Dış",
+     "start": 20.66,
+     "end": 20.76
+    },
+    {
+     "text": "görünüşü",
+     "heard": "görünüşü",
+     "start": 20.78,
+     "end": 21.08
+    },
+    {
+     "text": "kopyalamışlar",
+     "heard": "kopyalamışlar",
+     "start": 21.12,
+     "end": 21.62
+    },
+    {
+     "text": "ama",
+     "heard": "ama",
+     "start": 21.68,
+     "end": 21.78
+    },
+    {
+     "text": "kullandıkları",
+     "heard": "kullandıkları",
+     "start": 21.8,
+     "end": 22.18
+    },
+    {
+     "text": "malzemeler",
+     "heard": "malzemeler",
+     "start": 22.22,
+     "end": 22.56
+    },
+    {
+     "text": "aynı",
+     "heard": "aynı",
+     "start": 22.62,
+     "end": 22.74
+    },
+    {
+     "text": "değil.",
+     "heard": "değil.",
+     "start": 22.78,
+     "end": 23.02
+    },
+    {
+     "text": "Yalıtım",
+     "heard": "Yalıtım",
+     "start": 23.08,
+     "end": 23.32
+    },
+    {
+     "text": "ve",
+     "heard": "ve",
+     "start": 23.34,
+     "end": 23.42
+    },
+    {
+     "text": "bağlantı",
+     "heard": "bağlantı",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "text": "noktaları",
+     "heard": "noktaları",
+     "start": 23.76,
+     "end": 24.04
+    },
+    {
+     "text": "üretim",
+     "heard": "üretim",
+     "start": 24.08,
+     "end": 24.28
+    },
+    {
+     "text": "standartlarımızın",
+     "heard": "standartlarımızın",
+     "start": 24.32,
+     "end": 24.82
+    },
+    {
+     "text": "gerisinde.",
+     "heard": "gerisinde.",
+     "start": 24.86,
+     "end": 25.2
+    }
+   ],
+   "final_start": 20.66,
+   "final_end": 25.2,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     -20,
+     -20,
+     40,
+     20,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 40,
+    "mean_ms": 4.0,
+    "max_abs_frames": 1.2,
+    "voice": "İrem",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L04_venedik.wav"
+  },
+  {
+   "id": "L05",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "emotion": "Ciddi, düşünceli",
+   "subtitle": "*Maliyet kayıtlarını* / da inceledim. | Aynı kaliteyi sunmaları / *mümkün görünmüyor.* | Bazı malzemelerde / *ciddi farklılıklar* var.",
+   "tts_prompt": "[serious, thoughtful] [fast-paced] [quickly] Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "spoken_text": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "orig_start": 25.3,
+   "orig_end": 29.6,
+   "start_frame": 759,
+   "end_frame": 888,
+   "orig_words": [
+    {
+     "text": "Maliyet",
+     "start": 25.3,
+     "end": 25.58
+    },
+    {
+     "text": "kayıtlarını",
+     "start": 25.62,
+     "end": 25.96
+    },
+    {
+     "text": "da",
+     "start": 25.98,
+     "end": 26.04
+    },
+    {
+     "text": "inceledim.",
+     "start": 26.08,
+     "end": 26.4
+    },
+    {
+     "text": "Aynı",
+     "start": 26.62,
+     "end": 26.78
+    },
+    {
+     "text": "kaliteyi",
+     "start": 26.82,
+     "end": 27.08
+    },
+    {
+     "text": "sunmaları",
+     "start": 27.12,
+     "end": 27.38
+    },
+    {
+     "text": "mümkün",
+     "start": 27.42,
+     "end": 27.6
+    },
+    {
+     "text": "görünmüyor.",
+     "start": 27.66,
+     "end": 28.0
+    },
+    {
+     "text": "Bazı",
+     "start": 28.1,
+     "end": 28.28
+    },
+    {
+     "text": "malzemelerde",
+     "start": 28.32,
+     "end": 28.8
+    },
+    {
+     "text": "ciddi",
+     "start": 28.84,
+     "end": 29.0
+    },
+    {
+     "text": "farklılıklar",
+     "start": 29.04,
+     "end": 29.44
+    },
+    {
+     "text": "var.",
+     "start": 29.48,
+     "end": 29.6
+    }
+   ],
+   "min_ratio": 0.6,
+   "final_words": [
+    {
+     "text": "Maliyet",
+     "heard": "Maliyet",
+     "start": 25.3,
+     "end": 25.58
+    },
+    {
+     "text": "kayıtlarını",
+     "heard": "kayıtlarını",
+     "start": 25.62,
+     "end": 25.94
+    },
+    {
+     "text": "da",
+     "heard": "da",
+     "start": 25.98,
+     "end": 26.04
+    },
+    {
+     "text": "inceledim.",
+     "heard": "inceledim.",
+     "start": 26.08,
+     "end": 26.42
+    },
+    {
+     "text": "Aynı",
+     "heard": "Aynı",
+     "start": 26.62,
+     "end": 26.78
+    },
+    {
+     "text": "kaliteyi",
+     "heard": "kaliteyi",
+     "start": 26.82,
+     "end": 27.06
+    },
+    {
+     "text": "sunmaları",
+     "heard": "sunmaları",
+     "start": 27.12,
+     "end": 27.4
+    },
+    {
+     "text": "mümkün",
+     "heard": "mümkün",
+     "start": 27.42,
+     "end": 27.62
+    },
+    {
+     "text": "görünmüyor.",
+     "heard": "görünmüyor.",
+     "start": 27.66,
+     "end": 28.0
+    },
+    {
+     "text": "Bazı",
+     "heard": "Bazı",
+     "start": 28.1,
+     "end": 28.28
+    },
+    {
+     "text": "malzemelerde",
+     "heard": "malzemelerde",
+     "start": 28.3,
+     "end": 28.78
+    },
+    {
+     "text": "ciddi",
+     "heard": "ciddi",
+     "start": 28.82,
+     "end": 29.0
+    },
+    {
+     "text": "farklılıklar",
+     "heard": "farklılıklar",
+     "start": 29.04,
+     "end": 29.42
+    },
+    {
+     "text": "var.",
+     "heard": "var.",
+     "start": 29.46,
+     "end": 29.6
+    }
+   ],
+   "final_start": 25.3,
+   "final_end": 29.6,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -20,
+     -20,
+     0,
+     -20
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": -4.3,
+    "max_abs_frames": 0.6,
+    "voice": "Recep Sağlık",
+    "tts_take": 3,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L05_los_angeles.wav"
+  },
+  {
+   "id": "L06",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "emotion": "Endişeli, sorgulayan",
+   "subtitle": "Peki müşteriler bu farkı / *nasıl anlayacak?*",
+   "tts_prompt": "[concerned, questioning] [fast-paced] [quickly] Peki müşteriler bu farkı nasıl anlayacak?",
+   "spoken_text": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "orig_start": 29.84,
+   "orig_end": 31.36,
+   "start_frame": 895,
+   "end_frame": 940,
+   "orig_words": [
+    {
+     "text": "Peki",
+     "start": 29.84,
+     "end": 30.1
+    },
+    {
+     "text": "müşteriler",
+     "start": 30.14,
+     "end": 30.48
+    },
+    {
+     "text": "bu",
+     "start": 30.52,
+     "end": 30.58
+    },
+    {
+     "text": "farkı",
+     "start": 30.62,
+     "end": 30.78
+    },
+    {
+     "text": "nasıl",
+     "start": 30.82,
+     "end": 30.98
+    },
+    {
+     "text": "anlayacak?",
+     "start": 31.02,
+     "end": 31.36
+    }
+   ],
+   "min_ratio": 0.6,
+   "final_words": [
+    {
+     "text": "Peki",
+     "heard": "Peki",
+     "start": 29.84,
+     "end": 30.08
+    },
+    {
+     "text": "müşteriler",
+     "heard": "müşteriler",
+     "start": 30.14,
+     "end": 30.48
+    },
+    {
+     "text": "bu",
+     "heard": "bu",
+     "start": 30.52,
+     "end": 30.58
+    },
+    {
+     "text": "farkı",
+     "heard": "farkı",
+     "start": 30.62,
+     "end": 30.78
+    },
+    {
+     "text": "nasıl",
+     "heard": "nasıl",
+     "start": 30.82,
+     "end": 30.98
+    },
+    {
+     "text": "anlayacak?",
+     "heard": "anlayacak?",
+     "start": 31.02,
+     "end": 31.36
+    }
+   ],
+   "final_start": 29.84,
+   "final_end": 31.36,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "Mert",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L06_oslo.wav"
+  },
+  {
+   "id": "L07",
+   "scene": 1,
+   "character": "paris",
+   "script": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "emotion": "Kendinden emin",
+   "subtitle": "*Gerçek kalite* yalnızca / fotoğraflarda belli olmaz. | Üretimde, kullanımda / ve zamanla | *kendini gösterir.*",
+   "tts_prompt": "[confident, reassuring] [fast-paced] [quickly] Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "spoken_text": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "orig_start": 31.54,
+   "orig_end": 35.24,
+   "start_frame": 946,
+   "end_frame": 1057,
+   "orig_words": [
+    {
+     "text": "Gerçek",
+     "start": 31.54,
+     "end": 31.78
+    },
+    {
+     "text": "kalite",
+     "start": 31.82,
+     "end": 32.02
+    },
+    {
+     "text": "yalnızca",
+     "start": 32.06,
+     "end": 32.299
+    },
+    {
+     "text": "fotoğraflarda",
+     "start": 32.34,
+     "end": 32.759
+    },
+    {
+     "text": "belli",
+     "start": 32.78,
+     "end": 32.94
+    },
+    {
+     "text": "olmaz.",
+     "start": 32.98,
+     "end": 33.22
+    },
+    {
+     "text": "Üretimde,",
+     "start": 33.38,
+     "end": 33.72
+    },
+    {
+     "text": "kullanımda",
+     "start": 33.84,
+     "end": 34.16
+    },
+    {
+     "text": "ve",
+     "start": 34.2,
+     "end": 34.24
+    },
+    {
+     "text": "zamanla",
+     "start": 34.3,
+     "end": 34.54
+    },
+    {
+     "text": "kendini",
+     "start": 34.58,
+     "end": 34.84
+    },
+    {
+     "text": "gösterir.",
+     "start": 34.88,
+     "end": 35.24
+    }
+   ],
+   "min_ratio": 0.6,
+   "final_words": [
+    {
+     "text": "Gerçek",
+     "heard": "Gerçek",
+     "start": 31.56,
+     "end": 31.78
+    },
+    {
+     "text": "kalite",
+     "heard": "kalite",
+     "start": 31.82,
+     "end": 32.02
+    },
+    {
+     "text": "yalnızca",
+     "heard": "yalnızca",
+     "start": 32.06,
+     "end": 32.32
+    },
+    {
+     "text": "fotoğraflarda",
+     "heard": "fotoğraflarda",
+     "start": 32.34,
+     "end": 32.759
+    },
+    {
+     "text": "belli",
+     "heard": "belli",
+     "start": 32.78,
+     "end": 32.94
+    },
+    {
+     "text": "olmaz.",
+     "heard": "olmaz.",
+     "start": 32.98,
+     "end": 33.22
+    },
+    {
+     "text": "Üretimde,",
+     "heard": "Üretimde,",
+     "start": 33.38,
+     "end": 33.74
+    },
+    {
+     "text": "kullanımda",
+     "heard": "kullanımda",
+     "start": 33.84,
+     "end": 34.16
+    },
+    {
+     "text": "ve",
+     "heard": "ve",
+     "start": 34.18,
+     "end": 34.24
+    },
+    {
+     "text": "zamanla",
+     "heard": "zamanla",
+     "start": 34.3,
+     "end": 34.54
+    },
+    {
+     "text": "kendini",
+     "heard": "kendini",
+     "start": 34.58,
+     "end": 34.84
+    },
+    {
+     "text": "gösterir.",
+     "heard": "gösterir.",
+     "start": 34.88,
+     "end": 35.24
+    }
+   ],
+   "final_start": 31.56,
+   "final_end": 35.24,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -20,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.6,
+    "voice": "Kardelen",
+    "tts_take": 3,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L07_paris.wav"
+  },
+  {
+   "id": "L08",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "emotion": "Ciddi, şüpheli",
+   "subtitle": "Üstelik üretim *detaylarımızın* / bazılarını da | *ele geçirmişler.* | Bu bilgiler sıradan bir / tanıtım dosyasında | *bulunmuyor.*",
+   "tts_prompt": "[serious, suspicious] [fast-paced] [quickly] Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "spoken_text": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "orig_start": 36.06,
+   "orig_end": 40.14,
+   "start_frame": 1081,
+   "end_frame": 1204,
+   "orig_words": [
+    {
+     "text": "Üstelik",
+     "start": 36.06,
+     "end": 36.36
+    },
+    {
+     "text": "üretim",
+     "start": 36.4,
+     "end": 36.6
+    },
+    {
+     "text": "detaylarımızın",
+     "start": 36.64,
+     "end": 37.08
+    },
+    {
+     "text": "bazılarını",
+     "start": 37.1,
+     "end": 37.44
+    },
+    {
+     "text": "da",
+     "start": 37.46,
+     "end": 37.52
+    },
+    {
+     "text": "ele",
+     "start": 37.54,
+     "end": 37.62
+    },
+    {
+     "text": "geçirmişler.",
+     "start": 37.66,
+     "end": 38.08
+    },
+    {
+     "text": "Bu",
+     "start": 38.22,
+     "end": 38.26
+    },
+    {
+     "text": "bilgiler",
+     "start": 38.3,
+     "end": 38.6
+    },
+    {
+     "text": "sıradan",
+     "start": 38.68,
+     "end": 38.92
+    },
+    {
+     "text": "bir",
+     "start": 38.96,
+     "end": 39.02
+    },
+    {
+     "text": "tanıtım",
+     "start": 39.08,
+     "end": 39.34
+    },
+    {
+     "text": "dosyasında",
+     "start": 39.38,
+     "end": 39.76
+    },
+    {
+     "text": "bulunmuyor.",
+     "start": 39.78,
+     "end": 40.14
+    }
+   ],
+   "min_ratio": 0.6,
+   "final_words": [
+    {
+     "text": "Üstelik",
+     "heard": "Üstelik",
+     "start": 36.06,
+     "end": 36.36
+    },
+    {
+     "text": "üretim",
+     "heard": "üretim",
+     "start": 36.42,
+     "end": 36.62
+    },
+    {
+     "text": "detaylarımızın",
+     "heard": "defterlerimizin",
+     "start": 36.66,
+     "end": 37.08
+    },
+    {
+     "text": "bazılarını",
+     "heard": "bazılarını",
+     "start": 37.12,
+     "end": 37.44
+    },
+    {
+     "text": "da",
+     "heard": "da",
+     "start": 37.46,
+     "end": 37.52
+    },
+    {
+     "text": "ele",
+     "heard": "ele",
+     "start": 37.54,
+     "end": 37.62
+    },
+    {
+     "text": "geçirmişler.",
+     "heard": "geçirmişler.",
+     "start": 37.66,
+     "end": 38.1
+    },
+    {
+     "text": "Bu",
+     "heard": "Bu",
+     "start": 38.22,
+     "end": 38.26
+    },
+    {
+     "text": "bilgiler",
+     "heard": "bilgiler",
+     "start": 38.3,
+     "end": 38.62
+    },
+    {
+     "text": "sıradan",
+     "heard": "sıradan",
+     "start": 38.68,
+     "end": 38.94
+    },
+    {
+     "text": "bir",
+     "heard": "bir",
+     "start": 38.96,
+     "end": 39.04
+    },
+    {
+     "text": "tanıtım",
+     "heard": "tanıtım",
+     "start": 39.08,
+     "end": 39.34
+    },
+    {
+     "text": "dosyasında",
+     "heard": "dosyasında",
+     "start": 39.38,
+     "end": 39.74
+    },
+    {
+     "text": "bulunmuyor.",
+     "heard": "bulunmuyor.",
+     "start": 39.78,
+     "end": 40.2
+    }
+   ],
+   "final_start": 36.06,
+   "final_end": 40.2,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     20,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 60,
+    "max_abs_ms": 60,
+    "mean_ms": 4.3,
+    "max_abs_frames": 1.8,
+    "voice": "Atakan",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L08_abu_dabi.wav"
+  },
+  {
+   "id": "L09",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "emotion": "Kibirli, zafer sarhoşu",
+   "subtitle": "Sonunda *İstanbul* modelini / de *geride bıraktık.* | Artık piyasada / *bizim ürünümüz* konuşulacak.",
+   "tts_prompt": "[smug, triumphant] [fast-paced] [quickly] Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "spoken_text": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "orig_start": 41.24,
+   "orig_end": 46.14,
+   "start_frame": 1237,
+   "end_frame": 1384,
+   "orig_words": [
+    {
+     "text": "Sonunda",
+     "start": 41.24,
+     "end": 41.62
+    },
+    {
+     "text": "İstanbul",
+     "start": 41.68,
+     "end": 42.1
+    },
+    {
+     "text": "modelini",
+     "start": 42.16,
+     "end": 42.48
+    },
+    {
+     "text": "de",
+     "start": 42.52,
+     "end": 42.6
+    },
+    {
+     "text": "geride",
+     "start": 42.64,
+     "end": 42.92
+    },
+    {
+     "text": "bıraktık.",
+     "start": 42.96,
+     "end": 43.4
+    },
+    {
+     "text": "Artık",
+     "start": 43.92,
+     "end": 44.2
+    },
+    {
+     "text": "piyasada",
+     "start": 44.24,
+     "end": 44.7
+    },
+    {
+     "text": "bizim",
+     "start": 44.76,
+     "end": 45.02
+    },
+    {
+     "text": "ürünümüz",
+     "start": 45.08,
+     "end": 45.44
+    },
+    {
+     "text": "konuşulacak.",
+     "start": 45.5,
+     "end": 46.14
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Sonunda",
+     "heard": "Sonunda",
+     "start": 41.26,
+     "end": 41.62
+    },
+    {
+     "text": "İstanbul",
+     "heard": "İstanbul",
+     "start": 41.68,
+     "end": 42.1
+    },
+    {
+     "text": "modelini",
+     "heard": "modelini",
+     "start": 42.18,
+     "end": 42.5
+    },
+    {
+     "text": "de",
+     "heard": "de",
+     "start": 42.54,
+     "end": 42.6
+    },
+    {
+     "text": "geride",
+     "heard": "geride",
+     "start": 42.66,
+     "end": 42.92
+    },
+    {
+     "text": "bıraktık.",
+     "heard": "bıraktık.",
+     "start": 42.96,
+     "end": 43.4
+    },
+    {
+     "text": "Artık",
+     "heard": "Artık",
+     "start": 43.92,
+     "end": 44.2
+    },
+    {
+     "text": "piyasada",
+     "heard": "piyasada",
+     "start": 44.24,
+     "end": 44.64
+    },
+    {
+     "text": "bizim",
+     "heard": "bizim",
+     "start": 44.76,
+     "end": 45.02
+    },
+    {
+     "text": "ürünümüz",
+     "heard": "ürünümüz",
+     "start": 45.08,
+     "end": 45.46
+    },
+    {
+     "text": "konuşulacak.",
+     "heard": "konuşulacak.",
+     "start": 45.5,
+     "end": 46.14
+    }
+   ],
+   "final_start": 41.26,
+   "final_end": 46.14,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     0,
+     20,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 7.3,
+    "max_abs_frames": 0.6,
+    "voice": "Sefik",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L09_shadow.wav"
+  },
+  {
+   "id": "L10",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "emotion": "Tedirgin, çekingen",
+   "subtitle": "Ama üretimde bazı / *eksikliklerimiz* var. | Malzemeler ve işçilik / orijinaliyle *aynı değil.*",
+   "tts_prompt": "[hesitant, uneasy] [fast-paced] Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "spoken_text": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "orig_start": 46.54,
+   "orig_end": 52.0,
+   "start_frame": 1396,
+   "end_frame": 1560,
+   "orig_words": [
+    {
+     "text": "Ama",
+     "start": 46.54,
+     "end": 46.76
+    },
+    {
+     "text": "üretimde",
+     "start": 47.18,
+     "end": 47.62
+    },
+    {
+     "text": "bazı",
+     "start": 47.66,
+     "end": 47.94
+    },
+    {
+     "text": "eksikliklerimiz",
+     "start": 47.98,
+     "end": 48.68
+    },
+    {
+     "text": "var.",
+     "start": 48.74,
+     "end": 48.9
+    },
+    {
+     "text": "Malzemeler",
+     "start": 49.44,
+     "end": 50.0
+    },
+    {
+     "text": "ve",
+     "start": 50.04,
+     "end": 50.16
+    },
+    {
+     "text": "işçilik",
+     "start": 50.22,
+     "end": 50.62
+    },
+    {
+     "text": "orijinaliyle",
+     "start": 50.86,
+     "end": 51.42
+    },
+    {
+     "text": "aynı",
+     "start": 51.5,
+     "end": 51.68
+    },
+    {
+     "text": "değil.",
+     "start": 51.74,
+     "end": 52.0
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Ama",
+     "heard": "Ama",
+     "start": 46.56,
+     "end": 46.76
+    },
+    {
+     "text": "üretimde",
+     "heard": "üretimde",
+     "start": 47.2,
+     "end": 47.6
+    },
+    {
+     "text": "bazı",
+     "heard": "bazı",
+     "start": 47.66,
+     "end": 47.94
+    },
+    {
+     "text": "eksikliklerimiz",
+     "heard": "eksikliklerimiz",
+     "start": 47.98,
+     "end": 48.7
+    },
+    {
+     "text": "var.",
+     "heard": "var.",
+     "start": 48.76,
+     "end": 48.92
+    },
+    {
+     "text": "Malzemeler",
+     "heard": "Malzemeler",
+     "start": 49.44,
+     "end": 50.0
+    },
+    {
+     "text": "ve",
+     "heard": "ve",
+     "start": 50.04,
+     "end": 50.16
+    },
+    {
+     "text": "işçilik",
+     "heard": "işçilik",
+     "start": 50.22,
+     "end": 50.64
+    },
+    {
+     "text": "orijinaliyle",
+     "heard": "orijinaliyle",
+     "start": 50.86,
+     "end": 51.42
+    },
+    {
+     "text": "aynı",
+     "heard": "aynı",
+     "start": 51.5,
+     "end": 51.68
+    },
+    {
+     "text": "değil.",
+     "heard": "değil.",
+     "start": 51.74,
+     "end": 52.0
+    }
+   ],
+   "final_start": 46.56,
+   "final_end": 52.0,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     20,
+     20,
+     0,
+     0,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 20,
+    "mean_ms": 5.5,
+    "max_abs_frames": 0.6,
+    "voice": "Agit Taşdemir",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L10_gizemli.wav"
+  },
+  {
+   "id": "L11",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "emotion": "Umursamaz, kibirli",
+   "subtitle": "Kimse bunları / *fark etmez.* | Önemli olan önce / *piyasaya çıkmak.*",
+   "tts_prompt": "[dismissive, arrogant] [fast-paced] Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "spoken_text": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "orig_start": 52.38,
+   "orig_end": 55.92,
+   "start_frame": 1571,
+   "end_frame": 1677,
+   "orig_words": [
+    {
+     "text": "Kimse",
+     "start": 52.38,
+     "end": 52.7
+    },
+    {
+     "text": "bunları",
+     "start": 52.74,
+     "end": 53.06
+    },
+    {
+     "text": "fark",
+     "start": 53.12,
+     "end": 53.32
+    },
+    {
+     "text": "etmez.",
+     "start": 53.38,
+     "end": 53.76
+    },
+    {
+     "text": "Önemli",
+     "start": 54.14,
+     "end": 54.46
+    },
+    {
+     "text": "olan",
+     "start": 54.5,
+     "end": 54.74
+    },
+    {
+     "text": "önce",
+     "start": 54.82,
+     "end": 55.04
+    },
+    {
+     "text": "piyasaya",
+     "start": 55.1,
+     "end": 55.5
+    },
+    {
+     "text": "çıkmak.",
+     "start": 55.56,
+     "end": 55.92
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Kimse",
+     "heard": "Kimse",
+     "start": 52.38,
+     "end": 52.7
+    },
+    {
+     "text": "bunları",
+     "heard": "bunları",
+     "start": 52.74,
+     "end": 53.08
+    },
+    {
+     "text": "fark",
+     "heard": "fark",
+     "start": 53.12,
+     "end": 53.32
+    },
+    {
+     "text": "etmez.",
+     "heard": "etmez.",
+     "start": 53.38,
+     "end": 53.76
+    },
+    {
+     "text": "Önemli",
+     "heard": "Önemli",
+     "start": 54.14,
+     "end": 54.46
+    },
+    {
+     "text": "olan",
+     "heard": "olan",
+     "start": 54.5,
+     "end": 54.74
+    },
+    {
+     "text": "önce",
+     "heard": "önce",
+     "start": 54.82,
+     "end": 55.06
+    },
+    {
+     "text": "piyasaya",
+     "heard": "piyasaya",
+     "start": 55.1,
+     "end": 55.5
+    },
+    {
+     "text": "çıkmak.",
+     "heard": "çıkmak.",
+     "start": 55.56,
+     "end": 55.92
+    }
+   ],
+   "final_start": 52.38,
+   "final_end": 55.92,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "Sefik",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L11_shadow.wav"
+  },
+  {
+   "id": "L12",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Peki ya kalite?",
+   "emotion": "Çekingen, kaygılı",
+   "subtitle": "Peki ya *kalite?*",
+   "tts_prompt": "[hesitant, worried] Peki ya kalite?",
+   "spoken_text": "Peki ya kalite?",
+   "orig_start": 56.36,
+   "orig_end": 57.64,
+   "start_frame": 1690,
+   "end_frame": 1729,
+   "orig_words": [
+    {
+     "text": "Peki",
+     "start": 56.36,
+     "end": 56.72
+    },
+    {
+     "text": "ya",
+     "start": 57.08,
+     "end": 57.2
+    },
+    {
+     "text": "kalite?",
+     "start": 57.26,
+     "end": 57.64
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Peki",
+     "heard": "Peki",
+     "start": 56.36,
+     "end": 56.76
+    },
+    {
+     "text": "ya",
+     "heard": "ya",
+     "start": 57.08,
+     "end": 57.2
+    },
+    {
+     "text": "kalite?",
+     "heard": "kalite?",
+     "start": 57.26,
+     "end": 57.58
+    }
+   ],
+   "final_start": 56.36,
+   "final_end": 57.58,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": -60,
+    "max_abs_ms": 60,
+    "mean_ms": 0.0,
+    "max_abs_frames": 1.8,
+    "voice": "Agit Taşdemir",
+    "tts_take": 1,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L12_gizemli.wav"
+  },
+  {
+   "id": "L13",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Sen sadece işini yap!",
+   "emotion": "Sert, öfkeli",
+   "subtitle": "Sen sadece / *işini yap!*",
+   "tts_prompt": "[angry, commanding] [fast-paced] [quickly] Sen sadece işini yap!",
+   "spoken_text": "Sen sadece işini yap!",
+   "orig_start": 58.22,
+   "orig_end": 59.38,
+   "start_frame": 1746,
+   "end_frame": 1781,
+   "orig_words": [
+    {
+     "text": "Sen",
+     "start": 58.22,
+     "end": 58.38
+    },
+    {
+     "text": "sadece",
+     "start": 58.46,
+     "end": 58.84
+    },
+    {
+     "text": "işini",
+     "start": 58.9,
+     "end": 59.14
+    },
+    {
+     "text": "yap!",
+     "start": 59.18,
+     "end": 59.38
+    }
+   ],
+   "final_words": [
+    {
+     "text": "Sen",
+     "heard": "Sen",
+     "start": 58.22,
+     "end": 58.36
+    },
+    {
+     "text": "sadece",
+     "heard": "sadece",
+     "start": 58.46,
+     "end": 58.86
+    },
+    {
+     "text": "işini",
+     "heard": "işini",
+     "start": 58.9,
+     "end": 59.16
+    },
+    {
+     "text": "yap!",
+     "heard": "yap!",
+     "start": 59.18,
+     "end": 59.38
+    }
+   ],
+   "final_start": 58.22,
+   "final_end": 59.38,
+   "sync": {
+    "method": "ElevenLabs TTS eleven_v4 (yeni seslendirme) + kelime düzeyinde Rubber Band zaman haritası",
+    "word_start_offsets_ms": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "end_offset_ms": 0,
+    "max_abs_ms": 0,
+    "mean_ms": 0.0,
+    "max_abs_frames": 0.0,
+    "voice": "Sefik",
+    "tts_take": 2,
+    "measurement": "Scribe v1 API (20 ms), geçiş 2"
+   },
+   "dialogue_file": "dialogue/lines/L13_shadow.wav"
+  }
+ ],
+ "sync_summary": {
+  "max_abs_ms": 60,
+  "mean_ms": 0.7,
+  "mean_abs_ms": 5,
+  "within_1_frame": 145,
+  "within_2_frames": 148,
+  "anchors": 148
+ }
+}

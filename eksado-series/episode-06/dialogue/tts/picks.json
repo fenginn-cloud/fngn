@@ -1,0 +1,861 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[serious, analytical] [fast-paced] Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbulun tasarımının birebir kopyası.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.92,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.88
+    ],
+    [
+     "karşılaştırmayı",
+     1.14,
+     1.84
+    ],
+    [
+     "tamamladım.",
+     1.88,
+     2.42
+    ],
+    [
+     "Rakip",
+     2.8,
+     3.04
+    ],
+    [
+     "firmanın",
+     3.1,
+     3.44
+    ],
+    [
+     "tanıttığı",
+     3.48,
+     3.88
+    ],
+    [
+     "model,",
+     3.92,
+     4.24
+    ],
+    [
+     "İstanbul'un",
+     4.48,
+     5.0
+    ],
+    [
+     "tasarımının",
+     5.06,
+     5.6
+    ],
+    [
+     "birebir",
+     5.7,
+     6.04
+    ],
+    [
+     "kopyası.",
+     6.12,
+     6.6
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[frustrated, upset] [fast-paced] [quickly] Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.9,
+   "pronunciation_errors": 0,
+   "heard": "Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Yani,",
+     0.14,
+     0.4
+    ],
+    [
+     "bizim",
+     0.5,
+     0.76
+    ],
+    [
+     "modelimizi",
+     0.8,
+     1.3
+    ],
+    [
+     "alıp",
+     1.34,
+     1.56
+    ],
+    [
+     "kendi",
+     1.62,
+     1.86
+    ],
+    [
+     "ürünleriymiş",
+     1.92,
+     2.48
+    ],
+    [
+     "gibi",
+     2.5,
+     2.66
+    ],
+    [
+     "tanıttılar.",
+     2.72,
+     3.34
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[worried] [fast-paced] Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.14,
+     0.22
+    ],
+    [
+     "durum",
+     0.26,
+     0.5
+    ],
+    [
+     "müşterilerimizin",
+     0.58,
+     1.34
+    ],
+    [
+     "gözünde",
+     1.4,
+     1.74
+    ],
+    [
+     "de",
+     1.78,
+     1.86
+    ],
+    [
+     "bizi",
+     1.88,
+     2.08
+    ],
+    [
+     "zor",
+     2.14,
+     2.3
+    ],
+    [
+     "durumda",
+     2.34,
+     2.64
+    ],
+    [
+     "bırakabilir.",
+     2.66,
+     3.26
+    ],
+    [
+     "İnsanlar",
+     3.64,
+     4.059
+    ],
+    [
+     "hangisinin",
+     4.14,
+     4.66
+    ],
+    [
+     "orijinal",
+     4.72,
+     5.1
+    ],
+    [
+     "olduğunu",
+     5.14,
+     5.44
+    ],
+    [
+     "sorgulamaya",
+     5.5,
+     6.02
+    ],
+    [
+     "başlayacak.",
+     6.06,
+     6.7
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[focused, analytical] [fast-paced] [quickly] Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşü",
+     0.3,
+     0.66
+    ],
+    [
+     "kopyalamışlar",
+     0.7,
+     1.5
+    ],
+    [
+     "ama",
+     1.64,
+     1.78
+    ],
+    [
+     "kullandıkları",
+     1.82,
+     2.38
+    ],
+    [
+     "malzemeler",
+     2.42,
+     2.92
+    ],
+    [
+     "aynı",
+     3.02,
+     3.22
+    ],
+    [
+     "değil.",
+     3.28,
+     3.54
+    ],
+    [
+     "Yalıtım",
+     3.88,
+     4.22
+    ],
+    [
+     "ve",
+     4.26,
+     4.34
+    ],
+    [
+     "bağlantı",
+     4.4,
+     4.8
+    ],
+    [
+     "noktaları",
+     4.86,
+     5.32
+    ],
+    [
+     "üretim",
+     5.42,
+     5.68
+    ],
+    [
+     "standartlarımızın",
+     5.76,
+     6.54
+    ],
+    [
+     "gerisinde.",
+     6.6,
+     7.16
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[serious, thoughtful] [fast-paced] [quickly] Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Maliyet",
+     0.14,
+     0.48
+    ],
+    [
+     "kayıtlarını",
+     0.52,
+     1.0
+    ],
+    [
+     "da",
+     1.04,
+     1.12
+    ],
+    [
+     "inceledim.",
+     1.16,
+     1.6
+    ],
+    [
+     "Aynı",
+     2.02,
+     2.2
+    ],
+    [
+     "kaliteyi",
+     2.24,
+     2.58
+    ],
+    [
+     "sunmaları",
+     2.64,
+     3.04
+    ],
+    [
+     "mümkün",
+     3.08,
+     3.4
+    ],
+    [
+     "görünmüyor.",
+     3.46,
+     3.98
+    ],
+    [
+     "Bazı",
+     4.38,
+     4.6
+    ],
+    [
+     "malzemelerde",
+     4.66,
+     5.26
+    ],
+    [
+     "ciddi",
+     5.34,
+     5.62
+    ],
+    [
+     "farklılıklar",
+     5.68,
+     6.26
+    ],
+    [
+     "var.",
+     6.34,
+     6.54
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[concerned, questioning] [fast-paced] [quickly] Peki müşteriler bu farkı nasıl anlayacak?",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.34
+    ],
+    [
+     "müşteriler",
+     0.38,
+     0.9
+    ],
+    [
+     "bu",
+     0.94,
+     1.0
+    ],
+    [
+     "farkı",
+     1.08,
+     1.34
+    ],
+    [
+     "nasıl",
+     1.38,
+     1.62
+    ],
+    [
+     "anlayacak?",
+     1.68,
+     2.18
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 3,
+   "prompt": "[confident, reassuring] [fast-paced] [quickly] Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Gerçek",
+     0.16,
+     0.52
+    ],
+    [
+     "kalite",
+     0.56,
+     0.9
+    ],
+    [
+     "yalnızca",
+     0.96,
+     1.38
+    ],
+    [
+     "fotoğraflarda",
+     1.42,
+     2.1
+    ],
+    [
+     "belli",
+     2.14,
+     2.38
+    ],
+    [
+     "olmaz.",
+     2.46,
+     2.84
+    ],
+    [
+     "Üretimde,",
+     3.18,
+     3.74
+    ],
+    [
+     "kullanımda",
+     3.9,
+     4.42
+    ],
+    [
+     "ve",
+     4.48,
+     4.58
+    ],
+    [
+     "zamanla",
+     4.68,
+     5.1
+    ],
+    [
+     "kendini",
+     5.14,
+     5.46
+    ],
+    [
+     "gösterir.",
+     5.5,
+     6.06
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 1,
+   "prompt": "[serious, suspicious] [fast-paced] [quickly] Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Üstelik",
+     0.06,
+     0.46
+    ],
+    [
+     "üretim",
+     0.52,
+     0.78
+    ],
+    [
+     "detaylarımızın",
+     0.82,
+     1.48
+    ],
+    [
+     "bazılarını",
+     1.54,
+     2.02
+    ],
+    [
+     "da",
+     2.06,
+     2.12
+    ],
+    [
+     "ele",
+     2.18,
+     2.28
+    ],
+    [
+     "geçirmişler.",
+     2.34,
+     2.92
+    ],
+    [
+     "Bu",
+     3.3,
+     3.38
+    ],
+    [
+     "bilgiler",
+     3.42,
+     3.78
+    ],
+    [
+     "sıradan",
+     3.86,
+     4.16
+    ],
+    [
+     "bir",
+     4.2,
+     4.26
+    ],
+    [
+     "tanıtım",
+     4.3,
+     4.58
+    ],
+    [
+     "dosyasında",
+     4.62,
+     5.1
+    ],
+    [
+     "bulunmuyor.",
+     5.16,
+     5.72
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 1,
+   "prompt": "[smug, triumphant] [fast-paced] [quickly] Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sonunda",
+     1.14,
+     1.54
+    ],
+    [
+     "İstanbul",
+     1.58,
+     2.02
+    ],
+    [
+     "modelini",
+     2.08,
+     2.44
+    ],
+    [
+     "de",
+     2.46,
+     2.56
+    ],
+    [
+     "geride",
+     2.62,
+     2.9
+    ],
+    [
+     "bıraktık.",
+     2.92,
+     3.36
+    ],
+    [
+     "Artık",
+     3.8,
+     4.08
+    ],
+    [
+     "piyasada",
+     4.12,
+     4.54
+    ],
+    [
+     "bizim",
+     4.62,
+     4.86
+    ],
+    [
+     "ürünümüz",
+     4.92,
+     5.28
+    ],
+    [
+     "konuşulacak.",
+     5.32,
+     5.96
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 2,
+   "prompt": "[hesitant, uneasy] [fast-paced] Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.94,
+   "pronunciation_errors": 0,
+   "heard": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ama",
+     0.14,
+     0.44
+    ],
+    [
+     "üretimde",
+     0.7,
+     1.14
+    ],
+    [
+     "bazı",
+     1.18,
+     1.42
+    ],
+    [
+     "eksikliklerimiz",
+     1.46,
+     2.22
+    ],
+    [
+     "var.",
+     2.26,
+     2.44
+    ],
+    [
+     "Malzemeler",
+     2.82,
+     3.38
+    ],
+    [
+     "ve",
+     3.42,
+     3.5
+    ],
+    [
+     "işçilik",
+     3.56,
+     3.96
+    ],
+    [
+     "orijinaliyle",
+     4.08,
+     4.66
+    ],
+    [
+     "aynı",
+     4.74,
+     4.94
+    ],
+    [
+     "değil.",
+     5.0,
+     5.3
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 1,
+   "prompt": "[dismissive, arrogant] [fast-paced] Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Kimse",
+     0.08,
+     0.38
+    ],
+    [
+     "bunları",
+     0.4,
+     0.7
+    ],
+    [
+     "fark",
+     0.74,
+     0.94
+    ],
+    [
+     "etmez.",
+     1.0,
+     1.38
+    ],
+    [
+     "Önemli",
+     1.68,
+     1.98
+    ],
+    [
+     "olan",
+     2.02,
+     2.24
+    ],
+    [
+     "önce",
+     2.4,
+     2.62
+    ],
+    [
+     "piyasaya",
+     2.7,
+     3.06
+    ],
+    [
+     "çıkmak.",
+     3.12,
+     3.48
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 1,
+   "prompt": "[hesitant, worried] Peki ya kalite?",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Peki ya kalite?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.4
+    ],
+    [
+     "ya",
+     0.46,
+     0.6
+    ],
+    [
+     "kalite?",
+     0.82,
+     1.26
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 2,
+   "prompt": "[angry, commanding] [fast-paced] [quickly] Sen sadece işini yap!",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.09,
+   "pronunciation_errors": 0,
+   "heard": "Sen sadece işini yap.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sen",
+     0.14,
+     0.3
+    ],
+    [
+     "sadece",
+     0.42,
+     0.82
+    ],
+    [
+     "işini",
+     0.86,
+     1.14
+    ],
+    [
+     "yap.",
+     1.16,
+     1.36
+    ]
+   ]
+  }
+ }
+}

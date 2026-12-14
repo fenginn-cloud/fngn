@@ -440,5 +440,42 @@
   "rejected_voices": [],
   "first_episode": 4,
   "selection_note": "EP04: kullanıcı 'olgun erkek, sakin, kontrollü, gizemli' istedi. Kayıtlı 'gizemli' (Agit, EP01 hain) genç erkek ve gergin fısıltı profilinde → ayrı karakter olarak yeni ses. Diğer erkek seslerinden (Sefik, Recep Sağlık, Atakan, Mert) farklı."
+ },
+ "roma": {
+  "role": "EKSADO ekibi, mali kayıtlardan sorumlu (Roma evli, orta yaş erkek)",
+  "voice_name": "Alp - Deep & Cinematic Baritone",
+  "voice_id": "HV5rAif1q1ITHdvxqyMw",
+  "post": {
+   "pitch_semitones": 0,
+   "highpass_hz": 70,
+   "lowshelf": [
+    140,
+    1.0
+   ],
+   "presence_db": 1.0,
+   "deess": 0.3,
+   "comp_ratio": 2.5,
+   "level_db": -20
+  },
+  "tts": {
+   "model_id": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "language": "tr",
+   "take_stabilities": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "note": "EP02 itibarıyla kalıcı model eleven_v4 (kullanıcı kararı). EP01 eleven_v3 ile yapıldı."
+  },
+  "locked": true,
+  "delivery_style": "Ciddi, düşünceli, ölçülü",
+  "rejected_voices": [],
+  "since_episode": 7,
+  "first_episode": 7,
+  "selection_note": "EP07: projede Roma sesi yoktu. Yeni ses oluşturulmadı; hesapta kayıtlı, başka karaktere atanmamış Türkçe erkek sesi (Alp) seçildi. Abu Dabi (Atakan), Oslo (Mert), LA (Recep), Shadow (Sefik), Gizemli (Agit), Kerem'den farklı."
  }
 }

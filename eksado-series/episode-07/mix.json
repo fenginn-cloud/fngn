@@ -1,0 +1,48 @@
+{
+ "_note": "EP07: orijinal müzik/ortam/efektler (mesaj bildirimi, kapı, titreşim) korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları. Replik anlarında orijinal AI sesleri, ayrıca orijinal nefes/tepki sesleri (0–1,02; 5,6–6,0; 41,4–43,2; 55,4–56,8; 58,4–59,5 sn) kapatıldı. Mesaj seslendirmesi (L08) sırasında gerilim müziği −16 dB, sonrasında geri gelir; final titreşim/gerilim +2 dB.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -21,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    36.3,
+    0
+   ],
+   [
+    36.75,
+    -16
+   ],
+   [
+    41.1,
+    -16
+   ],
+   [
+    41.8,
+    0
+   ],
+   [
+    55.6,
+    0
+   ],
+   [
+    56.3,
+    2
+   ],
+   [
+    61.6,
+    2
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

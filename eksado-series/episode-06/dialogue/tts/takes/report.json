@@ -1,0 +1,2599 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "errors": 0,
+   "timing_cost": 0.1,
+   "duration_ratio": 0.915,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.64
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.86
+    ],
+    [
+     "karşılaştırmayı",
+     1.14,
+     1.82
+    ],
+    [
+     "tamamladım.",
+     1.86,
+     2.38
+    ],
+    [
+     "Rakip",
+     2.74,
+     2.96
+    ],
+    [
+     "firmanın",
+     3.02,
+     3.36
+    ],
+    [
+     "tanıttığı",
+     3.42,
+     3.82
+    ],
+    [
+     "model,",
+     3.88,
+     4.2
+    ],
+    [
+     "İstanbul'un",
+     4.36,
+     4.88
+    ],
+    [
+     "tasarımının",
+     4.94,
+     5.5
+    ],
+    [
+     "birebir",
+     5.62,
+     5.96
+    ],
+    [
+     "kopyası.",
+     6.04,
+     6.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.92,
+   "file": "episode-06/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "errors": 0,
+   "timing_cost": 0.077,
+   "duration_ratio": 0.923,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.88
+    ],
+    [
+     "karşılaştırmayı",
+     1.14,
+     1.84
+    ],
+    [
+     "tamamladım.",
+     1.88,
+     2.42
+    ],
+    [
+     "Rakip",
+     2.8,
+     3.04
+    ],
+    [
+     "firmanın",
+     3.1,
+     3.44
+    ],
+    [
+     "tanıttığı",
+     3.48,
+     3.88
+    ],
+    [
+     "model,",
+     3.92,
+     4.24
+    ],
+    [
+     "İstanbul'un",
+     4.48,
+     5.0
+    ],
+    [
+     "tasarımının",
+     5.06,
+     5.6
+    ],
+    [
+     "birebir",
+     5.7,
+     6.04
+    ],
+    [
+     "kopyası.",
+     6.12,
+     6.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.92,
+   "file": "episode-06/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "errors": 0,
+   "timing_cost": 0.079,
+   "duration_ratio": 0.909,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.88
+    ],
+    [
+     "karşılaştırmayı",
+     1.14,
+     1.84
+    ],
+    [
+     "tamamladım.",
+     1.88,
+     2.4
+    ],
+    [
+     "Rakip",
+     2.78,
+     3.02
+    ],
+    [
+     "firmanın",
+     3.08,
+     3.44
+    ],
+    [
+     "tanıttığı",
+     3.48,
+     3.88
+    ],
+    [
+     "model,",
+     3.92,
+     4.24
+    ],
+    [
+     "İstanbul'un",
+     4.42,
+     4.92
+    ],
+    [
+     "tasarımının",
+     4.98,
+     5.54
+    ],
+    [
+     "birebir",
+     5.64,
+     5.96
+    ],
+    [
+     "kopyası.",
+     6.04,
+     6.5
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "errors": 0,
+   "timing_cost": 0.121,
+   "duration_ratio": 0.899,
+   "words": [
+    [
+     "Yani,",
+     0.12,
+     0.36
+    ],
+    [
+     "bizim",
+     0.5,
+     0.74
+    ],
+    [
+     "modelimizi",
+     0.78,
+     1.26
+    ],
+    [
+     "alıp",
+     1.3,
+     1.54
+    ],
+    [
+     "kendi",
+     1.6,
+     1.86
+    ],
+    [
+     "ürünleriymiş",
+     1.9,
+     2.46
+    ],
+    [
+     "gibi",
+     2.5,
+     2.64
+    ],
+    [
+     "tanıttılar.",
+     2.68,
+     3.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.9,
+   "file": "episode-06/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "errors": 0,
+   "timing_cost": 0.107,
+   "duration_ratio": 0.899,
+   "words": [
+    [
+     "Yani,",
+     0.14,
+     0.4
+    ],
+    [
+     "bizim",
+     0.5,
+     0.76
+    ],
+    [
+     "modelimizi",
+     0.8,
+     1.3
+    ],
+    [
+     "alıp",
+     1.34,
+     1.56
+    ],
+    [
+     "kendi",
+     1.62,
+     1.86
+    ],
+    [
+     "ürünleriymiş",
+     1.92,
+     2.48
+    ],
+    [
+     "gibi",
+     2.5,
+     2.66
+    ],
+    [
+     "tanıttılar.",
+     2.72,
+     3.34
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.9,
+   "file": "episode-06/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "errors": 0,
+   "timing_cost": 0.136,
+   "duration_ratio": 0.899,
+   "words": [
+    [
+     "Yani,",
+     0.14,
+     0.4
+    ],
+    [
+     "bizim",
+     0.5,
+     0.74
+    ],
+    [
+     "modelimizi",
+     0.78,
+     1.28
+    ],
+    [
+     "alıp",
+     1.32,
+     1.5
+    ],
+    [
+     "kendi",
+     1.6,
+     1.86
+    ],
+    [
+     "ürünleriymiş",
+     1.9,
+     2.46
+    ],
+    [
+     "gibi",
+     2.5,
+     2.66
+    ],
+    [
+     "tanıttılar.",
+     2.7,
+     3.34
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "errors": 0,
+   "timing_cost": 0.134,
+   "duration_ratio": 0.863,
+   "words": [
+    [
+     "Bu",
+     0.14,
+     0.22
+    ],
+    [
+     "durum",
+     0.26,
+     0.5
+    ],
+    [
+     "müşterilerimizin",
+     0.58,
+     1.34
+    ],
+    [
+     "gözünde",
+     1.4,
+     1.74
+    ],
+    [
+     "de",
+     1.78,
+     1.86
+    ],
+    [
+     "bizi",
+     1.88,
+     2.08
+    ],
+    [
+     "zor",
+     2.14,
+     2.3
+    ],
+    [
+     "durumda",
+     2.34,
+     2.64
+    ],
+    [
+     "bırakabilir.",
+     2.66,
+     3.26
+    ],
+    [
+     "İnsanlar",
+     3.64,
+     4.059
+    ],
+    [
+     "hangisinin",
+     4.14,
+     4.66
+    ],
+    [
+     "orijinal",
+     4.72,
+     5.1
+    ],
+    [
+     "olduğunu",
+     5.14,
+     5.44
+    ],
+    [
+     "sorgulamaya",
+     5.5,
+     6.02
+    ],
+    [
+     "başlayacak.",
+     6.06,
+     6.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.86,
+   "file": "episode-06/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "errors": 0,
+   "timing_cost": 0.172,
+   "duration_ratio": 0.858,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.16
+    ],
+    [
+     "durum",
+     0.22,
+     0.46
+    ],
+    [
+     "müşterilerimizin",
+     0.5,
+     1.26
+    ],
+    [
+     "gözünde",
+     1.3,
+     1.64
+    ],
+    [
+     "de",
+     1.68,
+     1.76
+    ],
+    [
+     "bizi",
+     1.78,
+     1.98
+    ],
+    [
+     "zor",
+     2.04,
+     2.2
+    ],
+    [
+     "durumda",
+     2.24,
+     2.52
+    ],
+    [
+     "bırakabilir.",
+     2.56,
+     3.14
+    ],
+    [
+     "İnsanlar",
+     3.56,
+     3.98
+    ],
+    [
+     "hangisinin",
+     4.059,
+     4.6
+    ],
+    [
+     "orijinal",
+     4.66,
+     5.0
+    ],
+    [
+     "olduğunu",
+     5.1,
+     5.38
+    ],
+    [
+     "sorgulamaya",
+     5.44,
+     5.96
+    ],
+    [
+     "başlayacak.",
+     6.0,
+     6.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.86,
+   "file": "episode-06/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "errors": 0,
+   "timing_cost": 0.176,
+   "duration_ratio": 0.845,
+   "words": [
+    [
+     "Bu",
+     0.18,
+     0.24
+    ],
+    [
+     "durum",
+     0.3,
+     0.54
+    ],
+    [
+     "müşterilerimizin",
+     0.58,
+     1.34
+    ],
+    [
+     "gözünde",
+     1.4,
+     1.74
+    ],
+    [
+     "de",
+     1.78,
+     1.86
+    ],
+    [
+     "bizi",
+     1.88,
+     2.08
+    ],
+    [
+     "zor",
+     2.14,
+     2.3
+    ],
+    [
+     "durumda",
+     2.34,
+     2.62
+    ],
+    [
+     "bırakabilir.",
+     2.64,
+     3.2
+    ],
+    [
+     "İnsanlar",
+     3.6,
+     4.019
+    ],
+    [
+     "hangisinin",
+     4.08,
+     4.6
+    ],
+    [
+     "orijinal",
+     4.66,
+     5.02
+    ],
+    [
+     "olduğunu",
+     5.08,
+     5.36
+    ],
+    [
+     "sorgulamaya",
+     5.42,
+     5.92
+    ],
+    [
+     "başlayacak.",
+     5.96,
+     6.6
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "errors": 0,
+   "timing_cost": 0.458,
+   "duration_ratio": 1.555,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşü",
+     0.3,
+     0.66
+    ],
+    [
+     "kopyalamışlar",
+     0.7,
+     1.5
+    ],
+    [
+     "ama",
+     1.64,
+     1.78
+    ],
+    [
+     "kullandıkları",
+     1.82,
+     2.38
+    ],
+    [
+     "malzemeler",
+     2.42,
+     2.92
+    ],
+    [
+     "aynı",
+     3.02,
+     3.22
+    ],
+    [
+     "değil.",
+     3.28,
+     3.54
+    ],
+    [
+     "Yalıtım",
+     3.88,
+     4.22
+    ],
+    [
+     "ve",
+     4.26,
+     4.34
+    ],
+    [
+     "bağlantı",
+     4.4,
+     4.8
+    ],
+    [
+     "noktaları",
+     4.86,
+     5.32
+    ],
+    [
+     "üretim",
+     5.42,
+     5.68
+    ],
+    [
+     "standartlarımızın",
+     5.76,
+     6.54
+    ],
+    [
+     "gerisinde.",
+     6.6,
+     7.16
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "errors": 0,
+   "timing_cost": 0.47,
+   "duration_ratio": 1.537,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşü",
+     0.3,
+     0.66
+    ],
+    [
+     "kopyalamışlar",
+     0.7,
+     1.48
+    ],
+    [
+     "ama",
+     1.56,
+     1.72
+    ],
+    [
+     "kullandıkları",
+     1.74,
+     2.32
+    ],
+    [
+     "malzemeler",
+     2.36,
+     2.86
+    ],
+    [
+     "aynı",
+     2.94,
+     3.14
+    ],
+    [
+     "değil.",
+     3.2,
+     3.46
+    ],
+    [
+     "Yalıtım",
+     3.84,
+     4.18
+    ],
+    [
+     "ve",
+     4.22,
+     4.3
+    ],
+    [
+     "bağlantı",
+     4.38,
+     4.76
+    ],
+    [
+     "noktaları",
+     4.82,
+     5.28
+    ],
+    [
+     "üretim",
+     5.32,
+     5.62
+    ],
+    [
+     "standartlarımızın",
+     5.7,
+     6.48
+    ],
+    [
+     "gerisinde.",
+     6.54,
+     7.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "errors": 0,
+   "timing_cost": 0.475,
+   "duration_ratio": 1.577,
+   "words": [
+    [
+     "Dış",
+     0.1,
+     0.24
+    ],
+    [
+     "görünüşü",
+     0.3,
+     0.66
+    ],
+    [
+     "kopyalamışlar",
+     0.72,
+     1.5
+    ],
+    [
+     "ama",
+     1.64,
+     1.78
+    ],
+    [
+     "kullandıkları",
+     1.82,
+     2.38
+    ],
+    [
+     "malzemeler",
+     2.42,
+     2.94
+    ],
+    [
+     "aynı",
+     3.04,
+     3.24
+    ],
+    [
+     "değil.",
+     3.3,
+     3.56
+    ],
+    [
+     "Yalıtım",
+     3.9,
+     4.28
+    ],
+    [
+     "ve",
+     4.32,
+     4.4
+    ],
+    [
+     "bağlantı",
+     4.46,
+     4.86
+    ],
+    [
+     "noktaları",
+     4.94,
+     5.42
+    ],
+    [
+     "üretim",
+     5.48,
+     5.76
+    ],
+    [
+     "standartlarımızın",
+     5.86,
+     6.66
+    ],
+    [
+     "gerisinde.",
+     6.72,
+     7.26
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "errors": 0,
+   "timing_cost": 0.433,
+   "duration_ratio": 1.521,
+   "words": [
+    [
+     "Maliyet",
+     0.14,
+     0.46
+    ],
+    [
+     "kayıtlarını",
+     0.5,
+     0.96
+    ],
+    [
+     "da",
+     1.0,
+     1.08
+    ],
+    [
+     "inceledim.",
+     1.12,
+     1.6
+    ],
+    [
+     "Aynı",
+     1.98,
+     2.18
+    ],
+    [
+     "kaliteyi",
+     2.22,
+     2.58
+    ],
+    [
+     "sunmaları",
+     2.64,
+     3.04
+    ],
+    [
+     "mümkün",
+     3.1,
+     3.4
+    ],
+    [
+     "görünmüyor.",
+     3.46,
+     4.0
+    ],
+    [
+     "Bazı",
+     4.4,
+     4.64
+    ],
+    [
+     "malzemelerde",
+     4.7,
+     5.34
+    ],
+    [
+     "ciddi",
+     5.44,
+     5.72
+    ],
+    [
+     "farklılıklar",
+     5.8,
+     6.4
+    ],
+    [
+     "var.",
+     6.46,
+     6.68
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "errors": 0,
+   "timing_cost": 0.422,
+   "duration_ratio": 1.512,
+   "words": [
+    [
+     "Maliyet",
+     0.12,
+     0.44
+    ],
+    [
+     "kayıtlarını",
+     0.5,
+     1.0
+    ],
+    [
+     "da",
+     1.02,
+     1.1
+    ],
+    [
+     "inceledim.",
+     1.14,
+     1.62
+    ],
+    [
+     "Aynı",
+     2.02,
+     2.2
+    ],
+    [
+     "kaliteyi",
+     2.24,
+     2.6
+    ],
+    [
+     "sunmaları",
+     2.66,
+     3.06
+    ],
+    [
+     "mümkün",
+     3.1,
+     3.4
+    ],
+    [
+     "görünmüyor.",
+     3.46,
+     3.98
+    ],
+    [
+     "Bazı",
+     4.36,
+     4.58
+    ],
+    [
+     "malzemelerde",
+     4.64,
+     5.3
+    ],
+    [
+     "ciddi",
+     5.4,
+     5.7
+    ],
+    [
+     "farklılıklar",
+     5.76,
+     6.36
+    ],
+    [
+     "var.",
+     6.42,
+     6.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "errors": 0,
+   "timing_cost": 0.402,
+   "duration_ratio": 1.488,
+   "words": [
+    [
+     "Maliyet",
+     0.14,
+     0.48
+    ],
+    [
+     "kayıtlarını",
+     0.52,
+     1.0
+    ],
+    [
+     "da",
+     1.04,
+     1.12
+    ],
+    [
+     "inceledim.",
+     1.16,
+     1.6
+    ],
+    [
+     "Aynı",
+     2.02,
+     2.2
+    ],
+    [
+     "kaliteyi",
+     2.24,
+     2.58
+    ],
+    [
+     "sunmaları",
+     2.64,
+     3.04
+    ],
+    [
+     "mümkün",
+     3.08,
+     3.4
+    ],
+    [
+     "görünmüyor.",
+     3.46,
+     3.98
+    ],
+    [
+     "Bazı",
+     4.38,
+     4.6
+    ],
+    [
+     "malzemelerde",
+     4.66,
+     5.26
+    ],
+    [
+     "ciddi",
+     5.34,
+     5.62
+    ],
+    [
+     "farklılıklar",
+     5.68,
+     6.26
+    ],
+    [
+     "var.",
+     6.34,
+     6.54
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "errors": 0,
+   "timing_cost": 0.49,
+   "duration_ratio": 1.382,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.36
+    ],
+    [
+     "müşteriler",
+     0.42,
+     0.94
+    ],
+    [
+     "bu",
+     0.98,
+     1.08
+    ],
+    [
+     "farkı",
+     1.12,
+     1.38
+    ],
+    [
+     "nasıl",
+     1.42,
+     1.66
+    ],
+    [
+     "anlayacak?",
+     1.72,
+     2.22
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "errors": 0,
+   "timing_cost": 0.401,
+   "duration_ratio": 1.368,
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.34
+    ],
+    [
+     "müşteriler",
+     0.38,
+     0.9
+    ],
+    [
+     "bu",
+     0.94,
+     1.0
+    ],
+    [
+     "farkı",
+     1.08,
+     1.34
+    ],
+    [
+     "nasıl",
+     1.38,
+     1.62
+    ],
+    [
+     "anlayacak?",
+     1.68,
+     2.18
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "errors": 0,
+   "timing_cost": 0.467,
+   "duration_ratio": 1.355,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.34
+    ],
+    [
+     "müşteriler",
+     0.38,
+     0.9
+    ],
+    [
+     "bu",
+     0.94,
+     1.02
+    ],
+    [
+     "farkı",
+     1.08,
+     1.34
+    ],
+    [
+     "nasıl",
+     1.38,
+     1.64
+    ],
+    [
+     "anlayacak?",
+     1.7,
+     2.18
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "errors": 0,
+   "timing_cost": 0.604,
+   "duration_ratio": 1.643,
+   "words": [
+    [
+     "Gerçek",
+     0.16,
+     0.5
+    ],
+    [
+     "kalite",
+     0.56,
+     0.94
+    ],
+    [
+     "yalnızca",
+     1.0,
+     1.44
+    ],
+    [
+     "fotoğraflarda",
+     1.48,
+     2.2
+    ],
+    [
+     "belli",
+     2.24,
+     2.48
+    ],
+    [
+     "olmaz.",
+     2.58,
+     2.96
+    ],
+    [
+     "Üretimde,",
+     3.32,
+     3.88
+    ],
+    [
+     "kullanımda",
+     4.019,
+     4.58
+    ],
+    [
+     "ve",
+     4.64,
+     4.74
+    ],
+    [
+     "zamanla",
+     4.84,
+     5.26
+    ],
+    [
+     "kendini",
+     5.3,
+     5.64
+    ],
+    [
+     "gösterir.",
+     5.68,
+     6.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "errors": 0,
+   "timing_cost": 0.582,
+   "duration_ratio": 1.616,
+   "words": [
+    [
+     "Gerçek",
+     0.26,
+     0.62
+    ],
+    [
+     "kalite",
+     0.68,
+     1.06
+    ],
+    [
+     "yalnızca",
+     1.12,
+     1.54
+    ],
+    [
+     "fotoğraflarda",
+     1.58,
+     2.26
+    ],
+    [
+     "belli",
+     2.3,
+     2.54
+    ],
+    [
+     "olmaz.",
+     2.62,
+     3.0
+    ],
+    [
+     "Üretimde,",
+     3.36,
+     3.92
+    ],
+    [
+     "kullanımda",
+     4.08,
+     4.6
+    ],
+    [
+     "ve",
+     4.66,
+     4.76
+    ],
+    [
+     "zamanla",
+     4.84,
+     5.24
+    ],
+    [
+     "kendini",
+     5.3,
+     5.62
+    ],
+    [
+     "gösterir.",
+     5.68,
+     6.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "errors": 0,
+   "timing_cost": 0.574,
+   "duration_ratio": 1.595,
+   "words": [
+    [
+     "Gerçek",
+     0.16,
+     0.52
+    ],
+    [
+     "kalite",
+     0.56,
+     0.9
+    ],
+    [
+     "yalnızca",
+     0.96,
+     1.38
+    ],
+    [
+     "fotoğraflarda",
+     1.42,
+     2.1
+    ],
+    [
+     "belli",
+     2.14,
+     2.38
+    ],
+    [
+     "olmaz.",
+     2.46,
+     2.84
+    ],
+    [
+     "Üretimde,",
+     3.18,
+     3.74
+    ],
+    [
+     "kullanımda",
+     3.9,
+     4.42
+    ],
+    [
+     "ve",
+     4.48,
+     4.58
+    ],
+    [
+     "zamanla",
+     4.68,
+     5.1
+    ],
+    [
+     "kendini",
+     5.14,
+     5.46
+    ],
+    [
+     "gösterir.",
+     5.5,
+     6.06
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "errors": 0,
+   "timing_cost": 0.311,
+   "duration_ratio": 1.387,
+   "words": [
+    [
+     "Üstelik",
+     0.06,
+     0.46
+    ],
+    [
+     "üretim",
+     0.52,
+     0.78
+    ],
+    [
+     "detaylarımızın",
+     0.82,
+     1.48
+    ],
+    [
+     "bazılarını",
+     1.54,
+     2.02
+    ],
+    [
+     "da",
+     2.06,
+     2.12
+    ],
+    [
+     "ele",
+     2.18,
+     2.28
+    ],
+    [
+     "geçirmişler.",
+     2.34,
+     2.92
+    ],
+    [
+     "Bu",
+     3.3,
+     3.38
+    ],
+    [
+     "bilgiler",
+     3.42,
+     3.78
+    ],
+    [
+     "sıradan",
+     3.86,
+     4.16
+    ],
+    [
+     "bir",
+     4.2,
+     4.26
+    ],
+    [
+     "tanıtım",
+     4.3,
+     4.58
+    ],
+    [
+     "dosyasında",
+     4.62,
+     5.1
+    ],
+    [
+     "bulunmuyor.",
+     5.16,
+     5.72
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "errors": 0,
+   "timing_cost": 0.36,
+   "duration_ratio": 1.412,
+   "words": [
+    [
+     "Üstelik",
+     0.1,
+     0.48
+    ],
+    [
+     "üretim",
+     0.58,
+     0.86
+    ],
+    [
+     "detaylarımızın",
+     0.88,
+     1.54
+    ],
+    [
+     "bazılarını",
+     1.6,
+     2.1
+    ],
+    [
+     "da",
+     2.14,
+     2.22
+    ],
+    [
+     "ele",
+     2.26,
+     2.38
+    ],
+    [
+     "geçirmişler.",
+     2.42,
+     3.02
+    ],
+    [
+     "Bu",
+     3.44,
+     3.52
+    ],
+    [
+     "bilgiler",
+     3.56,
+     3.94
+    ],
+    [
+     "sıradan",
+     4.019,
+     4.34
+    ],
+    [
+     "bir",
+     4.36,
+     4.42
+    ],
+    [
+     "tanıtım",
+     4.48,
+     4.76
+    ],
+    [
+     "dosyasında",
+     4.8,
+     5.28
+    ],
+    [
+     "bulunmuyor.",
+     5.32,
+     5.86
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-06/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "errors": 0,
+   "timing_cost": 0.387,
+   "duration_ratio": 1.422,
+   "words": [
+    [
+     "Üstelik",
+     0.1,
+     0.48
+    ],
+    [
+     "üretim",
+     0.58,
+     0.86
+    ],
+    [
+     "detaylarımızın",
+     0.9,
+     1.56
+    ],
+    [
+     "bazılarını",
+     1.6,
+     2.1
+    ],
+    [
+     "da",
+     2.14,
+     2.22
+    ],
+    [
+     "ele",
+     2.28,
+     2.4
+    ],
+    [
+     "geçirmişler.",
+     2.44,
+     3.06
+    ],
+    [
+     "Bu",
+     3.44,
+     3.52
+    ],
+    [
+     "bilgiler",
+     3.54,
+     3.92
+    ],
+    [
+     "sıradan",
+     4.019,
+     4.32
+    ],
+    [
+     "bir",
+     4.36,
+     4.44
+    ],
+    [
+     "tanıtım",
+     4.48,
+     4.78
+    ],
+    [
+     "dosyasında",
+     4.82,
+     5.3
+    ],
+    [
+     "bulunmuyor.",
+     5.34,
+     5.9
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "errors": 0,
+   "timing_cost": 0.058,
+   "duration_ratio": 0.984,
+   "words": [
+    [
+     "Sonunda",
+     1.14,
+     1.54
+    ],
+    [
+     "İstanbul",
+     1.58,
+     2.02
+    ],
+    [
+     "modelini",
+     2.08,
+     2.44
+    ],
+    [
+     "de",
+     2.46,
+     2.56
+    ],
+    [
+     "geride",
+     2.62,
+     2.9
+    ],
+    [
+     "bıraktık.",
+     2.92,
+     3.36
+    ],
+    [
+     "Artık",
+     3.8,
+     4.08
+    ],
+    [
+     "piyasada",
+     4.12,
+     4.54
+    ],
+    [
+     "bizim",
+     4.62,
+     4.86
+    ],
+    [
+     "ürünümüz",
+     4.92,
+     5.28
+    ],
+    [
+     "konuşulacak.",
+     5.32,
+     5.96
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-06/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "errors": 0,
+   "timing_cost": 0.079,
+   "duration_ratio": 0.971,
+   "words": [
+    [
+     "Sonunda",
+     1.14,
+     1.54
+    ],
+    [
+     "İstanbul",
+     1.58,
+     2.02
+    ],
+    [
+     "modelini",
+     2.08,
+     2.42
+    ],
+    [
+     "de",
+     2.46,
+     2.56
+    ],
+    [
+     "geride",
+     2.62,
+     2.9
+    ],
+    [
+     "bıraktık.",
+     2.94,
+     3.34
+    ],
+    [
+     "Artık",
+     3.8,
+     4.059
+    ],
+    [
+     "piyasada",
+     4.1,
+     4.52
+    ],
+    [
+     "bizim",
+     4.6,
+     4.84
+    ],
+    [
+     "ürünümüz",
+     4.9,
+     5.24
+    ],
+    [
+     "konuşulacak.",
+     5.28,
+     5.9
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-06/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "errors": 0,
+   "timing_cost": 0.07,
+   "duration_ratio": 0.963,
+   "words": [
+    [
+     "Sonunda",
+     0.84,
+     1.26
+    ],
+    [
+     "İstanbul",
+     1.3,
+     1.74
+    ],
+    [
+     "modelini",
+     1.78,
+     2.16
+    ],
+    [
+     "de",
+     2.2,
+     2.28
+    ],
+    [
+     "geride",
+     2.34,
+     2.62
+    ],
+    [
+     "bıraktık.",
+     2.64,
+     3.08
+    ],
+    [
+     "Artık",
+     3.48,
+     3.76
+    ],
+    [
+     "piyasada",
+     3.8,
+     4.22
+    ],
+    [
+     "bizim",
+     4.28,
+     4.5
+    ],
+    [
+     "ürünümüz",
+     4.56,
+     4.9
+    ],
+    [
+     "konuşulacak.",
+     4.96,
+     5.56
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.147,
+   "duration_ratio": 0.938,
+   "words": [
+    [
+     "Ama",
+     0.14,
+     0.44
+    ],
+    [
+     "üretimde",
+     0.68,
+     1.12
+    ],
+    [
+     "bazı",
+     1.16,
+     1.42
+    ],
+    [
+     "eksikliklerimiz",
+     1.46,
+     2.2
+    ],
+    [
+     "var.",
+     2.28,
+     2.48
+    ],
+    [
+     "Malzemeler",
+     2.84,
+     3.38
+    ],
+    [
+     "ve",
+     3.42,
+     3.5
+    ],
+    [
+     "işçilik",
+     3.56,
+     3.96
+    ],
+    [
+     "orijinaliyle",
+     4.019,
+     4.6
+    ],
+    [
+     "aynı",
+     4.68,
+     4.9
+    ],
+    [
+     "değil.",
+     4.96,
+     5.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.94,
+   "file": "episode-06/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.133,
+   "duration_ratio": 0.945,
+   "words": [
+    [
+     "Ama",
+     0.14,
+     0.44
+    ],
+    [
+     "üretimde",
+     0.7,
+     1.14
+    ],
+    [
+     "bazı",
+     1.18,
+     1.42
+    ],
+    [
+     "eksikliklerimiz",
+     1.46,
+     2.22
+    ],
+    [
+     "var.",
+     2.26,
+     2.44
+    ],
+    [
+     "Malzemeler",
+     2.82,
+     3.38
+    ],
+    [
+     "ve",
+     3.42,
+     3.5
+    ],
+    [
+     "işçilik",
+     3.56,
+     3.96
+    ],
+    [
+     "orijinaliyle",
+     4.08,
+     4.66
+    ],
+    [
+     "aynı",
+     4.74,
+     4.94
+    ],
+    [
+     "değil.",
+     5.0,
+     5.3
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.94,
+   "file": "episode-06/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "errors": 0,
+   "timing_cost": 0.136,
+   "duration_ratio": 0.949,
+   "words": [
+    [
+     "Ama",
+     0.12,
+     0.42
+    ],
+    [
+     "üretimde",
+     0.6,
+     1.04
+    ],
+    [
+     "bazı",
+     1.08,
+     1.34
+    ],
+    [
+     "eksikliklerimiz",
+     1.38,
+     2.16
+    ],
+    [
+     "var.",
+     2.2,
+     2.38
+    ],
+    [
+     "Malzemeler",
+     2.8,
+     3.36
+    ],
+    [
+     "ve",
+     3.4,
+     3.48
+    ],
+    [
+     "işçilik",
+     3.52,
+     3.92
+    ],
+    [
+     "orijinaliyle",
+     4.08,
+     4.64
+    ],
+    [
+     "aynı",
+     4.7,
+     4.9
+    ],
+    [
+     "değil.",
+     4.96,
+     5.3
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L11_t1.mp3",
+   "heard": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "errors": 0,
+   "timing_cost": 0.052,
+   "duration_ratio": 0.96,
+   "words": [
+    [
+     "Kimse",
+     0.08,
+     0.38
+    ],
+    [
+     "bunları",
+     0.4,
+     0.7
+    ],
+    [
+     "fark",
+     0.74,
+     0.94
+    ],
+    [
+     "etmez.",
+     1.0,
+     1.38
+    ],
+    [
+     "Önemli",
+     1.68,
+     1.98
+    ],
+    [
+     "olan",
+     2.02,
+     2.24
+    ],
+    [
+     "önce",
+     2.4,
+     2.62
+    ],
+    [
+     "piyasaya",
+     2.7,
+     3.06
+    ],
+    [
+     "çıkmak.",
+     3.12,
+     3.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.96,
+   "file": "episode-06/dialogue/tts/takes/L11_t2.mp3",
+   "heard": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "errors": 0,
+   "timing_cost": 0.101,
+   "duration_ratio": 0.944,
+   "words": [
+    [
+     "Kimse",
+     0.08,
+     0.36
+    ],
+    [
+     "bunları",
+     0.4,
+     0.68
+    ],
+    [
+     "fark",
+     0.72,
+     0.94
+    ],
+    [
+     "etmez.",
+     0.98,
+     1.36
+    ],
+    [
+     "Önemli",
+     1.66,
+     1.94
+    ],
+    [
+     "olan",
+     1.98,
+     2.26
+    ],
+    [
+     "önce",
+     2.34,
+     2.54
+    ],
+    [
+     "piyasaya",
+     2.62,
+     3.0
+    ],
+    [
+     "çıkmak.",
+     3.06,
+     3.42
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.96,
+   "file": "episode-06/dialogue/tts/takes/L11_t3.mp3",
+   "heard": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "errors": 0,
+   "timing_cost": 0.062,
+   "duration_ratio": 0.96,
+   "words": [
+    [
+     "Kimse",
+     0.08,
+     0.38
+    ],
+    [
+     "bunları",
+     0.4,
+     0.7
+    ],
+    [
+     "fark",
+     0.74,
+     0.94
+    ],
+    [
+     "etmez.",
+     1.0,
+     1.36
+    ],
+    [
+     "Önemli",
+     1.66,
+     1.96
+    ],
+    [
+     "olan",
+     2.0,
+     2.22
+    ],
+    [
+     "önce",
+     2.4,
+     2.6
+    ],
+    [
+     "piyasaya",
+     2.7,
+     3.08
+    ],
+    [
+     "çıkmak.",
+     3.12,
+     3.48
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L12_t1.mp3",
+   "heard": "Peki ya kalite?",
+   "errors": 0,
+   "timing_cost": 0.227,
+   "duration_ratio": 0.906,
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.4
+    ],
+    [
+     "ya",
+     0.46,
+     0.6
+    ],
+    [
+     "kalite?",
+     0.82,
+     1.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.91,
+   "file": "episode-06/dialogue/tts/takes/L12_t2.mp3",
+   "heard": "Peki ya kalite?",
+   "errors": 0,
+   "timing_cost": 0.241,
+   "duration_ratio": 0.906,
+   "words": [
+    [
+     "Peki",
+     0.1,
+     0.4
+    ],
+    [
+     "ya",
+     0.46,
+     0.6
+    ],
+    [
+     "kalite?",
+     0.8,
+     1.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.91,
+   "file": "episode-06/dialogue/tts/takes/L12_t3.mp3",
+   "heard": "Peki ya kalite?",
+   "errors": 0,
+   "timing_cost": 0.279,
+   "duration_ratio": 0.875,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.42
+    ],
+    [
+     "ya",
+     0.46,
+     0.62
+    ],
+    [
+     "kalite?",
+     0.82,
+     1.24
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-06/dialogue/tts/takes/L13_t1.mp3",
+   "heard": "Sen sadece işini yap.",
+   "errors": 0,
+   "timing_cost": 0.105,
+   "duration_ratio": 1.086,
+   "words": [
+    [
+     "Sen",
+     0.12,
+     0.28
+    ],
+    [
+     "sadece",
+     0.42,
+     0.84
+    ],
+    [
+     "işini",
+     0.88,
+     1.16
+    ],
+    [
+     "yap.",
+     1.18,
+     1.38
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.09,
+   "file": "episode-06/dialogue/tts/takes/L13_t2.mp3",
+   "heard": "Sen sadece işini yap.",
+   "errors": 0,
+   "timing_cost": 0.077,
+   "duration_ratio": 1.052,
+   "words": [
+    [
+     "Sen",
+     0.14,
+     0.3
+    ],
+    [
+     "sadece",
+     0.42,
+     0.82
+    ],
+    [
+     "işini",
+     0.86,
+     1.14
+    ],
+    [
+     "yap.",
+     1.16,
+     1.36
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.09,
+   "file": "episode-06/dialogue/tts/takes/L13_t3.mp3",
+   "heard": "Sen sadece işini yap.",
+   "errors": 0,
+   "timing_cost": 0.14,
+   "duration_ratio": 1.069,
+   "words": [
+    [
+     "Sen",
+     0.2,
+     0.38
+    ],
+    [
+     "sadece",
+     0.5,
+     0.9
+    ],
+    [
+     "işini",
+     0.94,
+     1.22
+    ],
+    [
+     "yap.",
+     1.26,
+     1.44
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "episode": 6,
+ "title": "Bölüm 6",
+ "source_note": "Kaynak 1080×1920, 30 fps; görüntü değiştirilmedi.",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Karşılaştırma (EKSADO ofisi)",
+   "start": 0,
+   "end": 40.1
+  },
+  {
+   "id": 2,
+   "name": "Rakip firmanın deposu",
+   "start": 40.1,
+   "end": 60.13
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (değiştirilmedi, ekleme yok). Konuşmacılar görüntüden belirlendi. TTS: tempo etiketi orijinal konuşma hızına göre (≥5,5 hece/sn [fast-paced], ≥6,5 [fast-paced] [quickly]).",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L11",
+   "L12",
+   "L13"
+  ]
+ },
+ "tts_spell": {
+  "İstanbul'un": "İstanbulun"
+ },
+ "duration": 60.1,
+ "fps": 30,
+ "source": "input/source.mp4",
+ "no_subtitles": false,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.",
+   "emotion": "Ciddi, analitik",
+   "subtitle": "Los Angeles Bey, / karşılaştırmayı *tamamladım.* | Rakip firmanın / tanıttığı model, | *İstanbul'un* tasarımının / *birebir kopyası.*",
+   "tts_prompt": "[serious, analytical] [fast-paced] Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbulun tasarımının birebir kopyası."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "emotion": "Öfkeli, hayal kırıklığı",
+   "subtitle": "Yani bizim *modelimizi* alıp | kendi *ürünleriymiş* gibi / *tanıttılar.*",
+   "tts_prompt": "[frustrated, upset] [fast-paced] [quickly] Yani bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     520
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "paris",
+   "script": "Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.",
+   "emotion": "Endişeli",
+   "subtitle": "Bu durum *müşterilerimizin* / gözünde de | bizi *zor durumda* / bırakabilir. | İnsanlar hangisinin / *orijinal* olduğunu | *sorgulamaya* başlayacak.",
+   "tts_prompt": "[worried] [fast-paced] Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak."
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.",
+   "emotion": "Dikkatli, tespit eden",
+   "subtitle": "Dış görünüşü *kopyalamışlar* | ama kullandıkları / malzemeler *aynı değil.* | *Yalıtım* ve bağlantı noktaları | üretim standartlarımızın / *gerisinde.*",
+   "tts_prompt": "[focused, analytical] [fast-paced] [quickly] Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde."
+  },
+  {
+   "id": "L05",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.",
+   "emotion": "Ciddi, düşünceli",
+   "subtitle": "*Maliyet kayıtlarını* / da inceledim. | Aynı kaliteyi sunmaları / *mümkün görünmüyor.* | Bazı malzemelerde / *ciddi farklılıklar* var.",
+   "tts_prompt": "[serious, thoughtful] [fast-paced] [quickly] Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var."
+  },
+  {
+   "id": "L06",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Peki müşteriler bu farkı nasıl anlayacak?",
+   "emotion": "Endişeli, sorgulayan",
+   "subtitle": "Peki müşteriler bu farkı / *nasıl anlayacak?*",
+   "tts_prompt": "[concerned, questioning] [fast-paced] [quickly] Peki müşteriler bu farkı nasıl anlayacak?"
+  },
+  {
+   "id": "L07",
+   "scene": 1,
+   "character": "paris",
+   "script": "Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.",
+   "emotion": "Kendinden emin",
+   "subtitle": "*Gerçek kalite* yalnızca / fotoğraflarda belli olmaz. | Üretimde, kullanımda / ve zamanla | *kendini gösterir.*",
+   "tts_prompt": "[confident, reassuring] [fast-paced] [quickly] Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir."
+  },
+  {
+   "id": "L08",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.",
+   "emotion": "Ciddi, şüpheli",
+   "subtitle": "Üstelik üretim *detaylarımızın* / bazılarını da | *ele geçirmişler.* | Bu bilgiler sıradan bir / tanıtım dosyasında | *bulunmuyor.*",
+   "tts_prompt": "[serious, suspicious] [fast-paced] [quickly] Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor."
+  },
+  {
+   "id": "L09",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.",
+   "emotion": "Kibirli, zafer sarhoşu",
+   "subtitle": "Sonunda *İstanbul* modelini / de *geride bıraktık.* | Artık piyasada / *bizim ürünümüz* konuşulacak.",
+   "tts_prompt": "[smug, triumphant] [fast-paced] [quickly] Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak."
+  },
+  {
+   "id": "L10",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.",
+   "emotion": "Tedirgin, çekingen",
+   "subtitle": "Ama üretimde bazı / *eksikliklerimiz* var. | Malzemeler ve işçilik / orijinaliyle *aynı değil.*",
+   "tts_prompt": "[hesitant, uneasy] [fast-paced] Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil."
+  },
+  {
+   "id": "L11",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.",
+   "emotion": "Umursamaz, kibirli",
+   "subtitle": "Kimse bunları / *fark etmez.* | Önemli olan önce / *piyasaya çıkmak.*",
+   "tts_prompt": "[dismissive, arrogant] [fast-paced] Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak."
+  },
+  {
+   "id": "L12",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Peki ya kalite?",
+   "emotion": "Çekingen, kaygılı",
+   "subtitle": "Peki ya *kalite?*",
+   "tts_prompt": "[hesitant, worried] Peki ya kalite?"
+  },
+  {
+   "id": "L13",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Sen sadece işini yap!",
+   "emotion": "Sert, öfkeli",
+   "subtitle": "Sen sadece / *işini yap!*",
+   "tts_prompt": "[angry, commanding] [fast-paced] [quickly] Sen sadece işini yap!"
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 59.42,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 59.6,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

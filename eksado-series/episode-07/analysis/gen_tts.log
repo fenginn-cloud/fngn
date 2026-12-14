@@ -1,0 +1,30 @@
+L01 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.23 zaman 0.224 | Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.
+L01 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.24 zaman 0.223 | Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.
+L01 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.23 zaman 0.239 | Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.
+L02 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.04 zaman 0.103 | Peki kim erişmiş?
+L02 t2 eleven_v4 stab=0.45 hız=1.04 hata 0 süre oranı 1.11 zaman 0.203 | Peki kim erişmiş?
+L02 t3 eleven_v4 stab=0.55 hız=1.04 hata 0 süre oranı 1.0 zaman 0.04 | Peki kim erişmiş?
+L03 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.18 zaman 0.184 | Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.
+L03 t2 eleven_v4 stab=0.45 hız=1.18 hata 0 süre oranı 1.16 zaman 0.185 | Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.
+L03 t3 eleven_v4 stab=0.55 hız=1.18 hata 0 süre oranı 1.18 zaman 0.171 | Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.
+L04 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.1 zaman 0.194 | Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.
+L04 t2 eleven_v4 stab=0.45 hız=1.1 hata 0 süre oranı 1.09 zaman 0.173 | Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.
+L04 t3 eleven_v4 stab=0.55 hız=1.1 hata 0 süre oranı 1.07 zaman 0.17 | Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.
+L05 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.07 zaman 0.122 | Üretim bölümündeki dosyaları yeniden kontrol edeceğim.
+L05 t2 eleven_v4 stab=0.45 hız=1.07 hata 0 süre oranı 1.08 zaman 0.136 | Üretim bölümündeki dosyaları yeniden kontrol edeceğim.
+L05 t3 eleven_v4 stab=0.55 hız=1.07 hata 0 süre oranı 1.07 zaman 0.109 | Üretim bölümündeki dosyaları yeniden kontrol edeceğim.
+L06 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.27 zaman 0.275 | Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.
+L06 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.27 zaman 0.292 | Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.
+L06 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.27 zaman 0.275 | Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.
+L07 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.9 zaman 0.112 | Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.
+L07 t2 eleven_v4 stab=0.45 hız=0.9 hata 0 süre oranı 0.93 zaman 0.096 | Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.
+L07 t3 eleven_v4 stab=0.55 hız=0.9 hata 0 süre oranı 0.93 zaman 0.095 | Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.
+L08 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.07 zaman 0.208 | Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.
+L08 t2 eleven_v4 stab=0.45 hız=1.07 hata 0 süre oranı 1.04 zaman 0.201 | Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.
+L08 t3 eleven_v4 stab=0.55 hız=1.07 hata 0 süre oranı 1.08 zaman 0.162 | Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.
+L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 2 süre oranı 1.08 zaman 0.291 | Havva Ana Hanım, sizinle konuşmamız gerekiyor.
+L09 t2 eleven_v4 stab=0.45 hız=1.08 hata 1 süre oranı 0.95 zaman 0.035 | Havanna Hanım, sizinle konuşmamız gerekiyor.
+L09 t3 eleven_v4 stab=0.55 hız=1.08 hata 1 süre oranı 1.0 zaman 0.08 | Havvanne Hanım, sizinle konuşmamız gerekiyor.
+L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.04 zaman 0.102 | Elbette, Venedik Hanım. Bir sorun mu var?
+L10 t2 eleven_v4 stab=0.45 hız=1.04 hata 0 süre oranı 1.03 zaman 0.132 | Elbette, Venedik Hanım. Bir sorun mu var?
+L10 t3 eleven_v4 stab=0.55 hız=1.04 hata 0 süre oranı 1.03 zaman 0.098 | Elbette, Venedik Hanım. Bir sorun mu var?

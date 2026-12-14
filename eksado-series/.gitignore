@@ -9,3 +9,6 @@ episode-*/dialogue/sts_input/*.wav
 episode-*/dialogue/sts_output/*_proc.wav
 trailer/build/
 trailer2/build/
+
+# Kayıpsız bulanıklaştırılmış ara kaynak (scripts/blur_region.py ile yeniden üretilir)
+episode-*/input/source_blur.mp4

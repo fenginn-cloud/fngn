@@ -1,0 +1,1912 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "errors": 0,
+   "timing_cost": 0.224,
+   "duration_ratio": 1.229,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.64
+    ],
+    [
+     "Bey,",
+     0.7,
+     0.88
+    ],
+    [
+     "bir",
+     1.12,
+     1.2
+    ],
+    [
+     "şey",
+     1.24,
+     1.36
+    ],
+    [
+     "daha",
+     1.4,
+     1.56
+    ],
+    [
+     "buldum.",
+     1.6,
+     1.92
+    ],
+    [
+     "İstanbul",
+     2.26,
+     2.68
+    ],
+    [
+     "modelinin",
+     2.72,
+     3.2
+    ],
+    [
+     "üretim",
+     3.24,
+     3.52
+    ],
+    [
+     "dosyalarına",
+     3.58,
+     4.12
+    ],
+    [
+     "erişilen",
+     4.16,
+     4.56
+    ],
+    [
+     "tarihi",
+     4.62,
+     4.94
+    ],
+    [
+     "tespit",
+     4.98,
+     5.3
+    ],
+    [
+     "ettim.",
+     5.34,
+     5.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-07/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "errors": 0,
+   "timing_cost": 0.223,
+   "duration_ratio": 1.242,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.34,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.72,
+     0.9
+    ],
+    [
+     "bir",
+     1.14,
+     1.22
+    ],
+    [
+     "şey",
+     1.24,
+     1.36
+    ],
+    [
+     "daha",
+     1.4,
+     1.56
+    ],
+    [
+     "buldum.",
+     1.62,
+     1.92
+    ],
+    [
+     "İstanbul",
+     2.26,
+     2.68
+    ],
+    [
+     "modelinin",
+     2.74,
+     3.22
+    ],
+    [
+     "üretim",
+     3.26,
+     3.54
+    ],
+    [
+     "dosyalarına",
+     3.6,
+     4.12
+    ],
+    [
+     "erişilen",
+     4.16,
+     4.56
+    ],
+    [
+     "tarihi",
+     4.62,
+     4.94
+    ],
+    [
+     "tespit",
+     5.0,
+     5.34
+    ],
+    [
+     "ettim.",
+     5.4,
+     5.66
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-07/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "errors": 0,
+   "timing_cost": 0.239,
+   "duration_ratio": 1.229,
+   "words": [
+    [
+     "Los",
+     0.12,
+     0.26
+    ],
+    [
+     "Angeles",
+     0.32,
+     0.66
+    ],
+    [
+     "Bey,",
+     0.7,
+     0.88
+    ],
+    [
+     "bir",
+     1.14,
+     1.2
+    ],
+    [
+     "şey",
+     1.24,
+     1.38
+    ],
+    [
+     "daha",
+     1.42,
+     1.58
+    ],
+    [
+     "buldum.",
+     1.62,
+     1.9
+    ],
+    [
+     "İstanbul",
+     2.24,
+     2.68
+    ],
+    [
+     "modelinin",
+     2.72,
+     3.2
+    ],
+    [
+     "üretim",
+     3.26,
+     3.52
+    ],
+    [
+     "dosyalarına",
+     3.58,
+     4.1
+    ],
+    [
+     "erişilen",
+     4.14,
+     4.54
+    ],
+    [
+     "tarihi",
+     4.6,
+     4.92
+    ],
+    [
+     "tespit",
+     4.98,
+     5.3
+    ],
+    [
+     "ettim.",
+     5.36,
+     5.6
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Peki kim erişmiş?",
+   "errors": 0,
+   "timing_cost": 0.103,
+   "duration_ratio": 1.037,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.38
+    ],
+    [
+     "kim",
+     0.48,
+     0.66
+    ],
+    [
+     "erişmiş?",
+     0.72,
+     1.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.04,
+   "file": "episode-07/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Peki kim erişmiş?",
+   "errors": 0,
+   "timing_cost": 0.203,
+   "duration_ratio": 1.111,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.42
+    ],
+    [
+     "kim",
+     0.62,
+     0.76
+    ],
+    [
+     "erişmiş?",
+     0.84,
+     1.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.04,
+   "file": "episode-07/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Peki kim erişmiş?",
+   "errors": 0,
+   "timing_cost": 0.04,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Peki",
+     0.12,
+     0.38
+    ],
+    [
+     "kim",
+     0.5,
+     0.66
+    ],
+    [
+     "erişmiş?",
+     0.72,
+     1.2
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "errors": 0,
+   "timing_cost": 0.184,
+   "duration_ratio": 1.175,
+   "words": [
+    [
+     "Dosyalara",
+     0.1,
+     0.58
+    ],
+    [
+     "yetkili",
+     0.64,
+     0.94
+    ],
+    [
+     "bir",
+     0.96,
+     1.06
+    ],
+    [
+     "kullanıcı",
+     1.12,
+     1.48
+    ],
+    [
+     "hesabından",
+     1.52,
+     2.04
+    ],
+    [
+     "giriş",
+     2.1,
+     2.32
+    ],
+    [
+     "yapılmış.",
+     2.36,
+     2.8
+    ],
+    [
+     "Üstelik",
+     3.16,
+     3.48
+    ],
+    [
+     "bu",
+     3.52,
+     3.62
+    ],
+    [
+     "erişim",
+     3.68,
+     4.019
+    ],
+    [
+     "rakip",
+     4.1,
+     4.34
+    ],
+    [
+     "firmanın",
+     4.4,
+     4.74
+    ],
+    [
+     "tanıtımından",
+     4.78,
+     5.34
+    ],
+    [
+     "hemen",
+     5.46,
+     5.68
+    ],
+    [
+     "önce",
+     5.74,
+     5.92
+    ],
+    [
+     "gerçekleşmiş.",
+     5.96,
+     6.68
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.18,
+   "file": "episode-07/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "errors": 0,
+   "timing_cost": 0.185,
+   "duration_ratio": 1.157,
+   "words": [
+    [
+     "Dosyalara",
+     0.1,
+     0.58
+    ],
+    [
+     "yetkili",
+     0.64,
+     0.94
+    ],
+    [
+     "bir",
+     0.96,
+     1.04
+    ],
+    [
+     "kullanıcı",
+     1.08,
+     1.46
+    ],
+    [
+     "hesabından",
+     1.48,
+     2.0
+    ],
+    [
+     "giriş",
+     2.06,
+     2.26
+    ],
+    [
+     "yapılmış.",
+     2.32,
+     2.76
+    ],
+    [
+     "Üstelik",
+     3.14,
+     3.46
+    ],
+    [
+     "bu",
+     3.5,
+     3.6
+    ],
+    [
+     "erişim",
+     3.64,
+     3.96
+    ],
+    [
+     "rakip",
+     4.04,
+     4.26
+    ],
+    [
+     "firmanın",
+     4.3,
+     4.64
+    ],
+    [
+     "tanıtımından",
+     4.68,
+     5.26
+    ],
+    [
+     "hemen",
+     5.36,
+     5.6
+    ],
+    [
+     "önce",
+     5.66,
+     5.82
+    ],
+    [
+     "gerçekleşmiş.",
+     5.86,
+     6.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.18,
+   "file": "episode-07/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "errors": 0,
+   "timing_cost": 0.171,
+   "duration_ratio": 1.182,
+   "words": [
+    [
+     "Dosyalara",
+     0.12,
+     0.62
+    ],
+    [
+     "yetkili",
+     0.68,
+     1.0
+    ],
+    [
+     "bir",
+     1.02,
+     1.12
+    ],
+    [
+     "kullanıcı",
+     1.18,
+     1.54
+    ],
+    [
+     "hesabından",
+     1.58,
+     2.1
+    ],
+    [
+     "giriş",
+     2.16,
+     2.36
+    ],
+    [
+     "yapılmış.",
+     2.42,
+     2.84
+    ],
+    [
+     "Üstelik",
+     3.2,
+     3.52
+    ],
+    [
+     "bu",
+     3.56,
+     3.64
+    ],
+    [
+     "erişim",
+     3.7,
+     4.04
+    ],
+    [
+     "rakip",
+     4.18,
+     4.42
+    ],
+    [
+     "firmanın",
+     4.48,
+     4.82
+    ],
+    [
+     "tanıtımından",
+     4.86,
+     5.44
+    ],
+    [
+     "hemen",
+     5.54,
+     5.76
+    ],
+    [
+     "önce",
+     5.8,
+     5.98
+    ],
+    [
+     "gerçekleşmiş.",
+     6.02,
+     6.74
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "errors": 0,
+   "timing_cost": 0.194,
+   "duration_ratio": 1.097,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.18
+    ],
+    [
+     "durumda",
+     0.22,
+     0.56
+    ],
+    [
+     "mali",
+     0.6,
+     0.86
+    ],
+    [
+     "kayıtlarımızı",
+     0.92,
+     1.48
+    ],
+    [
+     "da",
+     1.5,
+     1.58
+    ],
+    [
+     "kontrol",
+     1.64,
+     1.96
+    ],
+    [
+     "etmemiz",
+     2.02,
+     2.34
+    ],
+    [
+     "gerekiyor.",
+     2.38,
+     2.78
+    ],
+    [
+     "Belki",
+     3.22,
+     3.5
+    ],
+    [
+     "başka",
+     3.54,
+     3.8
+    ],
+    [
+     "bilgiler",
+     3.84,
+     4.2
+    ],
+    [
+     "de",
+     4.24,
+     4.32
+    ],
+    [
+     "dışarı",
+     4.34,
+     4.62
+    ],
+    [
+     "aktarılmıştır.",
+     4.66,
+     5.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.1,
+   "file": "episode-07/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "errors": 0,
+   "timing_cost": 0.173,
+   "duration_ratio": 1.092,
+   "words": [
+    [
+     "Bu",
+     0.12,
+     0.2
+    ],
+    [
+     "durumda",
+     0.24,
+     0.56
+    ],
+    [
+     "mali",
+     0.62,
+     0.86
+    ],
+    [
+     "kayıtlarımızı",
+     0.92,
+     1.46
+    ],
+    [
+     "da",
+     1.48,
+     1.56
+    ],
+    [
+     "kontrol",
+     1.6,
+     1.92
+    ],
+    [
+     "etmemiz",
+     1.98,
+     2.28
+    ],
+    [
+     "gerekiyor.",
+     2.32,
+     2.72
+    ],
+    [
+     "Belki",
+     3.14,
+     3.48
+    ],
+    [
+     "başka",
+     3.54,
+     3.8
+    ],
+    [
+     "bilgiler",
+     3.84,
+     4.2
+    ],
+    [
+     "de",
+     4.24,
+     4.3
+    ],
+    [
+     "dışarı",
+     4.34,
+     4.6
+    ],
+    [
+     "aktarılmıştır.",
+     4.66,
+     5.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.1,
+   "file": "episode-07/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "errors": 0,
+   "timing_cost": 0.17,
+   "duration_ratio": 1.067,
+   "words": [
+    [
+     "Bu",
+     0.12,
+     0.18
+    ],
+    [
+     "durumda",
+     0.22,
+     0.54
+    ],
+    [
+     "mali",
+     0.6,
+     0.88
+    ],
+    [
+     "kayıtlarımızı",
+     0.92,
+     1.46
+    ],
+    [
+     "da",
+     1.48,
+     1.56
+    ],
+    [
+     "kontrol",
+     1.6,
+     1.92
+    ],
+    [
+     "etmemiz",
+     1.96,
+     2.28
+    ],
+    [
+     "gerekiyor.",
+     2.32,
+     2.78
+    ],
+    [
+     "Belki",
+     3.14,
+     3.4
+    ],
+    [
+     "başka",
+     3.44,
+     3.7
+    ],
+    [
+     "bilgiler",
+     3.72,
+     4.08
+    ],
+    [
+     "de",
+     4.12,
+     4.2
+    ],
+    [
+     "dışarı",
+     4.24,
+     4.48
+    ],
+    [
+     "aktarılmıştır.",
+     4.54,
+     5.2
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "errors": 0,
+   "timing_cost": 0.122,
+   "duration_ratio": 1.074,
+   "words": [
+    [
+     "Üretim",
+     0.14,
+     0.42
+    ],
+    [
+     "bölümündeki",
+     0.46,
+     0.88
+    ],
+    [
+     "dosyaları",
+     0.92,
+     1.36
+    ],
+    [
+     "yeniden",
+     1.4,
+     1.72
+    ],
+    [
+     "kontrol",
+     1.78,
+     2.1
+    ],
+    [
+     "edeceğim.",
+     2.16,
+     2.46
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.07,
+   "file": "episode-07/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "errors": 0,
+   "timing_cost": 0.136,
+   "duration_ratio": 1.083,
+   "words": [
+    [
+     "Üretim",
+     0.06,
+     0.34
+    ],
+    [
+     "bölümündeki",
+     0.38,
+     0.8
+    ],
+    [
+     "dosyaları",
+     0.84,
+     1.28
+    ],
+    [
+     "yeniden",
+     1.32,
+     1.64
+    ],
+    [
+     "kontrol",
+     1.7,
+     2.02
+    ],
+    [
+     "edeceğim.",
+     2.08,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.07,
+   "file": "episode-07/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "errors": 0,
+   "timing_cost": 0.109,
+   "duration_ratio": 1.074,
+   "words": [
+    [
+     "Üretim",
+     0.06,
+     0.32
+    ],
+    [
+     "bölümündeki",
+     0.38,
+     0.8
+    ],
+    [
+     "dosyaları",
+     0.84,
+     1.28
+    ],
+    [
+     "yeniden",
+     1.34,
+     1.66
+    ],
+    [
+     "kontrol",
+     1.7,
+     2.04
+    ],
+    [
+     "edeceğim.",
+     2.1,
+     2.38
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.275,
+   "duration_ratio": 1.271,
+   "words": [
+    [
+     "Ben",
+     0.1,
+     0.24
+    ],
+    [
+     "de",
+     0.28,
+     0.34
+    ],
+    [
+     "müşteri",
+     0.38,
+     0.68
+    ],
+    [
+     "tarafındaki",
+     0.72,
+     1.2
+    ],
+    [
+     "gelişmeleri",
+     1.24,
+     1.74
+    ],
+    [
+     "takip",
+     1.8,
+     2.06
+    ],
+    [
+     "edeceğim.",
+     2.12,
+     2.5
+    ],
+    [
+     "Rakip",
+     2.82,
+     3.06
+    ],
+    [
+     "firmanın",
+     3.12,
+     3.46
+    ],
+    [
+     "tanıtımından",
+     3.5,
+     4.04
+    ],
+    [
+     "sonra",
+     4.12,
+     4.32
+    ],
+    [
+     "gelen",
+     4.38,
+     4.6
+    ],
+    [
+     "tepkileri",
+     4.64,
+     5.06
+    ],
+    [
+     "öğrenmemiz",
+     5.12,
+     5.6
+    ],
+    [
+     "gerekiyor.",
+     5.64,
+     6.1
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.2,
+   "file": "episode-07/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.292,
+   "duration_ratio": 1.267,
+   "words": [
+    [
+     "Ben",
+     0.12,
+     0.26
+    ],
+    [
+     "de",
+     0.3,
+     0.36
+    ],
+    [
+     "müşteri",
+     0.4,
+     0.7
+    ],
+    [
+     "tarafındaki",
+     0.74,
+     1.2
+    ],
+    [
+     "gelişmeleri",
+     1.24,
+     1.74
+    ],
+    [
+     "takip",
+     1.78,
+     2.06
+    ],
+    [
+     "edeceğim.",
+     2.1,
+     2.48
+    ],
+    [
+     "Rakip",
+     2.8,
+     3.04
+    ],
+    [
+     "firmanın",
+     3.08,
+     3.44
+    ],
+    [
+     "tanıtımından",
+     3.48,
+     4.04
+    ],
+    [
+     "sonra",
+     4.1,
+     4.32
+    ],
+    [
+     "gelen",
+     4.38,
+     4.6
+    ],
+    [
+     "tepkileri",
+     4.64,
+     5.06
+    ],
+    [
+     "öğrenmemiz",
+     5.1,
+     5.6
+    ],
+    [
+     "gerekiyor.",
+     5.64,
+     6.1
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.2,
+   "file": "episode-07/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "errors": 0,
+   "timing_cost": 0.275,
+   "duration_ratio": 1.267,
+   "words": [
+    [
+     "Ben",
+     0.1,
+     0.24
+    ],
+    [
+     "de",
+     0.28,
+     0.34
+    ],
+    [
+     "müşteri",
+     0.38,
+     0.68
+    ],
+    [
+     "tarafındaki",
+     0.72,
+     1.2
+    ],
+    [
+     "gelişmeleri",
+     1.24,
+     1.74
+    ],
+    [
+     "takip",
+     1.78,
+     2.06
+    ],
+    [
+     "edeceğim.",
+     2.12,
+     2.48
+    ],
+    [
+     "Rakip",
+     2.82,
+     3.04
+    ],
+    [
+     "firmanın",
+     3.1,
+     3.44
+    ],
+    [
+     "tanıtımından",
+     3.48,
+     4.059
+    ],
+    [
+     "sonra",
+     4.12,
+     4.34
+    ],
+    [
+     "gelen",
+     4.38,
+     4.6
+    ],
+    [
+     "tepkileri",
+     4.64,
+     5.04
+    ],
+    [
+     "öğrenmemiz",
+     5.1,
+     5.56
+    ],
+    [
+     "gerekiyor.",
+     5.62,
+     6.08
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "errors": 0,
+   "timing_cost": 0.112,
+   "duration_ratio": 0.9,
+   "words": [
+    [
+     "Demek",
+     0.1,
+     0.36
+    ],
+    [
+     "ki",
+     0.4,
+     0.5
+    ],
+    [
+     "artık",
+     0.56,
+     0.86
+    ],
+    [
+     "yalnızca",
+     0.92,
+     1.34
+    ],
+    [
+     "tasarımlarımız",
+     1.38,
+     2.06
+    ],
+    [
+     "değil,",
+     2.14,
+     2.4
+    ],
+    [
+     "bütün",
+     2.64,
+     2.94
+    ],
+    [
+     "sistemimizi",
+     3.0,
+     3.58
+    ],
+    [
+     "korumalıyız.",
+     3.62,
+     4.26
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.9,
+   "file": "episode-07/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "errors": 0,
+   "timing_cost": 0.096,
+   "duration_ratio": 0.931,
+   "words": [
+    [
+     "Demek",
+     0.1,
+     0.36
+    ],
+    [
+     "ki",
+     0.4,
+     0.5
+    ],
+    [
+     "artık",
+     0.56,
+     0.84
+    ],
+    [
+     "yalnızca",
+     0.9,
+     1.34
+    ],
+    [
+     "tasarımlarımız",
+     1.38,
+     2.08
+    ],
+    [
+     "değil,",
+     2.16,
+     2.42
+    ],
+    [
+     "bütün",
+     2.74,
+     3.04
+    ],
+    [
+     "sistemimizi",
+     3.12,
+     3.68
+    ],
+    [
+     "korumalıyız.",
+     3.74,
+     4.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.9,
+   "file": "episode-07/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "errors": 0,
+   "timing_cost": 0.095,
+   "duration_ratio": 0.931,
+   "words": [
+    [
+     "Demek",
+     0.1,
+     0.36
+    ],
+    [
+     "ki",
+     0.4,
+     0.5
+    ],
+    [
+     "artık",
+     0.56,
+     0.86
+    ],
+    [
+     "yalnızca",
+     0.92,
+     1.34
+    ],
+    [
+     "tasarımlarımız",
+     1.38,
+     2.1
+    ],
+    [
+     "değil,",
+     2.16,
+     2.42
+    ],
+    [
+     "bütün",
+     2.74,
+     3.04
+    ],
+    [
+     "sistemimizi",
+     3.12,
+     3.7
+    ],
+    [
+     "korumalıyız.",
+     3.74,
+     4.4
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "errors": 0,
+   "timing_cost": 0.208,
+   "duration_ratio": 1.071,
+   "words": [
+    [
+     "Dosyalarla",
+     0.12,
+     0.76
+    ],
+    [
+     "ilgili",
+     0.8,
+     1.08
+    ],
+    [
+     "araştırma",
+     1.14,
+     1.66
+    ],
+    [
+     "ilerliyor.",
+     1.7,
+     2.36
+    ],
+    [
+     "Artık",
+     2.86,
+     3.18
+    ],
+    [
+     "daha",
+     3.38,
+     3.56
+    ],
+    [
+     "dikkatli",
+     3.6,
+     4.04
+    ],
+    [
+     "olmalısın.",
+     4.1,
+     4.62
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.07,
+   "file": "episode-07/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "errors": 0,
+   "timing_cost": 0.201,
+   "duration_ratio": 1.038,
+   "words": [
+    [
+     "Dosyalarla",
+     0.12,
+     0.74
+    ],
+    [
+     "ilgili",
+     0.8,
+     1.08
+    ],
+    [
+     "araştırma",
+     1.14,
+     1.68
+    ],
+    [
+     "ilerliyor.",
+     1.74,
+     2.44
+    ],
+    [
+     "Artık",
+     2.94,
+     3.22
+    ],
+    [
+     "daha",
+     3.26,
+     3.44
+    ],
+    [
+     "dikkatli",
+     3.48,
+     3.92
+    ],
+    [
+     "olmalısın.",
+     3.96,
+     4.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.07,
+   "file": "episode-07/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "errors": 0,
+   "timing_cost": 0.162,
+   "duration_ratio": 1.081,
+   "words": [
+    [
+     "Dosyalarla",
+     0.14,
+     0.76
+    ],
+    [
+     "ilgili",
+     0.82,
+     1.12
+    ],
+    [
+     "araştırma",
+     1.18,
+     1.74
+    ],
+    [
+     "ilerliyor.",
+     1.78,
+     2.46
+    ],
+    [
+     "Artık",
+     2.94,
+     3.24
+    ],
+    [
+     "daha",
+     3.36,
+     3.56
+    ],
+    [
+     "dikkatli",
+     3.62,
+     4.08
+    ],
+    [
+     "olmalısın.",
+     4.12,
+     4.68
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Havva Ana Hanım, sizinle konuşmamız gerekiyor.",
+   "errors": 2,
+   "timing_cost": 0.291,
+   "duration_ratio": 1.079,
+   "words": [
+    [
+     "Havana",
+     0.081,
+     0.401
+    ],
+    [
+     "Hanım,",
+     0.481,
+     0.841
+    ],
+    [
+     "sizinle",
+     1.041,
+     1.441
+    ],
+    [
+     "konuşmamız",
+     1.521,
+     1.921
+    ],
+    [
+     "gerekiyor.",
+     2.001,
+     2.801
+    ]
+   ],
+   "word_source": "tts_alignment"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.08,
+   "file": "episode-07/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Havanna Hanım, sizinle konuşmamız gerekiyor.",
+   "errors": 1,
+   "timing_cost": 0.035,
+   "duration_ratio": 0.952,
+   "words": [
+    [
+     "Havanna",
+     0.12,
+     0.46
+    ],
+    [
+     "Hanım,",
+     0.48,
+     0.74
+    ],
+    [
+     "sizinle",
+     1.08,
+     1.4
+    ],
+    [
+     "konuşmamız",
+     1.44,
+     1.94
+    ],
+    [
+     "gerekiyor.",
+     1.98,
+     2.52
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.08,
+   "file": "episode-07/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Havvanne Hanım, sizinle konuşmamız gerekiyor.",
+   "errors": 1,
+   "timing_cost": 0.08,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Havvanne",
+     0.08,
+     0.44
+    ],
+    [
+     "Hanım,",
+     0.46,
+     0.68
+    ],
+    [
+     "sizinle",
+     1.1,
+     1.44
+    ],
+    [
+     "konuşmamız",
+     1.5,
+     2.0
+    ],
+    [
+     "gerekiyor.",
+     2.04,
+     2.6
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-07/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Elbette, Venedik Hanım. Bir sorun mu var?",
+   "errors": 0,
+   "timing_cost": 0.102,
+   "duration_ratio": 1.036,
+   "words": [
+    [
+     "Elbette,",
+     0.1,
+     0.5
+    ],
+    [
+     "Venedik",
+     0.56,
+     0.9
+    ],
+    [
+     "Hanım.",
+     0.92,
+     1.16
+    ],
+    [
+     "Bir",
+     1.56,
+     1.66
+    ],
+    [
+     "sorun",
+     1.72,
+     2.0
+    ],
+    [
+     "mu",
+     2.04,
+     2.12
+    ],
+    [
+     "var?",
+     2.16,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.04,
+   "file": "episode-07/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Elbette, Venedik Hanım. Bir sorun mu var?",
+   "errors": 0,
+   "timing_cost": 0.132,
+   "duration_ratio": 1.027,
+   "words": [
+    [
+     "Elbette,",
+     0.12,
+     0.52
+    ],
+    [
+     "Venedik",
+     0.58,
+     0.9
+    ],
+    [
+     "Hanım.",
+     0.92,
+     1.2
+    ],
+    [
+     "Bir",
+     1.54,
+     1.64
+    ],
+    [
+     "sorun",
+     1.7,
+     1.96
+    ],
+    [
+     "mu",
+     2.02,
+     2.1
+    ],
+    [
+     "var?",
+     2.14,
+     2.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.04,
+   "file": "episode-07/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Elbette, Venedik Hanım. Bir sorun mu var?",
+   "errors": 0,
+   "timing_cost": 0.098,
+   "duration_ratio": 1.027,
+   "words": [
+    [
+     "Elbette,",
+     0.1,
+     0.5
+    ],
+    [
+     "Venedik",
+     0.56,
+     0.88
+    ],
+    [
+     "Hanım.",
+     0.9,
+     1.14
+    ],
+    [
+     "Bir",
+     1.54,
+     1.64
+    ],
+    [
+     "sorun",
+     1.7,
+     1.96
+    ],
+    [
+     "mu",
+     2.0,
+     2.08
+    ],
+    [
+     "var?",
+     2.14,
+     2.38
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

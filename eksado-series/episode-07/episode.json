@@ -1,0 +1,319 @@
+{
+ "episode": 7,
+ "title": "Bölüm 7",
+ "source_note": "Kaynak 1080×1920, 30 fps; görüntü değiştirilmedi, yalnızca telefon ekranındaki numara bulanıklaştırıldı (kullanıcı isteği).",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Erişim kaydı (EKSADO ofisi)",
+   "start": 0,
+   "end": 31.56
+  },
+  {
+   "id": 2,
+   "name": "Havana'ya gelen mesaj",
+   "start": 31.56,
+   "end": 46.55
+  },
+  {
+   "id": 3,
+   "name": "Venedik kapıda",
+   "start": 46.55,
+   "end": 61.6
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (yalnızca dilbilgisi düzeltmesi: 'sistemimize korunmalıyız' → 'sistemimizi korumalıyız'). Telefon mesajı ekrandaki metinle seslendirildi (EP05 kullanıcı isteğiyle aynı uygulama, gizemli telefon sesi). TTS: tempo etiketi orijinal konuşma hızına göre.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L08",
+   "L09"
+  ]
+ },
+ "duration": 61.6,
+ "fps": 30,
+ "source": "input/source_blur.mp4",
+ "no_subtitles": false,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "emotion": "Heyecanlı, acil",
+   "subtitle": "Los Angeles Bey, / bir şey daha *buldum.* | İstanbul modelinin / *üretim dosyalarına* | erişilen tarihi / *tespit ettim.*",
+   "tts_prompt": "[excited, urgent] [fast-paced] [quickly] Los Angeles Bey, bir şey daha buldum. İstanbul modelinin üretim dosyalarına erişilen tarihi tespit ettim.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     420,
+     620
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Peki kim erişmiş?",
+   "emotion": "Ciddi, meraklı",
+   "subtitle": "Peki *kim erişmiş?*",
+   "tts_prompt": "[serious, curious] [fast-paced] Peki kim erişmiş?",
+   "subtitle_layout": {
+    "margin_v": 600,
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş.",
+   "emotion": "Ciddi, endişeli",
+   "subtitle": "Dosyalara *yetkili* bir / kullanıcı hesabından | *giriş yapılmış.* | Üstelik bu erişim / rakip firmanın tanıtımından | *hemen önce* gerçekleşmiş.",
+   "tts_prompt": "[serious, concerned] [fast-paced] [quickly] Dosyalara yetkili bir kullanıcı hesabından giriş yapılmış. Üstelik bu erişim rakip firmanın tanıtımından hemen önce gerçekleşmiş."
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "roma",
+   "script": "Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "emotion": "Düşünceli, ciddi",
+   "subtitle": "Bu durumda *mali kayıtlarımızı* / da kontrol etmemiz | gerekiyor. | Belki başka bilgiler de / *dışarı aktarılmıştır.*",
+   "tts_prompt": "[thoughtful, serious] [fast-paced] [quickly] Bu durumda mali kayıtlarımızı da kontrol etmemiz gerekiyor. Belki başka bilgiler de dışarı aktarılmıştır.",
+   "subtitle_layout": {
+    "margin_v": [
+     390,
+     390,
+     420
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L05",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Üretim bölümündeki dosyaları yeniden kontrol edeceğim.",
+   "emotion": "Kararlı",
+   "subtitle": "Üretim bölümündeki / dosyaları *yeniden* | *kontrol edeceğim.*",
+   "tts_prompt": "[determined] [fast-paced] [quickly] Üretim bölümündeki dosyaları yeniden kontrol edeceğim."
+  },
+  {
+   "id": "L06",
+   "scene": 1,
+   "character": "paris",
+   "script": "Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor.",
+   "emotion": "Kararlı, odaklı",
+   "subtitle": "Ben de müşteri tarafındaki / gelişmeleri *takip edeceğim.* | Rakip firmanın / tanıtımından sonra | gelen *tepkileri* / öğrenmemiz gerekiyor.",
+   "tts_prompt": "[determined, focused] [fast-paced] [quickly] Ben de müşteri tarafındaki gelişmeleri takip edeceğim. Rakip firmanın tanıtımından sonra gelen tepkileri öğrenmemiz gerekiyor."
+  },
+  {
+   "id": "L07",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız.",
+   "emotion": "Kararlı, ciddi",
+   "subtitle": "Demek ki artık / yalnızca *tasarımlarımız* değil, | *bütün sistemimizi* / *korumalıyız.*",
+   "tts_prompt": "[resolute, serious] [fast-paced] Demek ki artık yalnızca tasarımlarımız değil, bütün sistemimizi korumalıyız."
+  },
+  {
+   "id": "L08",
+   "scene": 2,
+   "character": "gizemli_arayan",
+   "script": "Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın.",
+   "emotion": "Sakin, gizemli, tehditkâr (telefon mesajı)",
+   "fx": "phone_light",
+   "subtitle": "Dosyalarla ilgili / araştırma *ilerliyor.* | Artık daha / *dikkatli olmalısın.*",
+   "tts_prompt": "[calm, mysterious, menacing] Dosyalarla ilgili araştırma ilerliyor. Artık daha dikkatli olmalısın."
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Havana Hanım, sizinle konuşmamız gerekiyor.",
+   "emotion": "Ciddi, resmi",
+   "subtitle": "Havana Hanım, | sizinle / *konuşmamız gerekiyor.*",
+   "tts_prompt": "[serious, formal] [fast-paced] Havana Hanım, sizinle konuşmamız gerekiyor.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     560
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "havana",
+   "script": "Elbette Venedik Hanım. Bir sorun mu var?",
+   "emotion": "Sakin görünmeye çalışan, tedirgin",
+   "subtitle": "Elbette Venedik Hanım. | Bir sorun mu var?",
+   "tts_prompt": "[calm, slightly nervous] [fast-paced] Elbette Venedik Hanım. Bir sorun mu var?",
+   "subtitle_layout": {
+    "margin_v": [
+     540,
+     540
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
+  }
+ ],
+ "blur_regions": [
+  {
+   "_note": "Telefon numarası (yakın plan)",
+   "t0": 36.25,
+   "t1": 41.27,
+   "ref_t": 38.5,
+   "template": [
+    480,
+    545,
+    745,
+    690
+   ],
+   "blur": [
+    490,
+    632,
+    740,
+    688
+   ],
+   "pad": 8
+  },
+  {
+   "_note": "Telefon numarası (masadaki telefon; kamera yaklaşıyor, numara eğik) - anahtar kare dörtgen maske",
+   "t0": 58.58,
+   "t1": 61.25,
+   "pad": 5,
+   "poly_keys": [
+    [
+     58.6,
+     [
+      [
+       617,
+       953
+      ],
+      [
+       730,
+       965
+      ],
+      [
+       730,
+       973
+      ],
+      [
+       617,
+       962
+      ]
+     ]
+    ],
+    [
+     59.5,
+     [
+      [
+       617,
+       930
+      ],
+      [
+       747,
+       945
+      ],
+      [
+       747,
+       955
+      ],
+      [
+       617,
+       940
+      ]
+     ]
+    ],
+    [
+     60.0,
+     [
+      [
+       622,
+       920
+      ],
+      [
+       763,
+       937
+      ],
+      [
+       763,
+       947
+      ],
+      [
+       622,
+       930
+      ]
+     ]
+    ],
+    [
+     60.5,
+     [
+      [
+       627,
+       907
+      ],
+      [
+       780,
+       927
+      ],
+      [
+       780,
+       937
+      ],
+      [
+       627,
+       917
+      ]
+     ]
+    ],
+    [
+     61.25,
+     [
+      [
+       633,
+       891
+      ],
+      [
+       802,
+       914
+      ],
+      [
+       802,
+       926
+      ],
+      [
+       633,
+       903
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 60.0,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 60.2,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

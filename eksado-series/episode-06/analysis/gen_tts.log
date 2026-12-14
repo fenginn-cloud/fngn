@@ -1,0 +1,39 @@
+L01 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.91 zaman 0.1 | Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.
+L01 t2 eleven_v4 stab=0.45 hız=0.92 hata 0 süre oranı 0.92 zaman 0.077 | Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.
+L01 t3 eleven_v4 stab=0.55 hız=0.92 hata 0 süre oranı 0.91 zaman 0.079 | Los Angeles Bey, karşılaştırmayı tamamladım. Rakip firmanın tanıttığı model, İstanbul'un tasarımının birebir kopyası.
+L02 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.9 zaman 0.121 | Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.
+L02 t2 eleven_v4 stab=0.45 hız=0.9 hata 0 süre oranı 0.9 zaman 0.107 | Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.
+L02 t3 eleven_v4 stab=0.55 hız=0.9 hata 0 süre oranı 0.9 zaman 0.136 | Yani, bizim modelimizi alıp kendi ürünleriymiş gibi tanıttılar.
+L03 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.86 zaman 0.134 | Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.
+L03 t2 eleven_v4 stab=0.45 hız=0.86 hata 0 süre oranı 0.86 zaman 0.172 | Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.
+L03 t3 eleven_v4 stab=0.55 hız=0.86 hata 0 süre oranı 0.84 zaman 0.176 | Bu durum müşterilerimizin gözünde de bizi zor durumda bırakabilir. İnsanlar hangisinin orijinal olduğunu sorgulamaya başlayacak.
+L04 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.56 zaman 0.458 | Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.
+L04 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.54 zaman 0.47 | Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.
+L04 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.58 zaman 0.475 | Dış görünüşü kopyalamışlar ama kullandıkları malzemeler aynı değil. Yalıtım ve bağlantı noktaları üretim standartlarımızın gerisinde.
+L05 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.52 zaman 0.433 | Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.
+L05 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.51 zaman 0.422 | Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.
+L05 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.49 zaman 0.402 | Maliyet kayıtlarını da inceledim. Aynı kaliteyi sunmaları mümkün görünmüyor. Bazı malzemelerde ciddi farklılıklar var.
+L06 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.38 zaman 0.49 | Peki müşteriler bu farkı nasıl anlayacak?
+L06 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.37 zaman 0.401 | Peki müşteriler bu farkı nasıl anlayacak?
+L06 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.36 zaman 0.467 | Peki müşteriler bu farkı nasıl anlayacak?
+L07 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.64 zaman 0.604 | Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.
+L07 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.62 zaman 0.582 | Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.
+L07 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.59 zaman 0.574 | Gerçek kalite yalnızca fotoğraflarda belli olmaz. Üretimde, kullanımda ve zamanla kendini gösterir.
+L08 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.39 zaman 0.311 | Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.
+L08 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.41 zaman 0.36 | Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.
+L08 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.42 zaman 0.387 | Üstelik üretim detaylarımızın bazılarını da ele geçirmişler. Bu bilgiler sıradan bir tanıtım dosyasında bulunmuyor.
+L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.98 zaman 0.058 | Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.
+L09 t2 eleven_v4 stab=0.45 hız=0.98 hata 0 süre oranı 0.97 zaman 0.079 | Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.
+L09 t3 eleven_v4 stab=0.55 hız=0.98 hata 0 süre oranı 0.96 zaman 0.07 | Sonunda İstanbul modelini de geride bıraktık. Artık piyasada bizim ürünümüz konuşulacak.
+L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.94 zaman 0.147 | Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.
+L10 t2 eleven_v4 stab=0.45 hız=0.94 hata 0 süre oranı 0.95 zaman 0.133 | Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.
+L10 t3 eleven_v4 stab=0.55 hız=0.94 hata 0 süre oranı 0.95 zaman 0.136 | Ama üretimde bazı eksikliklerimiz var. Malzemeler ve işçilik orijinaliyle aynı değil.
+L11 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.96 zaman 0.052 | Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.
+L11 t2 eleven_v4 stab=0.45 hız=0.96 hata 0 süre oranı 0.94 zaman 0.101 | Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.
+L11 t3 eleven_v4 stab=0.55 hız=0.96 hata 0 süre oranı 0.96 zaman 0.062 | Kimse bunları fark etmez. Önemli olan önce piyasaya çıkmak.
+L12 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.91 zaman 0.227 | Peki ya kalite?
+L12 t2 eleven_v4 stab=0.45 hız=0.91 hata 0 süre oranı 0.91 zaman 0.241 | Peki ya kalite?
+L12 t3 eleven_v4 stab=0.55 hız=0.91 hata 0 süre oranı 0.87 zaman 0.279 | Peki ya kalite?
+L13 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.09 zaman 0.105 | Sen sadece işini yap.
+L13 t2 eleven_v4 stab=0.45 hız=1.09 hata 0 süre oranı 1.05 zaman 0.077 | Sen sadece işini yap.
+L13 t3 eleven_v4 stab=0.55 hız=1.09 hata 0 süre oranı 1.07 zaman 0.14 | Sen sadece işini yap.
