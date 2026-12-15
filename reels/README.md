@@ -153,6 +153,9 @@ natural keywords, menu links, clear next step. Background tints green on "Yap" a
 avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
 `music23.mp3`.
 
+### Reel 26 — Liste, hızlı kurgu (Reel26-Liste)
+Reel 23 ile aynı hizmet sayfası kontrol listesi; konuşan kafa yok, seslendirme sıkılaştırıldı (84 sn → 60 sn). Reel 19 görünümü: kâğıt zemin, kelime kelime bulanıktan netleşen altyazı, turuncu serif anahtar kelimeler, nokta (halftone) geçişleri, "yapma" damgalarında sarsıntı; referanstaki yap/yapma yeşil-kırmızı ton ve etiketler. Dosyalar: `words26.ts`, `public/vo26.mp3`, `public/music26.mp3`. Çıktı: `fngn-reel-26-liste-hizli.mp4`.
+
 ### Reel 25 — Yapay zekânın baktığı 30 yer (Reel25-Otuz)
 "ChatGPT bir işletmeyi önermeden önce bu 30 yere bakıyor": Türkiye'ye uyarlanmış 30 maddelik liste okundukça doluyor; web sitesi sadece bir parça; CTA yorumlara GÖRÜNÜR; sonda yapay zekâya "Eksik olduğumuz her yeri bul." Koyu ızgara, yuvarlak avatar (MOUTH25). Dosyalar: `words25.ts`, `public/vo25.mp3`, `public/music25.mp3`. Çıktı: `fngn-reel-25-otuz.mp4`.
 
