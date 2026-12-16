@@ -33,6 +33,13 @@ const en = {
     imageAlt: "FNGN Digital work",
   },
   agency: {
+    video: {
+      label: "FNGN Digital intro video",
+      play: "Play the FNGN Digital intro video",
+      cta: "Watch the intro",
+      duration: "1:26",
+      unsupported: "Your browser cannot play this video.",
+    },
     heroCards: [
       { value: 100, suffix: "+", label: "Web projects" },
       { value: 20, suffix: "+", label: "Brand identities" },
@@ -336,6 +343,13 @@ const tr: Dict = {
     imageAlt: "FNGN Digital çalışmaları",
   },
   agency: {
+    video: {
+      label: "FNGN Digital tanıtım videosu",
+      play: "FNGN Digital tanıtım videosunu oynat",
+      cta: "Tanıtımı izle",
+      duration: "1:26",
+      unsupported: "Tarayıcınız bu videoyu oynatamıyor.",
+    },
     heroCards: [
       { value: 100, suffix: "+", label: "Web projesi" },
       { value: 20, suffix: "+", label: "Marka kimliği" },

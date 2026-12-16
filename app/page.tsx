@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
+import { IntroVideo } from "@/components/IntroVideo";
 import { ClientStrip } from "@/components/ClientStrip";
 import { Manifesto } from "@/components/Manifesto";
 import { ServicesAccordion } from "@/components/ServicesAccordion";
@@ -22,6 +23,7 @@ export default function Home() {
       <Navbar />
       <main id="main">
         <Hero />
+        <IntroVideo />
         <ClientStrip />
         <Manifesto />
         <ServicesAccordion />
