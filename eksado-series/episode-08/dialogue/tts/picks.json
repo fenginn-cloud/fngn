@@ -680,6 +680,326 @@
      7.2
     ]
    ]
+  },
+  "L10": {
+   "voice": "Alp",
+   "voice_id": "HV5rAif1q1ITHdvxqyMw",
+   "take": 2,
+   "prompt": "[serious, grave] [fast-paced] [quickly] Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.05,
+   "pronunciation_errors": 0,
+   "heard": "Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Rakip",
+     0.1,
+     0.34
+    ],
+    [
+     "firmayla",
+     0.4,
+     0.76
+    ],
+    [
+     "bağlantılı",
+     0.8,
+     1.28
+    ],
+    [
+     "ödeme",
+     1.34,
+     1.58
+    ],
+    [
+     "kayıtları",
+     1.62,
+     2.0
+    ],
+    [
+     "da",
+     2.04,
+     2.16
+    ],
+    [
+     "aynı",
+     2.24,
+     2.46
+    ],
+    [
+     "tarihlerle",
+     2.5,
+     3.02
+    ],
+    [
+     "örtüşüyor.",
+     3.06,
+     3.52
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 3,
+   "prompt": "[shocked, grave] [fast-paced] Tasarımları rakip firmaya gönderen kişi. Havana.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.99,
+   "pronunciation_errors": 0,
+   "heard": "Tasarımları rakip firmaya gönderen kişi Havana.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Tasarımları",
+     0.12,
+     0.74
+    ],
+    [
+     "rakip",
+     0.8,
+     1.06
+    ],
+    [
+     "firmaya",
+     1.1,
+     1.44
+    ],
+    [
+     "gönderen",
+     1.48,
+     1.88
+    ],
+    [
+     "kişi",
+     1.92,
+     2.18
+    ],
+    [
+     "Havana.",
+     2.66,
+     3.14
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[disappointed, serious] Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Demek",
+     0.2,
+     0.5
+    ],
+    [
+     "ki",
+     0.54,
+     0.64
+    ],
+    [
+     "aradığımız",
+     0.68,
+     1.2
+    ],
+    [
+     "kişi",
+     1.26,
+     1.54
+    ],
+    [
+     "en",
+     1.78,
+     1.92
+    ],
+    [
+     "başından",
+     1.96,
+     2.42
+    ],
+    [
+     "beri",
+     2.48,
+     2.68
+    ],
+    [
+     "ekibimizin",
+     2.74,
+     3.26
+    ],
+    [
+     "içindeymiş.",
+     3.32,
+     3.98
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 2,
+   "prompt": "[worried, anxious] [fast-paced] [quickly] Havana Hanım gitmiş, telefonu da kapalı.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.12,
+   "pronunciation_errors": 0,
+   "heard": "Havvan Hanım gitmiş. Telefonu da kapalı.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Havvan",
+     0.16,
+     0.46
+    ],
+    [
+     "Hanım",
+     0.56,
+     0.76
+    ],
+    [
+     "gitmiş.",
+     0.82,
+     1.26
+    ],
+    [
+     "Telefonu",
+     1.52,
+     1.9
+    ],
+    [
+     "da",
+     1.94,
+     2.02
+    ],
+    [
+     "kapalı.",
+     2.06,
+     2.44
+    ]
+   ],
+   "note": "Tek başına dinletildiğinde Scribe 'Havana'yı 'Havva/Havvan' yazıyor (orijinal seste de aynı durum). Bağlam testinde (L11+L12 ardından, Scribe 2 tur) bu take ve tüm aday take'ler 2/2 'Havana Hanım' duyuldu; en iyi zamanlamalı take korundu."
+  },
+  "L14": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[hurt, disappointed] [fast-paced] [quickly] Bizi yarı yolda bıraktı.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bizi yarı yolda bıraktı.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bizi",
+     0.1,
+     0.32
+    ],
+    [
+     "yarı",
+     0.38,
+     0.54
+    ],
+    [
+     "yolda",
+     0.6,
+     0.84
+    ],
+    [
+     "bıraktı.",
+     0.88,
+     1.3
+    ]
+   ]
+  },
+  "L15": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[determined, firm] [fast-paced] Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.92,
+   "pronunciation_errors": 0,
+   "heard": "Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Artık",
+     0.14,
+     0.42
+    ],
+    [
+     "elimizde",
+     0.48,
+     0.86
+    ],
+    [
+     "yeterli",
+     0.9,
+     1.24
+    ],
+    [
+     "kanıt",
+     1.28,
+     1.52
+    ],
+    [
+     "var.",
+     1.58,
+     1.76
+    ],
+    [
+     "Hiçbir",
+     2.16,
+     2.48
+    ],
+    [
+     "kaydı",
+     2.58,
+     2.84
+    ],
+    [
+     "kaybetmeyin.",
+     2.88,
+     3.46
+    ],
+    [
+     "Bu",
+     3.78,
+     3.86
+    ],
+    [
+     "konuyu",
+     3.92,
+     4.24
+    ],
+    [
+     "hukuki",
+     4.28,
+     4.72
+    ],
+    [
+     "sürece",
+     4.78,
+     5.08
+    ],
+    [
+     "taşıyoruz.",
+     5.14,
+     5.68
+    ]
+   ]
   }
  }
 }

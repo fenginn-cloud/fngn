@@ -110,7 +110,15 @@
    "script": "Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.",
    "emotion": "Sıcak, takdir eden",
    "subtitle": "Bir şirketin gücü / onu yönetenlerin | *vizyonuyla büyür.* | Venedik bu başarının / en *önemli* parçalarından biri.",
-   "tts_prompt": "[warm, respectful] [fast-paced] [quickly] Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri."
+   "tts_prompt": "[warm, respectful] [fast-paced] [quickly] Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.",
+   "subtitle_layout": {
+    "margin_v": [
+     380,
+     380,
+     420
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
   },
   {
    "id": "L08",
@@ -137,7 +145,14 @@
    "script": "Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.",
    "emotion": "Ciddi, ağır",
    "subtitle": "Rakip firmayla bağlantılı / *ödeme kayıtları* da | aynı tarihlerle / *örtüşüyor.*",
-   "tts_prompt": "[serious, grave] [fast-paced] [quickly] Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor."
+   "tts_prompt": "[serious, grave] [fast-paced] [quickly] Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     380
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
   },
   {
    "id": "L11",
@@ -155,7 +170,14 @@
    "script": "Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.",
    "emotion": "Hayal kırıklığı, ciddi",
    "subtitle": "Demek ki aradığımız kişi | en başından beri / *ekibimizin içindeymiş.*",
-   "tts_prompt": "[disappointed, serious] Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş."
+   "tts_prompt": "[disappointed, serious] Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     640
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
   },
   {
    "id": "L13",
@@ -182,7 +204,15 @@
    "script": "Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.",
    "emotion": "Kararlı, sert",
    "subtitle": "Artık elimizde / *yeterli kanıt* var. | Hiçbir kaydı / *kaybetmeyin.* | Bu konuyu / *hukuki sürece* taşıyoruz.",
-   "tts_prompt": "[determined, firm] [fast-paced] Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz."
+   "tts_prompt": "[determined, firm] [fast-paced] Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.",
+   "subtitle_layout": {
+    "margin_v": [
+     720,
+     720,
+     720
+    ],
+    "_note": "isim etiketini kapatmamak için"
+   }
   }
  ],
  "end_card": [

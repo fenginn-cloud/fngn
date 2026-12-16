@@ -26,3 +26,20 @@ L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.115 | Los An
 L09 t2 eleven_v4 stab=0.45 hız=1.05 hata 0 süre oranı 1.06 zaman 0.106 | Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.
 L09 t3 eleven_v4 stab=0.55 hız=1.05 hata 0 süre oranı 1.05 zaman 0.123 | Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.
 L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.111 | Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.
+L10 t2 eleven_v4 stab=0.45 hız=1.05 hata 0 süre oranı 1.01 zaman 0.053 | Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.
+L10 t3 eleven_v4 stab=0.55 hız=1.05 hata 0 süre oranı 1.05 zaman 0.077 | Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.
+L11 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.99 zaman 0.094 | Tasarımları rakip firmaya gönderen kişi Havana.
+L11 t2 eleven_v4 stab=0.45 hız=0.99 hata 0 süre oranı 1.03 zaman 0.137 | Tasarımları rakip firmaya gönderen kişi Havana.
+L11 t3 eleven_v4 stab=0.55 hız=0.99 hata 0 süre oranı 1.01 zaman 0.083 | Tasarımları rakip firmaya gönderen kişi Havana.
+L12 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.81 zaman 0.192 | Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.
+L12 t2 eleven_v4 stab=0.45 hız=0.81 hata 0 süre oranı 0.81 zaman 0.223 | Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.
+L12 t3 eleven_v4 stab=0.55 hız=0.81 hata 0 süre oranı 0.81 zaman 0.247 | Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.
+L13 t1 eleven_v4 stab=0.5 hız=1.0 hata 1 süre oranı 1.12 zaman 0.151 | Havva Hanım gitmiş. Telefonu da kapalı.
+L13 t2 eleven_v4 stab=0.45 hız=1.12 hata 1 süre oranı 1.11 zaman 0.086 | Havvan Hanım gitmiş. Telefonu da kapalı.
+L13 t3 eleven_v4 stab=0.55 hız=1.12 hata 1 süre oranı 1.13 zaman 0.126 | Havvan Hanım gitmiş. Telefonu da kapalı.
+L14 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.95 zaman 0.058 | Bizi yarı yolda bıraktı.
+L14 t2 eleven_v4 stab=0.45 hız=0.95 hata 0 süre oranı 0.97 zaman 0.089 | Bizi yarı yolda bıraktı.
+L14 t3 eleven_v4 stab=0.55 hız=0.95 hata 0 süre oranı 0.95 zaman 0.086 | Bizi yarı yolda bıraktı.
+L15 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.92 zaman 0.073 | Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.
+L15 t2 eleven_v4 stab=0.45 hız=0.92 hata 0 süre oranı 0.92 zaman 0.06 | Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.
+L15 t3 eleven_v4 stab=0.55 hız=0.92 hata 0 süre oranı 0.9 zaman 0.091 | Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.
