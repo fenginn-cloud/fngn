@@ -153,6 +153,9 @@ natural keywords, menu links, clear next step. Background tints green on "Yap" a
 avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
 `music23.mp3`.
 
+### Reel 27 — Sızıntı (Reel27-Sizinti)
+"Diyelim ki bu hafta sitene 100 kişi girdi. Sadece üçü randevu aldı." Site = su kaçıran boru: ziyaretçiler akıyor, 4 sızıntı (belirsiz başlık, 9 linkli menü, gömülü fiyat, 10 soruluk form) çukura döküyor, her biri çözümüyle kapanıyor, aynı 100 kişi → 12 randevu. Sonu FNGN teklifi: "Sızıntısız siteyi biz kuralım", DM SIZINTI. Sızıntıda lacivert, çözümde açık zemin; halftone geçiş ve sarsıntı. Dosyalar: `words27.ts`, `public/vo27.mp3`, `public/music27.mp3`. Çıktı: `fngn-reel-27-sizinti.mp4`.
+
 ### Reel 26 — Liste, hızlı kurgu (Reel26-Liste)
 Reel 23 ile aynı hizmet sayfası kontrol listesi; konuşan kafa yok, seslendirme sıkılaştırıldı (84 sn → 60 sn). Reel 19 görünümü: kâğıt zemin, kelime kelime bulanıktan netleşen altyazı, turuncu serif anahtar kelimeler, nokta (halftone) geçişleri, "yapma" damgalarında sarsıntı; referanstaki yap/yapma yeşil-kırmızı ton ve etiketler. Dosyalar: `words26.ts`, `public/vo26.mp3`, `public/music26.mp3`. Çıktı: `fngn-reel-26-liste-hizli.mp4`.
 
