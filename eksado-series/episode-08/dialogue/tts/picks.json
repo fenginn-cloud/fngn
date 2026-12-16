@@ -1,0 +1,685 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[excited, happy] [fast-paced] [quickly] Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Son",
+     0.16,
+     0.34
+    ],
+    [
+     "müşteri",
+     0.4,
+     0.72
+    ],
+    [
+     "yorumlarına",
+     0.76,
+     1.22
+    ],
+    [
+     "baktım.",
+     1.24,
+     1.6
+    ],
+    [
+     "Herkes",
+     1.9,
+     2.26
+    ],
+    [
+     "özellikle",
+     2.32,
+     2.8
+    ],
+    [
+     "işçilikten,",
+     2.86,
+     3.5
+    ],
+    [
+     "yalıtımdan",
+     3.62,
+     4.2
+    ],
+    [
+     "ve",
+     4.24,
+     4.3
+    ],
+    [
+     "kullanılan",
+     4.38,
+     4.86
+    ],
+    [
+     "malzemelerin",
+     4.92,
+     5.48
+    ],
+    [
+     "kalitesinden",
+     5.52,
+     6.12
+    ],
+    [
+     "bahsediyor.",
+     6.18,
+     6.76
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[warm, cheerful] [fast-paced] [quickly] Bir müşteri şöyle yazmış: Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bir müşteri şöyle yazmış: \"Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz.\"",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bir",
+     0.1,
+     0.2
+    ],
+    [
+     "müşteri",
+     0.26,
+     0.62
+    ],
+    [
+     "şöyle",
+     0.68,
+     0.94
+    ],
+    [
+     "yazmış:",
+     1.0,
+     1.4
+    ],
+    [
+     "\"Aylar",
+     1.76,
+     2.08
+    ],
+    [
+     "geçmesine",
+     2.16,
+     2.66
+    ],
+    [
+     "rağmen",
+     2.7,
+     3.06
+    ],
+    [
+     "ilk",
+     3.2,
+     3.34
+    ],
+    [
+     "günkü",
+     3.38,
+     3.62
+    ],
+    [
+     "konforunu",
+     3.66,
+     4.14
+    ],
+    [
+     "koruyor.",
+     4.2,
+     4.54
+    ],
+    [
+     "İyi",
+     4.84,
+     4.92
+    ],
+    [
+     "ki",
+     4.98,
+     5.06
+    ],
+    [
+     "tercih",
+     5.1,
+     5.44
+    ],
+    [
+     "etmişiz.\"",
+     5.48,
+     6.0
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 3,
+   "prompt": "[proud, confident] [fast-paced] [quickly] Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.2,
+   "pronunciation_errors": 0,
+   "heard": "Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çünkü",
+     0.12,
+     0.36
+    ],
+    [
+     "biz",
+     0.4,
+     0.6
+    ],
+    [
+     "yalnızca",
+     0.66,
+     1.06
+    ],
+    [
+     "güzel",
+     1.12,
+     1.38
+    ],
+    [
+     "görünen",
+     1.42,
+     1.74
+    ],
+    [
+     "yapılar",
+     1.78,
+     2.06
+    ],
+    [
+     "üretmiyoruz.",
+     2.14,
+     2.74
+    ],
+    [
+     "Her",
+     3.02,
+     3.12
+    ],
+    [
+     "ayrıntının",
+     3.2,
+     3.64
+    ],
+    [
+     "arkasında",
+     3.7,
+     4.32
+    ],
+    [
+     "emek",
+     4.4,
+     4.7
+    ],
+    [
+     "ve",
+     4.74,
+     4.82
+    ],
+    [
+     "kalite",
+     4.92,
+     5.26
+    ],
+    [
+     "var.",
+     5.32,
+     5.54
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 2,
+   "prompt": "[proud, satisfied] [fast-paced] [quickly] İşte bizi taklit edemeyecekleri nokta tam olarak burası.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.08,
+   "pronunciation_errors": 0,
+   "heard": "İşte bizi taklit edemeyecekleri nokta tam olarak burası.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "İşte",
+     0.08,
+     0.32
+    ],
+    [
+     "bizi",
+     0.42,
+     0.64
+    ],
+    [
+     "taklit",
+     0.68,
+     1.0
+    ],
+    [
+     "edemeyecekleri",
+     1.04,
+     1.7
+    ],
+    [
+     "nokta",
+     1.74,
+     2.02
+    ],
+    [
+     "tam",
+     2.2,
+     2.36
+    ],
+    [
+     "olarak",
+     2.4,
+     2.74
+    ],
+    [
+     "burası.",
+     2.78,
+     3.18
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 1,
+   "prompt": "[admiring, cheerful] [fast-paced] [quickly] Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik",
+     0.16,
+     0.48
+    ],
+    [
+     "Hanım",
+     0.5,
+     0.7
+    ],
+    [
+     "hakkında",
+     0.74,
+     1.1
+    ],
+    [
+     "da",
+     1.12,
+     1.24
+    ],
+    [
+     "çok",
+     1.3,
+     1.48
+    ],
+    [
+     "güzel",
+     1.54,
+     1.84
+    ],
+    [
+     "yorumlar",
+     1.9,
+     2.32
+    ],
+    [
+     "var.",
+     2.38,
+     2.58
+    ],
+    [
+     "Başarılı",
+     2.9,
+     3.3
+    ],
+    [
+     "bir",
+     3.34,
+     3.44
+    ],
+    [
+     "kadın",
+     3.48,
+     3.72
+    ],
+    [
+     "girişimci",
+     3.76,
+     4.2
+    ],
+    [
+     "olarak",
+     4.26,
+     4.6
+    ],
+    [
+     "sektörde",
+     4.66,
+     5.1
+    ],
+    [
+     "ortaya",
+     5.16,
+     5.44
+    ],
+    [
+     "koyduğu",
+     5.5,
+     5.84
+    ],
+    [
+     "vizyon",
+     5.88,
+     6.22
+    ],
+    [
+     "takdir",
+     6.28,
+     6.58
+    ],
+    [
+     "ediliyor.",
+     6.64,
+     7.04
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 1,
+   "prompt": "[proud, upbeat] [fast-paced] [quickly] Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Sadece",
+     0.28,
+     0.66
+    ],
+    [
+     "ürünlerimiz",
+     0.72,
+     1.2
+    ],
+    [
+     "değil,",
+     1.26,
+     1.5
+    ],
+    [
+     "yönetim",
+     1.7,
+     2.02
+    ],
+    [
+     "anlayışımız",
+     2.08,
+     2.54
+    ],
+    [
+     "da",
+     2.58,
+     2.66
+    ],
+    [
+     "konuşuluyor.",
+     2.72,
+     3.32
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 3,
+   "prompt": "[warm, respectful] [fast-paced] [quickly] Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.05,
+   "pronunciation_errors": 0,
+   "heard": "Bir şirketin gücü, onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bir",
+     0.12,
+     0.24
+    ],
+    [
+     "şirketin",
+     0.32,
+     0.78
+    ],
+    [
+     "gücü,",
+     0.84,
+     1.12
+    ],
+    [
+     "onu",
+     1.32,
+     1.46
+    ],
+    [
+     "yönetenlerin",
+     1.5,
+     2.16
+    ],
+    [
+     "vizyonuyla",
+     2.22,
+     2.76
+    ],
+    [
+     "büyür.",
+     2.8,
+     3.12
+    ],
+    [
+     "Venedik",
+     3.54,
+     3.94
+    ],
+    [
+     "bu",
+     4.019,
+     4.1
+    ],
+    [
+     "başarının",
+     4.14,
+     4.76
+    ],
+    [
+     "en",
+     4.82,
+     4.92
+    ],
+    [
+     "önemli",
+     4.96,
+     5.26
+    ],
+    [
+     "parçalarından",
+     5.3,
+     6.0
+    ],
+    [
+     "biri.",
+     6.06,
+     6.28
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 3,
+   "prompt": "[humble, grateful] [fast-paced] Bu başarı hepimizin emeği.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.91,
+   "pronunciation_errors": 0,
+   "heard": "Bu başarı hepimizin emeği.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.18
+    ],
+    [
+     "başarı",
+     0.22,
+     0.64
+    ],
+    [
+     "hepimizin",
+     0.84,
+     1.34
+    ],
+    [
+     "emeği.",
+     1.38,
+     1.7
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[serious, urgent] [fast-paced] [quickly] Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanımın bilgisayarından yapılmış.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.05,
+   "pronunciation_errors": 0,
+   "heard": "Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Los",
+     0.1,
+     0.24
+    ],
+    [
+     "Angeles",
+     0.3,
+     0.64
+    ],
+    [
+     "Bey,",
+     0.7,
+     0.86
+    ],
+    [
+     "dosyaların",
+     1.14,
+     1.62
+    ],
+    [
+     "dışarı",
+     1.66,
+     1.92
+    ],
+    [
+     "aktarıldığı",
+     1.98,
+     2.44
+    ],
+    [
+     "hesabı",
+     2.48,
+     2.9
+    ],
+    [
+     "ve",
+     2.96,
+     3.02
+    ],
+    [
+     "kullanılan",
+     3.1,
+     3.58
+    ],
+    [
+     "cihazı",
+     3.64,
+     3.92
+    ],
+    [
+     "tespit",
+     3.96,
+     4.26
+    ],
+    [
+     "ettim.",
+     4.32,
+     4.56
+    ],
+    [
+     "İşlem",
+     4.96,
+     5.32
+    ],
+    [
+     "Havana",
+     5.38,
+     5.7
+    ],
+    [
+     "Hanım'ın",
+     5.74,
+     6.0
+    ],
+    [
+     "bilgisayarından",
+     6.04,
+     6.72
+    ],
+    [
+     "yapılmış.",
+     6.76,
+     7.2
+    ]
+   ]
+  }
+ }
+}

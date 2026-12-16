@@ -1,0 +1,204 @@
+{
+ "episode": 8,
+ "title": "Bölüm 8",
+ "source_note": "Kaynak 720×1280, 60 fps; görüntü değiştirilmedi, Lanczos ile 1080×1920, fps korunarak 60.",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Müşteri yorumları (toplantı)",
+   "start": 0,
+   "end": 39.67
+  },
+  {
+   "id": 2,
+   "name": "Kanıtlar: Havana",
+   "start": 39.67,
+   "end": 63.25
+  },
+  {
+   "id": 3,
+   "name": "Havana gitmiş",
+   "start": 63.25,
+   "end": 71.2
+  },
+  {
+   "id": 4,
+   "name": "Hukuki süreç",
+   "start": 71.2,
+   "end": 87.567
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (değiştirilmedi, ekleme yok). Konuşmacılar görüntüden (ağız hareketi, isim etiketi, kesmeler) belirlendi. TTS: tırnak işaretleri ve '…' okunmaz, 'Hanım'ın' → 'Hanımın' yazımı; altyazıda doğru yazım. Tempo etiketi orijinal konuşma hızına göre.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L11",
+   "L14"
+  ]
+ },
+ "tts_spell": {
+  "Hanım'ın": "Hanımın"
+ },
+ "duration": 87.567,
+ "fps": 60,
+ "source": "input/source.mp4",
+ "no_subtitles": false,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "paris",
+   "script": "Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.",
+   "emotion": "Heyecanlı, mutlu",
+   "subtitle": "Son *müşteri yorumlarına* / baktım. | Herkes özellikle *işçilikten,* / *yalıtımdan* ve | kullanılan malzemelerin / *kalitesinden* bahsediyor.",
+   "tts_prompt": "[excited, happy] [fast-paced] [quickly] Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "paris",
+   "script": "Bir müşteri şöyle yazmış: “Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz.”",
+   "emotion": "Sıcak, neşeli (yorumu okuyor)",
+   "subtitle": "Bir müşteri şöyle yazmış: | “Aylar geçmesine rağmen / ilk günkü *konforunu* koruyor. | *İyi ki* tercih etmişiz.”",
+   "tts_prompt": "[warm, cheerful] [fast-paced] [quickly] Bir müşteri şöyle yazmış: Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "abu_dabi",
+   "script": "Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.",
+   "emotion": "Gururlu, kendinden emin",
+   "subtitle": "Çünkü biz yalnızca / güzel görünen yapılar | *üretmiyoruz.* | Her ayrıntının arkasında / *emek* ve *kalite* var.",
+   "tts_prompt": "[proud, confident] [fast-paced] [quickly] Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var."
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "İşte bizi taklit edemeyecekleri nokta tam olarak burası.",
+   "emotion": "Gururlu, memnun",
+   "subtitle": "İşte bizi *taklit edemeyecekleri* / nokta | tam olarak *burası.*",
+   "tts_prompt": "[proud, satisfied] [fast-paced] [quickly] İşte bizi taklit edemeyecekleri nokta tam olarak burası."
+  },
+  {
+   "id": "L05",
+   "scene": 1,
+   "character": "paris",
+   "script": "Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.",
+   "emotion": "Hayranlık dolu, neşeli",
+   "subtitle": "Venedik Hanım hakkında da / çok *güzel yorumlar* var. | Başarılı bir / *kadın girişimci* olarak | sektörde ortaya koyduğu / *vizyon* takdir ediliyor.",
+   "tts_prompt": "[admiring, cheerful] [fast-paced] [quickly] Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor."
+  },
+  {
+   "id": "L06",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.",
+   "emotion": "Gururlu, neşeli",
+   "subtitle": "Sadece ürünlerimiz değil, | *yönetim anlayışımız* da / konuşuluyor.",
+   "tts_prompt": "[proud, upbeat] [fast-paced] [quickly] Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor."
+  },
+  {
+   "id": "L07",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.",
+   "emotion": "Sıcak, takdir eden",
+   "subtitle": "Bir şirketin gücü / onu yönetenlerin | *vizyonuyla büyür.* | Venedik bu başarının / en *önemli* parçalarından biri.",
+   "tts_prompt": "[warm, respectful] [fast-paced] [quickly] Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri."
+  },
+  {
+   "id": "L08",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Bu başarı hepimizin emeği.",
+   "emotion": "Alçakgönüllü, minnettar",
+   "subtitle": "Bu başarı / *hepimizin emeği.*",
+   "tts_prompt": "[humble, grateful] [fast-paced] Bu başarı hepimizin emeği."
+  },
+  {
+   "id": "L09",
+   "scene": 2,
+   "character": "oslo",
+   "script": "Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.",
+   "emotion": "Ciddi, acil",
+   "subtitle": "Los Angeles Bey, | dosyaların dışarı aktarıldığı / *hesabı* ve kullanılan *cihazı* | tespit ettim. | İşlem *Havana Hanım'ın* / bilgisayarından yapılmış.",
+   "tts_prompt": "[serious, urgent] [fast-paced] [quickly] Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanımın bilgisayarından yapılmış."
+  },
+  {
+   "id": "L10",
+   "scene": 2,
+   "character": "roma",
+   "script": "Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.",
+   "emotion": "Ciddi, ağır",
+   "subtitle": "Rakip firmayla bağlantılı / *ödeme kayıtları* da | aynı tarihlerle / *örtüşüyor.*",
+   "tts_prompt": "[serious, grave] [fast-paced] [quickly] Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor."
+  },
+  {
+   "id": "L11",
+   "scene": 2,
+   "character": "oslo",
+   "script": "Tasarımları rakip firmaya gönderen kişi… Havana.",
+   "emotion": "Şokta, ağır",
+   "subtitle": "Tasarımları rakip firmaya / gönderen kişi… | *Havana.*",
+   "tts_prompt": "[shocked, grave] [fast-paced] Tasarımları rakip firmaya gönderen kişi. Havana."
+  },
+  {
+   "id": "L12",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş.",
+   "emotion": "Hayal kırıklığı, ciddi",
+   "subtitle": "Demek ki aradığımız kişi | en başından beri / *ekibimizin içindeymiş.*",
+   "tts_prompt": "[disappointed, serious] Demek ki aradığımız kişi en başından beri ekibimizin içindeymiş."
+  },
+  {
+   "id": "L13",
+   "scene": 3,
+   "character": "paris",
+   "script": "Havana Hanım gitmiş, telefonu da kapalı.",
+   "emotion": "Endişeli, telaşlı",
+   "subtitle": "Havana Hanım *gitmiş,* / telefonu da *kapalı.*",
+   "tts_prompt": "[worried, anxious] [fast-paced] [quickly] Havana Hanım gitmiş, telefonu da kapalı."
+  },
+  {
+   "id": "L14",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Bizi yarı yolda bıraktı.",
+   "emotion": "Kırgın, hayal kırıklığı",
+   "subtitle": "Bizi *yarı yolda* / bıraktı.",
+   "tts_prompt": "[hurt, disappointed] [fast-paced] [quickly] Bizi yarı yolda bıraktı."
+  },
+  {
+   "id": "L15",
+   "scene": 4,
+   "character": "los_angeles",
+   "script": "Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz.",
+   "emotion": "Kararlı, sert",
+   "subtitle": "Artık elimizde / *yeterli kanıt* var. | Hiçbir kaydı / *kaybetmeyin.* | Bu konuyu / *hukuki sürece* taşıyoruz.",
+   "tts_prompt": "[determined, firm] [fast-paced] Artık elimizde yeterli kanıt var. Hiçbir kaydı kaybetmeyin. Bu konuyu hukuki sürece taşıyoruz."
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 86.3,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 86.5,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+L01 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.11 zaman 0.111 | Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.
+L01 t2 eleven_v4 stab=0.45 hız=1.11 hata 0 süre oranı 1.12 zaman 0.129 | Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.
+L01 t3 eleven_v4 stab=0.55 hız=1.11 hata 0 süre oranı 1.13 zaman 0.156 | Son müşteri yorumlarına baktım. Herkes özellikle işçilikten, yalıtımdan ve kullanılan malzemelerin kalitesinden bahsediyor.
+L02 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.17 zaman 0.138 | Bir müşteri şöyle yazmış: "Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz."
+L02 t2 eleven_v4 stab=0.45 hız=1.17 hata 0 süre oranı 1.17 zaman 0.164 | Bir müşteri şöyle yazmış: "Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz."
+L02 t3 eleven_v4 stab=0.55 hız=1.17 hata 0 süre oranı 1.15 zaman 0.14 | Bir müşteri şöyle yazmış: "Aylar geçmesine rağmen ilk günkü konforunu koruyor. İyi ki tercih etmişiz."
+L03 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.22 zaman 0.228 | Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.
+L03 t2 eleven_v4 stab=0.45 hız=1.2 hata 0 süre oranı 1.2 zaman 0.195 | Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.
+L03 t3 eleven_v4 stab=0.55 hız=1.2 hata 0 süre oranı 1.18 zaman 0.171 | Çünkü biz yalnızca güzel görünen yapılar üretmiyoruz. Her ayrıntının arkasında emek ve kalite var.
+L04 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.08 zaman 0.102 | İşte bizi taklit edemeyecekleri nokta tam olarak burası.
+L04 t2 eleven_v4 stab=0.45 hız=1.08 hata 0 süre oranı 1.07 zaman 0.082 | İşte bizi taklit edemeyecekleri nokta tam olarak burası.
+L04 t3 eleven_v4 stab=0.55 hız=1.08 hata 0 süre oranı 1.08 zaman 0.096 | İşte bizi taklit edemeyecekleri nokta tam olarak burası.
+L05 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.0 zaman 0.087 | Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.
+L05 t2 eleven_v4 stab=0.45 hız=1.0 hata 0 süre oranı 1.0 zaman 0.11 | Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.
+L05 t3 eleven_v4 stab=0.55 hız=1.0 hata 0 süre oranı 1.02 zaman 0.111 | Venedik Hanım hakkında da çok güzel yorumlar var. Başarılı bir kadın girişimci olarak sektörde ortaya koyduğu vizyon takdir ediliyor.
+L06 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.07 zaman 0.135 | Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.
+L06 t2 eleven_v4 stab=0.45 hız=1.07 hata 0 süre oranı 1.1 zaman 0.216 | Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.
+L06 t3 eleven_v4 stab=0.55 hız=1.07 hata 0 süre oranı 1.11 zaman 0.161 | Sadece ürünlerimiz değil, yönetim anlayışımız da konuşuluyor.
+L07 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.099 | Bir şirketin gücü onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.
+L07 t2 eleven_v4 stab=0.45 hız=1.05 hata 0 süre oranı 1.07 zaman 0.113 | Bir şirketin gücü, onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.
+L07 t3 eleven_v4 stab=0.55 hız=1.05 hata 0 süre oranı 1.06 zaman 0.076 | Bir şirketin gücü, onu yönetenlerin vizyonuyla büyür. Venedik bu başarının en önemli parçalarından biri.
+L08 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.91 zaman 0.075 | Bu başarı hepimizin emeği.
+L08 t2 eleven_v4 stab=0.45 hız=0.91 hata 0 süre oranı 0.89 zaman 0.071 | Bu başarı hepimizin emeği.
+L08 t3 eleven_v4 stab=0.55 hız=0.91 hata 0 süre oranı 0.92 zaman 0.052 | Bu başarı hepimizin emeği.
+L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.115 | Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.
+L09 t2 eleven_v4 stab=0.45 hız=1.05 hata 0 süre oranı 1.06 zaman 0.106 | Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.
+L09 t3 eleven_v4 stab=0.55 hız=1.05 hata 0 süre oranı 1.05 zaman 0.123 | Los Angeles Bey, dosyaların dışarı aktarıldığı hesabı ve kullanılan cihazı tespit ettim. İşlem Havana Hanım'ın bilgisayarından yapılmış.
+L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.111 | Rakip firmayla bağlantılı ödeme kayıtları da aynı tarihlerle örtüşüyor.

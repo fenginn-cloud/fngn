@@ -1,0 +1,64 @@
+{
+ "_note": "EP08: orijinal müzik/ortam/efektler (bildirim sesi dahil) korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları. Replik anlarında orijinal AI sesleri kapalı; Venedik'in orijinal iç çekişi (67,0–69,45 sn) da kapatıldı. Gerilim: 'Havana.' açıklaması sonrası (55,6–58,1 sn) +3 dB, Havana'nın gidişi (63,2–71,2 sn) +2 dB, hukuki süreç/Gizemli finali (78,8 sn→) +2 dB.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -21,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    55.4,
+    0
+   ],
+   [
+    55.8,
+    3
+   ],
+   [
+    57.8,
+    3
+   ],
+   [
+    58.3,
+    0
+   ],
+   [
+    63.0,
+    0
+   ],
+   [
+    63.6,
+    2
+   ],
+   [
+    71.0,
+    2
+   ],
+   [
+    71.6,
+    0
+   ],
+   [
+    78.6,
+    0
+   ],
+   [
+    79.2,
+    2
+   ],
+   [
+    87.567,
+    2
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

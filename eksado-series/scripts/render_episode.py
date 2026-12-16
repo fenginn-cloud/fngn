@@ -1,5 +1,5 @@
 """Final video çıktıları: NO_SUBTITLES ve FINAL (ASS işlenmiş). Görüntü değiştirilmez; yalnızca Lanczos ile 1080x1920'ye ölçeklenir.
-H.264 CRF 17, yuv420p, 30 fps, AAC 320k 48 kHz, faststart; süre kaynakla aynı. Kaynağın renk etiketleri korunur.
+H.264 CRF 17, yuv420p, kaynak fps (episode.json fps, varsayılan 30), AAC 320k 48 kHz, faststart; süre kaynakla aynı. Kaynağın renk etiketleri korunur.
 Kullanım: python3 render_episode.py <episode_klasörü> <font_klasörü>"""
 import sys, json, subprocess
 EP, FONTS = sys.argv[1:3]
@@ -19,7 +19,7 @@ if cfg.get('no_subtitles'): outs = [('FINAL', scale)]  # bölüm altyazısız te
 for name, vf in outs:
     out = f'{EP}/output/EKSADO_EP{E:02d}_{name}.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-i', f'{EP}/output/EKSADO_EP{E:02d}_MASTER_AUDIO.wav',
-                    '-map', '0:v:0', '-map', '1:a:0', '-vf', vf + ',format=yuv420p', '-r', '30', '-fps_mode', 'cfr',
+                    '-map', '0:v:0', '-map', '1:a:0', '-vf', vf + ',format=yuv420p', '-r', str(cfg.get('fps', 30)), '-fps_mode', 'cfr',
                     '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p', *col,
                     '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-ac', '2', '-t', str(cfg['duration']),
                     '-movflags', '+faststart', out], check=True)
