@@ -1,7 +1,7 @@
 // Reel 27 — "Diyelim ki bu hafta sitene 100 kişi girdi. Sadece üçü randevu aldı." The site as a leaking pipe:
 // visitors flow left→right, four leaks (vague headline, 9-link menu, buried prices, 10-question form) drop them into
 // the pit, each leak gets sealed with its fix, the same 100 run again → 12 bookings. Ends with an FNGN offer:
-// "we build the leak-free site", DM "SIZINTI". Dark navy on leaks, light on fixes; Reel 19 effects (halftone, shake).
+// "we build the leak-free site", "DM'den yaz". Dark navy on leaks, light on fixes; Reel 19 effects (halftone, shake).
 // VO = vo27.mp3 (W27/S27), music = music27.mp3.
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, random, staticFile, useCurrentFrame, Easing } from "remotion";
@@ -77,7 +77,7 @@ const CHUNKS: number[][] = (() => {
   if (cur.length) out.push(cur);
   return out;
 })();
-const KEY = new Set(["üçü", "Hayır.", "kaçırıyor.", "dört", "sızıntı", "sızıntı:", "Çözüm:", "üç", "\"Serdivan'da", "Randevu", "Dokuz", "hiçbirini", "üçe", "randevuya", "gömülmüş.", "pahalı", "\"Detaylı", "bin", "beş", "yüz", "on", "kaybettirir.", "tek", "saati", "On", "iki", "dört", "kat", "az", "sızıntıya", "biz", "SIZINTI", "ücretsiz", "baştan"]);
+const KEY = new Set(["üçü", "Hayır.", "kaçırıyor.", "dört", "sızıntı", "sızıntı:", "Çözüm:", "üç", "\"Serdivan'da", "Randevu", "Dokuz", "hiçbirini", "üçe", "randevuya", "gömülmüş.", "pahalı", "\"Detaylı", "bin", "beş", "yüz", "on", "kaybettirir.", "tek", "saati", "On", "iki", "dört", "kat", "az", "sızıntıya", "biz", "ücretsiz", "baştan"]);
 const Caption: React.FC = () => {
   const t = useT();
   let ci = -1;
@@ -334,7 +334,7 @@ const Offer: React.FC = () => {
       }) : (
         <>
           <div style={{ marginTop: 22, display: "flex", gap: 14, alignItems: "flex-end", transform: `scale(${pop(t, dm, 0.35)})`, transformOrigin: "100% 100%", justifyContent: "flex-end" }}>
-            <div style={{ padding: "18px 30px", borderRadius: "26px 26px 6px 26px", background: `linear-gradient(135deg, #7b3fe4, ${OR})`, color: "#fff", fontFamily: fonts.display, fontWeight: 800, fontSize: 46 }}>SIZINTI</div>
+            <div style={{ padding: "18px 30px", borderRadius: "26px 26px 6px 26px", background: `linear-gradient(135deg, #7b3fe4, ${OR})`, color: "#fff", fontFamily: fonts.sans, fontWeight: 700, fontSize: 34 }}>Merhaba, siteme bakar mısınız? 👋</div>
           </div>
           <div style={{ marginTop: 14, display: "flex", gap: 14, alignItems: "flex-end", opacity: pr(t, at("siteni", 21), 0.3) }}>
             <div style={{ padding: "18px 24px", borderRadius: "26px 26px 26px 6px", background: "#eef0f4", fontFamily: fonts.sans, fontSize: 27, lineHeight: 1.35, color: NAVY }}>
@@ -378,7 +378,7 @@ export const Reel27Sizinti: React.FC = () => {
         <Caption />
       </AbsoluteFill>
       {[3, 7, 10, 14, 17, 20].map((i) => <Halftone key={i} at={S27[i] - 0.1} light={false} />)}
-      {t > endA + 0.3 && <div style={{ position: "absolute", left: 0, right: 0, top: 800, display: "flex", flexDirection: "column", alignItems: "center", gap: 26, opacity: pr(t, endA + 0.4, 0.5) }}><Logo width={480} /><span style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: 34, color: "#fff" }}>{HANDLE}</span><span style={{ fontFamily: mono, fontSize: 24, color: "rgba(255,255,255,0.6)" }}>DM → SIZINTI</span></div>}
+      {t > endA + 0.3 && <div style={{ position: "absolute", left: 0, right: 0, top: 800, display: "flex", flexDirection: "column", alignItems: "center", gap: 26, opacity: pr(t, endA + 0.4, 0.5) }}><Logo width={480} /><span style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: 34, color: "#fff" }}>{HANDLE}</span><span style={{ fontFamily: mono, fontSize: 24, color: "rgba(255,255,255,0.6)" }}>DM’den yazın</span></div>}
       <Audio src={staticFile("music27.mp3")} volume={(f) => interpolate(f / 30, [0, 0.4, END - 1.2, END], [0, 0.14, 0.14, 0], clamp)} />
       <Audio src={staticFile("vo27.mp3")} volume={1.2} />
     </AbsoluteFill>
