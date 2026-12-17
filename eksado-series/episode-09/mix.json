@@ -1,0 +1,56 @@
+{
+ "_note": "EP09: orijinal müzik/ortam/efektler (telefon zili, klavye, ışık geçişi) korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları; replik anlarında orijinal AI sesleri kapalı, 89,1–89,4 sn'deki artık nefes de kapatıldı. Gerilim: rakip ofis krizi (0–17,8 sn) +1 dB, Shadow tarafının hamlesi (70,1–78,4 sn) +2 dB, Venedik'in kararlı final cümlesi (94,3 sn→) +2 dB.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -18,
+  "automation": [
+   [
+    0,
+    1
+   ],
+   [
+    17.4,
+    1
+   ],
+   [
+    18.2,
+    0
+   ],
+   [
+    69.9,
+    0
+   ],
+   [
+    70.4,
+    2
+   ],
+   [
+    78.2,
+    2
+   ],
+   [
+    78.6,
+    0.5
+   ],
+   [
+    93.8,
+    0.5
+   ],
+   [
+    94.3,
+    2
+   ],
+   [
+    100.2,
+    2
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

@@ -1,0 +1,3615 @@
+{
+ "L01": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L01_t1.mp3",
+   "heard": "Havva ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "errors": 1,
+   "timing_cost": 0.093,
+   "duration_ratio": 0.991,
+   "words": [
+    [
+     "Havva",
+     0.1,
+     0.32
+    ],
+    [
+     "ortadan",
+     0.46,
+     0.76
+    ],
+    [
+     "kayboldu.",
+     0.82,
+     1.3
+    ],
+    [
+     "Bütün",
+     1.6,
+     1.84
+    ],
+    [
+     "dosyalar",
+     1.88,
+     2.24
+    ],
+    [
+     "onların",
+     2.28,
+     2.58
+    ],
+    [
+     "elinde.",
+     2.62,
+     2.92
+    ],
+    [
+     "Bu",
+     3.16,
+     3.24
+    ],
+    [
+     "iş",
+     3.3,
+     3.42
+    ],
+    [
+     "nasıl",
+     3.48,
+     3.72
+    ],
+    [
+     "bu",
+     3.74,
+     3.8
+    ],
+    [
+     "noktaya",
+     3.84,
+     4.18
+    ],
+    [
+     "geldi?",
+     4.22,
+     4.52
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.99,
+   "file": "episode-09/dialogue/tts/takes/L01_t2.mp3",
+   "heard": "Havanı ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "errors": 1,
+   "timing_cost": 0.073,
+   "duration_ratio": 0.964,
+   "words": [
+    [
+     "Havanı",
+     0.1,
+     0.4
+    ],
+    [
+     "ortadan",
+     0.44,
+     0.76
+    ],
+    [
+     "kayboldu.",
+     0.82,
+     1.3
+    ],
+    [
+     "Bütün",
+     1.58,
+     1.78
+    ],
+    [
+     "dosyalar",
+     1.82,
+     2.18
+    ],
+    [
+     "onların",
+     2.22,
+     2.5
+    ],
+    [
+     "elinde.",
+     2.56,
+     2.86
+    ],
+    [
+     "Bu",
+     3.08,
+     3.16
+    ],
+    [
+     "iş",
+     3.22,
+     3.34
+    ],
+    [
+     "nasıl",
+     3.4,
+     3.64
+    ],
+    [
+     "bu",
+     3.66,
+     3.72
+    ],
+    [
+     "noktaya",
+     3.74,
+     4.08
+    ],
+    [
+     "geldi?",
+     4.12,
+     4.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.99,
+   "file": "episode-09/dialogue/tts/takes/L01_t3.mp3",
+   "heard": "Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "errors": 0,
+   "timing_cost": 0.109,
+   "duration_ratio": 0.982,
+   "words": [
+    [
+     "Havana",
+     0.08,
+     0.4
+    ],
+    [
+     "ortadan",
+     0.44,
+     0.76
+    ],
+    [
+     "kayboldu.",
+     0.82,
+     1.3
+    ],
+    [
+     "Bütün",
+     1.58,
+     1.8
+    ],
+    [
+     "dosyalar",
+     1.82,
+     2.18
+    ],
+    [
+     "onların",
+     2.24,
+     2.54
+    ],
+    [
+     "elinde.",
+     2.58,
+     2.9
+    ],
+    [
+     "Bu",
+     3.16,
+     3.24
+    ],
+    [
+     "iş",
+     3.28,
+     3.4
+    ],
+    [
+     "nasıl",
+     3.44,
+     3.68
+    ],
+    [
+     "bu",
+     3.72,
+     3.76
+    ],
+    [
+     "noktaya",
+     3.8,
+     4.12
+    ],
+    [
+     "geldi?",
+     4.16,
+     4.46
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L02": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L02_t1.mp3",
+   "heard": "Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 1.062,
+   "words": [
+    [
+     "Üretimdeki",
+     0.14,
+     0.6
+    ],
+    [
+     "sorunlar",
+     0.66,
+     1.02
+    ],
+    [
+     "devam",
+     1.08,
+     1.36
+    ],
+    [
+     "ediyor.",
+     1.42,
+     1.72
+    ],
+    [
+     "Bazı",
+     2.02,
+     2.26
+    ],
+    [
+     "bağlantılar",
+     2.3,
+     2.84
+    ],
+    [
+     "ve",
+     2.9,
+     3.0
+    ],
+    [
+     "yalıtım",
+     3.06,
+     3.38
+    ],
+    [
+     "detayları",
+     3.42,
+     3.86
+    ],
+    [
+     "standartlarımızı",
+     3.96,
+     4.64
+    ],
+    [
+     "karşılamıyor.",
+     4.7,
+     5.3
+    ],
+    [
+     "Bu",
+     5.66,
+     5.72
+    ],
+    [
+     "şekilde",
+     5.76,
+     6.1
+    ],
+    [
+     "müşterilere",
+     6.14,
+     6.62
+    ],
+    [
+     "sunulması",
+     6.66,
+     7.1
+    ],
+    [
+     "doğru",
+     7.14,
+     7.36
+    ],
+    [
+     "değil.",
+     7.44,
+     7.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-09/dialogue/tts/takes/L02_t2.mp3",
+   "heard": "Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "errors": 0,
+   "timing_cost": 0.119,
+   "duration_ratio": 1.095,
+   "words": [
+    [
+     "Üretimdeki",
+     0.24,
+     0.7
+    ],
+    [
+     "sorunlar",
+     0.76,
+     1.14
+    ],
+    [
+     "devam",
+     1.2,
+     1.48
+    ],
+    [
+     "ediyor.",
+     1.54,
+     1.86
+    ],
+    [
+     "Bazı",
+     2.26,
+     2.5
+    ],
+    [
+     "bağlantılar",
+     2.54,
+     3.08
+    ],
+    [
+     "ve",
+     3.12,
+     3.22
+    ],
+    [
+     "yalıtım",
+     3.28,
+     3.58
+    ],
+    [
+     "detayları",
+     3.62,
+     4.059
+    ],
+    [
+     "standartlarımızı",
+     4.14,
+     4.84
+    ],
+    [
+     "karşılamıyor.",
+     4.9,
+     5.56
+    ],
+    [
+     "Bu",
+     5.92,
+     6.0
+    ],
+    [
+     "şekilde",
+     6.06,
+     6.38
+    ],
+    [
+     "müşterilere",
+     6.42,
+     6.9
+    ],
+    [
+     "sunulması",
+     6.96,
+     7.4
+    ],
+    [
+     "doğru",
+     7.46,
+     7.7
+    ],
+    [
+     "değil.",
+     7.76,
+     8.039
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-09/dialogue/tts/takes/L02_t3.mp3",
+   "heard": "Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "errors": 0,
+   "timing_cost": 0.087,
+   "duration_ratio": 1.062,
+   "words": [
+    [
+     "Üretimdeki",
+     0.08,
+     0.56
+    ],
+    [
+     "sorunlar",
+     0.62,
+     0.96
+    ],
+    [
+     "devam",
+     1.02,
+     1.3
+    ],
+    [
+     "ediyor.",
+     1.36,
+     1.66
+    ],
+    [
+     "Bazı",
+     2.02,
+     2.26
+    ],
+    [
+     "bağlantılar",
+     2.3,
+     2.8
+    ],
+    [
+     "ve",
+     2.86,
+     2.94
+    ],
+    [
+     "yalıtım",
+     3.0,
+     3.3
+    ],
+    [
+     "detayları",
+     3.36,
+     3.8
+    ],
+    [
+     "standartlarımızı",
+     3.86,
+     4.58
+    ],
+    [
+     "karşılamıyor.",
+     4.62,
+     5.24
+    ],
+    [
+     "Bu",
+     5.6,
+     5.68
+    ],
+    [
+     "şekilde",
+     5.72,
+     6.02
+    ],
+    [
+     "müşterilere",
+     6.06,
+     6.54
+    ],
+    [
+     "sunulması",
+     6.6,
+     7.02
+    ],
+    [
+     "doğru",
+     7.08,
+     7.3
+    ],
+    [
+     "değil.",
+     7.36,
+     7.64
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L03": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L03_t1.mp3",
+   "heard": "Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "errors": 0,
+   "timing_cost": 0.147,
+   "duration_ratio": 0.926,
+   "words": [
+    [
+     "Şimdi",
+     0.12,
+     0.34
+    ],
+    [
+     "bunları",
+     0.38,
+     0.64
+    ],
+    [
+     "konuşmanın",
+     0.68,
+     1.12
+    ],
+    [
+     "zamanı",
+     1.16,
+     1.5
+    ],
+    [
+     "değil.",
+     1.56,
+     1.78
+    ],
+    [
+     "Her",
+     2.08,
+     2.18
+    ],
+    [
+     "şeyi",
+     2.24,
+     2.42
+    ],
+    [
+     "kaybetmek",
+     2.48,
+     2.9
+    ],
+    [
+     "üzereyiz.",
+     2.96,
+     3.38
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.93,
+   "file": "episode-09/dialogue/tts/takes/L03_t2.mp3",
+   "heard": "Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "errors": 0,
+   "timing_cost": 0.145,
+   "duration_ratio": 0.909,
+   "words": [
+    [
+     "Şimdi",
+     0.16,
+     0.38
+    ],
+    [
+     "bunları",
+     0.4,
+     0.66
+    ],
+    [
+     "konuşmanın",
+     0.7,
+     1.14
+    ],
+    [
+     "zamanı",
+     1.18,
+     1.48
+    ],
+    [
+     "değil.",
+     1.52,
+     1.74
+    ],
+    [
+     "Her",
+     2.08,
+     2.18
+    ],
+    [
+     "şeyi",
+     2.24,
+     2.4
+    ],
+    [
+     "kaybetmek",
+     2.46,
+     2.88
+    ],
+    [
+     "üzereyiz.",
+     2.92,
+     3.36
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.93,
+   "file": "episode-09/dialogue/tts/takes/L03_t3.mp3",
+   "heard": "Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "errors": 0,
+   "timing_cost": 0.15,
+   "duration_ratio": 0.92,
+   "words": [
+    [
+     "Şimdi",
+     0.16,
+     0.4
+    ],
+    [
+     "bunları",
+     0.44,
+     0.7
+    ],
+    [
+     "konuşmanın",
+     0.74,
+     1.18
+    ],
+    [
+     "zamanı",
+     1.24,
+     1.56
+    ],
+    [
+     "değil.",
+     1.62,
+     1.84
+    ],
+    [
+     "Her",
+     2.14,
+     2.24
+    ],
+    [
+     "şeyi",
+     2.32,
+     2.48
+    ],
+    [
+     "kaybetmek",
+     2.52,
+     2.92
+    ],
+    [
+     "üzereyiz.",
+     2.98,
+     3.4
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L04": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L04_t1.mp3",
+   "heard": "Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "errors": 0,
+   "timing_cost": 0.079,
+   "duration_ratio": 0.954,
+   "words": [
+    [
+     "Dosya",
+     0.08,
+     0.36
+    ],
+    [
+     "aktarım",
+     0.42,
+     0.74
+    ],
+    [
+     "kayıtları,",
+     0.8,
+     1.26
+    ],
+    [
+     "mesajlar",
+     1.46,
+     2.02
+    ],
+    [
+     "ve",
+     2.08,
+     2.16
+    ],
+    [
+     "ödeme",
+     2.28,
+     2.56
+    ],
+    [
+     "belgeleri",
+     2.58,
+     3.02
+    ],
+    [
+     "birbiriyle",
+     3.08,
+     3.58
+    ],
+    [
+     "örtüşüyor.",
+     3.64,
+     4.22
+    ],
+    [
+     "Bütün",
+     4.48,
+     4.74
+    ],
+    [
+     "kanıtlar",
+     4.8,
+     5.16
+    ],
+    [
+     "hazır.",
+     5.2,
+     5.5
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L04_t2.mp3",
+   "heard": "Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "errors": 0,
+   "timing_cost": 0.093,
+   "duration_ratio": 0.968,
+   "words": [
+    [
+     "Dosya",
+     0.1,
+     0.38
+    ],
+    [
+     "aktarım",
+     0.42,
+     0.74
+    ],
+    [
+     "kayıtları,",
+     0.8,
+     1.3
+    ],
+    [
+     "mesajlar",
+     1.52,
+     2.08
+    ],
+    [
+     "ve",
+     2.16,
+     2.24
+    ],
+    [
+     "ödeme",
+     2.36,
+     2.64
+    ],
+    [
+     "belgeleri",
+     2.68,
+     3.12
+    ],
+    [
+     "birbiriyle",
+     3.18,
+     3.66
+    ],
+    [
+     "örtüşüyor.",
+     3.74,
+     4.28
+    ],
+    [
+     "Bütün",
+     4.56,
+     4.8
+    ],
+    [
+     "kanıtlar",
+     4.84,
+     5.24
+    ],
+    [
+     "hazır.",
+     5.28,
+     5.6
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L04_t3.mp3",
+   "heard": "Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "errors": 0,
+   "timing_cost": 0.091,
+   "duration_ratio": 0.968,
+   "words": [
+    [
+     "Dosya",
+     0.08,
+     0.36
+    ],
+    [
+     "aktarım",
+     0.42,
+     0.74
+    ],
+    [
+     "kayıtları,",
+     0.8,
+     1.3
+    ],
+    [
+     "mesajlar",
+     1.54,
+     2.08
+    ],
+    [
+     "ve",
+     2.16,
+     2.24
+    ],
+    [
+     "ödeme",
+     2.38,
+     2.66
+    ],
+    [
+     "belgeleri",
+     2.7,
+     3.14
+    ],
+    [
+     "birbiriyle",
+     3.2,
+     3.66
+    ],
+    [
+     "örtüşüyor.",
+     3.72,
+     4.28
+    ],
+    [
+     "Bütün",
+     4.56,
+     4.8
+    ],
+    [
+     "kanıtlar",
+     4.84,
+     5.24
+    ],
+    [
+     "hazır.",
+     5.28,
+     5.58
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L05": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L05_t1.mp3",
+   "heard": "Finansal hareketleri de dosyaya ekledim.",
+   "errors": 0,
+   "timing_cost": 0.337,
+   "duration_ratio": 0.736,
+   "words": [
+    [
+     "Finansal",
+     0.1,
+     0.5
+    ],
+    [
+     "hareketleri",
+     0.54,
+     1.04
+    ],
+    [
+     "de",
+     1.08,
+     1.16
+    ],
+    [
+     "dosyaya",
+     1.2,
+     1.58
+    ],
+    [
+     "ekledim.",
+     1.62,
+     2.0
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.74,
+   "file": "episode-09/dialogue/tts/takes/L05_t2.mp3",
+   "heard": "Finansal hareketleri de dosyaya ekledim.",
+   "errors": 0,
+   "timing_cost": 0.35,
+   "duration_ratio": 0.767,
+   "words": [
+    [
+     "Finansal",
+     0.1,
+     0.5
+    ],
+    [
+     "hareketleri",
+     0.54,
+     1.04
+    ],
+    [
+     "de",
+     1.08,
+     1.16
+    ],
+    [
+     "dosyaya",
+     1.2,
+     1.58
+    ],
+    [
+     "ekledim.",
+     1.64,
+     2.08
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.74,
+   "file": "episode-09/dialogue/tts/takes/L05_t3.mp3",
+   "heard": "Finansal hareketleri de dosyaya ekledim.",
+   "errors": 0,
+   "timing_cost": 0.336,
+   "duration_ratio": 0.744,
+   "words": [
+    [
+     "Finansal",
+     0.1,
+     0.5
+    ],
+    [
+     "hareketleri",
+     0.54,
+     1.06
+    ],
+    [
+     "de",
+     1.1,
+     1.18
+    ],
+    [
+     "dosyaya",
+     1.22,
+     1.58
+    ],
+    [
+     "ekledim.",
+     1.64,
+     2.02
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L06": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L06_t1.mp3",
+   "heard": "Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "errors": 0,
+   "timing_cost": 0.133,
+   "duration_ratio": 1.034,
+   "words": [
+    [
+     "Üretim",
+     0.12,
+     0.38
+    ],
+    [
+     "karşılaştırmaları",
+     0.44,
+     1.24
+    ],
+    [
+     "da",
+     1.28,
+     1.36
+    ],
+    [
+     "tamamlandı.",
+     1.42,
+     1.98
+    ],
+    [
+     "İki",
+     2.32,
+     2.5
+    ],
+    [
+     "ürün",
+     2.56,
+     2.72
+    ],
+    [
+     "arasındaki",
+     2.78,
+     3.28
+    ],
+    [
+     "kalite",
+     3.32,
+     3.62
+    ],
+    [
+     "farkı",
+     3.68,
+     4.019
+    ],
+    [
+     "açıkça",
+     4.1,
+     4.46
+    ],
+    [
+     "görülüyor.",
+     4.54,
+     5.02
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.03,
+   "file": "episode-09/dialogue/tts/takes/L06_t2.mp3",
+   "heard": "Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "errors": 0,
+   "timing_cost": 0.116,
+   "duration_ratio": 1.034,
+   "words": [
+    [
+     "Üretim",
+     0.12,
+     0.4
+    ],
+    [
+     "karşılaştırmaları",
+     0.48,
+     1.24
+    ],
+    [
+     "da",
+     1.28,
+     1.36
+    ],
+    [
+     "tamamlandı.",
+     1.42,
+     1.98
+    ],
+    [
+     "İki",
+     2.3,
+     2.5
+    ],
+    [
+     "ürün",
+     2.54,
+     2.72
+    ],
+    [
+     "arasındaki",
+     2.78,
+     3.26
+    ],
+    [
+     "kalite",
+     3.3,
+     3.6
+    ],
+    [
+     "farkı",
+     3.66,
+     4.0
+    ],
+    [
+     "açıkça",
+     4.08,
+     4.46
+    ],
+    [
+     "görülüyor.",
+     4.52,
+     5.02
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.03,
+   "file": "episode-09/dialogue/tts/takes/L06_t3.mp3",
+   "heard": "Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "errors": 0,
+   "timing_cost": 0.124,
+   "duration_ratio": 1.042,
+   "words": [
+    [
+     "Üretim",
+     0.1,
+     0.38
+    ],
+    [
+     "karşılaştırmaları",
+     0.44,
+     1.24
+    ],
+    [
+     "da",
+     1.28,
+     1.34
+    ],
+    [
+     "tamamlandı.",
+     1.4,
+     1.98
+    ],
+    [
+     "İki",
+     2.34,
+     2.5
+    ],
+    [
+     "ürün",
+     2.56,
+     2.72
+    ],
+    [
+     "arasındaki",
+     2.78,
+     3.26
+    ],
+    [
+     "kalite",
+     3.32,
+     3.62
+    ],
+    [
+     "farkı",
+     3.66,
+     4.019
+    ],
+    [
+     "açıkça",
+     4.1,
+     4.46
+    ],
+    [
+     "görülüyor.",
+     4.52,
+     5.04
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L07": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L07_t1.mp3",
+   "heard": "Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "errors": 0,
+   "timing_cost": 0.053,
+   "duration_ratio": 0.985,
+   "words": [
+    [
+     "Bizim",
+     0.1,
+     0.32
+    ],
+    [
+     "için",
+     0.38,
+     0.58
+    ],
+    [
+     "mesele",
+     0.62,
+     1.0
+    ],
+    [
+     "yalnızca",
+     1.06,
+     1.5
+    ],
+    [
+     "çalınan",
+     1.56,
+     1.92
+    ],
+    [
+     "bir",
+     1.96,
+     2.04
+    ],
+    [
+     "tasarım",
+     2.08,
+     2.46
+    ],
+    [
+     "değil,",
+     2.52,
+     2.78
+    ],
+    [
+     "yıllardır",
+     3.12,
+     3.6
+    ],
+    [
+     "verdiğimiz",
+     3.66,
+     4.14
+    ],
+    [
+     "emeği",
+     4.26,
+     4.56
+    ],
+    [
+     "ve",
+     4.64,
+     4.72
+    ],
+    [
+     "müşterilerimizin",
+     4.78,
+     5.54
+    ],
+    [
+     "güvenini",
+     5.6,
+     6.0
+    ],
+    [
+     "korumak.",
+     6.04,
+     6.48
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.98,
+   "file": "episode-09/dialogue/tts/takes/L07_t2.mp3",
+   "heard": "Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "errors": 0,
+   "timing_cost": 0.043,
+   "duration_ratio": 0.997,
+   "words": [
+    [
+     "Bizim",
+     0.1,
+     0.32
+    ],
+    [
+     "için",
+     0.38,
+     0.58
+    ],
+    [
+     "mesele",
+     0.62,
+     1.0
+    ],
+    [
+     "yalnızca",
+     1.08,
+     1.52
+    ],
+    [
+     "çalınan",
+     1.58,
+     1.94
+    ],
+    [
+     "bir",
+     1.98,
+     2.06
+    ],
+    [
+     "tasarım",
+     2.12,
+     2.48
+    ],
+    [
+     "değil,",
+     2.56,
+     2.82
+    ],
+    [
+     "yıllardır",
+     3.16,
+     3.64
+    ],
+    [
+     "verdiğimiz",
+     3.7,
+     4.18
+    ],
+    [
+     "emeği",
+     4.3,
+     4.6
+    ],
+    [
+     "ve",
+     4.7,
+     4.78
+    ],
+    [
+     "müşterilerimizin",
+     4.84,
+     5.62
+    ],
+    [
+     "güvenini",
+     5.68,
+     6.06
+    ],
+    [
+     "korumak.",
+     6.12,
+     6.56
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.98,
+   "file": "episode-09/dialogue/tts/takes/L07_t3.mp3",
+   "heard": "Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "errors": 0,
+   "timing_cost": 0.078,
+   "duration_ratio": 0.978,
+   "words": [
+    [
+     "Bizim",
+     0.1,
+     0.32
+    ],
+    [
+     "için",
+     0.36,
+     0.58
+    ],
+    [
+     "mesele",
+     0.62,
+     1.0
+    ],
+    [
+     "yalnızca",
+     1.06,
+     1.52
+    ],
+    [
+     "çalınan",
+     1.58,
+     1.92
+    ],
+    [
+     "bir",
+     1.96,
+     2.02
+    ],
+    [
+     "tasarım",
+     2.08,
+     2.46
+    ],
+    [
+     "değil,",
+     2.54,
+     2.78
+    ],
+    [
+     "yıllardır",
+     3.14,
+     3.62
+    ],
+    [
+     "verdiğimiz",
+     3.68,
+     4.16
+    ],
+    [
+     "emeği",
+     4.26,
+     4.56
+    ],
+    [
+     "ve",
+     4.62,
+     4.7
+    ],
+    [
+     "müşterilerimizin",
+     4.76,
+     5.52
+    ],
+    [
+     "güvenini",
+     5.58,
+     5.98
+    ],
+    [
+     "korumak.",
+     6.02,
+     6.44
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L08": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L08_t1.mp3",
+   "heard": "O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "errors": 0,
+   "timing_cost": 0.168,
+   "duration_ratio": 0.915,
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.18,
+     0.44
+    ],
+    [
+     "geri",
+     0.48,
+     0.66
+    ],
+    [
+     "adım",
+     0.72,
+     0.88
+    ],
+    [
+     "atmıyoruz.",
+     0.94,
+     1.48
+    ],
+    [
+     "Her",
+     1.8,
+     1.96
+    ],
+    [
+     "şey",
+     2.04,
+     2.2
+    ],
+    [
+     "belgeleriyle",
+     2.26,
+     2.92
+    ],
+    [
+     "ortaya",
+     2.98,
+     3.28
+    ],
+    [
+     "çıkacak.",
+     3.32,
+     3.74
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.92,
+   "file": "episode-09/dialogue/tts/takes/L08_t2.mp3",
+   "heard": "O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "errors": 0,
+   "timing_cost": 0.207,
+   "duration_ratio": 0.9,
+   "words": [
+    [
+     "O",
+     0.1,
+     0.14
+    ],
+    [
+     "hâlde",
+     0.18,
+     0.46
+    ],
+    [
+     "geri",
+     0.52,
+     0.68
+    ],
+    [
+     "adım",
+     0.74,
+     0.9
+    ],
+    [
+     "atmıyoruz.",
+     0.96,
+     1.48
+    ],
+    [
+     "Her",
+     1.86,
+     1.98
+    ],
+    [
+     "şey",
+     2.08,
+     2.24
+    ],
+    [
+     "belgeleriyle",
+     2.32,
+     2.94
+    ],
+    [
+     "ortaya",
+     2.98,
+     3.24
+    ],
+    [
+     "çıkacak.",
+     3.3,
+     3.7
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.92,
+   "file": "episode-09/dialogue/tts/takes/L08_t3.mp3",
+   "heard": "O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "errors": 0,
+   "timing_cost": 0.181,
+   "duration_ratio": 0.91,
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.16,
+     0.44
+    ],
+    [
+     "geri",
+     0.5,
+     0.66
+    ],
+    [
+     "adım",
+     0.72,
+     0.88
+    ],
+    [
+     "atmıyoruz.",
+     0.94,
+     1.48
+    ],
+    [
+     "Her",
+     1.86,
+     2.0
+    ],
+    [
+     "şey",
+     2.08,
+     2.24
+    ],
+    [
+     "belgeleriyle",
+     2.32,
+     2.92
+    ],
+    [
+     "ortaya",
+     2.98,
+     3.26
+    ],
+    [
+     "çıkacak.",
+     3.32,
+     3.72
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L09": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L09_t1.mp3",
+   "heard": "Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "errors": 0,
+   "timing_cost": 0.111,
+   "duration_ratio": 0.952,
+   "words": [
+    [
+     "Shadow'un",
+     0.16,
+     0.58
+    ],
+    [
+     "tanıtımına",
+     0.64,
+     1.14
+    ],
+    [
+     "rağmen",
+     1.18,
+     1.54
+    ],
+    [
+     "müşterilerimizin",
+     1.6,
+     2.32
+    ],
+    [
+     "ilgisi",
+     2.38,
+     2.68
+    ],
+    [
+     "azalmadı.",
+     2.76,
+     3.32
+    ],
+    [
+     "Aksine",
+     3.68,
+     4.14
+    ],
+    [
+     "yeni",
+     4.22,
+     4.4
+    ],
+    [
+     "taleplerimiz",
+     4.44,
+     5.0
+    ],
+    [
+     "artıyor.",
+     5.08,
+     5.66
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L09_t2.mp3",
+   "heard": "Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "errors": 0,
+   "timing_cost": 0.131,
+   "duration_ratio": 0.941,
+   "words": [
+    [
+     "Shadow'un",
+     0.22,
+     0.64
+    ],
+    [
+     "tanıtımına",
+     0.68,
+     1.18
+    ],
+    [
+     "rağmen",
+     1.22,
+     1.58
+    ],
+    [
+     "müşterilerimizin",
+     1.62,
+     2.36
+    ],
+    [
+     "ilgisi",
+     2.44,
+     2.72
+    ],
+    [
+     "azalmadı.",
+     2.78,
+     3.36
+    ],
+    [
+     "Aksine",
+     3.78,
+     4.16
+    ],
+    [
+     "yeni",
+     4.22,
+     4.4
+    ],
+    [
+     "taleplerimiz",
+     4.44,
+     5.02
+    ],
+    [
+     "artıyor.",
+     5.1,
+     5.66
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L09_t3.mp3",
+   "heard": "Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "errors": 0,
+   "timing_cost": 0.129,
+   "duration_ratio": 0.958,
+   "words": [
+    [
+     "Shadow'un",
+     0.24,
+     0.72
+    ],
+    [
+     "tanıtımına",
+     0.78,
+     1.28
+    ],
+    [
+     "rağmen",
+     1.34,
+     1.68
+    ],
+    [
+     "müşterilerimizin",
+     1.74,
+     2.48
+    ],
+    [
+     "ilgisi",
+     2.56,
+     2.84
+    ],
+    [
+     "azalmadı.",
+     2.92,
+     3.48
+    ],
+    [
+     "Aksine",
+     3.86,
+     4.28
+    ],
+    [
+     "yeni",
+     4.34,
+     4.52
+    ],
+    [
+     "taleplerimiz",
+     4.56,
+     5.14
+    ],
+    [
+     "artıyor.",
+     5.24,
+     5.78
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L10": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L10_t1.mp3",
+   "heard": "Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "errors": 0,
+   "timing_cost": 0.103,
+   "duration_ratio": 1.062,
+   "words": [
+    [
+     "Çünkü",
+     0.1,
+     0.38
+    ],
+    [
+     "kaliteyi",
+     0.42,
+     0.78
+    ],
+    [
+     "sadece",
+     0.86,
+     1.24
+    ],
+    [
+     "anlatmıyoruz,",
+     1.3,
+     1.98
+    ],
+    [
+     "üretiyoruz.",
+     2.22,
+     2.86
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.06,
+   "file": "episode-09/dialogue/tts/takes/L10_t2.mp3",
+   "heard": "Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "errors": 0,
+   "timing_cost": 0.094,
+   "duration_ratio": 1.069,
+   "words": [
+    [
+     "Çünkü",
+     0.1,
+     0.36
+    ],
+    [
+     "kaliteyi",
+     0.42,
+     0.8
+    ],
+    [
+     "sadece",
+     0.86,
+     1.28
+    ],
+    [
+     "anlatmıyoruz,",
+     1.34,
+     2.0
+    ],
+    [
+     "üretiyoruz.",
+     2.24,
+     2.88
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.06,
+   "file": "episode-09/dialogue/tts/takes/L10_t3.mp3",
+   "heard": "Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "errors": 0,
+   "timing_cost": 0.109,
+   "duration_ratio": 1.085,
+   "words": [
+    [
+     "Çünkü",
+     0.14,
+     0.42
+    ],
+    [
+     "kaliteyi",
+     0.5,
+     0.92
+    ],
+    [
+     "sadece",
+     1.0,
+     1.38
+    ],
+    [
+     "anlatmıyoruz,",
+     1.44,
+     2.08
+    ],
+    [
+     "üretiyoruz.",
+     2.32,
+     2.96
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L11": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L11_t1.mp3",
+   "heard": "Ayrıca, Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "errors": 0,
+   "timing_cost": 0.108,
+   "duration_ratio": 0.935,
+   "words": [
+    [
+     "Ayrıca,",
+     0.1,
+     0.5
+    ],
+    [
+     "Venedik",
+     0.66,
+     0.98
+    ],
+    [
+     "Hanım'ın",
+     1.02,
+     1.34
+    ],
+    [
+     "liderliği",
+     1.38,
+     1.98
+    ],
+    [
+     "ve",
+     2.02,
+     2.1
+    ],
+    [
+     "kadın",
+     2.2,
+     2.46
+    ],
+    [
+     "girişimci",
+     2.52,
+     2.96
+    ],
+    [
+     "olarak",
+     3.02,
+     3.3
+    ],
+    [
+     "başarısı",
+     3.36,
+     3.8
+    ],
+    [
+     "hakkında",
+     3.82,
+     4.24
+    ],
+    [
+     "da",
+     4.28,
+     4.44
+    ],
+    [
+     "çok",
+     4.52,
+     4.7
+    ],
+    [
+     "sayıda",
+     4.78,
+     5.06
+    ],
+    [
+     "olumlu",
+     5.1,
+     5.36
+    ],
+    [
+     "yorum",
+     5.42,
+     5.62
+    ],
+    [
+     "geliyor.",
+     5.7,
+     6.18
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.94,
+   "file": "episode-09/dialogue/tts/takes/L11_t2.mp3",
+   "heard": "Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "errors": 0,
+   "timing_cost": 0.08,
+   "duration_ratio": 0.908,
+   "words": [
+    [
+     "Ayrıca",
+     0.1,
+     0.52
+    ],
+    [
+     "Venedik",
+     0.62,
+     0.96
+    ],
+    [
+     "Hanım'ın",
+     0.98,
+     1.3
+    ],
+    [
+     "liderliği",
+     1.34,
+     1.9
+    ],
+    [
+     "ve",
+     1.94,
+     2.02
+    ],
+    [
+     "kadın",
+     2.12,
+     2.38
+    ],
+    [
+     "girişimci",
+     2.42,
+     2.86
+    ],
+    [
+     "olarak",
+     2.92,
+     3.2
+    ],
+    [
+     "başarısı",
+     3.24,
+     3.68
+    ],
+    [
+     "hakkında",
+     3.72,
+     4.14
+    ],
+    [
+     "da",
+     4.18,
+     4.32
+    ],
+    [
+     "çok",
+     4.4,
+     4.6
+    ],
+    [
+     "sayıda",
+     4.68,
+     4.98
+    ],
+    [
+     "olumlu",
+     5.02,
+     5.32
+    ],
+    [
+     "yorum",
+     5.36,
+     5.58
+    ],
+    [
+     "geliyor.",
+     5.64,
+     6.0
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.94,
+   "file": "episode-09/dialogue/tts/takes/L11_t3.mp3",
+   "heard": "Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "errors": 0,
+   "timing_cost": 0.124,
+   "duration_ratio": 0.938,
+   "words": [
+    [
+     "Ayrıca",
+     0.08,
+     0.54
+    ],
+    [
+     "Venedik",
+     0.66,
+     0.98
+    ],
+    [
+     "Hanım'ın",
+     1.02,
+     1.32
+    ],
+    [
+     "liderliği",
+     1.36,
+     1.94
+    ],
+    [
+     "ve",
+     2.0,
+     2.08
+    ],
+    [
+     "kadın",
+     2.18,
+     2.44
+    ],
+    [
+     "girişimci",
+     2.48,
+     2.92
+    ],
+    [
+     "olarak",
+     2.98,
+     3.28
+    ],
+    [
+     "başarısı",
+     3.32,
+     3.76
+    ],
+    [
+     "hakkında",
+     3.8,
+     4.24
+    ],
+    [
+     "da",
+     4.28,
+     4.44
+    ],
+    [
+     "çok",
+     4.52,
+     4.72
+    ],
+    [
+     "sayıda",
+     4.78,
+     5.04
+    ],
+    [
+     "olumlu",
+     5.1,
+     5.36
+    ],
+    [
+     "yorum",
+     5.42,
+     5.62
+    ],
+    [
+     "geliyor.",
+     5.68,
+     6.18
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L12": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L12_t1.mp3",
+   "heard": "Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "errors": 0,
+   "timing_cost": 0.079,
+   "duration_ratio": 0.942,
+   "words": [
+    [
+     "Bize",
+     0.1,
+     0.3
+    ],
+    [
+     "güvenen",
+     0.34,
+     0.78
+    ],
+    [
+     "herkese",
+     0.84,
+     1.24
+    ],
+    [
+     "karşı",
+     1.32,
+     1.62
+    ],
+    [
+     "sorumluluğumuz",
+     1.68,
+     2.4
+    ],
+    [
+     "daha",
+     2.46,
+     2.64
+    ],
+    [
+     "da",
+     2.68,
+     2.78
+    ],
+    [
+     "büyük.",
+     2.84,
+     3.14
+    ],
+    [
+     "Bu",
+     3.54,
+     3.62
+    ],
+    [
+     "güveni",
+     3.68,
+     4.08
+    ],
+    [
+     "asla",
+     4.16,
+     4.48
+    ],
+    [
+     "boşa",
+     4.52,
+     4.74
+    ],
+    [
+     "çıkarmayacağız.",
+     4.8,
+     5.68
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.94,
+   "file": "episode-09/dialogue/tts/takes/L12_t2.mp3",
+   "heard": "Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "errors": 0,
+   "timing_cost": 0.101,
+   "duration_ratio": 0.926,
+   "words": [
+    [
+     "Bize",
+     0.1,
+     0.3
+    ],
+    [
+     "güvenen",
+     0.36,
+     0.78
+    ],
+    [
+     "herkese",
+     0.86,
+     1.26
+    ],
+    [
+     "karşı",
+     1.32,
+     1.62
+    ],
+    [
+     "sorumluluğumuz",
+     1.68,
+     2.38
+    ],
+    [
+     "daha",
+     2.44,
+     2.64
+    ],
+    [
+     "da",
+     2.68,
+     2.76
+    ],
+    [
+     "büyük.",
+     2.82,
+     3.12
+    ],
+    [
+     "Bu",
+     3.46,
+     3.54
+    ],
+    [
+     "güveni",
+     3.6,
+     3.98
+    ],
+    [
+     "asla",
+     4.08,
+     4.4
+    ],
+    [
+     "boşa",
+     4.44,
+     4.68
+    ],
+    [
+     "çıkarmayacağız.",
+     4.72,
+     5.58
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.94,
+   "file": "episode-09/dialogue/tts/takes/L12_t3.mp3",
+   "heard": "Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "errors": 0,
+   "timing_cost": 0.113,
+   "duration_ratio": 0.936,
+   "words": [
+    [
+     "Bize",
+     0.1,
+     0.3
+    ],
+    [
+     "güvenen",
+     0.36,
+     0.74
+    ],
+    [
+     "herkese",
+     0.84,
+     1.26
+    ],
+    [
+     "karşı",
+     1.32,
+     1.62
+    ],
+    [
+     "sorumluluğumuz",
+     1.68,
+     2.4
+    ],
+    [
+     "daha",
+     2.46,
+     2.66
+    ],
+    [
+     "da",
+     2.72,
+     2.8
+    ],
+    [
+     "büyük.",
+     2.86,
+     3.16
+    ],
+    [
+     "Bu",
+     3.56,
+     3.62
+    ],
+    [
+     "güveni",
+     3.68,
+     4.08
+    ],
+    [
+     "asla",
+     4.16,
+     4.48
+    ],
+    [
+     "boşa",
+     4.52,
+     4.74
+    ],
+    [
+     "çıkarmayacağız.",
+     4.82,
+     5.64
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L13": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L13_t1.mp3",
+   "heard": "Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "errors": 0,
+   "timing_cost": 0.156,
+   "duration_ratio": 0.858,
+   "words": [
+    [
+     "Madem",
+     0.16,
+     0.5
+    ],
+    [
+     "beni",
+     0.54,
+     0.72
+    ],
+    [
+     "hukuki",
+     0.74,
+     1.16
+    ],
+    [
+     "süreçle",
+     1.22,
+     1.56
+    ],
+    [
+     "durdurmaya",
+     1.6,
+     2.04
+    ],
+    [
+     "çalışıyorlar,",
+     2.1,
+     2.74
+    ],
+    [
+     "ben",
+     3.14,
+     3.3
+    ],
+    [
+     "de",
+     3.36,
+     3.46
+    ],
+    [
+     "önce",
+     3.54,
+     3.76
+    ],
+    [
+     "onların",
+     3.82,
+     4.14
+    ],
+    [
+     "itibarını",
+     4.2,
+     4.68
+    ],
+    [
+     "sarsacağım.",
+     4.72,
+     5.22
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.86,
+   "file": "episode-09/dialogue/tts/takes/L13_t2.mp3",
+   "heard": "Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "errors": 0,
+   "timing_cost": 0.141,
+   "duration_ratio": 0.851,
+   "words": [
+    [
+     "Madem",
+     0.16,
+     0.5
+    ],
+    [
+     "beni",
+     0.54,
+     0.7
+    ],
+    [
+     "hukuki",
+     0.74,
+     1.14
+    ],
+    [
+     "süreçle",
+     1.2,
+     1.54
+    ],
+    [
+     "durdurmaya",
+     1.58,
+     2.02
+    ],
+    [
+     "çalışıyorlar,",
+     2.08,
+     2.68
+    ],
+    [
+     "ben",
+     3.04,
+     3.2
+    ],
+    [
+     "de",
+     3.26,
+     3.36
+    ],
+    [
+     "önce",
+     3.44,
+     3.66
+    ],
+    [
+     "onların",
+     3.72,
+     4.059
+    ],
+    [
+     "itibarını",
+     4.14,
+     4.64
+    ],
+    [
+     "sarsacağım.",
+     4.68,
+     5.18
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.86,
+   "file": "episode-09/dialogue/tts/takes/L13_t3.mp3",
+   "heard": "Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "errors": 0,
+   "timing_cost": 0.102,
+   "duration_ratio": 0.868,
+   "words": [
+    [
+     "Madem",
+     0.14,
+     0.5
+    ],
+    [
+     "beni",
+     0.54,
+     0.72
+    ],
+    [
+     "hukuki",
+     0.76,
+     1.16
+    ],
+    [
+     "süreçle",
+     1.22,
+     1.56
+    ],
+    [
+     "durdurmaya",
+     1.6,
+     2.06
+    ],
+    [
+     "çalışıyorlar,",
+     2.1,
+     2.72
+    ],
+    [
+     "ben",
+     3.02,
+     3.18
+    ],
+    [
+     "de",
+     3.24,
+     3.36
+    ],
+    [
+     "önce",
+     3.44,
+     3.7
+    ],
+    [
+     "onların",
+     3.76,
+     4.08
+    ],
+    [
+     "itibarını",
+     4.16,
+     4.68
+    ],
+    [
+     "sarsacağım.",
+     4.72,
+     5.26
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L14": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L14_t1.mp3",
+   "heard": "Vedika Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "errors": 1,
+   "timing_cost": 0.099,
+   "duration_ratio": 1.099,
+   "words": [
+    [
+     "Vedika",
+     0.14,
+     0.5
+    ],
+    [
+     "Hanım,",
+     0.52,
+     0.72
+    ],
+    [
+     "Shadow",
+     1.06,
+     1.38
+    ],
+    [
+     "yeni",
+     1.46,
+     1.6
+    ],
+    [
+     "bir",
+     1.64,
+     1.72
+    ],
+    [
+     "açıklama",
+     1.76,
+     2.16
+    ],
+    [
+     "yayımladı.",
+     2.22,
+     2.68
+    ],
+    [
+     "Tasarımın",
+     2.96,
+     3.38
+    ],
+    [
+     "kendilerine",
+     3.44,
+     3.94
+    ],
+    [
+     "ait",
+     4.0,
+     4.16
+    ],
+    [
+     "olduğunu",
+     4.24,
+     4.52
+    ],
+    [
+     "iddia",
+     4.56,
+     4.78
+    ],
+    [
+     "ediyor.",
+     4.88,
+     5.24
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.1,
+   "file": "episode-09/dialogue/tts/takes/L14_t2.mp3",
+   "heard": "Benedict Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "errors": 1,
+   "timing_cost": 0.11,
+   "duration_ratio": 1.125,
+   "words": [
+    [
+     "Benedict",
+     0.1,
+     0.42
+    ],
+    [
+     "Hanım,",
+     0.46,
+     0.66
+    ],
+    [
+     "Shadow",
+     1.0,
+     1.32
+    ],
+    [
+     "yeni",
+     1.38,
+     1.54
+    ],
+    [
+     "bir",
+     1.56,
+     1.64
+    ],
+    [
+     "açıklama",
+     1.7,
+     2.08
+    ],
+    [
+     "yayımladı.",
+     2.12,
+     2.6
+    ],
+    [
+     "Tasarımın",
+     2.94,
+     3.36
+    ],
+    [
+     "kendilerine",
+     3.42,
+     3.92
+    ],
+    [
+     "ait",
+     4.0,
+     4.16
+    ],
+    [
+     "olduğunu",
+     4.24,
+     4.54
+    ],
+    [
+     "iddia",
+     4.58,
+     4.82
+    ],
+    [
+     "ediyor.",
+     4.92,
+     5.32
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.1,
+   "file": "episode-09/dialogue/tts/takes/L14_t3.mp3",
+   "heard": "Venedik Hanım, Shadow yeni bir açıklama yayınladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "errors": 1,
+   "timing_cost": 0.113,
+   "duration_ratio": 1.103,
+   "words": [
+    [
+     "Venedik",
+     0.1,
+     0.42
+    ],
+    [
+     "Hanım,",
+     0.44,
+     0.66
+    ],
+    [
+     "Shadow",
+     0.98,
+     1.28
+    ],
+    [
+     "yeni",
+     1.34,
+     1.48
+    ],
+    [
+     "bir",
+     1.5,
+     1.58
+    ],
+    [
+     "açıklama",
+     1.64,
+     2.02
+    ],
+    [
+     "yayınladı.",
+     2.06,
+     2.52
+    ],
+    [
+     "Tasarımın",
+     2.84,
+     3.28
+    ],
+    [
+     "kendilerine",
+     3.34,
+     3.84
+    ],
+    [
+     "ait",
+     3.9,
+     4.08
+    ],
+    [
+     "olduğunu",
+     4.14,
+     4.46
+    ],
+    [
+     "iddia",
+     4.48,
+     4.72
+    ],
+    [
+     "ediyor.",
+     4.82,
+     5.22
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L15": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L15_t1.mp3",
+   "heard": "Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "errors": 0,
+   "timing_cost": 0.105,
+   "duration_ratio": 1.024,
+   "words": [
+    [
+     "Bu",
+     0.1,
+     0.16
+    ],
+    [
+     "belgeler",
+     0.2,
+     0.62
+    ],
+    [
+     "doğru",
+     0.66,
+     0.9
+    ],
+    [
+     "değil.",
+     0.94,
+     1.2
+    ],
+    [
+     "İddialarını",
+     1.58,
+     2.12
+    ],
+    [
+     "çürütecek",
+     2.18,
+     2.6
+    ],
+    [
+     "kayıtlar",
+     2.66,
+     3.04
+    ],
+    [
+     "elimizde.",
+     3.12,
+     3.56
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 1.02,
+   "file": "episode-09/dialogue/tts/takes/L15_t2.mp3",
+   "heard": "Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "errors": 0,
+   "timing_cost": 0.042,
+   "duration_ratio": 1.006,
+   "words": [
+    [
+     "Bu",
+     0.12,
+     0.2
+    ],
+    [
+     "belgeler",
+     0.24,
+     0.64
+    ],
+    [
+     "doğru",
+     0.7,
+     0.92
+    ],
+    [
+     "değil.",
+     0.96,
+     1.2
+    ],
+    [
+     "İddialarını",
+     1.56,
+     2.12
+    ],
+    [
+     "çürütecek",
+     2.16,
+     2.58
+    ],
+    [
+     "kayıtlar",
+     2.62,
+     3.0
+    ],
+    [
+     "elimizde.",
+     3.08,
+     3.52
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 1.02,
+   "file": "episode-09/dialogue/tts/takes/L15_t3.mp3",
+   "heard": "Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "errors": 0,
+   "timing_cost": 0.053,
+   "duration_ratio": 1.0,
+   "words": [
+    [
+     "Bu",
+     0.14,
+     0.22
+    ],
+    [
+     "belgeler",
+     0.26,
+     0.66
+    ],
+    [
+     "doğru",
+     0.72,
+     0.96
+    ],
+    [
+     "değil.",
+     1.0,
+     1.24
+    ],
+    [
+     "İddialarını",
+     1.54,
+     2.08
+    ],
+    [
+     "çürütecek",
+     2.14,
+     2.56
+    ],
+    [
+     "kayıtlar",
+     2.6,
+     2.98
+    ],
+    [
+     "elimizde.",
+     3.06,
+     3.52
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L16": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L16_t1.mp3",
+   "heard": "Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "errors": 0,
+   "timing_cost": 0.11,
+   "duration_ratio": 0.947,
+   "words": [
+    [
+     "Artık",
+     0.08,
+     0.38
+    ],
+    [
+     "bu",
+     0.42,
+     0.52
+    ],
+    [
+     "yalnızca",
+     0.58,
+     1.0
+    ],
+    [
+     "bir",
+     1.04,
+     1.14
+    ],
+    [
+     "tasarım",
+     1.18,
+     1.52
+    ],
+    [
+     "meselesi",
+     1.56,
+     1.98
+    ],
+    [
+     "değil,",
+     2.04,
+     2.3
+    ],
+    [
+     "bizi",
+     2.62,
+     2.84
+    ],
+    [
+     "kamuoyu",
+     2.9,
+     3.34
+    ],
+    [
+     "önünde",
+     3.38,
+     3.64
+    ],
+    [
+     "de",
+     3.68,
+     3.74
+    ],
+    [
+     "hedef",
+     3.78,
+     4.019
+    ],
+    [
+     "alıyor.",
+     4.059,
+     4.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L16_t2.mp3",
+   "heard": "Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "errors": 0,
+   "timing_cost": 0.11,
+   "duration_ratio": 0.934,
+   "words": [
+    [
+     "Artık",
+     0.14,
+     0.42
+    ],
+    [
+     "bu",
+     0.46,
+     0.54
+    ],
+    [
+     "yalnızca",
+     0.6,
+     1.02
+    ],
+    [
+     "bir",
+     1.04,
+     1.12
+    ],
+    [
+     "tasarım",
+     1.16,
+     1.5
+    ],
+    [
+     "meselesi",
+     1.54,
+     1.96
+    ],
+    [
+     "değil,",
+     2.02,
+     2.28
+    ],
+    [
+     "bizi",
+     2.64,
+     2.86
+    ],
+    [
+     "kamuoyu",
+     2.92,
+     3.32
+    ],
+    [
+     "önünde",
+     3.36,
+     3.62
+    ],
+    [
+     "de",
+     3.66,
+     3.72
+    ],
+    [
+     "hedef",
+     3.76,
+     4.0
+    ],
+    [
+     "alıyor.",
+     4.059,
+     4.4
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.95,
+   "file": "episode-09/dialogue/tts/takes/L16_t3.mp3",
+   "heard": "Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "errors": 0,
+   "timing_cost": 0.116,
+   "duration_ratio": 0.93,
+   "words": [
+    [
+     "Artık",
+     0.1,
+     0.38
+    ],
+    [
+     "bu",
+     0.42,
+     0.52
+    ],
+    [
+     "yalnızca",
+     0.58,
+     1.0
+    ],
+    [
+     "bir",
+     1.04,
+     1.12
+    ],
+    [
+     "tasarım",
+     1.16,
+     1.5
+    ],
+    [
+     "meselesi",
+     1.54,
+     1.94
+    ],
+    [
+     "değil,",
+     2.02,
+     2.26
+    ],
+    [
+     "bizi",
+     2.58,
+     2.8
+    ],
+    [
+     "kamuoyu",
+     2.86,
+     3.26
+    ],
+    [
+     "önünde",
+     3.3,
+     3.56
+    ],
+    [
+     "de",
+     3.6,
+     3.68
+    ],
+    [
+     "hedef",
+     3.7,
+     3.94
+    ],
+    [
+     "alıyor.",
+     4.0,
+     4.34
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ],
+ "L17": [
+  {
+   "take": 1,
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "speed": 1.0,
+   "file": "episode-09/dialogue/tts/takes/L17_t1.mp3",
+   "heard": "O halde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "errors": 1,
+   "timing_cost": 0.058,
+   "duration_ratio": 0.965,
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "halde",
+     0.18,
+     0.46
+    ],
+    [
+     "cevabımızı",
+     0.5,
+     1.08
+    ],
+    [
+     "vereceğiz.",
+     1.12,
+     1.68
+    ],
+    [
+     "Ama",
+     2.06,
+     2.2
+    ],
+    [
+     "onların",
+     2.26,
+     2.58
+    ],
+    [
+     "yöntemiyle",
+     2.64,
+     3.14
+    ],
+    [
+     "değil,",
+     3.22,
+     3.5
+    ],
+    [
+     "gerçeklerle.",
+     3.78,
+     4.54
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 2,
+   "model": "eleven_v4",
+   "stability": 0.45,
+   "speed": 0.96,
+   "file": "episode-09/dialogue/tts/takes/L17_t2.mp3",
+   "heard": "O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "errors": 0,
+   "timing_cost": 0.057,
+   "duration_ratio": 0.931,
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.16,
+     0.44
+    ],
+    [
+     "cevabımızı",
+     0.48,
+     1.06
+    ],
+    [
+     "vereceğiz.",
+     1.1,
+     1.62
+    ],
+    [
+     "Ama",
+     2.0,
+     2.14
+    ],
+    [
+     "onların",
+     2.18,
+     2.48
+    ],
+    [
+     "yöntemiyle",
+     2.54,
+     3.04
+    ],
+    [
+     "değil,",
+     3.1,
+     3.36
+    ],
+    [
+     "gerçeklerle.",
+     3.62,
+     4.38
+    ]
+   ],
+   "word_source": "scribe"
+  },
+  {
+   "take": 3,
+   "model": "eleven_v4",
+   "stability": 0.55,
+   "speed": 0.96,
+   "file": "episode-09/dialogue/tts/takes/L17_t3.mp3",
+   "heard": "O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "errors": 0,
+   "timing_cost": 0.076,
+   "duration_ratio": 0.944,
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.16,
+     0.48
+    ],
+    [
+     "cevabımızı",
+     0.52,
+     1.12
+    ],
+    [
+     "vereceğiz.",
+     1.16,
+     1.68
+    ],
+    [
+     "Ama",
+     2.04,
+     2.18
+    ],
+    [
+     "onların",
+     2.22,
+     2.52
+    ],
+    [
+     "yöntemiyle",
+     2.58,
+     3.1
+    ],
+    [
+     "değil,",
+     3.16,
+     3.44
+    ],
+    [
+     "gerçeklerle.",
+     3.68,
+     4.44
+    ]
+   ],
+   "word_source": "scribe"
+  }
+ ]
+}

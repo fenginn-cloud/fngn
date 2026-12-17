@@ -1,0 +1,1198 @@
+{
+ "lines": {
+  "L01": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 3,
+   "prompt": "[angry, frustrated] [fast-paced] [quickly] Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.99,
+   "pronunciation_errors": 0,
+   "heard": "Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Havana",
+     0.08,
+     0.4
+    ],
+    [
+     "ortadan",
+     0.44,
+     0.76
+    ],
+    [
+     "kayboldu.",
+     0.82,
+     1.3
+    ],
+    [
+     "Bütün",
+     1.58,
+     1.8
+    ],
+    [
+     "dosyalar",
+     1.82,
+     2.18
+    ],
+    [
+     "onların",
+     2.24,
+     2.54
+    ],
+    [
+     "elinde.",
+     2.58,
+     2.9
+    ],
+    [
+     "Bu",
+     3.16,
+     3.24
+    ],
+    [
+     "iş",
+     3.28,
+     3.4
+    ],
+    [
+     "nasıl",
+     3.44,
+     3.68
+    ],
+    [
+     "bu",
+     3.72,
+     3.76
+    ],
+    [
+     "noktaya",
+     3.8,
+     4.12
+    ],
+    [
+     "geldi?",
+     4.16,
+     4.46
+    ]
+   ]
+  },
+  "L02": {
+   "voice": "Sefik",
+   "voice_id": "anu8LIf3pYhCJFkcpxzg",
+   "take": 1,
+   "prompt": "[worried, insistent] [fast-paced] [quickly] Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Üretimdeki",
+     0.14,
+     0.6
+    ],
+    [
+     "sorunlar",
+     0.66,
+     1.02
+    ],
+    [
+     "devam",
+     1.08,
+     1.36
+    ],
+    [
+     "ediyor.",
+     1.42,
+     1.72
+    ],
+    [
+     "Bazı",
+     2.02,
+     2.26
+    ],
+    [
+     "bağlantılar",
+     2.3,
+     2.84
+    ],
+    [
+     "ve",
+     2.9,
+     3.0
+    ],
+    [
+     "yalıtım",
+     3.06,
+     3.38
+    ],
+    [
+     "detayları",
+     3.42,
+     3.86
+    ],
+    [
+     "standartlarımızı",
+     3.96,
+     4.64
+    ],
+    [
+     "karşılamıyor.",
+     4.7,
+     5.3
+    ],
+    [
+     "Bu",
+     5.66,
+     5.72
+    ],
+    [
+     "şekilde",
+     5.76,
+     6.1
+    ],
+    [
+     "müşterilere",
+     6.14,
+     6.62
+    ],
+    [
+     "sunulması",
+     6.66,
+     7.1
+    ],
+    [
+     "doğru",
+     7.14,
+     7.36
+    ],
+    [
+     "değil.",
+     7.44,
+     7.7
+    ]
+   ]
+  },
+  "L03": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 2,
+   "prompt": "[angry, harsh] [fast-paced] [quickly] Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.93,
+   "pronunciation_errors": 0,
+   "heard": "Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Şimdi",
+     0.16,
+     0.38
+    ],
+    [
+     "bunları",
+     0.4,
+     0.66
+    ],
+    [
+     "konuşmanın",
+     0.7,
+     1.14
+    ],
+    [
+     "zamanı",
+     1.18,
+     1.48
+    ],
+    [
+     "değil.",
+     1.52,
+     1.74
+    ],
+    [
+     "Her",
+     2.08,
+     2.18
+    ],
+    [
+     "şeyi",
+     2.24,
+     2.4
+    ],
+    [
+     "kaybetmek",
+     2.46,
+     2.88
+    ],
+    [
+     "üzereyiz.",
+     2.92,
+     3.36
+    ]
+   ]
+  },
+  "L04": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 1,
+   "prompt": "[confident, serious] [fast-paced] Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Dosya",
+     0.08,
+     0.36
+    ],
+    [
+     "aktarım",
+     0.42,
+     0.74
+    ],
+    [
+     "kayıtları,",
+     0.8,
+     1.26
+    ],
+    [
+     "mesajlar",
+     1.46,
+     2.02
+    ],
+    [
+     "ve",
+     2.08,
+     2.16
+    ],
+    [
+     "ödeme",
+     2.28,
+     2.56
+    ],
+    [
+     "belgeleri",
+     2.58,
+     3.02
+    ],
+    [
+     "birbiriyle",
+     3.08,
+     3.58
+    ],
+    [
+     "örtüşüyor.",
+     3.64,
+     4.22
+    ],
+    [
+     "Bütün",
+     4.48,
+     4.74
+    ],
+    [
+     "kanıtlar",
+     4.8,
+     5.16
+    ],
+    [
+     "hazır.",
+     5.2,
+     5.5
+    ]
+   ]
+  },
+  "L05": {
+   "voice": "Alp",
+   "voice_id": "HV5rAif1q1ITHdvxqyMw",
+   "take": 3,
+   "prompt": "[confident, pleased] [fast-paced] Finansal hareketleri de dosyaya ekledim.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.74,
+   "pronunciation_errors": 0,
+   "heard": "Finansal hareketleri de dosyaya ekledim.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Finansal",
+     0.1,
+     0.5
+    ],
+    [
+     "hareketleri",
+     0.54,
+     1.06
+    ],
+    [
+     "de",
+     1.1,
+     1.18
+    ],
+    [
+     "dosyaya",
+     1.22,
+     1.58
+    ],
+    [
+     "ekledim.",
+     1.64,
+     2.02
+    ]
+   ]
+  },
+  "L06": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 2,
+   "prompt": "[confident, explanatory] [fast-paced] [quickly] Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.03,
+   "pronunciation_errors": 0,
+   "heard": "Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Üretim",
+     0.12,
+     0.4
+    ],
+    [
+     "karşılaştırmaları",
+     0.48,
+     1.24
+    ],
+    [
+     "da",
+     1.28,
+     1.36
+    ],
+    [
+     "tamamlandı.",
+     1.42,
+     1.98
+    ],
+    [
+     "İki",
+     2.3,
+     2.5
+    ],
+    [
+     "ürün",
+     2.54,
+     2.72
+    ],
+    [
+     "arasındaki",
+     2.78,
+     3.26
+    ],
+    [
+     "kalite",
+     3.3,
+     3.6
+    ],
+    [
+     "farkı",
+     3.66,
+     4.0
+    ],
+    [
+     "açıkça",
+     4.08,
+     4.46
+    ],
+    [
+     "görülüyor.",
+     4.52,
+     5.02
+    ]
+   ]
+  },
+  "L07": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[determined, heartfelt] [fast-paced] [quickly] Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.98,
+   "pronunciation_errors": 0,
+   "heard": "Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bizim",
+     0.1,
+     0.32
+    ],
+    [
+     "için",
+     0.38,
+     0.58
+    ],
+    [
+     "mesele",
+     0.62,
+     1.0
+    ],
+    [
+     "yalnızca",
+     1.08,
+     1.52
+    ],
+    [
+     "çalınan",
+     1.58,
+     1.94
+    ],
+    [
+     "bir",
+     1.98,
+     2.06
+    ],
+    [
+     "tasarım",
+     2.12,
+     2.48
+    ],
+    [
+     "değil,",
+     2.56,
+     2.82
+    ],
+    [
+     "yıllardır",
+     3.16,
+     3.64
+    ],
+    [
+     "verdiğimiz",
+     3.7,
+     4.18
+    ],
+    [
+     "emeği",
+     4.3,
+     4.6
+    ],
+    [
+     "ve",
+     4.7,
+     4.78
+    ],
+    [
+     "müşterilerimizin",
+     4.84,
+     5.62
+    ],
+    [
+     "güvenini",
+     5.68,
+     6.06
+    ],
+    [
+     "korumak.",
+     6.12,
+     6.56
+    ]
+   ]
+  },
+  "L08": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[determined, calm] [fast-paced] O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.18,
+     0.44
+    ],
+    [
+     "geri",
+     0.48,
+     0.66
+    ],
+    [
+     "adım",
+     0.72,
+     0.88
+    ],
+    [
+     "atmıyoruz.",
+     0.94,
+     1.48
+    ],
+    [
+     "Her",
+     1.8,
+     1.96
+    ],
+    [
+     "şey",
+     2.04,
+     2.2
+    ],
+    [
+     "belgeleriyle",
+     2.26,
+     2.92
+    ],
+    [
+     "ortaya",
+     2.98,
+     3.28
+    ],
+    [
+     "çıkacak.",
+     3.32,
+     3.74
+    ]
+   ]
+  },
+  "L09": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 3,
+   "prompt": "[cheerful, excited] [fast-paced] Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.95,
+   "pronunciation_errors": 0,
+   "heard": "Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Shadow'un",
+     0.24,
+     0.72
+    ],
+    [
+     "tanıtımına",
+     0.78,
+     1.28
+    ],
+    [
+     "rağmen",
+     1.34,
+     1.68
+    ],
+    [
+     "müşterilerimizin",
+     1.74,
+     2.48
+    ],
+    [
+     "ilgisi",
+     2.56,
+     2.84
+    ],
+    [
+     "azalmadı.",
+     2.92,
+     3.48
+    ],
+    [
+     "Aksine",
+     3.86,
+     4.28
+    ],
+    [
+     "yeni",
+     4.34,
+     4.52
+    ],
+    [
+     "taleplerimiz",
+     4.56,
+     5.14
+    ],
+    [
+     "artıyor.",
+     5.24,
+     5.78
+    ]
+   ]
+  },
+  "L10": {
+   "voice": "Atakan",
+   "voice_id": "GYYjvYBUewPSDNmt60NS",
+   "take": 2,
+   "prompt": "[proud, confident] [fast-paced] [quickly] Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.06,
+   "pronunciation_errors": 0,
+   "heard": "Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Çünkü",
+     0.1,
+     0.36
+    ],
+    [
+     "kaliteyi",
+     0.42,
+     0.8
+    ],
+    [
+     "sadece",
+     0.86,
+     1.28
+    ],
+    [
+     "anlatmıyoruz,",
+     1.34,
+     2.0
+    ],
+    [
+     "üretiyoruz.",
+     2.24,
+     2.88
+    ]
+   ]
+  },
+  "L11": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 2,
+   "prompt": "[admiring, cheerful] [fast-paced] [quickly] Ayrıca Venedik Hanımın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.94,
+   "pronunciation_errors": 0,
+   "heard": "Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Ayrıca",
+     0.1,
+     0.52
+    ],
+    [
+     "Venedik",
+     0.62,
+     0.96
+    ],
+    [
+     "Hanım'ın",
+     0.98,
+     1.3
+    ],
+    [
+     "liderliği",
+     1.34,
+     1.9
+    ],
+    [
+     "ve",
+     1.94,
+     2.02
+    ],
+    [
+     "kadın",
+     2.12,
+     2.38
+    ],
+    [
+     "girişimci",
+     2.42,
+     2.86
+    ],
+    [
+     "olarak",
+     2.92,
+     3.2
+    ],
+    [
+     "başarısı",
+     3.24,
+     3.68
+    ],
+    [
+     "hakkında",
+     3.72,
+     4.14
+    ],
+    [
+     "da",
+     4.18,
+     4.32
+    ],
+    [
+     "çok",
+     4.4,
+     4.6
+    ],
+    [
+     "sayıda",
+     4.68,
+     4.98
+    ],
+    [
+     "olumlu",
+     5.02,
+     5.32
+    ],
+    [
+     "yorum",
+     5.36,
+     5.58
+    ],
+    [
+     "geliyor.",
+     5.64,
+     6.0
+    ]
+   ]
+  },
+  "L12": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 1,
+   "prompt": "[warm, determined] [fast-paced] Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bize",
+     0.1,
+     0.3
+    ],
+    [
+     "güvenen",
+     0.34,
+     0.78
+    ],
+    [
+     "herkese",
+     0.84,
+     1.24
+    ],
+    [
+     "karşı",
+     1.32,
+     1.62
+    ],
+    [
+     "sorumluluğumuz",
+     1.68,
+     2.4
+    ],
+    [
+     "daha",
+     2.46,
+     2.64
+    ],
+    [
+     "da",
+     2.68,
+     2.78
+    ],
+    [
+     "büyük.",
+     2.84,
+     3.14
+    ],
+    [
+     "Bu",
+     3.54,
+     3.62
+    ],
+    [
+     "güveni",
+     3.68,
+     4.08
+    ],
+    [
+     "asla",
+     4.16,
+     4.48
+    ],
+    [
+     "boşa",
+     4.52,
+     4.74
+    ],
+    [
+     "çıkarmayacağız.",
+     4.8,
+     5.68
+    ]
+   ]
+  },
+  "L13": {
+   "voice": "Agit Taşdemir",
+   "voice_id": "qLctY6uJSzrtjp23kPzO",
+   "take": 3,
+   "prompt": "[sinister, menacing] [fast-paced] Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 0.86,
+   "pronunciation_errors": 0,
+   "heard": "Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Madem",
+     0.14,
+     0.5
+    ],
+    [
+     "beni",
+     0.54,
+     0.72
+    ],
+    [
+     "hukuki",
+     0.76,
+     1.16
+    ],
+    [
+     "süreçle",
+     1.22,
+     1.56
+    ],
+    [
+     "durdurmaya",
+     1.6,
+     2.06
+    ],
+    [
+     "çalışıyorlar,",
+     2.1,
+     2.72
+    ],
+    [
+     "ben",
+     3.02,
+     3.18
+    ],
+    [
+     "de",
+     3.24,
+     3.36
+    ],
+    [
+     "önce",
+     3.44,
+     3.7
+    ],
+    [
+     "onların",
+     3.76,
+     4.08
+    ],
+    [
+     "itibarını",
+     4.16,
+     4.68
+    ],
+    [
+     "sarsacağım.",
+     4.72,
+     5.26
+    ]
+   ]
+  },
+  "L14": {
+   "voice": "Kardelen",
+   "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+   "take": 3,
+   "prompt": "[alarmed, worried] [fast-paced] [quickly] Venedik Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "stability": 0.55,
+   "model": "eleven_v4",
+   "speed": 1.1,
+   "pronunciation_errors": 0,
+   "heard": "Venedik Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Venedik",
+     0.1,
+     0.42
+    ],
+    [
+     "Hanım,",
+     0.44,
+     0.66
+    ],
+    [
+     "Shadow",
+     0.98,
+     1.28
+    ],
+    [
+     "yeni",
+     1.34,
+     1.48
+    ],
+    [
+     "bir",
+     1.5,
+     1.58
+    ],
+    [
+     "açıklama",
+     1.64,
+     2.02
+    ],
+    [
+     "yayımladı.",
+     2.06,
+     2.52
+    ],
+    [
+     "Tasarımın",
+     2.84,
+     3.28
+    ],
+    [
+     "kendilerine",
+     3.34,
+     3.84
+    ],
+    [
+     "ait",
+     3.9,
+     4.08
+    ],
+    [
+     "olduğunu",
+     4.14,
+     4.46
+    ],
+    [
+     "iddia",
+     4.48,
+     4.72
+    ],
+    [
+     "ediyor.",
+     4.82,
+     5.22
+    ]
+   ],
+   "_note": "t3 elle seçildi: t1 'Vedika' duyuldu; t3 iki ek Scribe denemesinde 'Venedik' (yayımladı/yayınladı farkı Scribe varyansı)"
+  },
+  "L15": {
+   "voice": "Mert",
+   "voice_id": "c5tto6xUVjDFIgUHBmVF",
+   "take": 2,
+   "prompt": "[firm, calm] [fast-paced] [quickly] Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 1.02,
+   "pronunciation_errors": 0,
+   "heard": "Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Bu",
+     0.12,
+     0.2
+    ],
+    [
+     "belgeler",
+     0.24,
+     0.64
+    ],
+    [
+     "doğru",
+     0.7,
+     0.92
+    ],
+    [
+     "değil.",
+     0.96,
+     1.2
+    ],
+    [
+     "İddialarını",
+     1.56,
+     2.12
+    ],
+    [
+     "çürütecek",
+     2.16,
+     2.58
+    ],
+    [
+     "kayıtlar",
+     2.62,
+     3.0
+    ],
+    [
+     "elimizde.",
+     3.08,
+     3.52
+    ]
+   ]
+  },
+  "L16": {
+   "voice": "Recep Sağlık",
+   "voice_id": "QAABwpMjK3YR9pYW5FDO",
+   "take": 1,
+   "prompt": "[angry, serious] [fast-paced] [quickly] Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "stability": 0.5,
+   "model": "eleven_v4",
+   "speed": 1.0,
+   "pronunciation_errors": 0,
+   "heard": "Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "Artık",
+     0.08,
+     0.38
+    ],
+    [
+     "bu",
+     0.42,
+     0.52
+    ],
+    [
+     "yalnızca",
+     0.58,
+     1.0
+    ],
+    [
+     "bir",
+     1.04,
+     1.14
+    ],
+    [
+     "tasarım",
+     1.18,
+     1.52
+    ],
+    [
+     "meselesi",
+     1.56,
+     1.98
+    ],
+    [
+     "değil,",
+     2.04,
+     2.3
+    ],
+    [
+     "bizi",
+     2.62,
+     2.84
+    ],
+    [
+     "kamuoyu",
+     2.9,
+     3.34
+    ],
+    [
+     "önünde",
+     3.38,
+     3.64
+    ],
+    [
+     "de",
+     3.68,
+     3.74
+    ],
+    [
+     "hedef",
+     3.78,
+     4.019
+    ],
+    [
+     "alıyor.",
+     4.059,
+     4.4
+    ]
+   ]
+  },
+  "L17": {
+   "voice": "İrem",
+   "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+   "take": 2,
+   "prompt": "[determined, strong] [fast-paced] O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "stability": 0.45,
+   "model": "eleven_v4",
+   "speed": 0.96,
+   "pronunciation_errors": 0,
+   "heard": "O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "word_source": "scribe",
+   "words": [
+    [
+     "O",
+     0.08,
+     0.12
+    ],
+    [
+     "hâlde",
+     0.16,
+     0.44
+    ],
+    [
+     "cevabımızı",
+     0.48,
+     1.06
+    ],
+    [
+     "vereceğiz.",
+     1.1,
+     1.62
+    ],
+    [
+     "Ama",
+     2.0,
+     2.14
+    ],
+    [
+     "onların",
+     2.18,
+     2.48
+    ],
+    [
+     "yöntemiyle",
+     2.54,
+     3.04
+    ],
+    [
+     "değil,",
+     3.1,
+     3.36
+    ],
+    [
+     "gerçeklerle.",
+     3.62,
+     4.38
+    ]
+   ]
+  }
+ }
+}

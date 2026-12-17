@@ -1,0 +1,18 @@
+Scribe: Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı. Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi. Peki bundan sonraki süreç? Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek. Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil. Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama emeği taklit edemezsiniz. Yeter artık! Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim. Yeni dönem için müşterilerden çok fazla talep geliyor. Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz. Yeni dönem bütçesi ve üretim planı da tamamlandı. Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor. Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız. İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek. Artık yeni hikâyemizi anlatma zamanı. Bu kez kimse bizim yerimize konuşamayacak. Ürettiğiniz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.
+L01 [0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L02 [0, 0, 0, 0, 20, 0, 0, 0] son 0 max 20
+L03 [0, 0, 0, 0] son 20 max 20
+L04 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L05 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -20, 0, 0] son 0 max 20
+L06 [20, 0, -20, -20, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L07 [80, 80] son 80 max 80
+L08 [20, 0, 0, 0, 0, -20, 0, 0, 0] son 0 max 20
+L09 [0, -20, -20, -20, 0, 0, 0, 0] son 0 max 20
+L10 [0, -20, 0, 0, 0, 0, 0, 0] son 0 max 20
+L11 [20, 0, 0, -20, 0, 0, 0, -20] son 0 max 20
+L12 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L13 [0, 0, 0, 0, -20, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L14 [0, 0, 0, 0, 0, 0, 0, 0, 0] son 20 max 20
+L15 [0, 0, 0, 0, 0] son 0 max 0
+L16 [20, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+{'max_abs_ms': 80, 'mean_ms': 1.2, 'mean_abs_ms': 3.8, 'within_1_frame': 165, 'within_2_frames': 165, 'anchors': 168}

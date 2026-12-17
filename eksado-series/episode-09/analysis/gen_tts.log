@@ -1,0 +1,51 @@
+L01 t1 eleven_v4 stab=0.5 hız=1.0 hata 1 süre oranı 0.99 zaman 0.093 | Havva ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?
+L01 t2 eleven_v4 stab=0.45 hız=0.99 hata 1 süre oranı 0.96 zaman 0.073 | Havanı ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?
+L01 t3 eleven_v4 stab=0.55 hız=0.99 hata 0 süre oranı 0.98 zaman 0.109 | Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?
+L02 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.06 zaman 0.078 | Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.
+L02 t2 eleven_v4 stab=0.45 hız=1.06 hata 0 süre oranı 1.1 zaman 0.119 | Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.
+L02 t3 eleven_v4 stab=0.55 hız=1.06 hata 0 süre oranı 1.06 zaman 0.087 | Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.
+L03 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.93 zaman 0.147 | Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.
+L03 t2 eleven_v4 stab=0.45 hız=0.93 hata 0 süre oranı 0.91 zaman 0.145 | Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.
+L03 t3 eleven_v4 stab=0.55 hız=0.93 hata 0 süre oranı 0.92 zaman 0.15 | Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.
+L04 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.95 zaman 0.079 | Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.
+L04 t2 eleven_v4 stab=0.45 hız=0.95 hata 0 süre oranı 0.97 zaman 0.093 | Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.
+L04 t3 eleven_v4 stab=0.55 hız=0.95 hata 0 süre oranı 0.97 zaman 0.091 | Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.
+L05 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.74 zaman 0.337 | Finansal hareketleri de dosyaya ekledim.
+L05 t2 eleven_v4 stab=0.45 hız=0.74 hata 0 süre oranı 0.77 zaman 0.35 | Finansal hareketleri de dosyaya ekledim.
+L05 t3 eleven_v4 stab=0.55 hız=0.74 hata 0 süre oranı 0.74 zaman 0.336 | Finansal hareketleri de dosyaya ekledim.
+L06 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.03 zaman 0.133 | Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.
+L06 t2 eleven_v4 stab=0.45 hız=1.03 hata 0 süre oranı 1.03 zaman 0.116 | Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.
+L06 t3 eleven_v4 stab=0.55 hız=1.03 hata 0 süre oranı 1.04 zaman 0.124 | Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.
+L07 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.98 zaman 0.053 | Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.
+L07 t2 eleven_v4 stab=0.45 hız=0.98 hata 0 süre oranı 1.0 zaman 0.043 | Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.
+L07 t3 eleven_v4 stab=0.55 hız=0.98 hata 0 süre oranı 0.98 zaman 0.078 | Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.
+L08 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.92 zaman 0.168 | O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.
+L08 t2 eleven_v4 stab=0.45 hız=0.92 hata 0 süre oranı 0.9 zaman 0.207 | O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.
+L08 t3 eleven_v4 stab=0.55 hız=0.92 hata 0 süre oranı 0.91 zaman 0.181 | O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.
+L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.95 zaman 0.111 | Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.
+L09 t2 eleven_v4 stab=0.45 hız=0.95 hata 0 süre oranı 0.94 zaman 0.131 | Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.
+L09 t3 eleven_v4 stab=0.55 hız=0.95 hata 0 süre oranı 0.96 zaman 0.129 | Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.
+L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.06 zaman 0.103 | Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.
+L10 t2 eleven_v4 stab=0.45 hız=1.06 hata 0 süre oranı 1.07 zaman 0.094 | Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.
+L10 t3 eleven_v4 stab=0.55 hız=1.06 hata 0 süre oranı 1.08 zaman 0.109 | Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.
+L11 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.94 zaman 0.108 | Ayrıca, Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.
+L11 t2 eleven_v4 stab=0.45 hız=0.94 hata 0 süre oranı 0.91 zaman 0.08 | Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.
+L11 t3 eleven_v4 stab=0.55 hız=0.94 hata 0 süre oranı 0.94 zaman 0.124 | Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.
+L12 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.94 zaman 0.079 | Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.
+L12 t2 eleven_v4 stab=0.45 hız=0.94 hata 0 süre oranı 0.93 zaman 0.101 | Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.
+L12 t3 eleven_v4 stab=0.55 hız=0.94 hata 0 süre oranı 0.94 zaman 0.113 | Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.
+L13 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.86 zaman 0.156 | Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.
+L13 t2 eleven_v4 stab=0.45 hız=0.86 hata 0 süre oranı 0.85 zaman 0.141 | Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.
+L13 t3 eleven_v4 stab=0.55 hız=0.86 hata 0 süre oranı 0.87 zaman 0.102 | Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.
+L14 t1 eleven_v4 stab=0.5 hız=1.0 hata 1 süre oranı 1.1 zaman 0.099 | Vedika Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.
+L14 t2 eleven_v4 stab=0.45 hız=1.1 hata 1 süre oranı 1.12 zaman 0.11 | Benedict Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.
+L14 t3 eleven_v4 stab=0.55 hız=1.1 hata 1 süre oranı 1.1 zaman 0.113 | Venedik Hanım, Shadow yeni bir açıklama yayınladı. Tasarımın kendilerine ait olduğunu iddia ediyor.
+L15 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.02 zaman 0.105 | Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.
+L15 t2 eleven_v4 stab=0.45 hız=1.02 hata 0 süre oranı 1.01 zaman 0.042 | Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.
+L15 t3 eleven_v4 stab=0.55 hız=1.02 hata 0 süre oranı 1.0 zaman 0.053 | Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.
+L16 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.95 zaman 0.11 | Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.
+L16 t2 eleven_v4 stab=0.45 hız=0.95 hata 0 süre oranı 0.93 zaman 0.11 | Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.
+L16 t3 eleven_v4 stab=0.55 hız=0.95 hata 0 süre oranı 0.93 zaman 0.116 | Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.
+L17 t1 eleven_v4 stab=0.5 hız=1.0 hata 1 süre oranı 0.97 zaman 0.058 | O halde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.
+L17 t2 eleven_v4 stab=0.45 hız=0.96 hata 0 süre oranı 0.93 zaman 0.057 | O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.
+L17 t3 eleven_v4 stab=0.55 hız=0.96 hata 0 süre oranı 0.94 zaman 0.076 | O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.

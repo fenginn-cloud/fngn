@@ -1,0 +1,1542 @@
+[
+ {
+  "line": "L01",
+  "words": [
+   {
+    "text": "Los",
+    "hl": false,
+    "start": 2.34,
+    "end": 2.48,
+    "br": false,
+    "heard": "Los"
+   },
+   {
+    "text": "Angeles",
+    "hl": false,
+    "start": 2.56,
+    "end": 2.9,
+    "br": false,
+    "heard": "Angeles"
+   },
+   {
+    "text": "Bey,",
+    "hl": false,
+    "start": 2.96,
+    "end": 3.16,
+    "br": false,
+    "heard": "Bey,"
+   },
+   {
+    "text": "inceleme",
+    "hl": true,
+    "start": 3.56,
+    "end": 3.94,
+    "br": true,
+    "heard": "inceleme"
+   },
+   {
+    "text": "sonuçları",
+    "hl": false,
+    "start": 4.0,
+    "end": 4.44,
+    "br": false,
+    "heard": "sonuçları"
+   },
+   {
+    "text": "geldi.",
+    "hl": false,
+    "start": 4.48,
+    "end": 4.8,
+    "br": false,
+    "heard": "geldi."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 2.26,
+  "end": 5.04
+ },
+ {
+  "line": "L01",
+  "words": [
+   {
+    "text": "Dosyaların",
+    "hl": false,
+    "start": 5.14,
+    "end": 5.66,
+    "br": false,
+    "heard": "Dosyaların"
+   },
+   {
+    "text": "izinsiz",
+    "hl": true,
+    "start": 5.7,
+    "end": 6.06,
+    "br": false,
+    "heard": "izinsiz"
+   },
+   {
+    "text": "aktarılması",
+    "hl": false,
+    "start": 6.12,
+    "end": 6.7,
+    "br": false,
+    "heard": "aktarılması"
+   },
+   {
+    "text": "ve",
+    "hl": false,
+    "start": 6.74,
+    "end": 6.82,
+    "br": false,
+    "heard": "ve"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 5.06,
+  "end": 6.78
+ },
+ {
+  "line": "L01",
+  "words": [
+   {
+    "text": "tasarımların",
+    "hl": false,
+    "start": 6.88,
+    "end": 7.42,
+    "br": false,
+    "heard": "tasarımların"
+   },
+   {
+    "text": "kullanılmasıyla",
+    "hl": false,
+    "start": 7.46,
+    "end": 8.18,
+    "br": false,
+    "heard": "kullanılmasıyla"
+   },
+   {
+    "text": "ilgili",
+    "hl": false,
+    "start": 8.22,
+    "end": 8.48,
+    "br": false,
+    "heard": "ilgili"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 6.8,
+  "end": 8.700000000000001
+ },
+ {
+  "line": "L01",
+  "words": [
+   {
+    "text": "kanıtlarımız",
+    "hl": false,
+    "start": 8.8,
+    "end": 9.36,
+    "br": false,
+    "heard": "kanıtlarımız"
+   },
+   {
+    "text": "doğrulandı.",
+    "hl": true,
+    "start": 9.4,
+    "end": 9.92,
+    "br": false,
+    "heard": "doğrulandı."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 8.72,
+  "end": 10.47
+ },
+ {
+  "line": "L02",
+  "words": [
+   {
+    "text": "Finansal",
+    "hl": true,
+    "start": 10.58,
+    "end": 11.06,
+    "br": false,
+    "heard": "Finansal"
+   },
+   {
+    "text": "kayıtlar",
+    "hl": false,
+    "start": 11.12,
+    "end": 11.54,
+    "br": false,
+    "heard": "kayıtlar"
+   },
+   {
+    "text": "ve",
+    "hl": false,
+    "start": 11.6,
+    "end": 11.72,
+    "br": false,
+    "heard": "ve"
+   },
+   {
+    "text": "işlem",
+    "hl": false,
+    "start": 11.76,
+    "end": 12.08,
+    "br": true,
+    "heard": "işlem"
+   },
+   {
+    "text": "belgeleri",
+    "hl": false,
+    "start": 12.12,
+    "end": 12.58,
+    "br": false,
+    "heard": "belgeleri"
+   },
+   {
+    "text": "de",
+    "hl": false,
+    "start": 12.62,
+    "end": 12.76,
+    "br": false,
+    "heard": "de"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 10.5,
+  "end": 12.72
+ },
+ {
+  "line": "L02",
+  "words": [
+   {
+    "text": "dosyaya",
+    "hl": false,
+    "start": 12.82,
+    "end": 13.22,
+    "br": false,
+    "heard": "dosyaya"
+   },
+   {
+    "text": "eklendi.",
+    "hl": false,
+    "start": 13.28,
+    "end": 13.7,
+    "br": false,
+    "heard": "eklendi."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 12.74,
+  "end": 14.25
+ },
+ {
+  "line": "L03",
+  "words": [
+   {
+    "text": "Peki",
+    "hl": false,
+    "start": 14.64,
+    "end": 15.0,
+    "br": false,
+    "heard": "Peki"
+   },
+   {
+    "text": "bundan",
+    "hl": false,
+    "start": 15.5,
+    "end": 15.76,
+    "br": false,
+    "heard": "bundan"
+   },
+   {
+    "text": "sonraki",
+    "hl": false,
+    "start": 15.82,
+    "end": 16.16,
+    "br": false,
+    "heard": "sonraki"
+   },
+   {
+    "text": "süreç?",
+    "hl": true,
+    "start": 16.219,
+    "end": 16.56,
+    "br": true,
+    "heard": "süreç?"
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 14.56,
+  "end": 17.11
+ },
+ {
+  "line": "L04",
+  "words": [
+   {
+    "text": "Hukuki",
+    "hl": true,
+    "start": 17.6,
+    "end": 18.04,
+    "br": false,
+    "heard": "Hukuki"
+   },
+   {
+    "text": "süreci",
+    "hl": false,
+    "start": 18.08,
+    "end": 18.42,
+    "br": false,
+    "heard": "süreci"
+   },
+   {
+    "text": "başlattık.",
+    "hl": false,
+    "start": 18.46,
+    "end": 19.08,
+    "br": false,
+    "heard": "başlattık."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 17.520000000000003,
+  "end": 19.419999999999998
+ },
+ {
+  "line": "L04",
+  "words": [
+   {
+    "text": "Bundan",
+    "hl": false,
+    "start": 19.52,
+    "end": 19.82,
+    "br": false,
+    "heard": "Bundan"
+   },
+   {
+    "text": "sonra",
+    "hl": false,
+    "start": 19.9,
+    "end": 20.18,
+    "br": false,
+    "heard": "sonra"
+   },
+   {
+    "text": "karar",
+    "hl": false,
+    "start": 20.22,
+    "end": 20.58,
+    "br": false,
+    "heard": "karar"
+   },
+   {
+    "text": "ilgili",
+    "hl": false,
+    "start": 20.98,
+    "end": 21.3,
+    "br": true,
+    "heard": "ilgili"
+   },
+   {
+    "text": "mercilerin",
+    "hl": false,
+    "start": 21.38,
+    "end": 21.94,
+    "br": false,
+    "heard": "mercilerin"
+   }
+  ],
+  "mv": 800,
+  "drama": false,
+  "start": 19.44,
+  "end": 21.88
+ },
+ {
+  "line": "L04",
+  "words": [
+   {
+    "text": "değerlendirmesiyle",
+    "hl": true,
+    "start": 21.98,
+    "end": 22.96,
+    "br": false,
+    "heard": "değerlendirmesiyle"
+   },
+   {
+    "text": "verilecek.",
+    "hl": false,
+    "start": 23.0,
+    "end": 23.58,
+    "br": false,
+    "heard": "verilecek."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 21.900000000000002,
+  "end": 24.13
+ },
+ {
+  "line": "L05",
+  "words": [
+   {
+    "text": "Her",
+    "hl": false,
+    "start": 27.0,
+    "end": 27.14,
+    "br": false,
+    "heard": "Her"
+   },
+   {
+    "text": "şey",
+    "hl": false,
+    "start": 27.22,
+    "end": 27.38,
+    "br": false,
+    "heard": "şey"
+   },
+   {
+    "text": "kontrolümüzden",
+    "hl": true,
+    "start": 27.44,
+    "end": 28.2,
+    "br": true,
+    "heard": "kontrolümüzden"
+   },
+   {
+    "text": "çıktı.",
+    "hl": false,
+    "start": 28.26,
+    "end": 28.56,
+    "br": false,
+    "heard": "çıktı."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 26.92,
+  "end": 28.86
+ },
+ {
+  "line": "L05",
+  "words": [
+   {
+    "text": "Tasarım",
+    "hl": false,
+    "start": 28.96,
+    "end": 29.34,
+    "br": false,
+    "heard": "Tasarım"
+   },
+   {
+    "text": "da",
+    "hl": false,
+    "start": 29.38,
+    "end": 29.46,
+    "br": false,
+    "heard": "da"
+   },
+   {
+    "text": "bizim",
+    "hl": true,
+    "start": 29.5,
+    "end": 29.74,
+    "br": false,
+    "heard": "bizim"
+   },
+   {
+    "text": "değil,",
+    "hl": false,
+    "start": 29.8,
+    "end": 30.04,
+    "br": false,
+    "heard": "değil,"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 28.880000000000003,
+  "end": 30.22
+ },
+ {
+  "line": "L05",
+  "words": [
+   {
+    "text": "üretim",
+    "hl": false,
+    "start": 30.32,
+    "end": 30.64,
+    "br": false,
+    "heard": "üretim"
+   },
+   {
+    "text": "de",
+    "hl": false,
+    "start": 30.68,
+    "end": 30.78,
+    "br": false,
+    "heard": "de"
+   },
+   {
+    "text": "istediğimiz",
+    "hl": false,
+    "start": 30.8,
+    "end": 31.3,
+    "br": true,
+    "heard": "istediğimiz"
+   },
+   {
+    "text": "gibi",
+    "hl": false,
+    "start": 31.34,
+    "end": 31.5,
+    "br": false,
+    "heard": "gibi"
+   },
+   {
+    "text": "değil.",
+    "hl": false,
+    "start": 31.56,
+    "end": 31.86,
+    "br": false,
+    "heard": "değil."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 30.240000000000002,
+  "end": 32.3
+ },
+ {
+  "line": "L06",
+  "words": [
+   {
+    "text": "Baştan",
+    "hl": false,
+    "start": 32.4,
+    "end": 32.84,
+    "br": false,
+    "heard": "Baştan"
+   },
+   {
+    "text": "beri",
+    "hl": false,
+    "start": 32.88,
+    "end": 33.1,
+    "br": false,
+    "heard": "beri"
+   },
+   {
+    "text": "üretim",
+    "hl": false,
+    "start": 33.16,
+    "end": 33.48,
+    "br": false,
+    "heard": "üretim"
+   },
+   {
+    "text": "kalitesindeki",
+    "hl": true,
+    "start": 33.58,
+    "end": 34.28,
+    "br": true,
+    "heard": "kalitesindeki"
+   },
+   {
+    "text": "sorunları",
+    "hl": false,
+    "start": 34.34,
+    "end": 34.78,
+    "br": false,
+    "heard": "sorunları"
+   },
+   {
+    "text": "söyledim.",
+    "hl": false,
+    "start": 34.84,
+    "end": 35.32,
+    "br": true,
+    "heard": "söyledim."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 32.32,
+  "end": 35.87
+ },
+ {
+  "line": "L06",
+  "words": [
+   {
+    "text": "Görünüşü",
+    "hl": false,
+    "start": 36.06,
+    "end": 36.52,
+    "br": false,
+    "heard": "Görünüşü"
+   },
+   {
+    "text": "taklit",
+    "hl": true,
+    "start": 36.56,
+    "end": 36.86,
+    "br": false,
+    "heard": "taklit"
+   },
+   {
+    "text": "edebilirsiniz",
+    "hl": false,
+    "start": 36.92,
+    "end": 37.7,
+    "br": false,
+    "heard": "edebilirsiniz"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 35.980000000000004,
+  "end": 38.0
+ },
+ {
+  "line": "L06",
+  "words": [
+   {
+    "text": "ama",
+    "hl": false,
+    "start": 38.1,
+    "end": 38.3,
+    "br": false,
+    "heard": "ama"
+   },
+   {
+    "text": "emeği",
+    "hl": true,
+    "start": 38.36,
+    "end": 38.68,
+    "br": false,
+    "heard": "emeği"
+   },
+   {
+    "text": "taklit",
+    "hl": false,
+    "start": 38.76,
+    "end": 39.06,
+    "br": true,
+    "heard": "taklit"
+   },
+   {
+    "text": "edemezsiniz.",
+    "hl": false,
+    "start": 39.12,
+    "end": 39.8,
+    "br": false,
+    "heard": "edemezsiniz."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 38.02,
+  "end": 40.339999999999996
+ },
+ {
+  "line": "L07",
+  "words": [
+   {
+    "text": "Yeter",
+    "hl": true,
+    "start": 40.44,
+    "end": 40.76,
+    "br": false,
+    "heard": "Yeter"
+   },
+   {
+    "text": "artık!",
+    "hl": false,
+    "start": 40.84,
+    "end": 41.22,
+    "br": false,
+    "heard": "artık!"
+   }
+  ],
+  "mv": 420,
+  "drama": true,
+  "start": 40.36,
+  "end": 41.519999999999996
+ },
+ {
+  "line": "L08",
+  "words": [
+   {
+    "text": "Ben",
+    "hl": false,
+    "start": 42.46,
+    "end": 42.66,
+    "br": false,
+    "heard": "Ben"
+   },
+   {
+    "text": "yalnızca",
+    "hl": false,
+    "start": 42.72,
+    "end": 43.34,
+    "br": false,
+    "heard": "yalnızca"
+   },
+   {
+    "text": "müşterilere",
+    "hl": false,
+    "start": 43.74,
+    "end": 44.42,
+    "br": false,
+    "heard": "müşterilere"
+   },
+   {
+    "text": "sunulabilecek",
+    "hl": false,
+    "start": 44.48,
+    "end": 45.28,
+    "br": true,
+    "heard": "sunulabilecek"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 42.38,
+  "end": 45.559999999999995
+ },
+ {
+  "line": "L08",
+  "words": [
+   {
+    "text": "doğru",
+    "hl": true,
+    "start": 45.66,
+    "end": 45.96,
+    "br": false,
+    "heard": "doğru"
+   },
+   {
+    "text": "bir",
+    "hl": false,
+    "start": 46.0,
+    "end": 46.14,
+    "br": false,
+    "heard": "bir"
+   },
+   {
+    "text": "ürün",
+    "hl": false,
+    "start": 46.26,
+    "end": 46.46,
+    "br": false,
+    "heard": "ürün"
+   },
+   {
+    "text": "üretmek",
+    "hl": false,
+    "start": 46.52,
+    "end": 46.92,
+    "br": true,
+    "heard": "üretmek"
+   },
+   {
+    "text": "istedim.",
+    "hl": false,
+    "start": 46.96,
+    "end": 47.4,
+    "br": false,
+    "heard": "istedim."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 45.58,
+  "end": 47.949999999999996
+ },
+ {
+  "line": "L09",
+  "words": [
+   {
+    "text": "Yeni",
+    "hl": false,
+    "start": 51.24,
+    "end": 51.38,
+    "br": false,
+    "heard": "Yeni"
+   },
+   {
+    "text": "dönem",
+    "hl": false,
+    "start": 51.42,
+    "end": 51.64,
+    "br": false,
+    "heard": "dönem"
+   },
+   {
+    "text": "için",
+    "hl": false,
+    "start": 51.68,
+    "end": 51.9,
+    "br": false,
+    "heard": "için"
+   },
+   {
+    "text": "müşterilerden",
+    "hl": false,
+    "start": 51.94,
+    "end": 52.64,
+    "br": true,
+    "heard": "müşterilerden"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 51.160000000000004,
+  "end": 52.64
+ },
+ {
+  "line": "L09",
+  "words": [
+   {
+    "text": "çok",
+    "hl": false,
+    "start": 52.74,
+    "end": 52.9,
+    "br": false,
+    "heard": "çok"
+   },
+   {
+    "text": "fazla",
+    "hl": false,
+    "start": 52.92,
+    "end": 53.2,
+    "br": false,
+    "heard": "fazla"
+   },
+   {
+    "text": "talep",
+    "hl": true,
+    "start": 53.26,
+    "end": 53.52,
+    "br": false,
+    "heard": "talep"
+   },
+   {
+    "text": "geliyor.",
+    "hl": false,
+    "start": 53.58,
+    "end": 53.94,
+    "br": false,
+    "heard": "geliyor."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 52.660000000000004,
+  "end": 54.26
+ },
+ {
+  "line": "L10",
+  "words": [
+   {
+    "text": "Üretim",
+    "hl": false,
+    "start": 54.36,
+    "end": 54.66,
+    "br": false,
+    "heard": "Üretim"
+   },
+   {
+    "text": "ekibi",
+    "hl": false,
+    "start": 54.72,
+    "end": 54.96,
+    "br": false,
+    "heard": "ekibi"
+   },
+   {
+    "text": "hazır.",
+    "hl": true,
+    "start": 55.0,
+    "end": 55.32,
+    "br": false,
+    "heard": "hazır."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 54.28,
+  "end": 55.5
+ },
+ {
+  "line": "L10",
+  "words": [
+   {
+    "text": "Kalitemizden",
+    "hl": true,
+    "start": 55.6,
+    "end": 56.22,
+    "br": false,
+    "heard": "Kalitemizden"
+   },
+   {
+    "text": "ödün",
+    "hl": false,
+    "start": 56.26,
+    "end": 56.44,
+    "br": false,
+    "heard": "ödün"
+   },
+   {
+    "text": "vermeden",
+    "hl": false,
+    "start": 56.48,
+    "end": 56.92,
+    "br": false,
+    "heard": "vermeden"
+   },
+   {
+    "text": "devam",
+    "hl": false,
+    "start": 56.96,
+    "end": 57.26,
+    "br": true,
+    "heard": "devam"
+   },
+   {
+    "text": "ediyoruz.",
+    "hl": false,
+    "start": 57.32,
+    "end": 57.74,
+    "br": false,
+    "heard": "ediyoruz."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 55.52,
+  "end": 58.29
+ },
+ {
+  "line": "L11",
+  "words": [
+   {
+    "text": "Yeni",
+    "hl": false,
+    "start": 58.76,
+    "end": 58.94,
+    "br": false,
+    "heard": "Yeni"
+   },
+   {
+    "text": "dönem",
+    "hl": false,
+    "start": 58.96,
+    "end": 59.26,
+    "br": false,
+    "heard": "dönem"
+   },
+   {
+    "text": "bütçesi",
+    "hl": true,
+    "start": 59.3,
+    "end": 59.82,
+    "br": false,
+    "heard": "bütçesi"
+   },
+   {
+    "text": "ve",
+    "hl": false,
+    "start": 59.88,
+    "end": 59.98,
+    "br": false,
+    "heard": "ve"
+   },
+   {
+    "text": "üretim",
+    "hl": false,
+    "start": 60.08,
+    "end": 60.42,
+    "br": true,
+    "heard": "üretim"
+   },
+   {
+    "text": "planı",
+    "hl": false,
+    "start": 60.48,
+    "end": 60.72,
+    "br": false,
+    "heard": "planı"
+   },
+   {
+    "text": "da",
+    "hl": false,
+    "start": 60.76,
+    "end": 60.86,
+    "br": false,
+    "heard": "da"
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 58.68,
+  "end": 60.82
+ },
+ {
+  "line": "L11",
+  "words": [
+   {
+    "text": "tamamlandı.",
+    "hl": true,
+    "start": 60.92,
+    "end": 61.52,
+    "br": false,
+    "heard": "tamamlandı."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 60.84,
+  "end": 62.07
+ },
+ {
+  "line": "L12",
+  "words": [
+   {
+    "text": "Güvenlik",
+    "hl": true,
+    "start": 62.34,
+    "end": 62.74,
+    "br": false,
+    "heard": "Güvenlik"
+   },
+   {
+    "text": "sistemlerimizi",
+    "hl": false,
+    "start": 62.8,
+    "end": 63.48,
+    "br": false,
+    "heard": "sistemlerimizi"
+   },
+   {
+    "text": "de",
+    "hl": false,
+    "start": 63.52,
+    "end": 63.62,
+    "br": false,
+    "heard": "de"
+   },
+   {
+    "text": "yeniledik.",
+    "hl": false,
+    "start": 63.66,
+    "end": 64.14,
+    "br": true,
+    "heard": "yeniledik."
+   }
+  ],
+  "mv": 420,
+  "drama": false,
+  "start": 62.260000000000005,
+  "end": 64.49900000000001
+ },
+ {
+  "line": "L12",
+  "words": [
+   {
+    "text": "Artık",
+    "hl": false,
+    "start": 64.599,
+    "end": 64.86,
+    "br": false,
+    "heard": "Artık"
+   },
+   {
+    "text": "tüm",
+    "hl": false,
+    "start": 64.98,
+    "end": 65.14,
+    "br": false,
+    "heard": "tüm"
+   },
+   {
+    "text": "tasarım",
+    "hl": false,
+    "start": 65.2,
+    "end": 65.54,
+    "br": false,
+    "heard": "tasarım"
+   },
+   {
+    "text": "dosyaları",
+    "hl": false,
+    "start": 65.58,
+    "end": 66.08,
+    "br": false,
+    "heard": "dosyaları"
+   },
+   {
+    "text": "daha",
+    "hl": false,
+    "start": 66.14,
+    "end": 66.34,
+    "br": true,
+    "heard": "daha"
+   },
+   {
+    "text": "sıkı",
+    "hl": true,
+    "start": 66.42,
+    "end": 66.62,
+    "br": false,
+    "heard": "sıkı"
+   },
+   {
+    "text": "korunuyor.",
+    "hl": false,
+    "start": 66.66,
+    "end": 67.18,
+    "br": false,
+    "heard": "korunuyor."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 64.519,
+  "end": 67.56
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "Yaşadıklarımız",
+    "hl": false,
+    "start": 67.66,
+    "end": 68.4,
+    "br": false,
+    "heard": "Yaşadıklarımız"
+   },
+   {
+    "text": "bize",
+    "hl": false,
+    "start": 68.44,
+    "end": 68.66,
+    "br": false,
+    "heard": "bize"
+   },
+   {
+    "text": "çok",
+    "hl": true,
+    "start": 68.72,
+    "end": 68.88,
+    "br": true,
+    "heard": "çok"
+   },
+   {
+    "text": "şey",
+    "hl": false,
+    "start": 68.92,
+    "end": 69.08,
+    "br": false,
+    "heard": "şey"
+   },
+   {
+    "text": "öğretti.",
+    "hl": false,
+    "start": 69.14,
+    "end": 69.54,
+    "br": false,
+    "heard": "öğretti."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 67.58,
+  "end": 69.84
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "Bundan",
+    "hl": false,
+    "start": 69.94,
+    "end": 70.24,
+    "br": false,
+    "heard": "Bundan"
+   },
+   {
+    "text": "sonra",
+    "hl": false,
+    "start": 70.34,
+    "end": 70.58,
+    "br": false,
+    "heard": "sonra"
+   },
+   {
+    "text": "daha",
+    "hl": false,
+    "start": 70.64,
+    "end": 70.86,
+    "br": false,
+    "heard": "daha"
+   },
+   {
+    "text": "güçlü,",
+    "hl": true,
+    "start": 70.92,
+    "end": 71.28,
+    "br": false,
+    "heard": "güçlü,"
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 69.86,
+  "end": 71.48
+ },
+ {
+  "line": "L13",
+  "words": [
+   {
+    "text": "daha",
+    "hl": false,
+    "start": 71.58,
+    "end": 71.78,
+    "br": false,
+    "heard": "daha"
+   },
+   {
+    "text": "dikkatli",
+    "hl": true,
+    "start": 71.84,
+    "end": 72.38,
+    "br": false,
+    "heard": "dikkatli"
+   },
+   {
+    "text": "ve",
+    "hl": false,
+    "start": 72.62,
+    "end": 72.72,
+    "br": false,
+    "heard": "ve"
+   },
+   {
+    "text": "daha",
+    "hl": false,
+    "start": 72.78,
+    "end": 72.98,
+    "br": true,
+    "heard": "daha"
+   },
+   {
+    "text": "kararlıyız.",
+    "hl": true,
+    "start": 73.06,
+    "end": 73.72,
+    "br": false,
+    "heard": "kararlıyız."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 71.5,
+  "end": 74.26
+ },
+ {
+  "line": "L14",
+  "words": [
+   {
+    "text": "İşte",
+    "hl": false,
+    "start": 74.36,
+    "end": 74.66,
+    "br": false,
+    "heard": "İşte"
+   },
+   {
+    "text": "gerçek",
+    "hl": true,
+    "start": 74.78,
+    "end": 75.22,
+    "br": false,
+    "heard": "gerçek"
+   },
+   {
+    "text": "başarı",
+    "hl": false,
+    "start": 75.26,
+    "end": 75.62,
+    "br": false,
+    "heard": "başarı"
+   },
+   {
+    "text": "budur.",
+    "hl": false,
+    "start": 75.7,
+    "end": 76.04,
+    "br": false,
+    "heard": "budur."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 74.28,
+  "end": 76.54
+ },
+ {
+  "line": "L14",
+  "words": [
+   {
+    "text": "Zorluklardan",
+    "hl": false,
+    "start": 76.64,
+    "end": 77.34,
+    "br": false,
+    "heard": "Zorluklardan"
+   },
+   {
+    "text": "sonra",
+    "hl": false,
+    "start": 77.42,
+    "end": 77.74,
+    "br": false,
+    "heard": "sonra"
+   },
+   {
+    "text": "yeniden",
+    "hl": false,
+    "start": 78.14,
+    "end": 78.62,
+    "br": true,
+    "heard": "yeniden"
+   },
+   {
+    "text": "ayağa",
+    "hl": true,
+    "start": 78.7,
+    "end": 78.98,
+    "br": false,
+    "heard": "ayağa"
+   },
+   {
+    "text": "kalkabilmek.",
+    "hl": false,
+    "start": 79.06,
+    "end": 79.8,
+    "br": false,
+    "heard": "kalkabilmek."
+   }
+  ],
+  "mv": 600,
+  "drama": false,
+  "start": 76.56,
+  "end": 80.35
+ },
+ {
+  "line": "L15",
+  "words": [
+   {
+    "text": "Artık",
+    "hl": false,
+    "start": 86.3,
+    "end": 86.74,
+    "br": false,
+    "heard": "Artık"
+   },
+   {
+    "text": "yeni",
+    "hl": true,
+    "start": 86.8,
+    "end": 87.0,
+    "br": false,
+    "heard": "yeni"
+   },
+   {
+    "text": "hikâyemizi",
+    "hl": false,
+    "start": 87.02,
+    "end": 87.7,
+    "br": false,
+    "heard": "hikâyemizi"
+   },
+   {
+    "text": "anlatma",
+    "hl": false,
+    "start": 87.74,
+    "end": 88.14,
+    "br": true,
+    "heard": "anlatma"
+   },
+   {
+    "text": "zamanı.",
+    "hl": false,
+    "start": 88.2,
+    "end": 88.6,
+    "br": false,
+    "heard": "zamanı."
+   }
+  ],
+  "mv": 680,
+  "drama": false,
+  "start": 86.22,
+  "end": 89.14999999999999
+ },
+ {
+  "line": "L16",
+  "words": [
+   {
+    "text": "Bu",
+    "hl": false,
+    "start": 92.32,
+    "end": 92.38,
+    "br": false,
+    "heard": "Bu"
+   },
+   {
+    "text": "kez",
+    "hl": false,
+    "start": 92.46,
+    "end": 92.72,
+    "br": false,
+    "heard": "kez"
+   },
+   {
+    "text": "kimse",
+    "hl": false,
+    "start": 93.0,
+    "end": 93.32,
+    "br": false,
+    "heard": "kimse"
+   },
+   {
+    "text": "bizim",
+    "hl": false,
+    "start": 93.34,
+    "end": 93.56,
+    "br": true,
+    "heard": "bizim"
+   },
+   {
+    "text": "yerimize",
+    "hl": false,
+    "start": 93.6,
+    "end": 93.96,
+    "br": false,
+    "heard": "yerimize"
+   },
+   {
+    "text": "konuşamayacak.",
+    "hl": true,
+    "start": 94.0,
+    "end": 94.74,
+    "br": false,
+    "heard": "konuşamayacak."
+   }
+  ],
+  "mv": 780,
+  "drama": true,
+  "start": 92.24,
+  "end": 95.03999999999999
+ },
+ {
+  "line": "L16",
+  "words": [
+   {
+    "text": "Ürettiğimiz",
+    "hl": false,
+    "start": 95.3,
+    "end": 95.84,
+    "br": false,
+    "heard": "Ürettiğimiz"
+   },
+   {
+    "text": "her",
+    "hl": false,
+    "start": 95.9,
+    "end": 96.04,
+    "br": false,
+    "heard": "her"
+   },
+   {
+    "text": "şeyin",
+    "hl": false,
+    "start": 96.12,
+    "end": 96.32,
+    "br": false,
+    "heard": "şeyin"
+   },
+   {
+    "text": "arkasında",
+    "hl": false,
+    "start": 96.38,
+    "end": 96.96,
+    "br": false,
+    "heard": "arkasında"
+   }
+  ],
+  "mv": 780,
+  "drama": true,
+  "start": 95.22,
+  "end": 96.92
+ },
+ {
+  "line": "L16",
+  "words": [
+   {
+    "text": "emeğimiz,",
+    "hl": true,
+    "start": 97.02,
+    "end": 97.52,
+    "br": false,
+    "heard": "emeğimiz,"
+   },
+   {
+    "text": "kalitemiz",
+    "hl": true,
+    "start": 97.86,
+    "end": 98.54,
+    "br": false,
+    "heard": "kalitemiz"
+   },
+   {
+    "text": "ve",
+    "hl": false,
+    "start": 98.58,
+    "end": 98.66,
+    "br": true,
+    "heard": "ve"
+   },
+   {
+    "text": "imzamız",
+    "hl": true,
+    "start": 98.76,
+    "end": 99.3,
+    "br": false,
+    "heard": "imzamız"
+   },
+   {
+    "text": "var.",
+    "hl": false,
+    "start": 99.34,
+    "end": 99.62,
+    "br": false,
+    "heard": "var."
+   }
+  ],
+  "mv": 780,
+  "drama": true,
+  "start": 96.94,
+  "end": 99.92
+ }
+]

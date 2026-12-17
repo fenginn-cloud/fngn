@@ -1,0 +1,285 @@
+{
+ "episode": 10,
+ "title": "Bölüm 10 – Sezon Finali",
+ "source_note": "Kaynak 720×1280, 60 fps; görüntü değiştirilmedi, Lanczos ile 1080×1920, fps korunarak 60.",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "İnceleme sonuçları",
+   "start": 0,
+   "end": 25.05
+  },
+  {
+   "id": 2,
+   "name": "Depo: çöküş",
+   "start": 25.05,
+   "end": 50.1
+  },
+  {
+   "id": 3,
+   "name": "Yeni dönem",
+   "start": 50.1,
+   "end": 80.135
+  },
+  {
+   "id": 4,
+   "name": "İstanbul geliyor",
+   "start": 80.135,
+   "end": 99.618
+  },
+  {
+   "id": 5,
+   "name": "Kapanış",
+   "start": 99.618,
+   "end": 105.183
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (değiştirilmedi, ekleme yok). Konuşmacılar görüntüden (ağız hareketi, isim etiketi, kesmeler) belirlendi; kara ev başlı trençkotlu = Gizemli (Agit), karavan başlı siyah-altın paltolu = Shadow (Sefik). Yeni görünen İstanbul karakteri konuşmuyor. Tempo etiketi orijinal konuşma hızına göre.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L07",
+   "L16"
+  ]
+ },
+ "tts_spell": {},
+ "duration": 105.183,
+ "fps": 60,
+ "source": "input/source_tr.mp4",
+ "no_subtitles": false,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "oslo",
+   "script": "Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı.",
+   "emotion": "Ciddi, memnun",
+   "subtitle": "Los Angeles Bey, / *inceleme sonuçları* geldi. | Dosyaların *izinsiz* aktarılması ve | tasarımların kullanılmasıyla ilgili | kanıtlarımız *doğrulandı.*",
+   "tts_prompt": "[serious, satisfied] [fast-paced] [quickly] Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı."
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "roma",
+   "script": "Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi.",
+   "emotion": "Kendinden emin",
+   "subtitle": "*Finansal kayıtlar* ve / işlem belgeleri de | dosyaya eklendi.",
+   "tts_prompt": "[confident, calm] [fast-paced] Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "venedik",
+   "script": "Peki bundan sonraki süreç?",
+   "emotion": "Meraklı, sakin",
+   "subtitle": "Peki bundan sonraki / *süreç?*",
+   "tts_prompt": "[curious, calm] Peki bundan sonraki süreç?",
+   "subtitle_layout": {
+    "margin_v": 600
+   }
+  },
+  {
+   "id": "L04",
+   "scene": 1,
+   "character": "los_angeles",
+   "script": "Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek.",
+   "emotion": "Sakin, güven veren",
+   "subtitle": "*Hukuki süreci* başlattık. | Bundan sonra karar / ilgili mercilerin | *değerlendirmesiyle* verilecek.",
+   "tts_prompt": "[calm, reassuring] [fast-paced] Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     800,
+     600
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil.",
+   "emotion": "Öfkeli, çaresiz",
+   "subtitle": "Her şey / *kontrolümüzden çıktı.* | Tasarım da *bizim değil,* | üretim de / istediğimiz gibi değil.",
+   "tts_prompt": "[angry, desperate] [fast-paced] Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil."
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama emeği taklit edemezsiniz.",
+   "emotion": "Sitemkâr, kararlı",
+   "subtitle": "Baştan beri üretim / *kalitesindeki sorunları* / söyledim. | Görünüşü *taklit* edebilirsiniz | ama *emeği* / taklit edemezsiniz.",
+   "tts_prompt": "[reproachful, firm] [fast-paced] Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama emeği taklit edemezsiniz."
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "gizemli",
+   "script": "Hııı, yeter artık!",
+   "emotion": "Patlayan öfke",
+   "subtitle": "*Yeter artık!*",
+   "tts_prompt": "[furious, shouting] [fast-paced] Hııı, yeter artık!"
+  },
+  {
+   "id": "L08",
+   "scene": 2,
+   "character": "shadow",
+   "script": "Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim.",
+   "emotion": "Kırgın, sakin",
+   "subtitle": "Ben yalnızca müşterilere / sunulabilecek | *doğru bir ürün* / üretmek istedim.",
+   "tts_prompt": "[hurt, quiet] Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim."
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "paris",
+   "script": "Yeni dönem için müşterilerden çok fazla talep geliyor.",
+   "emotion": "Neşeli, heyecanlı",
+   "subtitle": "Yeni dönem için / müşterilerden | çok fazla *talep* geliyor.",
+   "tts_prompt": "[cheerful, excited] [fast-paced] [quickly] Yeni dönem için müşterilerden çok fazla talep geliyor."
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "abu_dabi",
+   "script": "Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz.",
+   "emotion": "Gururlu, kendinden emin",
+   "subtitle": "Üretim ekibi *hazır.* | *Kalitemizden* ödün vermeden / devam ediyoruz.",
+   "tts_prompt": "[proud, confident] [fast-paced] [quickly] Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz."
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "roma",
+   "script": "Yeni dönem bütçesi ve üretim planı da tamamlandı.",
+   "emotion": "Memnun",
+   "subtitle": "Yeni dönem *bütçesi* ve / üretim planı da | *tamamlandı.*",
+   "tts_prompt": "[pleased, confident] [fast-paced] Yeni dönem bütçesi ve üretim planı da tamamlandı."
+  },
+  {
+   "id": "L12",
+   "scene": 3,
+   "character": "oslo",
+   "script": "Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor.",
+   "emotion": "Kendinden emin, memnun",
+   "subtitle": "*Güvenlik sistemlerimizi* de / yeniledik. | Artık tüm tasarım dosyaları / daha *sıkı korunuyor.*",
+   "tts_prompt": "[confident, pleased] [fast-paced] [quickly] Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor.",
+   "subtitle_layout": {
+    "margin_v": [
+     420,
+     600
+    ]
+   }
+  },
+  {
+   "id": "L13",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız.",
+   "emotion": "Duygulu, kararlı",
+   "subtitle": "Yaşadıklarımız bize / *çok şey öğretti.* | Bundan sonra daha *güçlü,* | daha *dikkatli* ve / daha *kararlıyız.*",
+   "tts_prompt": "[heartfelt, determined] Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız.",
+   "subtitle_layout": {
+    "margin_v": 600
+   }
+  },
+  {
+   "id": "L14",
+   "scene": 3,
+   "character": "los_angeles",
+   "script": "İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek.",
+   "emotion": "Bilge, gururlu",
+   "subtitle": "İşte *gerçek başarı* budur. | Zorluklardan sonra / yeniden *ayağa kalkabilmek.*",
+   "tts_prompt": "[wise, proud] İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek.",
+   "subtitle_layout": {
+    "margin_v": [
+     600,
+     600
+    ]
+   }
+  },
+  {
+   "id": "L15",
+   "scene": 4,
+   "character": "venedik",
+   "script": "Artık yeni hikâyemizi anlatma zamanı.",
+   "emotion": "Heyecanlı, umutlu",
+   "subtitle": "Artık *yeni hikâyemizi* / anlatma zamanı.",
+   "tts_prompt": "[excited, hopeful] [fast-paced] [quickly] Artık yeni hikâyemizi anlatma zamanı.",
+   "subtitle_layout": {
+    "margin_v": 680
+   }
+  },
+  {
+   "id": "L16",
+   "scene": 4,
+   "character": "los_angeles",
+   "script": "Bu kez kimse bizim yerimize konuşamayacak. Ürettiğimiz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.",
+   "emotion": "Gururlu, kararlı",
+   "subtitle": "Bu kez kimse / bizim yerimize *konuşamayacak.* | Ürettiğimiz her şeyin arkasında | *emeğimiz,* *kalitemiz* / ve *imzamız* var.",
+   "tts_prompt": "[proud, determined] [fast-paced] Bu kez kimse bizim yerimize konuşamayacak. Ürettiğimiz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.",
+   "subtitle_layout": {
+    "margin_v": 780
+   }
+  }
+ ],
+ "transitions": [
+  {
+   "t": 25.0504,
+   "type": "dip_black",
+   "out": 0.35,
+   "in": 0.35,
+   "_note": "ofis → depo (çöküş, kararma)"
+  },
+  {
+   "t": 50.1008,
+   "type": "flash_white",
+   "out": 0.3,
+   "in": 0.3,
+   "_note": "depo → yeni dönem (ışık patlaması)"
+  },
+  {
+   "t": 80.1346,
+   "type": "dissolve",
+   "out": 0.3,
+   "in": 0.3,
+   "_note": "LA → kapı/İstanbul girişi (yumuşak)"
+  },
+  {
+   "t": 99.6182,
+   "type": "dissolve",
+   "out": 0.3,
+   "in": 0.3,
+   "_note": "LA → 'Yeni bir dönem başlıyor' (yumuşak)"
+  },
+  {
+   "t": 103.085,
+   "type": "dissolve",
+   "out": 0.35,
+   "in": 0.35,
+   "_note": "toplantı → final dış çekim (yumuşak)"
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 103.9,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 104.1,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "_note": "EP10 (sezon finali): orijinal müzik/ortam/efektler (ayak sesleri, kapı) korunur. Yatak = MDX arka plan kökü + konuşma kökünün konuşmasız anları; replik anlarında orijinal AI sesleri kapalı, 16,95–17,5 ve 25,8–26,75 sn'deki AI nefesleri de kapatıldı. Gerilim: depo çöküş sahnesi (25,1–50,1 sn) +2 dB, İstanbul'un gelişi ve final (80,1 sn→) +2 dB.",
+ "ambience": [],
+ "ambience_duck_db": 0,
+ "ambience_under_dialogue_db": -99,
+ "music": {
+  "file": "analysis/stems/bed.wav",
+  "duck_db": -2,
+  "under_dialogue_db": -21,
+  "automation": [
+   [
+    0,
+    0
+   ],
+   [
+    24.8,
+    0
+   ],
+   [
+    25.4,
+    2
+   ],
+   [
+    49.8,
+    2
+   ],
+   [
+    50.4,
+    0
+   ],
+   [
+    79.8,
+    0
+   ],
+   [
+    80.4,
+    2
+   ],
+   [
+    105.183,
+    2
+   ]
+  ],
+  "fade_out": 0.15
+ },
+ "sfx": [],
+ "sfx_level_db": 0
+}

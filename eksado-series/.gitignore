@@ -12,3 +12,10 @@ trailer2/build/
 
 # Kayıpsız bulanıklaştırılmış ara kaynak (scripts/blur_region.py ile yeniden üretilir)
 episode-*/input/source_blur.mp4
+
+# Kayıpsız sahne geçişli ara kaynak (scripts/scene_transitions.py ile yeniden üretilir)
+episode-*/input/source_tr.mp4
+
+# GitHub 100 MB sınırını aşan render çıktıları (yeniden üretilebilir: scripts/render_episode.py)
+episode-10/output/EKSADO_EP10_FINAL.mp4
+episode-10/output/EKSADO_EP10_NO_SUBTITLES.mp4

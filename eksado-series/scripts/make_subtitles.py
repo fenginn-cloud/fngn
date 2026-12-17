@@ -27,6 +27,8 @@ for k, c in enumerate(chunks):
     c['start'] = c['words'][0]['start'] - .08
     nxt = chunks[k + 1]['words'][0]['start'] - .1 if k + 1 < len(chunks) else DUR
     c['end'] = min(c['words'][-1]['end'] + (.55 if not c['drama'] else .3), nxt, DUR - .02)
+    if cfg.get('end_card') and c['start'] < cfg['end_card'][0]['t0']:  # kapanış kartıyla üst üste binmesin
+        c['end'] = min(c['end'], max(cfg['end_card'][0]['t0'] - .02, c['words'][-1]['end'] + .05))
 hdr = f"""[Script Info]
 Title: EKSADO EP{E:02d} – {cfg['title']}
 ScriptType: v4.00+

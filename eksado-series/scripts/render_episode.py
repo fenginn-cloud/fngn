@@ -1,6 +1,6 @@
 """Final video çıktıları: NO_SUBTITLES ve FINAL (ASS işlenmiş). Görüntü değiştirilmez; yalnızca Lanczos ile 1080x1920'ye ölçeklenir.
 H.264 CRF 17, yuv420p, kaynak fps (episode.json fps, varsayılan 30), AAC 320k 48 kHz, faststart; süre kaynakla aynı. Kaynağın renk etiketleri korunur.
-Kullanım: python3 render_episode.py <episode_klasörü> <font_klasörü>"""
+Kullanım: python3 render_episode.py <episode_klasörü> <font_klasörü> [--only=FINAL|NO_SUBTITLES]"""
 import sys, json, subprocess
 EP, FONTS = sys.argv[1:3]
 cfg = json.load(open(f'{EP}/episode.json', encoding='utf-8')); E = cfg['episode']
@@ -16,6 +16,8 @@ scale = 'scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,setsar=1'
 ass = f'{EP}/subtitles/EKSADO_EP{E:02d}_SUBTITLES.ass'
 outs = [('NO_SUBTITLES', scale), ('FINAL', f"{scale},ass={ass}:fontsdir={FONTS}")]
 if cfg.get('no_subtitles'): outs = [('FINAL', scale)]  # bölüm altyazısız teslim (ör. EP04 kullanıcı isteği)
+ONLY = next((a.split('=', 1)[1] for a in sys.argv[3:] if a.startswith('--only=')), None)  # ör. --only=FINAL
+if ONLY: outs = [o for o in outs if o[0] == ONLY]
 for name, vf in outs:
     out = f'{EP}/output/EKSADO_EP{E:02d}_{name}.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-i', f'{EP}/output/EKSADO_EP{E:02d}_MASTER_AUDIO.wav',

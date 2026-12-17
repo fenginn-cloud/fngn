@@ -1,0 +1,54 @@
+Using time ratio 1.12644 and frequency ratio 1
+Using time ratio 1.01514 and frequency ratio 1
+Using time ratio 0.939394 and frequency ratio 1
+Using time ratio 0.954545 and frequency ratio 1
+L01 oslo tts 7.47s -> orig 7.6s planned offsets ms [3, 18, 44, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.04293 and frequency ratio 1
+L02 roma tts 3.005s -> orig 3.14s planned offsets ms [0, 6, 11, 12, 16, 21, -10, -5, -1]
+Using time ratio 0.872727 and frequency ratio 1
+Using time ratio 0.855072 and frequency ratio 1
+L03 venedik tts 2.03s -> orig 1.92s planned offsets ms [0, 0, -1, -14, -28, 4]
+Using time ratio 1.08251 and frequency ratio 1
+Using time ratio 1.01724 and frequency ratio 1
+Using time ratio 1.088 and frequency ratio 1
+L04 los_angeles tts 5.195s -> orig 5.98s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.07407 and frequency ratio 1
+Using time ratio 1.11111 and frequency ratio 1
+Using time ratio 1.15466 and frequency ratio 1
+L05 gizemli tts 4.375s -> orig 4.92s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 24, -41, -11, 3, -6]
+Using time ratio 1.14663 and frequency ratio 1
+Using time ratio 1.17219 and frequency ratio 1
+Using time ratio 1.04545 and frequency ratio 1
+L06 shadow tts 6.195s -> orig 7.499s planned offsets ms [1, 18, -65, -54, -31, -16, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 0.988593 and frequency ratio 1
+L07 gizemli tts 1.175s -> orig 1.16s planned offsets ms [0, 3, 7, -1]
+Using time ratio 1.02857 and frequency ratio 1
+Using time ratio 1.16667 and frequency ratio 1
+Using time ratio 1.10716 and frequency ratio 1
+L08 shadow tts 4.11s -> orig 5.0s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 0.988228 and frequency ratio 1
+L09 paris tts 2.835s -> orig 2.8s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.05556 and frequency ratio 1
+Using time ratio 1.00885 and frequency ratio 1
+L10 abu_dabi tts 3.385s -> orig 3.42s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.11524 and frequency ratio 1
+L11 roma tts 2.55s -> orig 2.86s planned offsets ms [2, 16, 31, -55, -46, -27, -14, -32, -5]
+Using time ratio 1.06806 and frequency ratio 1
+Using time ratio 1.04856 and frequency ratio 1
+L12 oslo tts 4.565s -> orig 4.92s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 0.944435 and frequency ratio 1
+Using time ratio 0.900012 and frequency ratio 1
+Using time ratio 0.978723 and frequency ratio 1
+Using time ratio 0.96875 and frequency ratio 1
+L13 venedik tts 6.28s -> orig 6.08s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.0027 and frequency ratio 1
+Using time ratio 0.953846 and frequency ratio 1
+Using time ratio 1.01426 and frequency ratio 1
+L14 los_angeles tts 5.19s -> orig 5.46s planned offsets ms [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Using time ratio 1.12984 and frequency ratio 1
+L15 venedik tts 2.055s -> orig 2.34s planned offsets ms [0, -7, -6, -3, -2, 0]
+Using time ratio 1.15094 and frequency ratio 1
+Using time ratio 0.978723 and frequency ratio 1
+Using time ratio 0.951613 and frequency ratio 1
+Using time ratio 1.11244 and frequency ratio 1
+L16 los_angeles tts 6.79s -> orig 7.34s planned offsets ms [-13, 3, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 3, 1, 0]

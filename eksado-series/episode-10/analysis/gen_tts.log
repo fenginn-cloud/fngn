@@ -1,0 +1,48 @@
+L01 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.97 zaman 0.09 | Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı.
+L01 t2 eleven_v4 stab=0.45 hız=0.97 hata 0 süre oranı 1.0 zaman 0.102 | Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı.
+L01 t3 eleven_v4 stab=0.55 hız=0.97 hata 0 süre oranı 0.98 zaman 0.089 | Los Angeles Bey, inceleme sonuçları geldi. Dosyaların izinsiz aktarılması ve tasarımların kullanılmasıyla ilgili kanıtlarımız doğrulandı.
+L02 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.96 zaman 0.104 | Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi.
+L02 t2 eleven_v4 stab=0.45 hız=0.96 hata 0 süre oranı 0.95 zaman 0.122 | Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi.
+L02 t3 eleven_v4 stab=0.55 hız=0.96 hata 0 süre oranı 0.96 zaman 0.097 | Finansal kayıtlar ve işlem belgeleri de dosyaya eklendi.
+L03 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.05 zaman 0.18 | Peki bundan sonraki süreç?
+L03 t2 eleven_v4 stab=0.45 hız=1.05 hata 0 süre oranı 1.01 zaman 0.195 | Peki bundan sonraki süreç?
+L03 t3 eleven_v4 stab=0.55 hız=1.05 hata 0 süre oranı 1.0 zaman 0.195 | Peki, bundan sonraki süreç?
+L04 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.87 zaman 0.118 | Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek.
+L04 t2 eleven_v4 stab=0.45 hız=0.87 hata 0 süre oranı 0.85 zaman 0.152 | Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek.
+L04 t3 eleven_v4 stab=0.55 hız=0.87 hata 0 süre oranı 0.86 zaman 0.156 | Hukuki süreci başlattık. Bundan sonra karar ilgili mercilerin değerlendirmesiyle verilecek.
+L05 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.9 zaman 0.156 | Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil.
+L05 t2 eleven_v4 stab=0.45 hız=0.9 hata 0 süre oranı 0.88 zaman 0.161 | Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil.
+L05 t3 eleven_v4 stab=0.55 hız=0.9 hata 0 süre oranı 0.89 zaman 0.155 | Her şey kontrolümüzden çıktı. Tasarım da bizim değil, üretim de istediğimiz gibi değil.
+L06 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.84 zaman 0.164 | Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama emeği taklit edemezsiniz.
+L06 t2 eleven_v4 stab=0.45 hız=0.84 hata 0 süre oranı 0.83 zaman 0.156 | Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama emeği taklit edemezsiniz.
+L06 t3 eleven_v4 stab=0.55 hız=0.84 hata 1 süre oranı 0.82 zaman 0.169 | Baştan beri üretim kalitesindeki sorunları söyledim. Görünüşü taklit edebilirsiniz ama Eneği taklit edemezsiniz.
+L07 t1 eleven_v4 stab=0.5 hız=1.0 hata 1 süre oranı 1.0 zaman 0.388 | Hıııııı! Yeter artık!
+L07 t2 eleven_v4 stab=0.45 hız=1.0 hata 1 süre oranı 1.07 zaman 0.434 | Hıııııı! Yeter artık!
+L07 t3 eleven_v4 stab=0.55 hız=1.0 hata 1 süre oranı 1.33 zaman 0.675 | Yeter artık!
+L08 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.82 zaman 0.198 | Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim.
+L08 t2 eleven_v4 stab=0.45 hız=0.82 hata 0 süre oranı 0.82 zaman 0.177 | Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim.
+L08 t3 eleven_v4 stab=0.55 hız=0.82 hata 0 süre oranı 0.81 zaman 0.192 | Ben yalnızca müşterilere sunulabilecek doğru bir ürün üretmek istedim.
+L09 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.01 zaman 0.103 | Yeni dönem için müşterilerden çok fazla talep geliyor.
+L09 t2 eleven_v4 stab=0.45 hız=1.01 hata 0 süre oranı 1.07 zaman 0.107 | Yeni dönem için müşterilerden çok fazla talep geliyor.
+L09 t3 eleven_v4 stab=0.55 hız=1.01 hata 0 süre oranı 1.04 zaman 0.108 | Yeni dönem için müşterilerden çok fazla talep geliyor.
+L10 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.01 zaman 0.054 | Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz.
+L10 t2 eleven_v4 stab=0.45 hız=1.01 hata 0 süre oranı 0.99 zaman 0.077 | Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz.
+L10 t3 eleven_v4 stab=0.55 hız=1.01 hata 0 süre oranı 0.99 zaman 0.033 | Üretim ekibi hazır. Kalitemizden ödün vermeden devam ediyoruz.
+L11 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.9 zaman 0.185 | Yeni dönem bütçesi ve üretim planı da tamamlandı.
+L11 t2 eleven_v4 stab=0.45 hız=0.9 hata 0 süre oranı 0.89 zaman 0.152 | Yeni dönem bütçesi ve üretim planı da tamamlandı.
+L11 t3 eleven_v4 stab=0.55 hız=0.9 hata 0 süre oranı 0.91 zaman 0.167 | Yeni dönem bütçesi ve üretim planı da tamamlandı.
+L12 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.93 zaman 0.06 | Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor.
+L12 t2 eleven_v4 stab=0.45 hız=0.93 hata 0 süre oranı 0.93 zaman 0.113 | Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor.
+L12 t3 eleven_v4 stab=0.55 hız=0.93 hata 0 süre oranı 0.93 zaman 0.081 | Güvenlik sistemlerimizi de yeniledik. Artık tüm tasarım dosyaları daha sıkı korunuyor.
+L13 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 1.03 zaman 0.142 | Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız.
+L13 t2 eleven_v4 stab=0.45 hız=1.03 hata 0 süre oranı 1.05 zaman 0.116 | Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız.
+L13 t3 eleven_v4 stab=0.55 hız=1.03 hata 0 süre oranı 1.03 zaman 0.084 | Yaşadıklarımız bize çok şey öğretti. Bundan sonra daha güçlü, daha dikkatli ve daha kararlıyız.
+L14 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.94 zaman 0.07 | İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek.
+L14 t2 eleven_v4 stab=0.45 hız=0.94 hata 0 süre oranı 0.94 zaman 0.09 | İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek.
+L14 t3 eleven_v4 stab=0.55 hız=0.94 hata 0 süre oranı 0.93 zaman 0.081 | İşte gerçek başarı budur. Zorluklardan sonra yeniden ayağa kalkabilmek.
+L15 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.88 zaman 0.166 | Artık yeni hikâyemizi anlatma zamanı.
+L15 t2 eleven_v4 stab=0.45 hız=0.88 hata 0 süre oranı 0.89 zaman 0.124 | Artık yeni hikâyemizi anlatma zamanı.
+L15 t3 eleven_v4 stab=0.55 hız=0.88 hata 0 süre oranı 0.9 zaman 0.144 | Artık yeni hikâyemizi anlatma zamanı.
+L16 t1 eleven_v4 stab=0.5 hız=1.0 hata 0 süre oranı 0.91 zaman 0.095 | Bu kez kimse bizim yerimize konuşamayacak. Ürettiğimiz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.
+L16 t2 eleven_v4 stab=0.45 hız=0.91 hata 0 süre oranı 0.95 zaman 0.123 | Bu kez kimse bizim yerimize konuşamayacak. Ürettiğimiz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.
+L16 t3 eleven_v4 stab=0.55 hız=0.91 hata 0 süre oranı 0.92 zaman 0.138 | Bu kez kimse bizim yerimize konuşamayacak. Ürettiğimiz her şeyin arkasında emeğimiz, kalitemiz ve imzamız var.

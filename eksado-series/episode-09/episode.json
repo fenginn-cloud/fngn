@@ -1,0 +1,271 @@
+{
+ "episode": 9,
+ "title": "Bölüm 9",
+ "source_note": "Kaynak 720×1280, 30 fps; görüntü değiştirilmedi, Lanczos ile 1080×1920, 30 fps.",
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Rakip firma: kriz",
+   "start": 0,
+   "end": 17.8
+  },
+  {
+   "id": 2,
+   "name": "Kanıtlar hazır",
+   "start": 17.8,
+   "end": 45.1
+  },
+  {
+   "id": 3,
+   "name": "Müşteri ilgisi",
+   "start": 45.1,
+   "end": 70.133
+  },
+  {
+   "id": 4,
+   "name": "Shadow'un hamlesi",
+   "start": 70.133,
+   "end": 78.433
+  },
+  {
+   "id": 5,
+   "name": "Kamuoyu açıklaması",
+   "start": 78.433,
+   "end": 100.2
+  }
+ ],
+ "text_decisions": "Kullanıcı senaryo vermedi; metinler orijinal videodaki konuşmaların Scribe dökümünden alındı (ekleme yok). Tek düzeltme: L02 'sunulmam' → 'sunulması' (bariz dil bilgisi). Konuşmacılar görüntüden (ağız hareketi, isim etiketi, kesmeler) belirlendi; kara ev başlı trençkotlu = Gizemli (Agit), karavan başlı siyah-altın paltolu = Shadow (Sefik) — sesler önceki bölümlerdeki yüzlerle aynı tutuldu. TTS: 'Hanım'ın' → 'Hanımın' yazımı; altyazıda doğru yazım. Tempo etiketi orijinal konuşma hızına göre.",
+ "subtitle_style": {
+  "font": "Montserrat SemiBold",
+  "size": 70,
+  "drama_size": 82,
+  "margin_v": 420,
+  "margin_lr": 110,
+  "accent": "#FFC94A",
+  "drama_lines": [
+   "L01",
+   "L13"
+  ]
+ },
+ "tts_spell": {
+  "Hanım'ın": "Hanımın"
+ },
+ "word_fixes": {},
+ "duration": 100.2,
+ "fps": 30,
+ "source": "input/source_tr.mp4",
+ "no_subtitles": false,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": 1,
+   "character": "gizemli",
+   "script": "Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?",
+   "emotion": "Öfkeli, paniklemiş",
+   "subtitle": "*Havana* ortadan kayboldu. | Bütün *dosyalar* / onların elinde. | Bu iş nasıl / *bu noktaya* geldi?",
+   "tts_prompt": "[angry, frustrated] [fast-paced] [quickly] Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi?"
+  },
+  {
+   "id": "L02",
+   "scene": 1,
+   "character": "shadow",
+   "script": "Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil.",
+   "emotion": "Endişeli, itiraz eden",
+   "subtitle": "Üretimdeki *sorunlar* / devam ediyor. | Bazı bağlantılar ve / *yalıtım detayları* | standartlarımızı / *karşılamıyor.* | Bu şekilde müşterilere / sunulması *doğru değil.*",
+   "tts_prompt": "[worried, insistent] [fast-paced] [quickly] Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil."
+  },
+  {
+   "id": "L03",
+   "scene": 1,
+   "character": "gizemli",
+   "script": "Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz.",
+   "emotion": "Sert, öfkeli",
+   "subtitle": "Şimdi bunları konuşmanın / *zamanı değil.* | Her şeyi / *kaybetmek üzereyiz.*",
+   "tts_prompt": "[angry, harsh] [fast-paced] [quickly] Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz."
+  },
+  {
+   "id": "L04",
+   "scene": 2,
+   "character": "oslo",
+   "script": "Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır.",
+   "emotion": "Kendinden emin, ciddi",
+   "subtitle": "Dosya *aktarım kayıtları,* / mesajlar ve | *ödeme belgeleri* / birbiriyle örtüşüyor. | Bütün *kanıtlar* hazır.",
+   "tts_prompt": "[confident, serious] [fast-paced] Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır."
+  },
+  {
+   "id": "L05",
+   "scene": 2,
+   "character": "roma",
+   "script": "Finansal hareketleri de dosyaya ekledim.",
+   "emotion": "Memnun, kendinden emin",
+   "subtitle": "*Finansal hareketleri* de / dosyaya ekledim.",
+   "tts_prompt": "[confident, pleased] [fast-paced] Finansal hareketleri de dosyaya ekledim."
+  },
+  {
+   "id": "L06",
+   "scene": 2,
+   "character": "abu_dabi",
+   "script": "Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor.",
+   "emotion": "Kendinden emin, açıklayıcı",
+   "subtitle": "*Üretim karşılaştırmaları* da / tamamlandı. | İki ürün arasındaki / *kalite farkı* | açıkça görülüyor.",
+   "tts_prompt": "[confident, explanatory] [fast-paced] [quickly] Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor."
+  },
+  {
+   "id": "L07",
+   "scene": 2,
+   "character": "venedik",
+   "script": "Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "emotion": "Kararlı, duygusal",
+   "subtitle": "Bizim için mesele yalnızca / *çalınan bir tasarım* değil, | yıllardır verdiğimiz *emeği* ve | müşterilerimizin / *güvenini* korumak.",
+   "tts_prompt": "[determined, heartfelt] [fast-paced] [quickly] Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak.",
+   "subtitle_layout": {
+    "margin_v": 560
+   }
+  },
+  {
+   "id": "L08",
+   "scene": 2,
+   "character": "los_angeles",
+   "script": "O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "emotion": "Kararlı, sakin",
+   "subtitle": "O hâlde *geri adım* / atmıyoruz. | Her şey *belgeleriyle* / ortaya çıkacak.",
+   "tts_prompt": "[determined, calm] [fast-paced] O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak.",
+   "subtitle_layout": {
+    "margin_v": [
+     760,
+     600
+    ]
+   }
+  },
+  {
+   "id": "L09",
+   "scene": 3,
+   "character": "paris",
+   "script": "Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor.",
+   "emotion": "Neşeli, heyecanlı",
+   "subtitle": "Shadow'un tanıtımına rağmen / müşterilerimizin ilgisi | *azalmadı.* | Aksine yeni *taleplerimiz* / artıyor.",
+   "tts_prompt": "[cheerful, excited] [fast-paced] Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor."
+  },
+  {
+   "id": "L10",
+   "scene": 3,
+   "character": "abu_dabi",
+   "script": "Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz.",
+   "emotion": "Gururlu",
+   "subtitle": "Çünkü *kaliteyi* sadece / anlatmıyoruz, | *üretiyoruz.*",
+   "tts_prompt": "[proud, confident] [fast-paced] [quickly] Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz."
+  },
+  {
+   "id": "L11",
+   "scene": 3,
+   "character": "paris",
+   "script": "Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor.",
+   "emotion": "Hayranlık dolu, neşeli",
+   "subtitle": "Ayrıca Venedik Hanım'ın / *liderliği* ve | *kadın girişimci* olarak / başarısı hakkında da | çok sayıda / *olumlu yorum* geliyor.",
+   "tts_prompt": "[admiring, cheerful] [fast-paced] [quickly] Ayrıca Venedik Hanımın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor."
+  },
+  {
+   "id": "L12",
+   "scene": 3,
+   "character": "venedik",
+   "script": "Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "emotion": "Sıcak, kararlı",
+   "subtitle": "Bize güvenen herkese karşı / *sorumluluğumuz* | daha da büyük. | Bu güveni *asla* / boşa çıkarmayacağız.",
+   "tts_prompt": "[warm, determined] [fast-paced] Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız.",
+   "subtitle_layout": {
+    "margin_v": 560
+   }
+  },
+  {
+   "id": "L13",
+   "scene": 4,
+   "character": "gizemli",
+   "script": "Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım.",
+   "emotion": "Sinsi, tehditkâr",
+   "subtitle": "Madem beni *hukuki süreçle* / durdurmaya çalışıyorlar, | ben de önce onların / *itibarını sarsacağım.*",
+   "tts_prompt": "[sinister, menacing] [fast-paced] Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım."
+  },
+  {
+   "id": "L14",
+   "scene": 5,
+   "character": "paris",
+   "script": "Venedik Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor.",
+   "emotion": "Telaşlı, endişeli",
+   "subtitle": "Venedik Hanım, / *Shadow* yeni bir açıklama / yayımladı. | Tasarımın kendilerine / ait olduğunu *iddia* ediyor.",
+   "tts_prompt": "[alarmed, worried] [fast-paced] [quickly] Venedik Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor."
+  },
+  {
+   "id": "L15",
+   "scene": 5,
+   "character": "oslo",
+   "script": "Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde.",
+   "emotion": "Kararlı, sakin",
+   "subtitle": "Bu belgeler *doğru değil.* | İddialarını *çürütecek* / kayıtlar elimizde.",
+   "tts_prompt": "[firm, calm] [fast-paced] [quickly] Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde."
+  },
+  {
+   "id": "L16",
+   "scene": 5,
+   "character": "los_angeles",
+   "script": "Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "emotion": "Öfkeli, ciddi",
+   "subtitle": "Artık bu yalnızca / bir tasarım meselesi değil, | bizi *kamuoyu önünde* de | *hedef alıyor.*",
+   "tts_prompt": "[angry, serious] [fast-paced] [quickly] Artık bu yalnızca bir tasarım meselesi değil, bizi kamuoyu önünde de hedef alıyor.",
+   "subtitle_layout": {
+    "margin_v": [
+     960,
+     800,
+     800
+    ]
+   }
+  },
+  {
+   "id": "L17",
+   "scene": 5,
+   "character": "venedik",
+   "script": "O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "emotion": "Kararlı, güçlü",
+   "subtitle": "O hâlde / *cevabımızı vereceğiz.* | Ama onların yöntemiyle değil, | *gerçeklerle.*",
+   "tts_prompt": "[determined, strong] [fast-paced] O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.",
+   "subtitle_layout": {
+    "margin_v": [
+     560,
+     560,
+     420
+    ]
+   }
+  }
+ ],
+ "transitions": [
+  {
+   "t": 17.8,
+   "type": "dip_black",
+   "out": 0.35,
+   "in": 0.35,
+   "_note": "rakip ofis → kanıtlar (gerilim, kararma)"
+  },
+  {
+   "t": 70.1333,
+   "type": "dip_black",
+   "out": 0.3,
+   "in": 0.4,
+   "_note": "Eksado → Shadow tarafı (karanlık, tehdit)"
+  }
+ ],
+ "end_card": [
+  {
+   "text": "DEVAM EDECEK…",
+   "t0": 99.0,
+   "y": 1590,
+   "size": 78,
+   "color": "W"
+  },
+  {
+   "text": "EKSADO TV",
+   "t0": 99.2,
+   "y": 1700,
+   "size": 106,
+   "color": "Y"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+Scribe: Havana ortadan kayboldu. Bütün dosyalar onların elinde. Bu iş nasıl bu noktaya geldi? Üretimdeki sorunlar devam ediyor. Bazı bağlantılar ve yalıtım detayları standartlarımızı karşılamıyor. Bu şekilde müşterilere sunulması doğru değil. Şimdi bunları konuşmanın zamanı değil. Her şeyi kaybetmek üzereyiz. Dosya aktarım kayıtları, mesajlar ve ödeme belgeleri birbiriyle örtüşüyor. Bütün kanıtlar hazır. Finansal hareketleri de dosyaya ekledim. Üretim karşılaştırmaları da tamamlandı. İki ürün arasındaki kalite farkı açıkça görülüyor. Bizim için mesele yalnızca çalınan bir tasarım değil, yıllardır verdiğimiz emeği ve müşterilerimizin güvenini korumak. O hâlde geri adım atmıyoruz. Her şey belgeleriyle ortaya çıkacak. Shadow'un tanıtımına rağmen müşterilerimizin ilgisi azalmadı. Aksine yeni taleplerimiz artıyor. Çünkü kaliteyi sadece anlatmıyoruz, üretiyoruz. Ayrıca Venedik Hanım'ın liderliği ve kadın girişimci olarak başarısı hakkında da çok sayıda olumlu yorum geliyor. Bize güvenen herkese karşı sorumluluğumuz daha da büyük. Bu güveni asla boşa çıkarmayacağız. Madem beni hukuki süreçle durdurmaya çalışıyorlar, ben de önce onların itibarını sarsacağım. Venedik Hanım, Shadow yeni bir açıklama yayımladı. Tasarımın kendilerine ait olduğunu iddia ediyor. Bu belgeler doğru değil. İddialarını çürütecek kayıtlar elimizde. Artık bu yalnızca bir tasarım meselesi değil. Bizi kamuoyu önünde de hedef alıyor. O hâlde cevabımızı vereceğiz. Ama onların yöntemiyle değil, gerçeklerle.
+L01 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L02 [0, -20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L03 [0, -20, 20, 0, 0, 0, 20, 0, 0] son 0 max 20
+L04 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L05 [0, 0, 0, 0, 0] son 0 max 0
+L06 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L07 [0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L08 [0, -20, 80, 60, 60, 0, 0, 0, 0, 0] son 0 max 80
+L09 [0, -20, 0, -20, -20, 0, 0, 0, 0, 0] son -20 max 20
+L10 [0, 0, 0, 0, 0] son 0 max 0
+L11 [0, 0, 0, 0, 0, 0, 0, 0, -20, -20, -20, 0, 0, 0, 0, 0] son 0 max 20
+L12 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -20, 0, 0] son 0 max 20
+L13 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L14 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] son 0 max 0
+L15 [20, 0, 0, 0, 0, 0, 0, 0] son 0 max 20
+L16 [0, 0, 0, 0, 0, -20, 0, -20, 0, 0, 0, 0, 0] son 0 max 20
+L17 [0, 0, 0, 0, 0, 0, 0, 0, 0] son 20 max 20
+{'max_abs_ms': 80, 'mean_ms': 0.2, 'mean_abs_ms': 2.7, 'within_1_frame': 205, 'within_2_frames': 207, 'anchors': 208}
