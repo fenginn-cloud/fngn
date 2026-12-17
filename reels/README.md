@@ -153,6 +153,9 @@ natural keywords, menu links, clear next step. Background tints green on "Yap" a
 avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
 `music23.mp3`.
 
+### Reel 28 — Sonuç (Reel28-Sonuc)
+"Kimse aslında bir web sitesi istemez." İşletme sahiplerine: telefon, randevu, müşteri, satış, güven istersin; ajanslar sayfa/animasyon anlatır; diş hekimi gece yazı tipini değil boş randevuları düşünür; FNGN "ziyaretçi ne yapsın?" sorusundan başlar, siteyi o adıma göre kurar, sonucu satar. CTA "DM'den yaz". Koyu zemin, turuncu parıltı, anahtar kelimeler turuncu kutuda, halftone geçiş, konuşan kafa yok. Dosyalar: `words28.ts`, `public/vo28.mp3`, `public/music28.mp3`. Çıktı: `fngn-reel-28-sonuc.mp4`.
+
 ### Reel 27 — Sızıntı (Reel27-Sizinti)
 "Diyelim ki bu hafta sitene 100 kişi girdi. Sadece üçü randevu aldı." Site = su kaçıran boru: ziyaretçiler akıyor, 4 sızıntı (belirsiz başlık, 9 linkli menü, gömülü fiyat, 10 soruluk form) çukura döküyor, her biri çözümüyle kapanıyor, aynı 100 kişi → 12 randevu. Sonu FNGN teklifi: "Sızıntısız siteyi biz kuralım", DM SIZINTI. Sızıntıda lacivert, çözümde açık zemin; halftone geçiş ve sarsıntı. Dosyalar: `words27.ts`, `public/vo27.mp3`, `public/music27.mp3`. Çıktı: `fngn-reel-27-sizinti.mp4`.
 
