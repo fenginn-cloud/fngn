@@ -12,6 +12,7 @@ import { Reel20Soru, REEL20_FRAMES } from "./reels/Reel20Soru";
 import { Reel21Kamera, REEL21_FRAMES } from "./reels/Reel21Kamera";
 import { Reel22Arama, REEL22_FRAMES } from "./reels/Reel22Arama";
 import { Reel28Sonuc, REEL28_FRAMES } from "./reels/Reel28Sonuc";
+import { Reel29Harita, REEL29_FRAMES } from "./reels/Reel29Harita";
 import { Reel27Sizinti, REEL27_FRAMES } from "./reels/Reel27Sizinti";
 import { Reel26Liste, REEL26_FRAMES } from "./reels/Reel26Liste";
 import { Reel25Otuz, REEL25_FRAMES } from "./reels/Reel25Otuz";
@@ -35,6 +36,7 @@ const common = { fps: 30, width: 1080, height: 1920 } as const;
 export const Root: React.FC = () => (
   <>
     <Composition id="Reel01-Dikkat" component={Reel01Dikkat} durationInFrames={REEL01_FRAMES} {...common} />
+    <Composition id="Reel29-Harita" component={Reel29Harita} durationInFrames={REEL29_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel28-Sonuc" component={Reel28Sonuc} durationInFrames={REEL28_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Reel27-Sizinti" component={Reel27Sizinti} durationInFrames={REEL27_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Reel26-Liste" component={Reel26Liste} durationInFrames={REEL26_FRAMES} fps={30} width={1080} height={1920} />

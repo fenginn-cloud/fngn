@@ -153,6 +153,9 @@ natural keywords, menu links, clear next step. Background tints green on "Yap" a
 avatar head in a small circle with loudness-driven mouth (`MOUTH23`). CTA: comment "LİSTE". VO `vo23.mp3`, music
 `music23.mp3`.
 
+### Reel 29 — Haritalar taktiği (Reel29-Harita)
+"20 saniyede binlerce liralık Google Haritalar tavsiyesi." Hizmet işletmelerine: işi bitirince arabaya binmeden "klima servisi yakınımda" diye ara, reklamları geç, haritadaki ilk üçe bak; bu evi kazandın, yan komşu seni bulabiliyor mu? İlk üçte yoksan komşunun işi rakibe gidiyor; videoyu ekibine gönder, her işten sonra ilk üçün ekran görüntüsünü alsınlar. CTA "DM'den yaz" (profil incelemesi). Reel 19 görünümü (kâğıt zemin, turuncu serif anahtar kelimeler, halftone, sarsıntı), konuşan kafa yok, ~30 sn. Dosyalar: `words29.ts`, `public/vo29.mp3`, `public/music29.mp3`. Çıktı: `fngn-reel-29-harita.mp4`.
+
 ### Reel 28 — Sonuç (Reel28-Sonuc)
 "Kimse aslında bir web sitesi istemez." İşletme sahiplerine: telefon, randevu, müşteri, satış, güven istersin; ajanslar sayfa/animasyon anlatır; diş hekimi gece yazı tipini değil boş randevuları düşünür; FNGN "ziyaretçi ne yapsın?" sorusundan başlar, siteyi o adıma göre kurar, sonucu satar. CTA "DM'den yaz". Koyu zemin, turuncu parıltı, anahtar kelimeler turuncu kutuda, halftone geçiş, konuşan kafa yok. Dosyalar: `words28.ts`, `public/vo28.mp3`, `public/music28.mp3`. Çıktı: `fngn-reel-28-sonuc.mp4`.
 
