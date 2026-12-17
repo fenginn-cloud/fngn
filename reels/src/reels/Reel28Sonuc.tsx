@@ -229,7 +229,7 @@ const ScenePhone: React.FC = () => {
           <div style={{ position: "absolute", left: "50%", top: 14, width: 120, height: 32, marginLeft: -60, borderRadius: 16, background: "#000" }} />
           <div style={{ padding: "66px 26px 0" }}>
             <div style={{ fontFamily: fonts.sans, fontWeight: 800, fontSize: 22, color: "#1d2030" }}>GÜLÜŞ DİŞ KLİNİĞİ</div>
-            <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: 38, lineHeight: 1.05, color: "#1d2030", marginTop: 18 }}>Adapazarı&apos;nda <span style={{ color: "#1c5fd6" }}>implant ve diş beyazlatma</span></div>
+            <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: 38, lineHeight: 1.05, color: "#1d2030", marginTop: 18 }}>Kocaeli&apos;de <span style={{ color: "#1c5fd6" }}>implant ve diş beyazlatma</span></div>
             <div style={{ marginTop: 18, padding: "12px 14px", borderRadius: 14, background: "#fff7e8", fontFamily: fonts.sans, fontSize: 20, color: "#1d2030", outline: t >= at("Yorumlar", 8) - 0.1 ? `3px solid ${OR}` : "none" }}><span style={{ color: "#fbbc05" }}>★★★★★</span> 4,9 · 318 Google yorumu</div>
             <div style={{ marginTop: 18, padding: "18px 0", borderRadius: 16, background: GREEN, color: "#fff", textAlign: "center", fontFamily: fonts.sans, fontWeight: 800, fontSize: 24, boxShadow: t >= at("tek", 8) - 0.1 ? `0 0 0 ${6 + Math.sin(t * 8) * 4}px rgba(47,191,113,0.35)` : "none" }}>📞 Hemen ara</div>
             <div style={{ marginTop: 14, padding: "18px 0", borderRadius: 16, background: OR, color: "#fff", textAlign: "center", fontFamily: fonts.sans, fontWeight: 800, fontSize: 24, boxShadow: t >= at("kolay", 8) - 0.1 ? `0 0 0 ${6 + Math.sin(t * 8) * 4}px rgba(234,108,45,0.35)` : "none" }}>📅 Online randevu al</div>
