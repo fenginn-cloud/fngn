@@ -342,20 +342,20 @@ export const Reel30Marka: React.FC = () => {
         <Scene from={T.orbit} to={T.type}><SceneOrbit /></Scene>
         <Scene from={T.type} to={T.END}><SceneType /></Scene>
       </AbsoluteFill>
-      <Audio src={staticFile("music30.mp3")} volume={(f) => interpolate(f / 30, [0, 0.3, T.END - 1.5, T.END], [0, 0.55, 0.55, 0], clamp)} />
+      <Audio src={staticFile("music30.mp3")} volume={(f) => interpolate(f / 30, [0, 0.2, T.END - 1.5, T.END], [0, 1, 1, 0], clamp)} />
       <Sfx at={0.5} src="r30_click.mp3" vol={0.4} />
       {penTimes.filter((_, i) => i % 3 === 0).map((pt, i) => <Sfx key={i} at={pt} src="r30_click.mp3" vol={0.18} />)}
       <Sfx at={T.flat - 0.3} src="r30_whoosh.mp3" vol={0.45} />
-      <Sfx at={T.glow - 0.05} src="r30_impact.mp3" vol={0.7} />
-      <Sfx at={T.wipe} src="r30_whoosh.mp3" vol={0.6} />
+      <Sfx at={T.glow - 0.05} src="r30_impact.mp3" vol={0.35} />
+      <Sfx at={T.wipe} src="r30_whoosh.mp3" vol={0.35} />
       <Sfx at={T.web + 0.3} src="r30_type.mp3" vol={0.35} />
       <Sfx at={T.tag - 0.2} src="r30_whoosh.mp3" vol={0.4} />
       {SERVICES.map((_, i) => <Sfx key={`s${i}`} at={svcAt(i)} src="r30_click.mp3" vol={0.35} />)}
-      <Sfx at={T.wall - 0.2} src="r30_whoosh.mp3" vol={0.5} />
-      <Sfx at={T.orbit} src="r30_riser.mp3" vol={0.45} />
+      <Sfx at={T.wall - 0.2} src="r30_whoosh.mp3" vol={0.3} />
+      <Sfx at={T.orbit} src="r30_riser.mp3" vol={0.25} />
       <Sfx at={T.type} src="r30_type.mp3" vol={0.5} />
-      <Sfx at={T.hit - 0.05} src="r30_impact.mp3" vol={0.8} />
-      <Sfx at={T.hit} src="r30_shimmer.mp3" vol={0.5} />
+      <Sfx at={T.hit - 0.05} src="r30_impact.mp3" vol={0.45} />
+      <Sfx at={T.hit} src="r30_shimmer.mp3" vol={0.6} />
     </AbsoluteFill>
   );
 };
