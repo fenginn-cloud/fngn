@@ -187,22 +187,31 @@ const SceneWeb: React.FC = () => {
   );
 };
 
-/* ---------- 6. tagline ---------- */
+/* ---------- 6. what we do: services pop in, then the promise ---------- */
+const SERVICES: [string, string][] = [["🌐", "Web sitesi"], ["🔍", "SEO"], ["📍", "Google Haritalar"], ["✦", "Marka & logo"], ["📱", "Sosyal medya"]];
+const svcAt = (i: number) => T.tag + 0.35 + i * 0.22;
 const SceneTag: React.FC = () => {
   const t = useT();
   const a = T.tag;
-  const line = (txt: string, key: string, at: number) => {
-    const k = pr(t, at, 0.35);
-    return <div style={{ opacity: k, filter: `blur(${(1 - k) * 8}px)`, transform: `translateY(${(1 - k) * 20}px)` }}>{txt} <span style={{ color: OR }}>{key}</span></div>;
-  };
+  const up = pio(t, a + 0.1, 0.4);
+  const fin = pr(t, a + 1.45, 0.35);
   return (
-    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+    <AbsoluteFill style={{ alignItems: "center" }}>
       <DarkBg />
-      <div style={{ transform: `translateY(${-80 * pio(t, a + 0.4, 0.5)}px) scale(${1 - 0.15 * pio(t, a + 0.4, 0.5)})`, filter: "drop-shadow(0 0 30px rgba(234,108,45,0.5))" }}><Logo width={620} sub={false} /></div>
-      <div style={{ position: "absolute", top: 1080, left: 0, right: 0, textAlign: "center", fontFamily: fonts.display, fontWeight: 800, fontSize: 70, color: "#fff", lineHeight: 1.2, letterSpacing: "-0.02em" }}>
-        {line("Daha iyi", "web siteleri.", a + 0.6)}
-        {line("Daha çok", "müşteri.", a + 1.2)}
+      <div style={{ position: "absolute", top: 760 - 330 * up, transform: `scale(${1 - 0.3 * up})`, filter: "drop-shadow(0 0 30px rgba(234,108,45,0.5))" }}><Logo width={620} sub={false} /></div>
+      <div style={{ position: "absolute", top: 690, left: 120, right: 120, display: "flex", flexDirection: "column", gap: 22 }}>
+        {SERVICES.map(([ic, l], i) => {
+          const k = pop(t, svcAt(i), 0.3);
+          const main = i < 2;
+          return (
+            <div key={l} style={{ display: "flex", alignItems: "center", gap: 24, padding: "20px 34px", borderRadius: 22, background: main ? OR : "rgba(255,255,255,0.06)", border: main ? "none" : "2px solid rgba(234,108,45,0.45)", transform: `translateX(${(1 - k) * (i % 2 ? 80 : -80)}px) scale(${0.8 + 0.2 * k})`, opacity: Math.min(1, k * 1.4) }}>
+              <span style={{ fontSize: 50, width: 60, textAlign: "center", color: "#fff" }}>{ic}</span>
+              <span style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: 58, color: "#fff", letterSpacing: "-0.02em" }}>{l}</span>
+            </div>
+          );
+        })}
       </div>
+      <div style={{ position: "absolute", top: 1500, left: 0, right: 0, textAlign: "center", fontFamily: fonts.display, fontWeight: 800, fontSize: 66, color: "#fff", opacity: fin, filter: `blur(${(1 - fin) * 8}px)` }}>Hepsi tek amaç için: <span style={{ color: OR }}>müşteri.</span></div>
     </AbsoluteFill>
   );
 };
@@ -238,7 +247,7 @@ const Mock: React.FC<{ kind: number }> = ({ kind }) => kind === 0 ? (
 ) : kind === 1 ? (
   <div style={{ width: 260, height: 170, borderRadius: 14, background: "#fbf8f2", overflow: "hidden" }}><div style={{ height: 22, background: NAVY }} /><div style={{ display: "flex", justifyContent: "center", marginTop: 40 }}><Logo width={150} color={NAVY} sub={false} /></div></div>
 ) : (
-  <div style={{ width: 90, height: 90, borderRadius: 22, background: OR, display: "flex", alignItems: "center", justifyContent: "center" }}><Logo width={64} sub={false} accent="#fff" /></div>
+  <div style={{ width: 210, padding: "12px 14px", borderRadius: 14, background: "#fff", fontFamily: fonts.sans }}><div style={{ fontSize: 15, color: "#5f6368" }}>🔍 hizmetin + şehrin</div><div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 8 }}><span style={{ width: 26, height: 26, borderRadius: 13, background: OR, color: "#fff", fontWeight: 800, fontSize: 15, display: "flex", alignItems: "center", justifyContent: "center" }}>1</span><span style={{ fontWeight: 800, fontSize: 19, color: NAVY }}>Senin işletmen</span></div><div style={{ fontSize: 14, color: "#fbbc05", marginTop: 4 }}>★★★★★</div></div>
 );
 const SceneOrbit: React.FC = () => {
   const t = useT();
@@ -341,6 +350,7 @@ export const Reel30Marka: React.FC = () => {
       <Sfx at={T.wipe} src="r30_whoosh.mp3" vol={0.6} />
       <Sfx at={T.web + 0.3} src="r30_type.mp3" vol={0.35} />
       <Sfx at={T.tag - 0.2} src="r30_whoosh.mp3" vol={0.4} />
+      {SERVICES.map((_, i) => <Sfx key={`s${i}`} at={svcAt(i)} src="r30_click.mp3" vol={0.35} />)}
       <Sfx at={T.wall - 0.2} src="r30_whoosh.mp3" vol={0.5} />
       <Sfx at={T.orbit} src="r30_riser.mp3" vol={0.45} />
       <Sfx at={T.type} src="r30_type.mp3" vol={0.5} />
