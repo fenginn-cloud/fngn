@@ -58,7 +58,7 @@
 ## Altyazı ve kapanış
 - **Stil:** Önceki bölümlerle aynı. L07 ve L16 dram stilinde.
 - **İsim etiketleri:** L03 (600), L04 2–3. parça (800/600), L12 2. parça (600), L13 (600), L14 (600), L15 (680), L16 (780) satır bazında kaydırıldı. Her replikte 3 karede yüz ve etiketlerin kapanmadığı kontrol edildi.
-- **Kapanış kartı:** Sezon finali olsa da standart kapanış kullanıldı: 103,90 sn'de "DEVAM EDECEK…", 104,10 sn'de sarı "EKSADO TV", final dış çekim üzerinde pop animasyonlu. Yalnızca FINAL sürümde var.
+- **Kapanış kartı:** Kullanıcı isteğiyle sezon finaline özel: 103,90 sn'de "SEZON SONU", 104,10 sn'de sarı "EKSADO TV", final dış çekim üzerinde pop animasyonlu. Yalnızca FINAL sürümde var.
 
 ## Teslim notu
 - `EKSADO_EP10_FINAL.mp4` (111 MB) ve `EKSADO_EP10_NO_SUBTITLES.mp4` (108 MB) GitHub'ın 100 MB dosya sınırını aştığı için depoya eklenmedi; FINAL doğrudan iletildi. Her ikisi de `python3 scripts/render_episode.py episode-10 assets/fonts` ile aynen yeniden üretilebilir.
