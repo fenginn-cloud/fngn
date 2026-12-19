@@ -40,7 +40,7 @@ export function SelectedWorks() {
         <div
           className="mt-10 flex flex-wrap gap-2"
           role="tablist"
-          aria-label="Filter projects"
+          aria-label={t.nav.filterProjects}
         >
           {filters.map((filter) => {
             const isActive = active === filter;
@@ -54,14 +54,14 @@ export function SelectedWorks() {
                 className={cn(
                   "relative rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-300",
                   isActive
-                    ? "border-transparent text-white"
+                    ? "border-transparent text-on-accent"
                     : "border-line text-muted hover:border-foreground/40 hover:text-foreground",
                 )}
               >
                 {isActive && (
                   <motion.span
                     layoutId="filter-pill"
-                    className="absolute inset-0 rounded-full bg-accent"
+                    className="absolute inset-0 rounded-full bg-accent-fill"
                     transition={{ type: "spring", stiffness: 380, damping: 32 }}
                   />
                 )}

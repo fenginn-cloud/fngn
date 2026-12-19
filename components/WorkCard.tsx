@@ -32,7 +32,7 @@ export const WorkCard = forwardRef<
     >
       <Link
         href={href}
-        className="block overflow-hidden rounded-2xl bg-surface"
+        className="block overflow-hidden rounded-2xl bg-surface dark:ring-1 dark:ring-line"
         aria-label={`${t.agency.works.viewProject}: ${project.title}`}
       >
         <ProjectImage
@@ -48,11 +48,11 @@ export const WorkCard = forwardRef<
       <div className="mt-4 flex items-start justify-between gap-4">
         <div className="min-w-0">
           <h3 className="text-[1.05rem] font-medium leading-snug text-foreground">
-            <Link href={href} className="transition-colors hover:text-accent">
+            <Link href={href} className="transition-colors hover:text-accent-text">
               {project.title}
             </Link>
           </h3>
-          <p className="mt-1 text-xs text-muted">
+          <p className="mt-1 text-xs text-subtle">
             {t.categories[project.category] ?? project.category}
           </p>
         </div>
@@ -60,7 +60,7 @@ export const WorkCard = forwardRef<
           href={href}
           tabIndex={-1}
           aria-hidden="true"
-          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-foreground/70 text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-white"
+          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-foreground/70 text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent dark:border-control dark:group-hover:border-accent"
         >
           <ArrowUpRight className="h-4 w-4" />
         </Link>

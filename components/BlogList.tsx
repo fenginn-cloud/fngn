@@ -22,16 +22,16 @@ export function BlogList() {
             <motion.article key={post.slug} variants={childVariants}>
               <Link
                 href={`/blog/${post.slug}`}
-                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-surface p-7 transition-all duration-500 hover:-translate-y-1 hover:border-foreground/20 hover:bg-surface-2 sm:p-8"
+                className="group flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-raised p-7 shadow-highlight transition-all duration-500 hover:-translate-y-1 hover:border-foreground/20 hover:bg-surface-2 sm:p-8"
               >
-                <div className="flex items-center gap-3 text-xs text-muted">
+                <div className="flex items-center gap-3 text-xs text-subtle">
                   <time dateTime={post.date}>{formatDate(post.date, lang)}</time>
                   <span className="h-1 w-1 rounded-full bg-muted" />
                   <span>
                     {post.readMinutes} {b.minRead}
                   </span>
                 </div>
-                <h2 className="mt-4 font-display text-xl font-semibold leading-tight transition-colors duration-300 group-hover:text-accent sm:text-2xl">
+                <h2 className="mt-4 font-display text-xl font-semibold leading-tight transition-colors duration-300 group-hover:text-accent-text sm:text-2xl">
                   {post.title}
                 </h2>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
@@ -48,7 +48,7 @@ export function BlogList() {
                       </span>
                     ))}
                   </div>
-                  <span className="inline-flex items-center gap-1 text-sm font-medium text-foreground transition-colors group-hover:text-accent">
+                  <span className="inline-flex items-center gap-1 text-sm font-medium text-foreground transition-colors group-hover:text-accent-text">
                     {b.readMore}
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </span>

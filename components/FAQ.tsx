@@ -39,8 +39,10 @@ export function FAQ() {
                     </span>
                     <span
                       className={cn(
-                        "flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-foreground text-white transition-all duration-300",
-                        isOpen && "rotate-45 bg-accent",
+                        "flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-all duration-300",
+                        isOpen
+                          ? "rotate-45 bg-accent text-on-accent"
+                          : "bg-inverse text-inverse-foreground",
                       )}
                     >
                       <Plus className="h-4 w-4" />

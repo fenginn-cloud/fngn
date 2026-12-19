@@ -1,15 +1,15 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { visibleProducts } from "@/data/services";
 import { useLanguage } from "./LanguageProvider";
 import { SectionHeading } from "./SectionHeading";
+import { ThemedImage } from "./ThemedImage";
 import { ArrowUpRight } from "./icons";
 import { cn } from "@/lib/utils";
 
 const linkClass =
-  "mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent";
+  "mt-6 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent-text";
 
 /**
  * In-house software. Renders nothing until a product is "live" or "soon".
@@ -28,11 +28,12 @@ export function Products({ joined = false }: { joined?: boolean }) {
         <SectionHeading title={s.productsTitle} />
         <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
           {visibleProducts.map((p) => (
-            <article key={p.name} className="rounded-3xl border border-line bg-white p-8">
+            <article key={p.name} className="rounded-3xl border border-line bg-card p-8 shadow-highlight">
               <div className="flex flex-wrap items-center gap-3">
                 <h3>
-                  <Image
+                  <ThemedImage
                     src={p.logo.src}
+                    darkSrc={p.logo.src.replace("/products/", "/products/dark/")}
                     alt={p.name}
                     width={p.logo.width}
                     height={p.logo.height}
@@ -41,7 +42,7 @@ export function Products({ joined = false }: { joined?: boolean }) {
                   />
                 </h3>
                 {p.status === "soon" ? (
-                  <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+                  <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-text">
                     {s.soon}
                   </span>
                 ) : null}

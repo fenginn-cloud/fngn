@@ -14,7 +14,7 @@ export function Footer() {
   const { reset } = useConsent();
   const f = t.footer;
 
-  const linkClass = "text-sm text-muted transition-colors hover:text-accent";
+  const linkClass = "text-sm text-muted transition-colors hover:text-accent-text";
   const headingClass = "text-sm font-medium text-foreground";
 
   return (
@@ -92,7 +92,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-2 border-t border-line py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-2 border-t border-line py-6 text-xs text-subtle sm:flex-row sm:items-center sm:justify-between">
           <p>{f.rights}</p>
           <p>{site.location}</p>
         </div>

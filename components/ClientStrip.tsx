@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { clients } from "@/data/site";
 import { useLanguage } from "./LanguageProvider";
 import { Reveal } from "./Reveal";
+import { ThemedImage } from "./ThemedImage";
 
 /** Client logos. Every file shares one 2:1 frame, so sizes stay balanced. */
 export function ClientStrip() {
@@ -24,8 +24,9 @@ export function ClientStrip() {
                 key={c.name}
                 className="flex w-1/3 justify-center px-2 sm:w-1/4 sm:px-4 lg:w-1/6"
               >
-                <Image
+                <ThemedImage
                   src={c.logo}
+                  darkSrc={c.logo.replace("/clients/", "/clients/dark/")}
                   alt={c.name}
                   width={480}
                   height={240}

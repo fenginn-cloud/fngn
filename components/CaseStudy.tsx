@@ -47,7 +47,7 @@ export function CaseStudy({
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Reveal>
-              <span className="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.15em] text-accent">
+              <span className="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.15em] text-accent-text">
                 {t.categories[project.category] ?? project.category}
               </span>
             </Reveal>
@@ -86,7 +86,7 @@ export function CaseStudy({
 
         <Reveal delay={0.1}>
           <div className="container-x mt-12">
-            <div className="relative aspect-[16/9] overflow-hidden rounded-4xl bg-surface">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-4xl bg-raised dark:bg-black dark:ring-1 dark:ring-line">
               <ProjectImage
                 src={project.coverImage}
                 alt={project.title}
@@ -119,7 +119,7 @@ export function CaseStudy({
               {project.tools.map((tool) => (
                 <li
                   key={tool}
-                  className="rounded-full border border-line bg-surface px-4 py-2 text-sm text-foreground"
+                  className="rounded-full border border-line bg-raised px-4 py-2 text-sm text-foreground"
                 >
                   {tool}
                 </li>
@@ -136,10 +136,10 @@ export function CaseStudy({
               {project.results.map((r) => (
                 <div
                   key={r.label}
-                  className="flex items-baseline justify-between rounded-2xl border border-line bg-surface px-5 py-4"
+                  className="flex items-baseline justify-between rounded-2xl border border-line bg-raised px-5 py-4"
                 >
                   <span className="text-sm text-muted">{r.label}</span>
-                  <span className="font-display text-xl font-semibold text-accent">
+                  <span className="font-display text-xl font-semibold text-accent-text">
                     {r.value}
                   </span>
                 </div>
@@ -180,7 +180,7 @@ export function CaseStudy({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "0px 0px -60px 0px" }}
                   transition={{ duration: 0.6, delay: (i % 2) * 0.08 }}
-                  className="mb-5 break-inside-avoid overflow-hidden rounded-3xl bg-surface"
+                  className="mb-5 break-inside-avoid overflow-hidden rounded-3xl bg-raised dark:ring-1 dark:ring-line"
                 >
                   <Image
                     src={src}
@@ -236,17 +236,17 @@ export function CaseStudy({
       <section className="container-x mt-24">
         <Link
           href={`/work/${next.slug}`}
-          className="group relative block overflow-hidden rounded-4xl border border-line bg-surface p-10 transition-colors duration-500 hover:border-foreground/20 sm:p-14"
+          className="group relative block overflow-hidden rounded-4xl border border-line bg-raised p-10 shadow-highlight transition-colors duration-500 hover:border-foreground/20 sm:p-14"
         >
           <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/10 opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
           <span className="text-xs uppercase tracking-[0.25em] text-muted">
             {cs.nextProject}
           </span>
           <div className="mt-3 flex items-center justify-between gap-6">
-            <h3 className="font-display text-3xl font-bold leading-tight transition-colors duration-300 group-hover:text-accent sm:text-4xl">
+            <h3 className="font-display text-3xl font-bold leading-tight transition-colors duration-300 group-hover:text-accent-text sm:text-4xl">
               {next.title}
             </h3>
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-line text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-white">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-line text-foreground transition-all duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent">
               <ArrowUpRight className="h-5 w-5" />
             </span>
           </div>

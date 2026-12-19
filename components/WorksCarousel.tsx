@@ -32,16 +32,16 @@ export function WorksCarousel() {
                 <button
                   type="button"
                   onClick={() => scrollBy(-1)}
-                  aria-label="Previous"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground transition-colors hover:border-accent hover:text-accent"
+                  aria-label={t.nav.previousProjects}
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground transition-colors hover:border-accent hover:text-accent-text"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
                 <button
                   type="button"
                   onClick={() => scrollBy(1)}
-                  aria-label="Next"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground transition-colors hover:border-accent hover:text-accent"
+                  aria-label={t.nav.nextProjects}
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground transition-colors hover:border-accent hover:text-accent-text"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>

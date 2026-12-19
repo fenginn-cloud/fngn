@@ -74,7 +74,7 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.45, ease }}
           className="mt-9 grid grid-cols-1 gap-4 md:grid-cols-[1.85fr_1fr]"
         >
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl md:aspect-auto md:h-[400px]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl dark:ring-1 dark:ring-line md:aspect-auto md:h-[400px]">
             {site.heroMedia.main ? (
               <Image
                 src={site.heroMedia.main}
@@ -89,7 +89,7 @@ export function Hero() {
             )}
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl md:aspect-auto md:h-[400px]">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl dark:ring-1 dark:ring-line md:aspect-auto md:h-[400px]">
             {site.heroMedia.side ? (
               <Image
                 src={site.heroMedia.side}
@@ -106,7 +106,7 @@ export function Hero() {
               {t.agency.heroCards.map((card) => (
                 <div
                   key={card.label}
-                  className="w-36 rounded-2xl bg-white/95 px-4 py-3 shadow-soft backdrop-blur"
+                  className="w-36 rounded-2xl bg-card/95 px-4 py-3 shadow-card backdrop-blur"
                 >
                   <div className="text-2xl font-semibold tracking-tight text-foreground">
                     <Counter value={card.value} suffix={card.suffix} />

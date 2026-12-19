@@ -31,7 +31,7 @@ export function IntroVideo() {
     <section aria-label={v.label} className="pb-8 pt-4 sm:pb-12">
       <div className="container-x">
         <Reveal>
-          <div className="relative aspect-video overflow-hidden rounded-3xl bg-[#0b0b0b] sm:rounded-4xl">
+          <div className="relative aspect-video overflow-hidden rounded-3xl bg-media dark:ring-1 dark:ring-line sm:rounded-4xl">
             {src ? (
               <video
                 ref={videoRef}
@@ -60,12 +60,12 @@ export function IntroVideo() {
                   className="object-cover"
                 />
                 <span className="absolute inset-0 bg-black/10 transition-colors duration-300 group-hover:bg-black/0" />
-                <span className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-accent py-1.5 pl-1.5 pr-4 text-xs font-medium text-white shadow-lg transition-transform duration-300 group-hover:scale-105 sm:bottom-[16%] sm:gap-3 sm:py-3 sm:pl-3 sm:pr-6 sm:text-base">
+                <span className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-accent-fill py-1.5 pl-1.5 pr-4 text-xs font-medium text-on-accent shadow-lg transition-transform duration-300 group-hover:scale-105 sm:bottom-[16%] sm:gap-3 sm:py-3 sm:pl-3 sm:pr-6 sm:text-base">
                   <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-accent sm:h-11 sm:w-11">
                     <Play className="ml-0.5 h-3.5 w-3.5 fill-current sm:h-5 sm:w-5" />
                   </span>
                   {v.cta}
-                  <span className="hidden text-white/70 sm:inline">· {v.duration}</span>
+                  <span className="hidden sm:inline">· {v.duration}</span>
                 </span>
               </button>
             )}

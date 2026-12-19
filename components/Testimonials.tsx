@@ -24,7 +24,7 @@ export function Testimonials() {
             <motion.figure
               key={item.name}
               variants={childVariants}
-              className="group relative flex flex-col overflow-hidden rounded-3xl bg-background p-7 shadow-soft transition-all duration-500 hover:-translate-y-1 sm:p-8"
+              className="group relative flex flex-col overflow-hidden rounded-3xl bg-card p-7 shadow-card transition-all duration-500 hover:-translate-y-1 sm:p-8"
             >
               <span
                 className="pointer-events-none absolute -right-2 -top-3 font-display text-[7rem] leading-none text-accent/10 transition-colors duration-500 group-hover:text-accent/20"

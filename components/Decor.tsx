@@ -133,8 +133,8 @@ export function WorkspaceArt({ className }: { className?: string }) {
         </div>
         <div className="grid grid-cols-5 gap-3 p-4 sm:p-5">
           <div className="col-span-3 space-y-2.5">
-            <div className="h-3 w-4/5 rounded-full bg-foreground/80" />
-            <div className="h-3 w-3/5 rounded-full bg-foreground/80" />
+            <div className="h-3 w-4/5 rounded-full bg-media/80" />
+            <div className="h-3 w-3/5 rounded-full bg-media/80" />
             <div className="h-2 w-full rounded-full bg-black/10" />
             <div className="h-2 w-5/6 rounded-full bg-black/10" />
             <div className="mt-3 h-6 w-24 rounded-full bg-accent" />
@@ -149,11 +149,11 @@ export function WorkspaceArt({ className }: { className?: string }) {
       </div>
 
       {/* phone */}
-      <div className="absolute bottom-[10%] right-[9%] w-[22%] min-w-[96px] rounded-[1.4rem] bg-foreground p-1.5 shadow-[0_30px_60px_-24px_rgba(11,11,11,0.5)]">
+      <div className="absolute bottom-[10%] right-[9%] w-[22%] min-w-[96px] rounded-[1.4rem] bg-media p-1.5 shadow-[0_30px_60px_-24px_rgba(11,11,11,0.5)]">
         <div className="space-y-2 rounded-[1.1rem] bg-white p-2.5">
           <div className="mx-auto h-1.5 w-8 rounded-full bg-black/10" />
           <div className="aspect-[4/5] rounded-lg bg-[linear-gradient(160deg,#F59A52,#E26205)]" />
-          <div className="h-1.5 w-4/5 rounded-full bg-foreground/70" />
+          <div className="h-1.5 w-4/5 rounded-full bg-media/70" />
           <div className="h-1.5 w-3/5 rounded-full bg-black/10" />
         </div>
       </div>

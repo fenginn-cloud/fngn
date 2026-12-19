@@ -94,7 +94,7 @@ export function ChatAssistant() {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.7, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="fixed bottom-5 right-5 z-[61] flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-[0_14px_40px_-10px_rgba(226,98,5,0.7)] transition-colors duration-300 hover:bg-accent-hover sm:bottom-6 sm:right-6"
+        className="fixed bottom-5 right-5 z-[61] flex h-14 w-14 items-center justify-center rounded-full bg-accent text-on-accent shadow-float-accent transition-colors duration-300 hover:bg-accent-fill-hover sm:bottom-6 sm:right-6"
       >
         <AnimatePresence mode="wait" initial={false}>
           {open ? (
@@ -129,13 +129,13 @@ export function ChatAssistant() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.96 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="glass fixed bottom-24 right-4 z-[61] flex max-h-[72vh] w-[min(92vw,380px)] flex-col overflow-hidden rounded-3xl shadow-soft sm:right-6"
+            className="glass fixed bottom-24 right-4 z-[61] flex max-h-[72vh] w-[min(92vw,380px)] flex-col overflow-hidden rounded-3xl shadow-pop sm:right-6"
             role="dialog"
             aria-label={a.title}
           >
             {/* header */}
             <div className="flex items-center gap-3 border-b border-line bg-surface/60 p-4">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-accent font-display text-sm font-bold text-white">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-accent-fill font-display text-sm font-bold text-on-accent">
                 FN
               </span>
               <div className="flex-1">
@@ -172,8 +172,8 @@ export function ChatAssistant() {
                   <div
                     className={
                       m.from === "user"
-                        ? "max-w-[85%] rounded-2xl rounded-br-md bg-accent px-3.5 py-2.5 text-sm text-white"
-                        : "max-w-[85%] rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm text-foreground/90"
+                        ? "max-w-[85%] rounded-2xl rounded-br-md bg-accent-fill px-3.5 py-2.5 text-sm text-on-accent"
+                        : "max-w-[85%] rounded-2xl rounded-bl-md border border-line bg-surface dark:bg-surface-2 px-3.5 py-2.5 text-sm text-foreground/90"
                     }
                   >
                     {m.text}
@@ -193,7 +193,7 @@ export function ChatAssistant() {
                         key={i}
                         type="button"
                         onClick={() => askQuestion(i)}
-                        className="rounded-2xl border border-line bg-background px-3.5 py-2.5 text-left text-sm text-foreground transition-colors hover:border-accent/40 hover:text-accent"
+                        className="rounded-2xl border border-line bg-background px-3.5 py-2.5 text-left text-sm text-foreground transition-colors hover:border-accent/40 hover:text-accent-text"
                       >
                         {item.q}
                       </button>

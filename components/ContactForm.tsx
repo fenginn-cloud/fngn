@@ -55,7 +55,7 @@ export function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="flex items-center gap-3 rounded-2xl border border-accent/30 bg-accent/10 p-5 text-sm text-foreground">
+      <div role="status" className="flex items-center gap-3 rounded-2xl border border-accent/30 bg-accent/10 p-5 text-sm text-foreground">
         <Check className="h-5 w-5 shrink-0 text-accent" />
         {f.success}
       </div>
@@ -71,7 +71,7 @@ export function ContactForm() {
           required
           placeholder={f.name}
           aria-label={f.name}
-          className="rounded-2xl border border-line bg-surface px-4 py-3 text-sm text-foreground placeholder:text-muted outline-none transition-colors focus:border-accent/50"
+          className="field"
         />
         <input
           type="email"
@@ -79,7 +79,7 @@ export function ContactForm() {
           required
           placeholder={f.email}
           aria-label={f.email}
-          className="rounded-2xl border border-line bg-surface px-4 py-3 text-sm text-foreground placeholder:text-muted outline-none transition-colors focus:border-accent/50"
+          className="field"
         />
       </div>
       <textarea
@@ -88,10 +88,10 @@ export function ContactForm() {
         rows={4}
         placeholder={f.message}
         aria-label={f.message}
-        className="resize-none rounded-2xl border border-line bg-surface px-4 py-3 text-sm text-foreground placeholder:text-muted outline-none transition-colors focus:border-accent/50"
+        className="resize-none field"
       />
       {status === "error" && (
-        <p className="flex items-center gap-2 text-sm text-red-400">
+        <p role="alert" className="flex items-center gap-2 text-sm text-danger">
           <AlertCircle className="h-4 w-4 shrink-0" />
           {f.error}
         </p>

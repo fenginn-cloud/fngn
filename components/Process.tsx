@@ -21,9 +21,9 @@ export function Process() {
             <motion.div
               key={step.step}
               variants={childVariants}
-              className="group border-t border-foreground pt-6"
+              className="group border-t border-foreground pt-6 dark:border-control"
             >
-              <span className="text-sm italic text-muted transition-colors duration-300 group-hover:text-accent">
+              <span className="text-sm italic text-subtle transition-colors duration-300 group-hover:text-accent-text">
                 {step.step}
               </span>
               <h3 className="mt-4 text-xl font-medium">{step.title}</h3>

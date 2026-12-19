@@ -26,7 +26,7 @@ export function CookieConsent() {
           aria-live="polite"
           aria-label={c.title}
         >
-          <div className="glass mx-auto flex max-w-container flex-col gap-5 rounded-3xl p-5 shadow-soft sm:flex-row sm:items-center sm:gap-6 sm:p-6">
+          <div className="glass mx-auto flex max-w-container flex-col gap-5 rounded-3xl p-5 shadow-pop sm:flex-row sm:items-center sm:gap-6 sm:p-6">
             <div className="flex flex-1 items-start gap-4">
               <span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-line bg-background text-accent sm:flex">
                 <Cookie className="h-5 w-5" />
@@ -39,7 +39,7 @@ export function CookieConsent() {
                   {c.text}{" "}
                   <Link
                     href="/gizlilik"
-                    className="text-accent underline-offset-2 hover:underline"
+                    className="text-accent-text underline underline-offset-2"
                   >
                     {c.learnMore}
                   </Link>

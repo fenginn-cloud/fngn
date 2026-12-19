@@ -74,7 +74,7 @@ export function Contact() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px 0px -60px 0px" }}
                 transition={{ duration: 0.5, delay: i * 0.06 }}
-                className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 transition-all duration-300 hover:border-foreground/20 hover:bg-surface-2"
+                className="group flex items-center gap-4 rounded-2xl border border-line bg-raised p-4 transition-all duration-300 hover:border-foreground/20 hover:bg-surface-2"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line bg-background text-accent transition-colors duration-300 group-hover:border-accent/40">
                   <c.Icon className="h-5 w-5" />
@@ -93,7 +93,7 @@ export function Contact() {
                   <span className="block text-xs text-muted">
                     {t.contact.labels[c.key]}
                   </span>
-                  <span className="block truncate text-base font-medium text-foreground transition-colors group-hover:text-accent">
+                  <span className="block truncate text-base font-medium text-foreground transition-colors group-hover:text-accent-text">
                     {c.value}
                   </span>
                 </a>
@@ -102,7 +102,7 @@ export function Contact() {
                     type="button"
                     onClick={() => copy(c.key, c.value)}
                     aria-label={`${t.contact.copy} ${t.contact.labels[c.key]}`}
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-line text-muted transition-all duration-300 hover:border-accent hover:text-accent"
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-line text-muted transition-all duration-300 hover:border-accent hover:text-accent-text"
                   >
                     {copied === c.key ? (
                       <Check className="h-4 w-4 text-accent" />

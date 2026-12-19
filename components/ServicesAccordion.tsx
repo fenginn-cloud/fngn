@@ -36,7 +36,7 @@ const reveal = {
 
 function ServiceArt({ Icon }: { Icon: LucideIcon }) {
   return (
-    <div className="relative aspect-[4/3] w-full max-w-[17rem] overflow-hidden rounded-2xl bg-[linear-gradient(140deg,#F7EEE6,#EFEDEA)]">
+    <div className="relative aspect-[4/3] w-full max-w-[17rem] overflow-hidden rounded-2xl bg-art dark:ring-1 dark:ring-inset dark:ring-line">
       <svg
         viewBox="0 0 200 200"
         className="absolute -right-10 -top-10 h-48 w-48 text-accent/25"
@@ -47,13 +47,13 @@ function ServiceArt({ Icon }: { Icon: LucideIcon }) {
         <circle cx="100" cy="100" r="92" strokeDasharray="2 7" />
         <circle cx="100" cy="100" r="60" />
       </svg>
-      <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-white text-accent shadow-soft">
+      <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-card text-accent shadow-card">
         <Icon className="h-7 w-7" />
       </span>
       <a
         href="/iletisim"
         aria-label="İletişim / Contact"
-        className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-foreground text-white transition-colors hover:bg-accent"
+        className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-inverse text-inverse-foreground transition-colors hover:bg-accent hover:text-on-accent"
       >
         <ArrowUpRight className="h-4 w-4" />
       </a>
@@ -102,12 +102,12 @@ export function ServicesAccordion() {
                 key={group.id}
                 className="grid grid-cols-[2.5rem_1fr_2rem] items-start gap-x-4 border-b border-line py-7 md:grid-cols-[3.5rem_1.25fr_1.5fr_1.5fr_2rem] md:gap-x-8"
               >
-                <span className="pt-0.5 text-sm italic text-muted">{num}</span>
+                <span className="pt-0.5 text-sm italic text-subtle">{num}</span>
 
                 <button
                   type="button"
                   onClick={toggle}
-                  className="text-left text-[1.05rem] font-medium text-foreground transition-colors hover:text-accent"
+                  className="text-left text-[1.05rem] font-medium text-foreground transition-colors hover:text-accent-text"
                 >
                   {title}
                 </button>
@@ -157,8 +157,10 @@ export function ServicesAccordion() {
                   aria-expanded={isOpen}
                   aria-label={title}
                   className={cn(
-                    "flex h-7 w-7 items-center justify-center justify-self-end rounded-full text-white transition-colors duration-300",
-                    isOpen ? "bg-accent" : "bg-foreground hover:bg-accent",
+                    "flex h-7 w-7 items-center justify-center justify-self-end rounded-full transition-colors duration-300",
+                    isOpen
+                      ? "bg-accent text-on-accent"
+                      : "bg-inverse text-inverse-foreground hover:bg-accent hover:text-on-accent",
                   )}
                 >
                   {isOpen ? <Minus className="h-3.5 w-3.5" /> : <Plus className="h-3.5 w-3.5" />}

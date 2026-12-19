@@ -66,7 +66,7 @@ export default function BlogPostPage({
             {b.backToBlog}
           </Link>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3 text-xs text-muted">
+          <div className="mt-8 flex flex-wrap items-center gap-3 text-xs text-subtle">
             <time dateTime={post.date}>{formatDate(post.date, "tr")}</time>
             <span className="h-1 w-1 rounded-full bg-muted" />
             <span>
@@ -125,7 +125,7 @@ export default function BlogPostPage({
           </div>
 
           {/* CTA */}
-          <div className="mt-14 rounded-3xl border border-line bg-surface p-8 text-center">
+          <div className="mt-14 rounded-3xl border border-line bg-raised p-8 shadow-highlight text-center">
             <p className="font-display text-xl font-semibold">
               Projeni konuşalım mı?
             </p>
