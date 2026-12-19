@@ -13,7 +13,24 @@ export interface HeadlineToken {
 }
 
 const en = {
+  theme: {
+    label: "Theme",
+    light: "Light",
+    dark: "Dark",
+    system: "System",
+  },
+  notFound: {
+    title: "This page drifted off the grid.",
+    text: "The page you're looking for doesn't exist or has moved. Let's get you back to the work.",
+    cta: "Back home",
+  },
   nav: {
+    skip: "Skip to content",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    filterProjects: "Filter projects",
+    previousProjects: "Previous projects",
+    nextProjects: "Next projects",
     links: [
       { label: "Work", href: "/isler" },
       { label: "Services", href: "/hizmetler" },
@@ -323,7 +340,24 @@ const en = {
 export type Dict = typeof en;
 
 const tr: Dict = {
+  theme: {
+    label: "Tema",
+    light: "Açık",
+    dark: "Koyu",
+    system: "Sistem",
+  },
+  notFound: {
+    title: "Bu sayfa yolunu kaybetmiş.",
+    text: "Aradığınız sayfa yok ya da taşınmış. Sizi ana sayfaya götürelim.",
+    cta: "Ana sayfaya dön",
+  },
   nav: {
+    skip: "İçeriğe geç",
+    openMenu: "Menüyü aç",
+    closeMenu: "Menüyü kapat",
+    filterProjects: "Projeleri filtrele",
+    previousProjects: "Önceki projeler",
+    nextProjects: "Sonraki projeler",
     links: [
       { label: "İşler", href: "/isler" },
       { label: "Hizmetler", href: "/hizmetler" },

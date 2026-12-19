@@ -8,6 +8,9 @@ import {
 } from "@/lib/jsonld";
 import { JsonLd } from "@/components/JsonLd";
 import { LanguageProvider } from "@/components/LanguageProvider";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import { SkipLink } from "@/components/SkipLink";
+import { themeInitScript } from "@/lib/theme";
 import { ConsentProvider } from "@/components/ConsentProvider";
 import { CookieConsent } from "@/components/CookieConsent";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -25,7 +28,6 @@ const sans = Hanken_Grotesk({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
@@ -116,22 +118,23 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="tr" className={sans.variable}>
+    <html lang="tr" className={sans.variable} suppressHydrationWarning>
+      <head>
+        {/* Sets the theme before first paint (no flash) and owns theme-color. */}
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className="bg-background text-foreground">
         <JsonLd data={organizationSchema()} />
         <JsonLd data={websiteSchema()} />
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-accent focus:px-5 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
-        >
-          Skip to content
-        </a>
         <ConsentProvider>
           <LanguageProvider>
-            {children}
-            <WhatsAppButton />
-            <ChatAssistant />
-            <CookieConsent />
+            <ThemeProvider>
+              <SkipLink />
+              {children}
+              <WhatsAppButton />
+              <ChatAssistant />
+              <CookieConsent />
+            </ThemeProvider>
           </LanguageProvider>
           <GoogleAnalytics />
         </ConsentProvider>

@@ -1,6 +1,9 @@
 import type { Config } from "tailwindcss";
 
+const token = (name: string) => `rgb(var(--${name}) / <alpha-value>)`;
+
 const config: Config = {
+  darkMode: ["selector", '[data-theme="dark"]'],
   content: [
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
@@ -8,17 +11,35 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Values live in app/globals.css, once per theme.
       colors: {
-        background: "#FFFFFF",
-        surface: "#F5F5F3",
-        "surface-2": "#ECECE9",
-        foreground: "#0B0B0B",
-        muted: "#6B6B6B",
-        accent: {
-          DEFAULT: "#E26205",
-          hover: "#C95600",
+        background: token("background"),
+        surface: token("surface"),
+        raised: token("raised"),
+        card: token("card"),
+        "surface-2": token("surface-2"),
+        inverse: {
+          DEFAULT: token("inverse"),
+          foreground: token("inverse-foreground"),
         },
-        line: "rgba(11,11,11,0.1)",
+        media: token("media"),
+        foreground: token("foreground"),
+        muted: token("muted"),
+        subtle: token("subtle"),
+        danger: token("danger"),
+        control: token("control"),
+        accent: {
+          DEFAULT: token("accent"),
+          fill: token("accent-fill"),
+          "fill-hover": token("accent-fill-hover"),
+          text: token("accent-text"),
+        },
+        "on-accent": token("on-accent"),
+        line: "var(--line)",
+        edge: "var(--edge)",
+      },
+      backgroundImage: {
+        art: "var(--art)",
       },
       fontFamily: {
         display: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
@@ -34,8 +55,13 @@ const config: Config = {
         container: "1200px",
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(11,11,11,0.04), 0 12px 32px -12px rgba(11,11,11,0.12)",
-        glow: "0 0 0 1px rgba(226,98,5,0.18), 0 14px 40px -16px rgba(226,98,5,0.45)",
+        soft: "var(--shadow-soft)",
+        card: "var(--shadow-card)",
+        highlight: "var(--shadow-highlight)",
+        pop: "var(--shadow-pop)",
+        glow: "var(--shadow-glow)",
+        "float-accent": "var(--shadow-float-accent)",
+        "float-whatsapp": "var(--shadow-float-whatsapp)",
       },
       keyframes: {
         "fade-up": {

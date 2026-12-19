@@ -13,7 +13,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "relative inline-flex items-center rounded-full border border-line bg-surface/60 p-0.5 backdrop-blur",
+        "relative inline-flex items-center rounded-full border border-line bg-raised/60 p-0.5 backdrop-blur",
         className,
       )}
       role="group"
@@ -27,16 +27,16 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             type="button"
             onClick={() => setLang(opt)}
             aria-pressed={active}
-            aria-label={opt === "en" ? "English" : "Türkçe"}
+            aria-label={opt === "en" ? "EN, English" : "TR, Türkçe"}
             className={cn(
               "relative z-10 rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wide transition-colors duration-300",
-              active ? "text-white" : "text-muted hover:text-foreground",
+              active ? "text-on-accent" : "text-muted hover:text-foreground",
             )}
           >
             {active && (
               <motion.span
                 layoutId="lang-pill"
-                className="absolute inset-0 -z-10 rounded-full bg-accent"
+                className="absolute inset-0 -z-10 rounded-full bg-accent-fill"
                 transition={{ type: "spring", stiffness: 380, damping: 30 }}
               />
             )}

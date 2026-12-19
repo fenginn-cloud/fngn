@@ -10,6 +10,7 @@ import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "./LanguageProvider";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { ThemeSwitcher } from "./ThemeSwitcher";
 import { Logo } from "./Logo";
 
 export function Navbar() {
@@ -29,8 +30,14 @@ export function Navbar() {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = "";
+      document.removeEventListener("keydown", onKey);
     };
   }, [open]);
 
@@ -39,13 +46,13 @@ export function Navbar() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300",
         scrolled || open
-          ? "border-line bg-white/85 backdrop-blur-md"
-          : "border-transparent bg-white",
+          ? "border-line bg-background/85 backdrop-blur-md"
+          : "border-transparent bg-background",
       )}
     >
-      <nav className="container-x flex h-[72px] items-center justify-between gap-6">
+      <nav className="container-x flex h-[72px] items-center justify-between gap-3 sm:gap-6">
         <Link href="/" aria-label={`${site.brand} ${t.nav.home}`}>
-          <Logo priority className="h-9 lg:h-11" />
+          <Logo eager className="h-9 max-[359px]:h-8 lg:h-11" />
         </Link>
 
         <div className="hidden items-center gap-8 lg:flex">
@@ -55,7 +62,7 @@ export function Navbar() {
               href={link.href}
               aria-current={isActive(link.href) ? "page" : undefined}
               className={cn(
-                "text-[0.85rem] transition-colors hover:text-accent",
+                "text-[0.85rem] transition-colors hover:text-accent-text",
                 isActive(link.href)
                   ? "font-medium text-foreground"
                   : "text-foreground/70",
@@ -66,24 +73,26 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="hidden items-center gap-4 lg:flex">
+        <div className="hidden items-center gap-3 lg:flex">
           <LanguageSwitcher />
+          <ThemeSwitcher />
           <a
             href="/iletisim"
             onClick={() => track("nav_lets_talk")}
-            className="whitespace-nowrap rounded-full bg-foreground px-5 py-2.5 text-[0.82rem] font-medium text-white transition-colors duration-300 hover:bg-accent"
+            className="whitespace-nowrap rounded-full bg-inverse px-5 py-2.5 text-[0.82rem] font-medium text-inverse-foreground transition-colors duration-300 hover:bg-accent-fill hover:text-on-accent"
           >
             {t.nav.letsTalk}
           </a>
         </div>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-1.5 min-[360px]:gap-2 lg:hidden">
           <LanguageSwitcher />
+          <ThemeSwitcher />
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
             className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-foreground"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t.nav.closeMenu : t.nav.openMenu}
             aria-expanded={open}
           >
             {open ? <X size={18} /> : <Menu size={18} />}
@@ -98,7 +107,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="overflow-hidden border-t border-line bg-white lg:hidden"
+            className="overflow-hidden border-t border-line bg-background lg:hidden"
           >
             <div className="container-x flex flex-col py-3">
               {t.nav.links.map((link) => (
@@ -109,7 +118,7 @@ export function Navbar() {
                   aria-current={isActive(link.href) ? "page" : undefined}
                   className={cn(
                     "border-b border-line py-4 text-lg last:border-b-0",
-                    isActive(link.href) ? "text-accent" : "text-foreground",
+                    isActive(link.href) ? "text-accent-text" : "text-foreground",
                   )}
                 >
                   {link.label}
