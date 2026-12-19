@@ -261,7 +261,7 @@ const en = {
     eyebrow: "Testimonials",
     title: "What clients say.",
     description:
-      "A few words from the brands and teams I've worked with.",
+      "A few words from the brands and teams we've worked with.",
     items: [
       {
         name: "RE/MAX Dream",
@@ -590,7 +590,7 @@ const tr: Dict = {
     eyebrow: "Referanslar",
     title: "Müşteriler ne diyor.",
     description:
-      "Birlikte çalıştığım markalardan ve ekiplerden birkaç söz.",
+      "Birlikte çalıştığımız markalardan ve ekiplerden birkaç söz.",
     items: [
       {
         name: "RE/MAX Dream",
