@@ -85,6 +85,7 @@ Sekiz rengin yedisi aynen kullanılıyor.
 | Buton hover parıltısı | Var | Yok; dolgu bir ton açılır |
 | WhatsApp / sohbet parıltısı | Var | Yaklaşık yarıya iner |
 | Yıldız çizimi | Siyah %7 | Beyaz %6 |
+| Hizmet illüstrasyonunun zemini (`--art`) | Açık şeftali geçişi | Sağ üstten gelen sönük turuncu ışık, `#2A1C12` → `#18181B` |
 | Header | Beyaz %85, blur | Zemin %82, blur, altta `line` |
 
 ## 6. Logolar
@@ -102,7 +103,7 @@ Ertemel Investment logosu düşük çözünürlüklü; iki temada da diğerlerin
 
 ## 7. Temayla değişmeyenler
 
-- Portföy görselleri, hero görselleri, video: filtre ve karartma yok. Siyah zeminli kapaklar sayfaya karışmasın diye koyu temada 1 px çerçeve alır.
+- Portföy görselleri, hero görselleri, video: filtre ve karartma yok. Siyah zeminli kapaklar sayfaya karışmasın diye koyu temada 1 px çerçeve alır. Proje sayfasındaki kapağın yan boşlukları koyu temada tam siyahtır, böylece siyah görselle arasında dikiş görünmez.
 - WhatsApp yeşili `#25D366` (koyu ikonla 10:1).
 - Sosyal paylaşım görseli ve favicon.
 - Proje görseli eksik olduğunda çıkan illüstrasyondaki "kağıt" beyazı.
@@ -117,5 +118,7 @@ Ertemel Investment logosu düşük çözünürlüklü; iki temada da diğerlerin
 ## 9. Geçiş animasyonu
 
 Yeni tema, butonun merkezinden ekranın en uzak köşesine kadar büyüyen daireyle açılır. Süre 580 ms, eğri `cubic-bezier(0.4, 0, 0.2, 1)`. Sitenin diğer animasyonlarındaki eğri bilinçli olarak kullanılmadı: çok hızlı başladığı için daire görülmeden ekran dolardı.
+
+**Teknik uyarı.** Daire, `globals.css` içindeki `theme-reveal` CSS animasyonudur; merkez ve yarıçap `--reveal-x`, `--reveal-y`, `--reveal-r` değişkenleriyle verilir. `element.animate()` ile yapılmamalı: geçiş yarıda kesildiğinde (hızlı art arda tıklama, pencere boyutu değişimi) Chrome 158 sekmeyi çökertiyor.
 
 Sayfa içeriği hareket etmez; tarayıcı eski ve yeni görünümün anlık görüntülerini kullanır, bu yüzden layout shift oluşmaz. Desteklemeyen tarayıcıda ve "hareketi azalt" açıkken tema anında değişir.

@@ -91,6 +91,19 @@ Yeni paket eklenmiyor.
 
 **Tarayıcılar.** Chromium, Firefox ve WebKit motorları Playwright ile denenir. Gerçek Safari bu Windows bilgisayarda çalışmaz; WebKit yakın bir temsildir, yine de yayından önce bir iPhone'da kısa kontrol öneririm.
 
+### Sonuç (19 Aralık 2026)
+
+| Kontrol | Sonuç |
+|---|---|
+| 200 ekran görüntüsü | Konsol hatası ve yatay taşma yok |
+| Açık tema, eski sürümle karşılaştırma | Yalnızca onaylanan turuncu tonları, yeni buton ve yerelleştirilen 404 farklı |
+| axe-core, WCAG 2.2 AA (48 denetim) | İhlal yok |
+| İlk çizim, yavaş ağ ve işlemcide 8 senaryo | Yanlış temalı kare yok |
+| Davranış testleri | Chromium ve WebKit'te hatasız |
+| Firefox | **Denenemedi.** Üç test sürümü de bu bilgisayarda açılmadı (Windows "yan yana yapılandırma" hatası). Geçiş desteği olmayan tarayıcı davranışı Chrome'da taklit edilerek doğrulandı |
+| Geçiş | Layout shift 0. İşlemci 4 kat yavaşken 0,1–0,26 sn gecikmeyle başlıyor |
+| Hız | Masaüstünde fark yok. Yavaş mobil benzetiminde Hizmetler sayfasının LCP değeri 3,24 sn'den 3,46 sn'ye çıktı: başlık JavaScript'ten sonra beliriyor ve sayfaya yaklaşık 6 kB JavaScript eklendi |
+
 ## 6. Riskler
 
 | Risk | Önlem |
@@ -101,4 +114,4 @@ Yeni paket eklenmiyor.
 
 ## 7. Kapsam dışı, ama fark edildi
 
-`public/site.webmanifest` hâlâ "Digital Designer & Creative Technologist" diyor. Kişisel bir unvan olduğu için bu çalışmada ajans tanımıyla değiştirmeyi öneririm.
+`public/site.webmanifest` içindeki kişisel unvan, onayla birlikte ajans tanımıyla değiştirildi.
